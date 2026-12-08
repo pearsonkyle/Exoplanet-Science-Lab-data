@@ -13,6 +13,8 @@
 !/tally/
 !/timing/
 !/tess/
+!/nbody/
+!/survey/
 # the TESS survey's raw light curves (MAST stays their source) and its uncompressed products (products/ holds them gzipped)
 /tess/lc/
 /tess/out/
@@ -23,3 +25,11 @@ frames.new/
 frames.prev/
 .work/
 *.log
+# the ESL survey: the compiled systems (site/) and the stage tables are kept; the stage files they are compiled from, the
+# VizieR and velocity caches and the logs are not
+/survey/*
+!/survey/site/
+!/survey/*.csv
+!/survey/timing_summary.json
+!/survey/stars_calibration*.json
+!/survey/README.md

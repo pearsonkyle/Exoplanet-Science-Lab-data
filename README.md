@@ -16,9 +16,11 @@ files and live in that repository's `public/rv/`. `MANIFEST.json` says what the 
 | `catalogs/<YYYY-MM>/` | the monthly catalogue snapshots, gzipped as downloaded: the NASA archive's `ps` (every reference), `pscomppars` and TOI tables, and exoplanet.eu's CSV | [NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/), [exoplanet.eu](https://exoplanet.eu) |
 | `timing/` | published mid-transit times as downloaded: VizieR tables of Ivshina & Winn 2022, Wang et al. 2024 and Holczer et al. 2016, the NASA archive's `pl_tranmid` of every paper and its KOI names | VizieR (CDS), NASA Exoplanet Archive |
 | `tess/` | the ESL TESS timing survey: `esl_tess_times.csv` (every mid-transit time we measured, BJD_TDB), `products/<planet>.json.gz` (shape, times with diagnostics, the flattened flux of each transit window; `products/index.json` lists them with SHA-256), MAST's inventory of TESS light curves per host. `products/` and the CSV are plain git so the site can read them from raw.githubusercontent.com | our reduction of TESS light curves from [MAST](https://archive.stsci.edu/missions-and-data/tess) |
+| `survey/` | the ESL survey's results per star (`site/systems/<tic>.json`: SED fit, ephemeris, O−C, flags, global fit, transit search, follow-up), the index and the stages' tables; plain git, the survey page reads a system from here when the site does not carry it. Batch results: see `survey/README.md` | computed here from TESS light curves (MAST) and VizieR magnitudes |
+| `nbody/` | `ttv_table.eslt`: 219,504 three-body integrations reduced to the inner planet's timing amplitude and periods (`nbody/README.md`) | computed here |
 | `tally/` | what the per-planet archive tally counted from: each VizieR RV catalogue's star names, times and positions, ESO's HARPS catalogue grouped by star, the NASA archive's spectra table | VizieR (CDS), ESO, NASA Exoplanet Archive |
 
-Large files are stored with Git LFS (`.gitattributes`), except `tess/products/`, which the site fetches directly. Clone with `git lfs install` first, or
+Large files are stored with Git LFS (`.gitattributes`), except `tess/products/`, `survey/` and `nbody/`, which the site fetches directly. Clone with `git lfs install` first, or
 `GIT_LFS_SKIP_SMUDGE=1 git clone ...` to get the small files only.
 
 **In the releases (`sources-<date>`):** the source files the site's build tools read and that do not change: ExoMolOP
