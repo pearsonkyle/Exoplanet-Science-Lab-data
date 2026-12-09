@@ -16,4 +16,13 @@ inner orbits; 75 min). Format: `ESLT`, a uint32 header length, a JSON header (ax
 cell, then each field as int16 of round(2000 log10 value). Read it with `readTtvTable` in `src/core/ttvtable.js`;
 method, checks and limits in the app's `docs/guide/ttv-table.md`. The site's copy is `public/nbody/ttv_table.eslt`.
 
+`ttv_table_ecc.eslt` (3.2 MB): the same with the companion on an eccentric orbit, e = 0 (the table above, thinned),
+0.1, 0.2, 0.3 and 0.4, on a coarser grid: period ratio 1.2 to 2.5 in steps of 0.004 and on to 4.196 in steps of
+0.008 (538 values), 26 companion masses, planet masses 3e-5, 3e-4, 3e-3 of the star: 209,820 cells, ordered
+[eccentricity][planet mass][period ratio][companion mass]. Cells with a result: 37,978, 36,011, 32,457, 26,157,
+18,432 from e = 0 to 0.4. The companion's periastron points at the observer in every cell (one orientation); the
+amplitude at another orientation is within a factor 3 of the tabulated one for about 9 orientations in 10, so
+cells are matched within that factor. Built on 2026-12-08, one `--ecc` run per layer, then `--stack`; checked
+against REBOUND (IAS15) in the app's `test/ttvtable.test.mjs`. The site's copy is `public/nbody/ttv_table_ecc.eslt`.
+
 The matching cells of a measured O-C say where to start an N-body fit. They are not a measurement. MIT licence, as the code.

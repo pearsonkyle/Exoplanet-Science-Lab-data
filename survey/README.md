@@ -15,6 +15,6 @@ fits, 205 stars searched, 17 companion estimates from flagged timing.
 The survey page reads a system from here when the site does not carry it (`survey/?system=<star or planet>`).
 
 Read with care: these are batch results and only a few systems have been looked at by hand. A timing flag or a
-search signal is a candidate, never a detection. 111 of the 195 searches written before 2026-12-08 13:41 clipped deep
-dips and are to be run again. Catalogue values appear only where a stage compared with them, and are named so.
+search signal is a candidate, never a detection. The 111 searches written before 2026-12-08 13:41 that clipped deep
+dips were run again the same day. Catalogue values appear only where a stage compared with them, and are named so.
 The light curves are TESS's (MAST: SPOC, TESS-SPOC, QLP); magnitudes are from VizieR (Gaia DR3, 2MASS, AllWISE, Tycho-2).
