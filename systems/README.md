@@ -1,0 +1,21 @@
+# ESL survey: one folder per host, every mission
+
+Each host of a known transiting planet through the ESL survey on its TESS, Kepler and K2 light curves
+(`tools/survey/system.mjs` of the app repository; method and checks in its `docs/guide/validation.md`).
+
+| File | Content |
+|---|---|
+| `report.md`, `figures/` | tables, O − C, folded transits, periodograms (SVG; the folds' numbers as CSV) |
+| `system.json` | everything the report says, as numbers |
+| `times.csv` | every mid-transit time of every planet and mission (BJD_TDB), with its flags |
+| `timing/<planet>.json` | the times of all missions on one line: ephemeris, O − C, period search |
+| `<mission>/fit/`, `<mission>/timing/` | the global fit and the ephemeris from that mission alone |
+
+The large files of a host are one archive among this repository's release assets: the timing products with the
+windows' flux (`<mission>/products/<planet>.json.gz`), the light curve as used (`<mission>/lightcurve.csv.gz`) and
+the search with the known planets subtracted (`<mission>/residual.json`). `assets.json` gives each host's release,
+file name, size and SHA-256; `node tools/survey/publish_systems.mjs fetch "<host>"` downloads, checks and unpacks
+one. `index.json` lists the systems. Raw photometry stays at MAST.
+
+A dip listed in a report is a candidate to look at, never a detection. Reports are made by a program and most have
+not been read by a person.

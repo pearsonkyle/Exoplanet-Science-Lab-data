@@ -1,0 +1,36 @@
+# EPIC 206215704
+
+Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| K2 | ktwo206215704 | 1 | 29 min | 3,092 | 2456977 to 2457046 |
+
+## EPIC 206215704 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| K2 | 27 | folded (SNR 9.29) | — | — | — | — | — | — | — | no windows, 0 windows |
+
+K2: too shallow to time transit by transit; all 31 transits folded at one period: T0 2457012.26392 ± 0.000945, P 2.2553105 ± 0.000107 d, 1550 ppm in the fold.
+
+**Timing:** no transit could be timed one by one.
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**K2:** EPIC 206215704 b subtracted; 3,037 points over 69.0592 d, white noise 924.4 ppm; periods 0.5 to 34.53 d; the periodogram's noise floor is SNR 3.71. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 0.6231682 d | 1104 | 0.557 | 10.13 | 0 | threshold (0 transits with data) |
+| 1.246334 d | 1297 | 0.905 | 9.121 | 0 | alias (0 transits with data) |
+| 2.908984 d | 1316 | 1.13 | 7.77 | 7 | threshold |
+| 8.098516 d | 2836 | 0.567 | 7.63 | 0 | threshold (0 transits with data) |
+| 2.491956 d | 1461 | 0.715 | 7.382 | 0 | alias (0 transits with data) |
+
+![Periodogram, K2](figures/residual_k2.svg)
+

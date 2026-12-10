@@ -1,0 +1,263 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.1",
+ "built": "2026-12-10",
+ "host": "BD+05 4868 A",
+ "tic": 466376085,
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 466376085",
+   "files": [
+    {
+     "part": 55,
+     "author": "TESS-SPOC",
+     "cadence_s": 600,
+     "name": "hlsp_tess-spoc_tess_phot_0000000466376085-s0055_tess_v1_lc.fits"
+    },
+    {
+     "part": 82,
+     "author": "TESS-SPOC",
+     "cadence_s": 200,
+     "name": "hlsp_tess-spoc_tess_phot_0000000466376085-s0082_tess_v1_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 2,
+    "points": 12919,
+    "bytes": 109038,
+    "from": 2459797.112788302,
+    "to": 2460559.2501053363
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "BD+05 4868 A b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 33,
+     "timed": 33,
+     "median_err_min": 3.92,
+     "parts": 2,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.2475,
+      "ars": 1.675,
+      "inc": 50
+     },
+     "ephemeris": {
+      "t0": 2460317.176904345,
+      "per": 1.2718704912624716,
+      "t0_err": 0.000862,
+      "per_err": 0.00000321,
+      "rms_min": 7.24,
+      "flags": [
+       "excess scatter"
+      ]
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 33,
+      "rprs": {
+       "value": 0.07464595,
+       "lo": 0.07438777,
+       "hi": 0.07502619
+      },
+      "inc": {
+       "value": 89.8541,
+       "lo": 89.6904,
+       "hi": 89.955
+      },
+      "b": {
+       "value": 0.013439,
+       "lo": 0.0041418,
+       "hi": 0.028537
+      },
+      "ars": {
+       "value": 5.27806,
+       "lo": 5.27578,
+       "hi": 5.28164
+      },
+      "t14_h": {
+       "value": 1.99192,
+       "lo": 1.99045,
+       "hi": 1.99301
+      },
+      "depth_ppm": {
+       "value": 5572.02,
+       "lo": 5533.54,
+       "hi": 5628.93
+      },
+      "per": {
+       "value": 1.2718707883,
+       "lo": 1.2718687425,
+       "hi": 1.2718725266
+      },
+      "t0": {
+       "value": 2460178.53858,
+       "lo": 2460178.53806,
+       "hi": 2460178.5392
+      },
+      "warnings": [
+       "rprs sits at the edge of its prior."
+      ]
+     },
+     "fold_rms_ppm": 1253.8
+    }
+   ],
+   "timing": {
+    "n": 33,
+    "span_days": 760.5816,
+    "t0": 2460317.176904345,
+    "t0_err": 0.000862,
+    "per": 1.2718704912624716,
+    "per_err": 0.00000321,
+    "chi2r": 3.73,
+    "rms_min": 7.237,
+    "median_err_min": 3.92,
+    "flags": [
+     "excess scatter"
+    ],
+    "periodic": {
+     "period_days": 5.1493,
+     "amp_min": 6.935,
+     "amp_err_min": 0.976,
+     "fap": 0.281,
+     "d_bic": -40.68,
+     "alias_risk": false
+    },
+    "quadratic": {
+     "dPdt_ms_yr": -22190,
+     "err_ms_yr": 12300,
+     "d_bic": -8.551
+    },
+    "ambiguous": 0
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 12858,
+   "span_days": 762.11,
+   "white_ppm": 403.9,
+   "floor_snr": 9.62,
+   "pmin": 0.5,
+   "pmax": 30.131,
+   "trial_periods": 18532,
+   "subtracted": [
+    "BD+05 4868 A b"
+   ],
+   "strongest": [
+    {
+     "per": 1.271874,
+     "depth_ppm": 2040,
+     "dur_h": 2.57,
+     "snr": 38.18,
+     "transits": 35,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 7.1"
+    },
+    {
+     "per": 5.088319,
+     "depth_ppm": 2961,
+     "dur_h": 3.94,
+     "snr": 30.25,
+     "transits": 8,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 49.5; odd/even depths differ by 4.4σ; odd/even depths differ by 4.4σ (2565 and 3422 ppm): an eclipsing binary at 10.1766 d?; secondary eclipse at phase 0.736, 42% of the transit's depth (SNR 14.4): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.543768,
+     "depth_ppm": 2113,
+     "dur_h": 2.23,
+     "snr": 27.72,
+     "transits": 18,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 8.6; odd/even depths differ by 3.6σ; odd/even depths differ by 3.6σ (1812 and 2362 ppm): an eclipsing binary at 5.0875 d?; secondary eclipse at phase 0.493, 98% of the transit's depth (SNR 25.4): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 0.6359347,
+     "depth_ppm": 1068,
+     "dur_h": 2.21,
+     "snr": 26.77,
+     "transits": 67,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 16.9; odd/even depths differ by 28.7σ; odd/even depths differ by 28.5σ (2200 and -74 ppm): an eclipsing binary at 1.2719 d?"
+    },
+    {
+     "per": 7.632403,
+     "depth_ppm": 3483,
+     "dur_h": 2.76,
+     "snr": 25.57,
+     "transits": 5,
+     "flag": "residue",
+     "note": "single event: one transit carries 51% of the SNR²; inconsistent depths: χ²/dof 47.6; odd/even depths differ by 10.0σ; odd/even depths differ by 10.0σ (1861 and 4635 ppm): an eclipsing binary at 15.2648 d?; secondary eclipse at phase 0.334, 52% of the transit's depth (SNR 15.4): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0003323446555126047,
+     "depth_flag": 0.00018723642564090405
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0003977779405630506,
+     "depth_flag": 0.00022410024820453556
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00045960581250043876,
+     "depth_flag": 0.00025893285211292327
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0005180443183992017,
+     "depth_flag": 0.0002918559540277193
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0006418944879270742,
+     "depth_flag": 0.0003616306974237038
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.0006929162391772309,
+     "depth_flag": 0.00039037534601534137
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0007066844127085078,
+     "depth_flag": 0.00039813206349775094
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.000823132683582247,
+     "depth_flag": 0.0004637367231449279
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.0008892267671000156,
+     "depth_flag": 0.0005009728265352201
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0012259682223261332,
+     "depth_flag": 0.0006906863224372582
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0010190443871551426,
+     "depth_flag": 0.0005741095138902212
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}
