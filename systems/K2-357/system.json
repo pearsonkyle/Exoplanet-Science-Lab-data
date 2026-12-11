@@ -1,0 +1,428 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.1",
+ "built": "2026-12-11",
+ "host": "K2-357",
+ "tic": 293459761,
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 293459761",
+   "files": [
+    {
+     "part": 44,
+     "author": "QLP",
+     "cadence_s": 600,
+     "name": "hlsp_qlp_tess_ffi_s0044-0000000293459761_tess_v01_llc.fits"
+    },
+    {
+     "part": 45,
+     "author": "QLP",
+     "cadence_s": 600,
+     "name": "hlsp_qlp_tess_ffi_s0045-0000000293459761_tess_v01_llc.fits"
+    },
+    {
+     "part": 46,
+     "author": "QLP",
+     "cadence_s": 600,
+     "name": "hlsp_qlp_tess_ffi_s0046-0000000293459761_tess_v01_llc.fits"
+    },
+    {
+     "part": 72,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023315124025-s0072-0000000293459761-0267-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 4,
+    "points": 24793,
+    "bytes": 216604,
+    "from": 2459500.189088644,
+    "to": 2460285.5856046383
+   }
+  },
+  {
+   "mission": "K2",
+   "target": "ktwo211730267",
+   "files": [
+    {
+     "part": 18,
+     "author": "K2",
+     "cadence_s": 1766,
+     "name": "ktwo211730267-c18_llc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 1,
+    "points": 2244,
+    "bytes": 19336,
+    "from": 2458251.5872871694,
+    "to": 2458302.3809016393
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "K2-357 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 6,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 4,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.04075,
+      "ars": 58.12,
+      "inc": 90
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 2.84,
+      "fold_depth_ppm": 1020,
+      "transits": 0,
+      "ephemeris": null
+     }
+    },
+    {
+     "mission": "K2",
+     "transits": 3,
+     "timed": 3,
+     "median_err_min": 4.04,
+     "parts": 1,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.03529,
+      "ars": 31.23,
+      "inc": 90
+     },
+     "ephemeris": {
+      "t0": 2458271.463196722,
+      "per": 16.351679416850313,
+      "t0_err": 0.00336,
+      "per_err": 0.00463,
+      "rms_min": 5.46,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 3,
+      "rprs": {
+       "value": 0.03495754,
+       "lo": 0.03371047,
+       "hi": 0.03608119
+      },
+      "inc": {
+       "value": 88.8894,
+       "lo": 88.6395,
+       "hi": 89.1741
+      },
+      "b": {
+       "value": 0.52754,
+       "lo": 0.41667,
+       "hi": 0.61454
+      },
+      "ars": {
+       "value": 27.1678,
+       "lo": 25.6461,
+       "hi": 28.9005
+      },
+      "t14_h": {
+       "value": 4.07613,
+       "lo": 3.95628,
+       "hi": 4.21203
+      },
+      "depth_ppm": {
+       "value": 1222.03,
+       "lo": 1136.4,
+       "hi": 1301.85
+      },
+      "per": {
+       "value": 16.35173837,
+       "lo": 16.348910845,
+       "hi": 16.354485142
+      },
+      "t0": {
+       "value": 2458271.46319,
+       "lo": 2458271.46103,
+       "hi": 2458271.46541
+      },
+      "warnings": []
+     },
+     "fold_rms_ppm": 244.9
+    }
+   ],
+   "timing": {
+    "n": 3,
+    "span_days": 32.70703,
+    "t0": 2458271.463196722,
+    "t0_err": 0.00336,
+    "per": 16.351679416850313,
+    "per_err": 0.00463,
+    "chi2r": 3.149,
+    "rms_min": 5.461,
+    "median_err_min": 4.04,
+    "flags": [],
+    "periodic": null,
+    "quadratic": null,
+    "ambiguous": 0
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 24672,
+   "span_days": 785.369,
+   "white_ppm": 4630,
+   "floor_snr": 16,
+   "pmin": 0.5,
+   "pmax": 60.663,
+   "trial_periods": 47447,
+   "subtracted": [
+    "K2-357 b"
+   ],
+   "strongest": [
+    {
+     "per": 13.39634,
+     "depth_ppm": 357200,
+     "dur_h": 0.649,
+     "snr": 101.2,
+     "transits": 0,
+     "flag": "alias",
+     "note": "0 transits with data"
+    },
+    {
+     "per": 27.20028,
+     "depth_ppm": 479100,
+     "dur_h": 6.76,
+     "snr": 99.83,
+     "transits": 0,
+     "flag": "threshold",
+     "note": "0 transits with data"
+    },
+    {
+     "per": 29.25283,
+     "depth_ppm": 269300,
+     "dur_h": 0.283,
+     "snr": 90.94,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 14.18771,
+     "depth_ppm": 108300,
+     "dur_h": 0.222,
+     "snr": 77.45,
+     "transits": 2,
+     "flag": "candidate",
+     "note": "odd/even depths differ by 9.2σ (100261 and 126548 ppm): an eclipsing binary at 28.3754 d?; odd/even transits offset by 1.6 min (13.4σ): an eccentric eclipsing binary at 28.3754 d?"
+    },
+    {
+     "per": 26.84057,
+     "depth_ppm": 145500,
+     "dur_h": 0.275,
+     "snr": 69.05,
+     "transits": 1,
+     "flag": "alias",
+     "note": "1 transit with data"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0009239601546446586,
+     "depth_flag": 0.0005205409321941738
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0010351729393810833,
+     "depth_flag": 0.0005831960221865259
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0012056084060574222,
+     "depth_flag": 0.0006792160034126322
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.001359048508653627,
+     "depth_flag": 0.0007656611316358463
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0015198926830279624,
+     "depth_flag": 0.0008562775679030774
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.0017628001520002916,
+     "depth_flag": 0.0009931268461973474
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0017971483630312118,
+     "depth_flag": 0.0010124779510034996
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.001888604335026725,
+     "depth_flag": 0.0010640024422685775
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.0021681573104447914,
+     "depth_flag": 0.0012214970763069247
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.002248494353608984,
+     "depth_flag": 0.0012667573823149205
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0033559372298394086,
+     "depth_flag": 0.001890668861881357
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.002812783727113838,
+     "depth_flag": 0.0015846668885148383
+    }
+   ]
+  },
+  {
+   "mission": "K2",
+   "points": 2201,
+   "span_days": 50.7527,
+   "white_ppm": 161.1,
+   "floor_snr": 4.03,
+   "pmin": 0.5,
+   "pmax": 25.376,
+   "trial_periods": 29211,
+   "subtracted": [
+    "K2-357 b"
+   ],
+   "strongest": [
+    {
+     "per": 16.11935,
+     "depth_ppm": 1940,
+     "dur_h": 0.797,
+     "snr": 10.86,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 12.08152,
+     "depth_ppm": 897.5,
+     "dur_h": 1.35,
+     "snr": 10.67,
+     "transits": 2,
+     "flag": "residue",
+     "note": "single event: one transit carries 65% of the SNR²"
+    },
+    {
+     "per": 14.03308,
+     "depth_ppm": 1109,
+     "dur_h": 0.912,
+     "snr": 10.24,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 17.81517,
+     "depth_ppm": 1464,
+     "dur_h": 1.41,
+     "snr": 10.2,
+     "transits": 1,
+     "flag": null,
+     "note": "1 transit with data"
+    },
+    {
+     "per": 18.11902,
+     "depth_ppm": 934.9,
+     "dur_h": 1.42,
+     "snr": 9.624,
+     "transits": 2,
+     "flag": "residue",
+     "note": "single event: one transit carries 73% of the SNR²; odd/even depths differ by 6.6σ (42 and 1324 ppm): an eclipsing binary at 36.2380 d?"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0001342206367050441,
+     "depth_flag": 0.00007561726011551781
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00015469606319929132,
+     "depth_flag": 0.00008715271166157258
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00019172545399510186,
+     "depth_flag": 0.00010801434027893063
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00019509923382418659,
+     "depth_flag": 0.0001099150613094009
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00023128954367962386,
+     "depth_flag": 0.00013030396827021064
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.000243841023758425,
+     "depth_flag": 0.0001373752246526338
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0002701558940845636,
+     "depth_flag": 0.0001522005037096133
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0002743723073025567,
+     "depth_flag": 0.0001545759477760883
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00033384609165969085,
+     "depth_flag": 0.00018808230516038923
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0003341759415595691,
+     "depth_flag": 0.0001882681360898981
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00034661225053426705,
+     "depth_flag": 0.00019527450734324904
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00038935190712699176,
+     "depth_flag": 0.00021935318711379818
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

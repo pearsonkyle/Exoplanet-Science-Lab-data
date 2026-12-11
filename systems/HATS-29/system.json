@@ -1,0 +1,284 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.1",
+ "built": "2026-12-11",
+ "host": "HATS-29",
+ "tic": 201604954,
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 201604954",
+   "files": [
+    {
+     "part": 13,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019169103026-s0013-0000000201604954-0146-s_lc.fits"
+    },
+    {
+     "part": 67,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023181235917-s0067-0000000201604954-0261-s_lc.fits"
+    },
+    {
+     "part": 94,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025180145000-s0094-0000000201604954-0291-s_lc.fits"
+    },
+    {
+     "part": 103,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026111101500-s0103-0000000201604954-0305-s_lc.fits"
+    },
+    {
+     "part": 104,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026137223500-s0104-0000000201604954-0306-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 5,
+    "points": 79867,
+    "bytes": 682921,
+    "from": 2458653.9254201674,
+    "to": 2461204.5375913773
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "HATS-29 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 27,
+     "timed": 21,
+     "median_err_min": 5.94,
+     "parts": 5,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.1228,
+      "ars": 10.77,
+      "inc": 87.16
+     },
+     "ephemeris": {
+      "t0": 2460638.3584939097,
+      "per": 4.6058795037461255,
+      "t0_err": 0.00157,
+      "per_err": 0.00000875,
+      "rms_min": 11.8,
+      "flags": [
+       "excess scatter"
+      ]
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 21,
+      "rprs": {
+       "value": 0.1311098,
+       "lo": 0.1276078,
+       "hi": 0.1341781
+      },
+      "inc": {
+       "value": 87.4664,
+       "lo": 86.9633,
+       "hi": 88.1004
+      },
+      "b": {
+       "value": 0.46531,
+       "lo": 0.36322,
+       "hi": 0.54016
+      },
+      "ars": {
+       "value": 10.5658,
+       "lo": 10.134,
+       "hi": 11.0224
+      },
+      "t14_h": {
+       "value": 3.44755,
+       "lo": 3.38174,
+       "hi": 3.51541
+      },
+      "depth_ppm": {
+       "value": 17189.8,
+       "lo": 16283.8,
+       "hi": 18003.8
+      },
+      "per": {
+       "value": 4.6058795991,
+       "lo": 4.6058753062,
+       "hi": 4.6058843225
+      },
+      "t0": {
+       "value": 2459929.05296,
+       "lo": 2459929.05182,
+       "hi": 2459929.05402
+      },
+      "warnings": []
+     },
+     "fold_rms_ppm": 1378.8
+    }
+   ],
+   "timing": {
+    "n": 21,
+    "span_days": 2542.479,
+    "t0": 2460638.3584939097,
+    "t0_err": 0.00157,
+    "per": 4.6058795037461255,
+    "per_err": 0.00000875,
+    "chi2r": 3.45,
+    "rms_min": 11.78,
+    "median_err_min": 5.94,
+    "flags": [
+     "excess scatter"
+    ],
+    "periodic": {
+     "period_days": 30.859,
+     "amp_min": 12.27,
+     "amp_err_min": 2,
+     "fap": 0.151,
+     "d_bic": -35.4,
+     "alias_risk": false
+    },
+    "quadratic": {
+     "dPdt_ms_yr": -200.4,
+     "err_ms_yr": 770,
+     "d_bic": 2.811
+    },
+    "ambiguous": 0
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 79499,
+   "span_days": 2550.57,
+   "white_ppm": 3407,
+   "floor_snr": 2.48,
+   "pmin": 0.5,
+   "pmax": 74.089,
+   "trial_periods": 27982,
+   "subtracted": [
+    "HATS-29 b"
+   ],
+   "strongest": [
+    {
+     "per": 0.631853,
+     "depth_ppm": 6743,
+     "dur_h": 6.49,
+     "snr": 12.99,
+     "transits": 185,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 1.2637,
+     "depth_ppm": 7316,
+     "dur_h": 4.75,
+     "snr": 8.521,
+     "transits": 91,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.496, 100% of the transit's depth (SNR 8.6): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 1.895549,
+     "depth_ppm": 7110,
+     "dur_h": 5.44,
+     "snr": 7.265,
+     "transits": 60,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.339, 99% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.527396,
+     "depth_ppm": 6381,
+     "dur_h": 7.24,
+     "snr": 6.673,
+     "transits": 48,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 3.159266,
+     "depth_ppm": 6503,
+     "dur_h": 7.18,
+     "snr": 6.067,
+     "transits": 38,
+     "flag": "candidate",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.005533328540796009,
+     "depth_flag": 0.0031173681919977516
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.006551912280375141,
+     "depth_flag": 0.00369121818612684
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.008090909282510961,
+     "depth_flag": 0.004558258750710401
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00894603193693168,
+     "depth_flag": 0.005040017992637567
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.011131062564031012,
+     "depth_flag": 0.0062710211628343735
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.012342908390578554,
+     "depth_flag": 0.006953751205959749
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.01303905091580196,
+     "depth_flag": 0.007345944177916597
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.014596946637789683,
+     "depth_flag": 0.008223631908613907
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.01627336315633435,
+     "depth_flag": 0.009168091919061606
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.01791193344979307,
+     "depth_flag": 0.010091230112559475
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0202885660915409,
+     "depth_flag": 0.011430178079741353
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.02057080454294735,
+     "depth_flag": 0.011589185657998506
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

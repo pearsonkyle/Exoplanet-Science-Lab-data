@@ -1,0 +1,60 @@
+# KOI-12
+
+Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| TESS | TIC 169461816 | 7 | 2 min | 119,422 | 2458683 to 2460559 |
+| Kepler | kplr005812701 | 48 | 59 s | 1,923,066 | 2454954 to 2456424 |
+
+## KOI-12 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 9 | 9 | 2.13 | 0.09036 +0.00074 −0.00070 | 89.37 +0.27 −0.20 | 0.315 +0.087 −0.128 | 24.09 +0.78 −0.81 | 7.444 +0.046 −0.046 | 8165 +134 −127 | ok, 9 windows |
+| Kepler | 74 | 74 | 0.558 | 0.09005 +0.00000 −0.00000 | 89.25 +0.00 −0.00 | 0.366 +0.000 −0.000 | 23.67 +0.00 −0.00 | 7.449 +0.000 −0.000 | 8110 +0 −0 | ok, not converged, 74 windows |
+
+Kepler fit: Short cadence binned to 300 s in 74 windows (the model integrates over the longer exposure).
+
+Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+
+**All missions on one line:** 83 times over 15.3 yr; T0 2455711.660419 ± 0.000100, P 17.85522790 ± 3.1e-6 d; χ²ᵣ 6.143, scatter 1.377 min (median error 0.576 min). Flags: excess scatter, periodic candidate.
+
+Strongest period in the O − C: 1375.3 d, half-amplitude 1.022 ± 0.0859 min (a sinusoid: the real curve of a resonant pair is not one), false-alarm probability 0.000189.
+
+![O − C of KOI-12 b](figures/KOI-12_b_oc.svg)
+
+![KOI-12 b folded, TESS](figures/KOI-12_b_tess_fold.svg)
+
+![KOI-12 b folded, Kepler](figures/KOI-12_b_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** KOI-12 b subtracted; 118,937 points over 1875.85 d, white noise 1989 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 5.37. Listed: 0.5446302 d (740.5 ppm, SNR 14.82, 301 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 0.5446302 d | 740.5 | 0.574 | 14.82 | 301 | threshold (secondary eclipse at phase 0.505, 92% of the transit's depth (SNR 13.8): a companion that bright is a star (eclipsing binary)) |
+| 0.635402 d | 775.3 | 0.574 | 14.45 | 262 | threshold (secondary eclipse at phase 0.144, 92% of the transit's depth (SNR 13.3): a companion that bright is a star (eclipsing binary)) |
+| 0.7261755 d | 617.3 | 0.801 | 12.63 | 227 | threshold (secondary eclipse at phase 0.498, 92% of the transit's depth (SNR 11.8): a companion that bright is a star (eclipsing binary)) |
+| 0.8169453 d | 772.7 | 0.563 | 12.54 | 202 | threshold (secondary eclipse at phase 0.665, 97% of the transit's depth (SNR 12.3): a companion that bright is a star (eclipsing binary)) |
+| 0.9077156 d | 728.4 | 0.593 | 11.44 | 180 | threshold (secondary eclipse at phase 0.703, 99% of the transit's depth (SNR 11.3): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS](figures/residual_tess.svg)
+
+**Kepler:** KOI-12 b subtracted; 1,916,157 points over 1470.44 d, white noise 242.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.3. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 1.152455 d | 30.48 | 9.07 | 7.136 | 1165 | threshold |
+| 1.31701 d | 26.15 | 13.2 | 6.91 | 1018 | alias |
+| 18.4374 d | 103.4 | 8.94 | 6.021 | 73 | residue |
+| 9.218747 d | 67.64 | 9.44 | 5.748 | 146 | alias |
+| 1.285304 d | 27.37 | 7.28 | 5.529 | 1040 | alias |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+

@@ -1,0 +1,276 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.1",
+ "built": "2026-12-10",
+ "host": "HAT-P-30",
+ "tic": 455135327,
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 455135327",
+   "files": [
+    {
+     "part": 7,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019006130736-s0007-0000000455135327-0131-s_lc.fits"
+    },
+    {
+     "part": 34,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021014023720-s0034-0000000455135327-0204-s_lc.fits"
+    },
+    {
+     "part": 61,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023018032328-s0061-0000000455135327-0250-s_lc.fits"
+    },
+    {
+     "part": 88,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025014115807-s0088-0000000455135327-0285-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 4,
+    "points": 66084,
+    "bytes": 527812,
+    "from": 2458491.637059673,
+    "to": 2460717.0203288677
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "HAT-P-30 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 33,
+     "timed": 33,
+     "median_err_min": 0.618,
+     "parts": 4,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.1098,
+      "ars": 6.946,
+      "inc": 83.09
+     },
+     "ephemeris": {
+      "t0": 2459633.0193895064,
+      "per": 2.810600729240999,
+      "t0_err": 0.00008,
+      "per_err": 2.7e-7,
+      "rms_min": 0.658,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": false,
+      "windows": 33,
+      "rprs": {
+       "value": 0.1097046,
+       "lo": 0.1090108,
+       "hi": 0.1104775
+      },
+      "inc": {
+       "value": 83.096,
+       "lo": 82.9871,
+       "hi": 83.1552
+      },
+      "b": {
+       "value": 0.86744,
+       "lo": 0.86353,
+       "hi": 0.87262
+      },
+      "ars": {
+       "value": 6.9516,
+       "lo": 6.88831,
+       "hi": 7.0004
+      },
+      "t14_h": {
+       "value": 2.23947,
+       "lo": 2.23078,
+       "hi": 2.25571
+      },
+      "depth_ppm": {
+       "value": 12035.1,
+       "lo": 11883.4,
+       "hi": 12205.3
+      },
+      "per": {
+       "value": 2.8106007175,
+       "lo": 2.8106003683,
+       "hi": 2.8106009882
+      },
+      "t0": {
+       "value": 2459604.9134,
+       "lo": 2459604.91331,
+       "hi": 2459604.91349
+      },
+      "warnings": [
+       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
+      ]
+     },
+     "fold_rms_ppm": 93.1
+    }
+   ],
+   "timing": {
+    "n": 33,
+    "span_days": 2223.186,
+    "t0": 2459633.0193895064,
+    "t0_err": 0.00008,
+    "per": 2.810600729240999,
+    "per_err": 2.7e-7,
+    "chi2r": 1.103,
+    "rms_min": 0.6575,
+    "median_err_min": 0.618,
+    "flags": [],
+    "periodic": {
+     "period_days": 18.559,
+     "amp_min": 0.5282,
+     "amp_err_min": 0.163,
+     "fap": 1,
+     "d_bic": -0.06241,
+     "alias_risk": false
+    },
+    "quadratic": {
+     "dPdt_ms_yr": -4.153,
+     "err_ms_yr": 26.4,
+     "d_bic": 3.469
+    },
+    "ambiguous": 0
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 65834,
+   "span_days": 2225.34,
+   "white_ppm": 977.5,
+   "floor_snr": 5.9,
+   "pmin": 0.5,
+   "pmax": 58.675,
+   "trial_periods": 11460,
+   "subtracted": [
+    "HAT-P-30 b"
+   ],
+   "strongest": [
+    {
+     "per": 32.09119,
+     "depth_ppm": 645.9,
+     "dur_h": 1.5,
+     "snr": 7.62,
+     "transits": 4,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 56.77693,
+     "depth_ppm": 889,
+     "dur_h": 0.834,
+     "snr": 6.719,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 54% of the SNR²; odd/even depths differ by 3.2σ"
+    },
+    {
+     "per": 49.20667,
+     "depth_ppm": 888.9,
+     "dur_h": 0.834,
+     "snr": 6.719,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 54% of the SNR²; odd/even depths differ by 3.2σ"
+    },
+    {
+     "per": 43.41765,
+     "depth_ppm": 888.9,
+     "dur_h": 0.834,
+     "snr": 6.719,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 54% of the SNR²; odd/even depths differ by 3.2σ"
+    },
+    {
+     "per": 52.72144,
+     "depth_ppm": 888.2,
+     "dur_h": 0.834,
+     "snr": 6.716,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 54% of the SNR²"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00009562257708904612,
+     "depth_flag": 0.000053871874416364016
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00010666864602715248,
+     "depth_flag": 0.000060095011846283096
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00012423756459451195,
+     "depth_flag": 0.00006999299413775321
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00014058641926201895,
+     "depth_flag": 0.00007920361648564448
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00016171958172205882,
+     "depth_flag": 0.00009110962350538526
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00017876718785368492,
+     "depth_flag": 0.00010071390864996335
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00019960557081110528,
+     "depth_flag": 0.00011245384271048186
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00021606686302828732,
+     "depth_flag": 0.0001217278101567816
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00020894256731325163,
+     "depth_flag": 0.00011771412243000092
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0002372502733188865,
+     "depth_flag": 0.0001336621258134572
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0002741059382794304,
+     "depth_flag": 0.00015442588072080588
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0003241669687771002,
+     "depth_flag": 0.0001826292781842818
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

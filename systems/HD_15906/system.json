@@ -1,0 +1,289 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.1",
+ "built": "2026-12-11",
+ "host": "HD 15906",
+ "tic": 4646810,
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 4646810",
+   "files": [
+    {
+     "part": 4,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2018292075959-s0004-0000000004646810-0124-s_lc.fits"
+    },
+    {
+     "part": 31,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2020294194027-s0031-0000000004646810-0198-s_lc.fits"
+    },
+    {
+     "part": 108,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026250081459-s0108-0000000004646810-0310-s_lc.fits"
+    },
+    {
+     "part": 109,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026277215959-s0109-0000000004646810-0311-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 4,
+    "points": 56679,
+    "bytes": 436443,
+    "from": 2458410.9078690554,
+    "to": 2461345.283811364
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "HD 15906 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 7,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 4,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.02335,
+      "ars": 45.12,
+      "inc": 89.98
+     },
+     "ephemeris": {
+      "t0": 2459246.620161386,
+      "per": 10.924634200607652,
+      "t0_err": 0.00167,
+      "per_err": 0.0000217,
+      "rms_min": 4.91,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 7,
+      "rprs": {
+       "value": 0.02687482,
+       "lo": 0.02555036,
+       "hi": 0.02844099
+      },
+      "inc": {
+       "value": 88.0692,
+       "lo": 88.0089,
+       "hi": 88.1317
+      },
+      "b": {
+       "value": 0.84676,
+       "lo": 0.82658,
+       "hi": 0.86818
+      },
+      "ars": {
+       "value": 25.1394,
+       "lo": 24.8103,
+       "hi": 25.4792
+      },
+      "t14_h": {
+       "value": 1.92914,
+       "lo": 1.82778,
+       "hi": 2.0185
+      },
+      "depth_ppm": {
+       "value": 722.256,
+       "lo": 652.821,
+       "hi": 808.89
+      },
+      "per": {
+       "value": 10.924630524,
+       "lo": 10.924614322,
+       "hi": 10.924647202
+      },
+      "t0": {
+       "value": 2459880.24937,
+       "lo": 2459880.24729,
+       "hi": 2459880.25115
+      },
+      "warnings": []
+     },
+     "shallow": {
+      "mode": "folded",
+      "fold_snr": 11.4,
+      "fold_depth_ppm": 621,
+      "transits": 12,
+      "ephemeris": {
+       "t0": 2459880.243415,
+       "per": 10.9246217,
+       "t0_err": 0.00135,
+       "per_err": 0.0000174
+      }
+     },
+     "fold_rms_ppm": 117.3
+    }
+   ]
+  },
+  {
+   "planet": "HD 15906 c",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 2,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 2,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.03502,
+      "ars": 40.2,
+      "inc": 88.06
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 2.27,
+      "fold_depth_ppm": 253,
+      "transits": 0,
+      "ephemeris": null
+     }
+    }
+   ]
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 56173,
+   "span_days": 2934.33,
+   "white_ppm": 703.4,
+   "floor_snr": 5.79,
+   "pmin": 0.5,
+   "pmax": 53.093,
+   "trial_periods": 35829,
+   "subtracted": [
+    "HD 15906 b",
+    "HD 15906 c"
+   ],
+   "strongest": [
+    {
+     "per": 21.58334,
+     "depth_ppm": 810.6,
+     "dur_h": 1.94,
+     "snr": 12.62,
+     "transits": 5,
+     "flag": "residue",
+     "note": null
+    },
+    {
+     "per": 20.46804,
+     "depth_ppm": 887.8,
+     "dur_h": 5.71,
+     "snr": 11.43,
+     "transits": 3,
+     "flag": "unstable",
+     "note": null
+    },
+    {
+     "per": 51.7924,
+     "depth_ppm": 864.8,
+     "dur_h": 1.42,
+     "snr": 10.46,
+     "transits": 3,
+     "flag": "candidate",
+     "note": "single event: one transit carries 53% of the SNR²"
+    },
+    {
+     "per": 48.33958,
+     "depth_ppm": 864.8,
+     "dur_h": 1.42,
+     "snr": 10.46,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 53% of the SNR²"
+    },
+    {
+     "per": 45.31835,
+     "depth_ppm": 864.8,
+     "dur_h": 1.42,
+     "snr": 10.46,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 53% of the SNR²"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00009938992067002719,
+     "depth_flag": 0.00005599432150424067
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00011386540309548529,
+     "depth_flag": 0.00006414952287069594
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00013225859437629678,
+     "depth_flag": 0.00007451188415566016
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0001472065370013175,
+     "depth_flag": 0.0000829332602824324
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00017095775464986507,
+     "depth_flag": 0.00009631422797175497
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00018904275371537635,
+     "depth_flag": 0.00010650295983964866
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00021093604167920414,
+     "depth_flag": 0.00011883720657983333
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00021538039108371694,
+     "depth_flag": 0.00012134106539927716
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00022697966027005048,
+     "depth_flag": 0.0001278758649408735
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0002179137333343209,
+     "depth_flag": 0.00012276830047003995
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.000244249716348215,
+     "depth_flag": 0.00013760547399899436
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0004030399739179908,
+     "depth_flag": 0.0002270647740383047
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

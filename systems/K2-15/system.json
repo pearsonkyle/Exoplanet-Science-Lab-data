@@ -1,0 +1,413 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.1",
+ "built": "2026-12-11",
+ "host": "K2-15",
+ "tic": 366696612,
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 366696612",
+   "files": [
+    {
+     "part": 46,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021336043614-s0046-0000000366696612-0217-s_lc.fits"
+    },
+    {
+     "part": 72,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023315124025-s0072-0000000366696612-0267-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 2,
+    "points": 31765,
+    "bytes": 277927,
+    "from": 2459553.000772267,
+    "to": 2460285.568707969
+   }
+  },
+  {
+   "mission": "K2",
+   "target": "ktwo201736247",
+   "files": [
+    {
+     "part": 1,
+     "author": "K2",
+     "cadence_s": 1766,
+     "name": "ktwo201736247-c01_llc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 1,
+    "points": 3392,
+    "bytes": 31431,
+    "from": 2456810.344427614,
+    "to": 2456890.314630549
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "K2-15 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 4,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 2,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.06723,
+      "ars": 76.83,
+      "inc": 90
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 4.35,
+      "fold_depth_ppm": 6210,
+      "transits": 0,
+      "ephemeris": null
+     }
+    },
+    {
+     "mission": "K2",
+     "transits": 7,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 1,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.03745,
+      "ars": 23.41,
+      "inc": 87.98
+     },
+     "ephemeris": {
+      "t0": 2456870.90565362,
+      "per": 11.809442393522403,
+      "t0_err": 0.00648,
+      "per_err": 0.00384,
+      "rms_min": 28.2,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 4,
+      "rprs": {
+       "value": 0.03343367,
+       "lo": 0.02995153,
+       "hi": 0.0365716
+      },
+      "inc": {
+       "value": 88.6515,
+       "lo": 88.3908,
+       "hi": 89.0399
+      },
+      "b": {
+       "value": 0.68602,
+       "lo": 0.51472,
+       "hi": 0.78206
+      },
+      "ars": {
+       "value": 29.0368,
+       "lo": 26.9724,
+       "hi": 31.1881
+      },
+      "t14_h": {
+       "value": 2.39593,
+       "lo": 2.15837,
+       "hi": 2.70233
+      },
+      "depth_ppm": {
+       "value": 1117.81,
+       "lo": 897.094,
+       "hi": 1337.48
+      },
+      "per": {
+       "value": 11.811519388,
+       "lo": 11.808704919,
+       "hi": 11.813761926
+      },
+      "t0": {
+       "value": 2456859.09579,
+       "lo": 2456859.09094,
+       "hi": 2456859.10024
+      },
+      "warnings": []
+     },
+     "shallow": {
+      "mode": "folded",
+      "fold_snr": 9.35,
+      "fold_depth_ppm": 1110,
+      "transits": 7,
+      "ephemeris": {
+       "t0": 2456847.284548,
+       "per": 11.81004,
+       "t0_err": 0.0024,
+       "per_err": 0.00123
+      }
+     },
+     "fold_rms_ppm": 366.6
+    }
+   ]
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 31649,
+   "span_days": 732.529,
+   "white_ppm": 15030,
+   "floor_snr": 4.22,
+   "pmin": 0.5,
+   "pmax": 39.336,
+   "trial_periods": 17795,
+   "subtracted": [
+    "K2-15 b"
+   ],
+   "strongest": [
+    {
+     "per": 11.03188,
+     "depth_ppm": 10050,
+     "dur_h": 0.767,
+     "snr": 5.642,
+     "transits": 4,
+     "flag": "unstable",
+     "note": null
+    },
+    {
+     "per": 3.30766,
+     "depth_ppm": 5581,
+     "dur_h": 0.814,
+     "snr": 5.637,
+     "transits": 12,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 0.9977858,
+     "depth_ppm": 5717,
+     "dur_h": 0.206,
+     "snr": 5.592,
+     "transits": 45,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 2.826453,
+     "depth_ppm": 6810,
+     "dur_h": 0.382,
+     "snr": 5.38,
+     "transits": 16,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 1.591275,
+     "depth_ppm": 3527,
+     "dur_h": 0.75,
+     "snr": 5.276,
+     "transits": 29,
+     "flag": "candidate",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0024856806756450565,
+     "depth_flag": 0.0014003834792366517
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0028232581387719023,
+     "depth_flag": 0.0015905679655052972
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0032640884090843906,
+     "depth_flag": 0.0018389230473714877
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.003563017648450845,
+     "depth_flag": 0.0020073338864511803
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0041637352397220235,
+     "depth_flag": 0.00234576633223776
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.004680909961772404,
+     "depth_flag": 0.0026371323728295237
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.005103596773156965,
+     "depth_flag": 0.002875265787694065
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.004950906165253969,
+     "depth_flag": 0.0027892429100022363
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.0048255987711817135,
+     "depth_flag": 0.0027186471950319513
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.006005835054885198,
+     "depth_flag": 0.0033835690450057456
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0060113890859254514,
+     "depth_flag": 0.0033866980765777195
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.008032247019077381,
+     "depth_flag": 0.004525209588212609
+    }
+   ]
+  },
+  {
+   "mission": "K2",
+   "points": 3311,
+   "span_days": 79.9293,
+   "white_ppm": 378.8,
+   "floor_snr": 3.61,
+   "pmin": 0.5,
+   "pmax": 39.965,
+   "trial_periods": 64419,
+   "subtracted": [
+    "K2-15 b"
+   ],
+   "strongest": [
+    {
+     "per": 23.3204,
+     "depth_ppm": 2157,
+     "dur_h": 0.689,
+     "snr": 8.603,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 22.04058,
+     "depth_ppm": 3792,
+     "dur_h": 0.627,
+     "snr": 8.501,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 25.07024,
+     "depth_ppm": 1006,
+     "dur_h": 5.62,
+     "snr": 8.282,
+     "transits": 2,
+     "flag": "residue",
+     "note": "single event: one transit carries 81% of the SNR²"
+    },
+    {
+     "per": 11.00488,
+     "depth_ppm": 1399,
+     "dur_h": 0.832,
+     "snr": 7.593,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 14.56015,
+     "depth_ppm": 1057,
+     "dur_h": 1.39,
+     "snr": 7.214,
+     "transits": 4,
+     "flag": "candidate",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00025284396233715803,
+     "depth_flag": 0.00014244730272515945
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00029188284998033225,
+     "depth_flag": 0.0001644410422424407
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00034599902582357347,
+     "depth_flag": 0.00019492902863299915
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0003767865817095384,
+     "depth_flag": 0.00021227413054058502
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0004855630276580723,
+     "depth_flag": 0.00027355663530032243
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.0004975294187720085,
+     "depth_flag": 0.00028029826409690624
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000519076397774239,
+     "depth_flag": 0.0002924374071967544
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0005815892546613904,
+     "depth_flag": 0.00032765591811909317
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.0005739296779854306,
+     "depth_flag": 0.00032334066365376376
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0006411890482181911,
+     "depth_flag": 0.0003612332666017978
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0007731094570201211,
+     "depth_flag": 0.00043555462367330766
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0008242482405505094,
+     "depth_flag": 0.00046436520594394896
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}
