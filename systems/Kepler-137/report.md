@@ -1,0 +1,81 @@
+# Kepler-137
+
+Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| TESS | TIC 123415819 | 8 | 30 min, 2 min | 102,900 | 2458683 to 2460533 |
+| Kepler | kplr007419318 | 31 | 29 min, 59 s | 898,076 | 2454954 to 2456424 |
+
+## Kepler-137 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 20 | not recovered (fold SNR 3.89) | — | — | — | — | — | — | — | not run |
+| Kepler | 151 | folded (SNR 66.7) | — | 0.01633 +0.00027 −0.00027 | 89.37 +0.39 −0.36 | 0.216 +0.114 −0.133 | 19.69 +0.39 −0.61 | 3.251 +0.028 −0.030 | 267 +9 −9 | ok, 75 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.89; 7.1 and above the same search at other phases are needed).
+
+Kepler: too shallow to time transit by transit; all 163 transits folded at one period: T0 2455687.79870 ± 0.00286, P 8.4363872 ± 0.0000568 d, 275 ppm in the fold.
+
+Kepler fit: 75 of 150 windows fitted (one in 2), to keep the fit under 60000 points.
+
+**Timing:** no transit could be timed one by one.
+
+**Velocities:** no useful velocities.
+
+![Kepler-137 b folded, Kepler](figures/Kepler-137_b_kepler_fold.svg)
+
+## Kepler-137 c
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 10 | not recovered (fold SNR 3.06) | — | — | — | — | — | — | — | not run |
+| Kepler | 69 | 69 | 4.95 | 0.02358 +0.00026 −0.00022 | 88.72 +0.08 −0.08 | 0.747 +0.020 −0.022 | 33.48 +1.12 −1.14 | 2.998 +0.023 −0.024 | 556 +12 −10 | ok, 69 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.06; 7.1 and above the same search at other phases are needed).
+
+Kepler fit: Short cadence binned to 300 s in 33 windows (the model integrates over the longer exposure).
+
+**All missions on one line:** 69 times over 3.9 yr; T0 2455722.592960 ± 0.000355, P 18.73576190 ± 1.9e-5 d; χ²ᵣ 0.9799, scatter 4.975 min (median error 4.95 min). No flag.
+
+No period stands out in the O − C.
+
+Period change (not significant): 3365 ± 2890 ms/yr (ΔBIC 2.875).
+
+![O − C of Kepler-137 c](figures/Kepler-137_c_oc.svg)
+
+**Velocities:** no useful velocities.
+
+![Kepler-137 c folded, Kepler](figures/Kepler-137_c_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** Kepler-137 b, Kepler-137 c subtracted; 102,412 points over 1849.77 d, white noise 3986 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.34. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 47.03159 d | 3377 | 0.864 | 6.6 | 3 | alias |
+| 94.0615 d | 2762 | 1.18 | 6.296 | 3 | alias |
+| 95.38531 d | 2604 | 3.2 | 6.241 | 2 | candidate (single event: one transit carries 66% of the SNR²) |
+| 77.21668 d | 2603 | 3.2 | 6.222 | 2 | alias (single event: one transit carries 66% of the SNR²) |
+| 13.52517 d | 1506 | 1.08 | 5.728 | 7 | candidate |
+
+![Periodogram, TESS](figures/residual_tess.svg)
+
+**Kepler:** Kepler-137 b, Kepler-137 c subtracted; 895,689 points over 1470.42 d, white noise 130.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.45. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 81.53915 d | 241.3 | 1.51 | 12.61 | 15 | threshold (single event: one transit carries 77% of the SNR²; inconsistent depths: χ²/dof 54.7; odd/even depths differ by 4.7σ; odd/even depths differ by 4.3σ (327 and 158 ppm): an eclipsing binary at 163.0783 d?) |
+| 70.5417 d | 232.3 | 1.47 | 11.48 | 16 | threshold (single event: one transit carries 89% of the SNR²; inconsistent depths: χ²/dof 47.2; odd/even depths differ by 5.5σ; odd/even depths differ by 5.1σ (359 and 148 ppm): an eclipsing binary at 141.0834 d?) |
+| 79.10388 d | 224.7 | 1.4 | 11.02 | 14 | threshold (single event: one transit carries 82% of the SNR²; inconsistent depths: χ²/dof 52.6) |
+| 89.14094 d | 236.4 | 1.35 | 10.96 | 11 | threshold (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 10, 24.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.9σ; odd/even depths differ by 5.1σ (132 and 356 ppm): an eclipsing binary at 178.2819 d?) |
+| 40.76975 d | 158.6 | 1.44 | 10.95 | 26 | alias (single event: one transit carries 76% of the SNR²; inconsistent depths: χ²/dof 33.2; odd/even depths differ by 6.2σ; odd/even depths differ by 6.4σ (243 and 58 ppm): an eclipsing binary at 81.5395 d?) |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+

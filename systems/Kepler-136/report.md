@@ -1,0 +1,81 @@
+# Kepler-136
+
+Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| TESS | TIC 272375343 | 8 | 30 min, 2 min | 113,636 | 2458683 to 2460559 |
+| Kepler | kplr007050989 | 21 | 29 min, 59 s | 443,960 | 2454954 to 2456424 |
+
+## Kepler-136 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 17 | not recovered (fold SNR 3.11) | — | — | — | — | — | — | — | not run |
+| Kepler | 90 | 80 | 9.23 | 0.01715 +0.00032 −0.00031 | 86.73 +0.15 −0.14 | 0.876 +0.009 −0.011 | 15.35 +0.54 −0.49 | 2.983 +0.047 −0.039 | 294 +11 −10 | ok, 80 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.11; 7.1 and above the same search at other phases are needed).
+
+**All missions on one line:** 80 times over 4.0 yr; T0 2455738.058038 ± 0.001070, P 11.57885011 ± 2.7e-5 d; χ²ᵣ 2.995, scatter 18.88 min (median error 9.23 min). Flags: excess scatter.
+
+No period stands out in the O − C.
+
+Period change (not significant): -3934 ± 4320 ms/yr (ΔBIC 1.903).
+
+![O − C of Kepler-136 b](figures/Kepler-136_b_oc.svg)
+
+**Velocities:** no useful velocities.
+
+![Kepler-136 b folded, Kepler](figures/Kepler-136_b_kepler_fold.svg)
+
+## Kepler-136 c
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 14 | not recovered (fold SNR 3.53) | — | — | — | — | — | — | — | not run |
+| Kepler | 61 | 59 | 11.2 | 0.01573 +0.00029 −0.00027 | 87.47 +0.13 −0.12 | 0.853 +0.012 −0.013 | 19.31 +0.71 −0.64 | 3.583 +0.047 −0.045 | 247 +9 −8 | ok, 59 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.53; 7.1 and above the same search at other phases are needed).
+
+**All missions on one line:** 59 times over 4.0 yr; T0 2455653.737436 ± 0.001170, P 16.39924181 ± 4.4e-5 d; χ²ᵣ 1.859, scatter 17.32 min (median error 11.2 min). Flags: excess scatter.
+
+No period stands out in the O − C.
+
+Period change (not significant): -3008 ± 6810 ms/yr (ΔBIC 3.715).
+
+![O − C of Kepler-136 c](figures/Kepler-136_c_oc.svg)
+
+**Velocities:** no useful velocities.
+
+![Kepler-136 c folded, Kepler](figures/Kepler-136_c_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** Kepler-136 b, Kepler-136 c subtracted; 113,200 points over 1875.82 d, white noise 2311 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.26. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 0.6951455 d | 247.5 | 3.03 | 12.07 | 291 | threshold (secondary eclipse at phase 0.332, 92% of the transit's depth (SNR 11.2): a companion that bright is a star (eclipsing binary)) |
+| 0.9268754 d | 265.3 | 3.04 | 11.39 | 221 | threshold (secondary eclipse at phase 0.752, 94% of the transit's depth (SNR 10.7): a companion that bright is a star (eclipsing binary)) |
+| 1.15858 d | 274.8 | 3.02 | 10.43 | 175 | threshold (secondary eclipse at phase 0.815, 85% of the transit's depth (SNR 8.8): a companion that bright is a star (eclipsing binary)) |
+| 0.5130041 d | 271.5 | 1.39 | 9.997 | 372 | threshold (secondary eclipse at phase 0.358, 91% of the transit's depth (SNR 9.1): a companion that bright is a star (eclipsing binary)) |
+| 1.85373 d | 336 | 2.63 | 9.096 | 110 | threshold (secondary eclipse at phase 0.385, 92% of the transit's depth (SNR 8.3): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS](figures/residual_tess.svg)
+
+**Kepler:** Kepler-136 b, Kepler-136 c subtracted; 442,030 points over 1470.43 d, white noise 73.14 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.87. Listed: 0.5130188 d (51.52 ppm, SNR 42.06, 2049 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 0.5130188 d | 51.52 | 1.77 | 42.06 | 2049 | threshold (secondary eclipse at phase 0.311, 89% of the transit's depth (SNR 37.3): a companion that bright is a star (eclipsing binary)) |
+| 0.6840243 d | 56.72 | 1.63 | 38.46 | 1524 | threshold (secondary eclipse at phase 0.745, 89% of the transit's depth (SNR 34.3): a companion that bright is a star (eclipsing binary)) |
+| 0.8550281 d | 52.91 | 1.76 | 33.37 | 1225 | threshold (secondary eclipse at phase 0.415, 87% of the transit's depth (SNR 29.1): a companion that bright is a star (eclipsing binary)) |
+| 1.026034 d | 54.22 | 1.71 | 30.82 | 1019 | alias (secondary eclipse at phase 0.337, 99% of the transit's depth (SNR 30.5): a companion that bright is a star (eclipsing binary)) |
+| 1.197037 d | 52 | 1.8 | 27.93 | 874 | threshold (odd/even depths differ by 3.6σ; odd/even depths differ by 3.4σ (46 and 58 ppm): an eclipsing binary at 2.3941 d?; secondary eclipse at phase 0.573, 99% of the transit's depth (SNR 27.7): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+
