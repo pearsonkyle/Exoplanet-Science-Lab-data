@@ -1,6 +1,6 @@
 # ESL survey catalogue
 
-Built 2026-12-14 by `tools/survey/catalogue.mjs`: 1461 planets and candidates of 1145 hosts, one row each in `catalogue.csv` (`catalogue.json`: the same rows with these columns). Every number is copied from the host's own record, `<host>/system.json`, where the fit's warnings and the full results are. Intervals are the 16th and 84th percentiles. A flag is a candidate to look at, never a detection; a row with `candidate` 1 is a TESS Object of Interest, not a confirmed planet. Hosts built by different versions of the tools: esl-survey 0.1 994, esl-survey 0.2 151.
+Built 2026-12-15 by `tools/survey/catalogue.mjs`: 2075 planets and candidates of 1650 hosts, one row each in `catalogue.csv` (`catalogue.json`: the same rows with these columns). Every number is copied from the host's own record, `<host>/system.json`, where the fit's warnings and the full results are. Intervals are the 16th and 84th percentiles. A flag is a candidate to look at, never a detection; a row with `candidate` 1 is a TESS Object of Interest, not a confirmed planet. Hosts built by different versions of the tools: esl-survey 0.1 994, esl-survey 0.2 656.
 
 | Column | Unit | Meaning |
 |---|---|---|
@@ -18,7 +18,7 @@ Built 2026-12-14 by `tools/survey/catalogue.mjs`: 1461 planets and candidates of
 | `ephemeris_from` |  | times: a line through the measured mid-times of all missions; <mission> times: one mission's; <mission> fold: one period through all the data of a planet too shallow to time (timing variations not measured); <mission> sectors: sector by sector |
 | `oc_rms` | min | Scatter of the mid-times about the line |
 | `timing_flags` |  | Flags of the timing analysis (candidates, not detections), separated by ; |
-| `fit_mission` |  | Mission whose global fit of all transits is quoted: the one with the narrowest Rp/R★ interval |
+| `fit_mission` |  | Mission whose global fit of all transits is quoted: the one with the narrowest Rp/R★ interval; "K2+TESS": the transits of both in one fit, limb darkening per band |
 | `rprs` |  | Planet-to-star radius ratio |
 | `rprs_lo` |  | 16th percentile |
 | `rprs_hi` |  | 84th percentile |
