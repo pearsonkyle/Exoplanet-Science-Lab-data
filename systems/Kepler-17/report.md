@@ -1,6 +1,6 @@
 # Kepler-17
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,11 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 153 | 141 | 3.44 | 0.13712 +0.00126 −0.00112 | 88.88 +0.78 −1.00 | 0.111 +0.096 −0.077 | 5.69 +0.06 −0.09 | 2.271 +0.019 −0.017 | 18802 +346 −307 | ok, 141 windows |
-| Kepler | 669 | 666 | 0.316 | 0.13248 +0.00022 −0.00023 | 87.85 +0.19 −0.17 | 0.210 +0.016 −0.018 | 5.60 +0.02 −0.02 | 2.271 +0.002 −0.002 | 17551 +58 −60 | ok, not converged, 333 windows |
+| Kepler | 669 | 666 | 0.316 | 0.13248 +0.00022 −0.00023 | 87.85 +0.19 −0.17 | 0.210 +0.016 −0.018 | 5.60 +0.02 −0.02 | 2.271 +0.002 −0.002 | 17551 +58 −60 | ok, 333 windows |
 
 Kepler fit: Short cadence binned to 300 s in 588 windows (the model integrates over the longer exposure).
 
 Kepler fit: 333 of 666 windows fitted (one in 2), to keep the fit under 60000 points.
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **All missions on one line:** 807 times over 15.4 yr; T0 2455741.334699 ± 0.000009, P 1.48571098 ± 3.2e-8 d; χ²ᵣ 1.199, scatter 1.971 min (median error 0.347 min). Flags: excess scatter, periodic candidate.
 
@@ -28,11 +26,11 @@ Strongest period in the O − C: 12.019 d, half-amplitude 0.1168 ± 0.017 min (a
 
 ![O − C of Kepler-17 b](figures/Kepler-17_b_oc.svg)
 
-**Kepler and TESS in one fit** (Kepler 167 transits, TESS 71 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.13220 +0.00033 −0.00033, i 88.09 +0.30 −0.27°, P 1.4857110014 d (+4.8e-8 −5.2e-8), not converged. Each mission alone: Kepler 0.13248 ± 0.000223, TESS 0.137121 ± 0.00119 (3.83σ apart). The missions' own fits give Rp/R★ 3.83σ apart (Kepler 0.1325, TESS 0.1371): one Rp/R★ for both is then doubtful (another star's light in one aperture, or spots).
+**Kepler and TESS in one fit** (Kepler 167 transits, TESS 71 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.13220 +0.00033 −0.00033, i 88.09 +0.30 −0.27°, P 1.4857110012 d (+4.8e-8 −5.2e-8), converged. Each mission alone: Kepler 0.13248 ± 0.000223, TESS 0.137121 ± 0.00119 (3.83σ apart). The missions' own fits give Rp/R★ 3.83σ apart (Kepler 0.1325, TESS 0.1371): one Rp/R★ for both is then doubtful (another star's light in one aperture, or spots).
 
-**Transits and velocities in one fit** (12 velocities: HET-HRS · Desert 2011, 12; left out as too coarse for this planet: Gaia RVS): K 458.40 +0.00 −0.00 m/s, mass 2.7700 +0.0000 −0.0000 M Jup (880.3 M⊕), e 0.007 +0.000 −0.000, ω 314.3 +0.0 −0.0°. The catalogue: K 419.5 m/s, 2.45 M Jup, e 0.011. The sampler did not converge: the uncertainties are approximate.
+**Transits and velocities in one fit** (12 velocities: HET-HRS · Desert 2011, 12; left out as too coarse for this planet: Gaia RVS): K 425.20 +19.50 −20.90 m/s, mass 2.4930 +0.1980 −0.1930 M Jup (792.4 M⊕), e 0.039 +0.039 −0.029 (consistent with zero: under 0.0995 at 95%). The catalogue: K 419.5 m/s, 2.45 M Jup, e 0.011.
 
-**Long baseline:** 807 times over 15.38 yr (Kepler 666, TESS 141): dP/dt 1.362 ± 1.1 ms/yr (ΔBIC 5.153). No flag; Q′★ above 1.3e+6 (95%) if the planet raises the tide.
+**Long baseline:** 807 times over 15.38 yr (Kepler 666, TESS 141): dP/dt 1.362 ± 1.1 ms/yr (ΔBIC 5.153). No flag; Q′★ above 1.2e+6 (95%) if the planet raises the tide.
 
 ![All published times of Kepler-17 b](figures/Kepler-17_b_baseline.svg)
 

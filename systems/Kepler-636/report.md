@@ -1,0 +1,60 @@
+# Kepler-636
+
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| TESS | TIC 138297607 | 9 | 30 min, 10 min, 2 min | 88,754 | 2458683 to 2460559 |
+| Kepler | kplr005796675 | 17 | 29 min, 59 s | 206,883 | 2454965 to 2456424 |
+
+## Kepler-636 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 14 | not recovered (fold SNR 4.05) | — | — | — | — | — | — | — | not run |
+| Kepler | 64 | 64 | 1.66 | 0.05444 +0.00042 −0.00034 | 88.80 +0.05 −0.07 | 0.692 +0.020 −0.017 | 32.89 +0.70 −0.83 | 2.973 +0.015 −0.016 | 2964 +46 −37 | ok, 64 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.05; 7.1 and above the same search at other phases are needed).
+
+**All missions on one line:** 64 times over 3.9 yr; T0 2455723.309065 ± 0.000252, P 16.08066070 ± 9.5e-6 d; χ²ᵣ 3.465, scatter 5.166 min (median error 1.66 min). Flags: excess scatter.
+
+No period stands out in the O − C.
+
+Period change (not significant): 1068 ± 1720 ms/yr (ΔBIC 2.824).
+
+![O − C of Kepler-636 b](figures/Kepler-636_b_oc.svg)
+
+**Velocities:** no velocities.
+
+![Kepler-636 b folded, Kepler](figures/Kepler-636_b_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** Kepler-636 b subtracted; 88,233 points over 1875.84 d, white noise 13180 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.39. Listed: 91.54003 d (39830 ppm, SNR 12.47, 2 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 95.32522 d | 41520 | 2.27 | 12.66 | 2 | alias (single event: one transit carries 84% of the SNR²) |
+| 91.54003 d | 39830 | 1.92 | 12.47 | 2 | threshold (single event: one transit carries 86% of the SNR²) |
+| 84.88721 d | 33950 | 2.48 | 12.09 | 3 | alias (single event: one transit carries 88% of the SNR²) |
+| 82.12191 d | 31880 | 1.92 | 11.75 | 3 | alias (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 13, -2.7σ; another planet's transit or a gap's edge?)) |
+| 96.56453 d | 35200 | 1.92 | 11.58 | 2 | alias (single event: one transit carries 93% of the SNR²) |
+
+![Periodogram, TESS](figures/residual_tess.svg)
+
+**Kepler:** Kepler-636 b subtracted; 206,083 points over 1459.45 d, white noise 158.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.37. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 88.55074 d | 240.3 | 2.48 | 10.24 | 14 | threshold (inconsistent depths: χ²/dof 11.7) |
+| 99.50253 d | 152.6 | 4.19 | 8.516 | 13 | alias (single event: one transit carries 61% of the SNR²; inconsistent depths: χ²/dof 13.4) |
+| 74.82177 d | 127.7 | 4.31 | 8.097 | 16 | candidate (inconsistent depths: χ²/dof 5.0) |
+| 80.38046 d | 128.8 | 4.41 | 7.833 | 14 | candidate (one transit deviates (epoch 3, -2.9σ; another planet's transit or a gap's edge?)) |
+| 29.51718 d | 115.3 | 2.19 | 7.732 | 41 | alias (inconsistent depths: χ²/dof 5.7) |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+

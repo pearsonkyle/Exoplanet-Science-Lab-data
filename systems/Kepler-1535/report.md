@@ -1,6 +1,6 @@
 # Kepler-1535
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 11 | 9 | 18.3 | 0.02124 +0.00052 −0.00050 | 89.88 +0.09 −0.10 | 0.209 +0.154 −0.149 | 99.21 +3.20 −4.09 | 10.636 +0.225 −0.237 | 451 +22 −21 | ok, 9 windows |
+| Kepler | 11 | 9 | 18.3 | 0.02121 +0.00053 −0.00047 | 89.93 +0.05 −0.07 | 0.131 +0.120 −0.091 | 101.13 +2.23 −2.47 | 10.581 +0.195 −0.200 | 450 +23 −20 | ok, 9 windows |
 
 **All missions on one line:** 9 times over 3.8 yr; T0 2455542.695434 ± 0.009600, P 138.95002081 ± 4.1e-3 d; χ²ᵣ 6.108, scatter 42.68 min (median error 18.3 min). Flags: excess scatter.
 

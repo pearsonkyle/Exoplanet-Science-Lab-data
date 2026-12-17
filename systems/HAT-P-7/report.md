@@ -1,6 +1,6 @@
 # HAT-P-7
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -13,16 +13,14 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 110 | 110 | 0.957 | 0.07711 +0.00026 −0.00028 | 83.61 +0.46 −0.43 | 0.469 +0.024 −0.028 | 4.21 +0.06 −0.06 | 3.939 +0.012 −0.011 | 5946 +40 −43 | ok, 55 windows |
-| Kepler | 618 | 618 | 0.16 | 0.07770 +0.00000 −0.00000 | 82.64 +0.00 −0.00 | 0.522 +0.000 −0.000 | 4.08 +0.00 −0.00 | 3.963 +0.000 −0.000 | 6037 +0 −0 | ok, not converged, 206 windows |
+| TESS | 110 | 110 | 0.957 | 0.07705 +0.00031 −0.00025 | 83.72 +0.41 −0.46 | 0.462 +0.027 −0.024 | 4.22 +0.05 −0.06 | 3.939 +0.011 −0.010 | 5937 +47 −39 | ok, 55 windows |
+| Kepler | 618 | 618 | 0.16 | 0.07775 +0.00004 −0.00004 | 82.78 +0.04 −0.04 | 0.516 +0.002 −0.002 | 4.10 +0.01 −0.00 | 3.954 +0.001 −0.001 | 6045 +6 −6 | ok, 206 windows |
 
 TESS fit: 55 of 110 windows fitted (one in 2), to keep the fit under 60000 points.
 
 Kepler fit: Short cadence binned to 300 s in 618 windows (the model integrates over the longer exposure).
 
 Kepler fit: 206 of 618 windows fitted (one in 3), to keep the fit under 60000 points.
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **All missions on one line:** 728 times over 15.3 yr; T0 2455686.330719 ± 0.000008, P 2.20473594 ± 3.6e-8 d; χ²ᵣ 3.469, scatter 1.209 min (median error 0.165 min). Flags: excess scatter, period change candidate.
 
@@ -31,6 +29,14 @@ No period stands out in the O − C.
 Period change (a candidate, not a detection; a companion's pull along the line of sight gives the same curve): 23.26 ± 1.12 ms/yr (ΔBIC -1499).
 
 ![O − C of HAT-P-7 b](figures/HAT-P-7_b_oc.svg)
+
+**Kepler and TESS in one fit** (Kepler 103 transits, TESS 37 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.07769 +0.00006 −0.00005, i 82.82 +0.07 −0.05°, P 2.2047361727 d (+3.8e-8 −3.6e-8), not converged. Each mission alone: Kepler 0.0777495 ± 0.0000379, TESS 0.0770518 ± 0.00028 (2.47σ apart).
+
+**Transits and velocities in one fit** (92 velocities: HIRES post-2004, 50; HIRES · Winn 2009 · NASA archive, 5; Subaru-HDS · Winn 2009, 37; left out as too coarse for this planet: Gaia RVS): K 212.30 +3.30 −3.40 m/s, mass 1.7440 +0.0960 −0.1020 M Jup (554.1 M⊕), e 0.013 +0.008 −0.008 (consistent with zero: under 0.0266 at 95%). The catalogue: K 211.8 m/s, 1.84 M Jup, e 0.
+
+**Long baseline:** 730 times over 15.34 yr (Kepler 618, literature 2, TESS 110): dP/dt 23.26 ± 0.711 ms/yr (ΔBIC -1065). Flag: period change candidate (a candidate, not a detection: apsidal precession, a companion's pull and the star's acceleration along the line of sight give the same curve).
+
+![All published times of HAT-P-7 b](figures/HAT-P-7_b_baseline.svg)
 
 ![HAT-P-7 b folded, TESS](figures/HAT-P-7_b_tess_fold.svg)
 

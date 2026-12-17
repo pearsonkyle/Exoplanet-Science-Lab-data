@@ -1,6 +1,6 @@
 # KOI-13
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -13,18 +13,16 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 163 | 163 | 1.01 | 0.08418 +0.00026 −0.00030 | 85.19 +0.67 −0.55 | 0.358 +0.035 −0.046 | 4.26 +0.07 −0.06 | 3.277 +0.010 −0.010 | 7086 +44 −51 | ok, not converged, 82 windows |
-| Kepler | 700 | 696 | 0.125 | 0.06461 +0.00000 −0.00000 | 82.48 +0.00 −0.00 | 0.523 +0.000 −0.000 | 3.99 +0.00 −0.00 | 3.185 +0.000 −0.000 | 4174 +0 −0 | ok, not converged, 232 windows |
+| TESS | 163 | 163 | 1.01 | 0.08417 +0.00027 −0.00031 | 85.20 +0.68 −0.57 | 0.357 +0.036 −0.046 | 4.26 +0.07 −0.06 | 3.278 +0.010 −0.010 | 7085 +46 −52 | ok, 82 windows |
+| Kepler | 700 | 696 | 0.125 | — | — | — | — | — | — | no posterior, 232 windows |
 
 TESS fit: 82 of 163 windows fitted (one in 2), to keep the fit under 60000 points.
-
-TESS fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 Kepler fit: Short cadence binned to 300 s in 589 windows (the model integrates over the longer exposure).
 
 Kepler fit: 232 of 696 windows fitted (one in 3), to keep the fit under 60000 points.
 
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+Kepler fit: The sampler stopped (time limit reached) with 1.1 effective samples: no uncertainties can be given. Run it for longer.
 
 **All missions on one line:** 859 times over 15.3 yr; T0 2455807.142421 ± 0.000004, P 1.76358762 ± 1.4e-8 d; χ²ᵣ 1.139, scatter 0.5304 min (median error 0.132 min). No flag.
 
@@ -34,9 +32,13 @@ Period change (not significant): -0.2042 ± 0.446 ms/yr (ΔBIC 6.518).
 
 ![O − C of KOI-13 b](figures/KOI-13_b_oc.svg)
 
-![KOI-13 b folded, TESS](figures/KOI-13_b_tess_fold.svg)
+**Velocities:** no useful velocities.
 
-![KOI-13 b folded, Kepler](figures/KOI-13_b_kepler_fold.svg)
+**Long baseline:** 859 times over 15.34 yr (Kepler 696, TESS 163): dP/dt -0.2042 ± 0.447 ms/yr (ΔBIC 6.547). No flag; Q′★ above 5.1e+6 (95%) if the planet raises the tide.
+
+![All published times of KOI-13 b](figures/KOI-13_b_baseline.svg)
+
+![KOI-13 b folded, TESS](figures/KOI-13_b_tess_fold.svg)
 
 ## Search with the known planets subtracted
 

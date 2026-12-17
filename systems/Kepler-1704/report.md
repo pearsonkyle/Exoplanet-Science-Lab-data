@@ -1,6 +1,6 @@
 # Kepler-1704
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 2 | 2 | 1.12 | 0.06401 +0.00101 −0.00094 | 89.03 +0.40 −0.27 | 0.350 +0.084 −0.137 | 259.52 +10.46 −8.98 | 5.993 +0.057 −0.053 | 4098 +130 −120 | ok, 2 windows |
+| Kepler | 2 | 2 | 1.12 | 0.06351 +0.00102 −0.00083 | 89.31 +0.44 −0.36 | 0.258 +0.120 −0.162 | 267.16 +8.30 −10.31 | 5.970 +0.062 −0.054 | 4033 +130 −105 | ok, 2 windows |
 
 **Timing:** 2 times: too few for a line.
 

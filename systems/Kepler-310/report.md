@@ -1,0 +1,98 @@
+# Kepler-310
+
+Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| TESS | TIC 158840828 | 5 | 2 min | 78,855 | 2460313 to 2460559 |
+| Kepler | kplr010004738 | 21 | 29 min, 59 s | 472,086 | 2454965 to 2456424 |
+
+## Kepler-310 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 10 | not recovered (fold SNR 3.36) | — | — | — | — | — | — | — | not run |
+| Kepler | 77 | folded (SNR 12.8) | — | 0.01231 +0.00087 −0.00091 | 88.41 +0.12 −0.12 | 0.777 +0.032 −0.034 | 27.96 +1.19 −1.02 | 2.467 +0.124 −0.114 | 152 +22 −22 | ok, 36 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.36; 7.1 and above the same search at other phases are needed).
+
+Kepler: too shallow to time transit by transit; all 91 transits folded at one period: T0 2455691.82690 ± 0.00213, P 13.9306989 ± 0.0000706 d, 150 ppm in the fold.
+
+**Timing:** no transit could be timed one by one.
+
+**Velocities:** no useful velocities.
+
+![Kepler-310 b folded, Kepler](figures/Kepler-310_b_kepler_fold.svg)
+
+## Kepler-310 c
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 1 | not recovered (fold SNR 2.71) | — | — | — | — | — | — | — | not run |
+| Kepler | 21 | 21 | 6.33 | 0.03015 +0.00053 −0.00059 | 89.65 +0.09 −0.08 | 0.439 +0.073 −0.096 | 71.55 +3.19 −2.78 | 5.609 +0.070 −0.059 | 909 +32 −35 | ok, 21 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.71; 7.1 and above the same search at other phases are needed).
+
+**All missions on one line:** 21 times over 3.9 yr; T0 2455823.948719 ± 0.001110, P 56.47596113 ± 1.4e-4 d; χ²ᵣ 1.661, scatter 9.6 min (median error 6.33 min). No flag.
+
+No period stands out in the O − C.
+
+Period change (not significant): 46200 ± 24800 ms/yr (ΔBIC -2.731).
+
+![O − C of Kepler-310 c](figures/Kepler-310_c_oc.svg)
+
+**Velocities:** no useful velocities.
+
+![Kepler-310 c folded, Kepler](figures/Kepler-310_c_kepler_fold.svg)
+
+## Kepler-310 d
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 2 | not recovered (fold SNR 1.94) | — | — | — | — | — | — | — | not run |
+| Kepler | 15 | 15 | 12.8 | 0.02267 +0.00054 −0.00055 | 89.78 +0.09 −0.06 | 0.386 +0.088 −0.142 | 100.11 +4.27 −4.17 | 6.714 +0.116 −0.106 | 514 +25 −25 | ok, 15 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.94; 7.1 and above the same search at other phases are needed).
+
+**All missions on one line:** 15 times over 3.8 yr; T0 2455721.934264 ± 0.002470, P 92.87482373 ± 5.0e-4 d; χ²ᵣ 1.072, scatter 13.03 min (median error 12.8 min). No flag.
+
+No period stands out in the O − C.
+
+Period change (not significant): -129100 ± 82800 ms/yr (ΔBIC 0.1042).
+
+![O − C of Kepler-310 d](figures/Kepler-310_d_oc.svg)
+
+**Velocities:** no useful velocities.
+
+![Kepler-310 d folded, Kepler](figures/Kepler-310_d_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** Kepler-310 b, Kepler-310 c, Kepler-310 d subtracted; 78,372 points over 246.343 d, white noise 13430 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 7.92. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 59.65348 d | 67440 | 5.48 | 34.13 | 2 | unstable (single event: one transit carries 100% of the SNR²; odd/even depths differ by 13.4σ (68189 and 14409 ppm): an eclipsing binary at 119.3070 d?; odd/even transits offset by -67.4 min (3.3σ): an eccentric eclipsing binary at 119.3070 d?) |
+| 64.25396 d | 36740 | 2 | 25 | 2 | alias (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 3, -14.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 20.2σ; odd/even depths differ by 20.2σ (6877 and 66252 ppm): an eclipsing binary at 128.5079 d?) |
+| 69.48452 d | 34040 | 2.18 | 24.55 | 2 | alias (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 0, 15.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 20.9σ; odd/even depths differ by 21.3σ (5681 and 65521 ppm): an eclipsing binary at 138.9690 d?) |
+| 57.85394 d | 29880 | 2.17 | 22.31 | 2 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 16.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.4σ (6356 and 29853 ppm): an eclipsing binary at 115.7079 d?) |
+| 41.69071 d | 23810 | 2.18 | 21.23 | 3 | alias (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 0, 20.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 24.4σ; odd/even depths differ by 24.7σ (5015 and 65558 ppm): an eclipsing binary at 83.3814 d?) |
+
+![Periodogram, TESS](figures/residual_tess.svg)
+
+**Kepler:** Kepler-310 b, Kepler-310 c, Kepler-310 d subtracted; 470,642 points over 1459.46 d, white noise 204.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.17. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 27.15708 d | 115.8 | 1.98 | 6.75 | 44 | candidate |
+| 3.725861 d | 69.29 | 0.6 | 5.757 | 81 | candidate |
+| 0.6970971 d | 61.31 | 0.144 | 5.716 | 423 | candidate |
+| 3.011261 d | 50.89 | 0.86 | 5.57 | 97 | candidate |
+| 22.03036 d | 72.74 | 2.77 | 5.541 | 53 | candidate |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+

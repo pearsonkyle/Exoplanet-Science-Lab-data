@@ -1,0 +1,70 @@
+# Kepler-7
+
+Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| TESS | TIC 121660904 | 10 | 30 min, 2 min, 3 min | 155,081 | 2458683 to 2460559 |
+| Kepler | kplr005780885 | 29 | 29 min, 59 s | 772,274 | 2454954 to 2456424 |
+
+## Kepler-7 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| TESS | 53 | 49 | 4.91 | 0.08109 +0.00075 −0.00077 | 85.05 +0.58 −0.56 | 0.569 +0.043 −0.049 | 6.60 +0.24 −0.22 | 5.232 +0.041 −0.045 | 6576 +122 −125 | ok, 49 windows |
+| Kepler | 263 | 263 | 0.439 | 0.08248 +0.00010 −0.00010 | 85.06 +0.06 −0.04 | 0.568 +0.003 −0.005 | 6.59 +0.02 −0.01 | 5.249 +0.003 −0.003 | 6803 +17 −17 | ok, not converged, 263 windows |
+
+Kepler fit: Short cadence binned to 300 s in 104 windows (the model integrates over the longer exposure).
+
+Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+
+**All missions on one line:** 312 times over 15.3 yr; T0 2455656.130798 ± 0.000021, P 4.88548851 ± 2.4e-7 d; χ²ᵣ 1.315, scatter 1.902 min (median error 0.465 min). Flags: excess scatter.
+
+No period stands out in the O − C.
+
+Period change (not significant): 8.749 ± 9.7 ms/yr (ΔBIC 4.674).
+
+![O − C of Kepler-7 b](figures/Kepler-7_b_oc.svg)
+
+**Kepler and TESS in one fit** (Kepler 132 transits, TESS 25 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.08253 +0.00012 −0.00013, i 85.05 +0.06 −0.06°, P 4.8854883715 d (+2.6e-7 −2.7e-7), not converged. Each mission alone: Kepler 0.0824779 ± 0.000103, TESS 0.0810925 ± 0.000762 (1.8σ apart).
+
+**Transits and velocities in one fit** (9 velocities: FIES · Latham 2010, 9; left out as too coarse for this planet: Gaia RVS): K 42.35 +4.95 −5.42 m/s, mass 0.4350 +0.0505 −0.0555 M Jup (138.3 M⊕), e held. The catalogue: K 42.9 m/s, 0.441 M Jup, e 0.
+
+**Long baseline:** 312 times over 15.33 yr (Kepler 263, TESS 49): dP/dt 8.749 ± 9.71 ms/yr (ΔBIC 4.93). No flag; Q′★ above 4.5e+3 (95%) if the planet raises the tide.
+
+![All published times of Kepler-7 b](figures/Kepler-7_b_baseline.svg)
+
+![Kepler-7 b folded, TESS](figures/Kepler-7_b_tess_fold.svg)
+
+![Kepler-7 b folded, Kepler](figures/Kepler-7_b_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** Kepler-7 b subtracted; 154,420 points over 1875.84 d, white noise 4586 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.77. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 88.54361 d | 1772 | 11.5 | 8.766 | 3 | candidate (single event: one transit carries 68% of the SNR²) |
+| 74.92608 d | 2767 | 3.85 | 8.39 | 3 | candidate (single event: one transit carries 60% of the SNR²) |
+| 54.81669 d | 2285 | 4.22 | 8.147 | 4 | candidate (one transit deviates (epoch 0, 5.0σ; another planet's transit or a gap's edge?)) |
+| 98.71888 d | 2014 | 11.5 | 8.078 | 2 | candidate (single event: one transit carries 84% of the SNR²) |
+| 50.96237 d | 1731 | 4.58 | 7.906 | 5 | candidate |
+
+![Periodogram, TESS](figures/residual_tess.svg)
+
+**Kepler:** Kepler-7 b subtracted; 770,331 points over 1470.42 d, white noise 109.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.15. Listed: 0.9771039 d (14.29 ppm, SNR 11.69, 1301 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 4.885519 d | 193.1 | 0.433 | 22.63 | 103 | residue |
+| 2.442814 d | 27.51 | 7.47 | 16.99 | 522 | residue (inconsistent depths: χ²/dof 2.9) |
+| 9.771003 d | 173.9 | 0.538 | 15.93 | 53 | residue |
+| 0.8143098 d | 11.87 | 9.35 | 14.2 | 1581 | alias (inconsistent depths: χ²/dof 1.9) |
+| 1.628511 d | 75.64 | 0.369 | 14 | 312 | residue |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+

@@ -1,6 +1,6 @@
 # Kepler-1536
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 4 | 4 | 20.1 | 0.03419 +0.00114 −0.00115 | 89.97 +0.02 −0.03 | 0.133 +0.138 −0.093 | 272.14 +12.18 −11.77 | 10.409 +0.493 −0.436 | 1169 +79 −77 | ok, 4 windows |
+| Kepler | 4 | 4 | 20.1 | 0.03443 +0.00108 −0.00105 | 89.97 +0.02 −0.03 | 0.131 +0.120 −0.090 | 280.14 +9.38 −10.29 | 10.126 +0.411 −0.320 | 1186 +76 −71 | ok, 4 windows |
 
 **All missions on one line:** 4 times over 3.0 yr; T0 2455333.234071 ± 0.053000, P 364.75954602 ± 4.8e-2 d; χ²ᵣ 119.3, scatter 150.1 min (median error 20.1 min). No flag.
 

@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.2",
+ "built": "2026-12-16",
  "host": "KOI-12",
  "tic": 169461816,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6885,
+   "lo": 6643,
+   "hi": 7077
+  },
+  "rstar": {
+   "value": 1.536,
+   "lo": 1.512,
+   "hi": 1.56
+  },
+  "lum": {
+   "value": 4.679,
+   "lo": 4.187,
+   "hi": 5.108
+  },
+  "scatter_mag": 0.0039,
+  "notes": [
+   "Distance 406 pc: some dust is likely; extinction up to 0.40 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/169461816.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -392,48 +415,48 @@
       "converged": true,
       "windows": 9,
       "rprs": {
-       "value": 0.09036264,
-       "lo": 0.08965791,
-       "hi": 0.09110241
+       "value": 0.09107323,
+       "lo": 0.09049014,
+       "hi": 0.09167241
       },
       "inc": {
-       "value": 89.3674,
-       "lo": 89.1644,
-       "hi": 89.6351
+       "value": 89.1053,
+       "lo": 88.9797,
+       "hi": 89.2312
       },
       "b": {
-       "value": 0.31527,
-       "lo": 0.18761,
-       "hi": 0.40202
+       "value": 0.42536,
+       "lo": 0.37317,
+       "hi": 0.47354
       },
       "ars": {
-       "value": 24.0938,
-       "lo": 23.2888,
-       "hi": 24.8736
+       "value": 23.0038,
+       "lo": 22.4076,
+       "hi": 23.5161
       },
       "t14_h": {
-       "value": 7.44364,
-       "lo": 7.39799,
-       "hi": 7.48998
+       "value": 7.49919,
+       "lo": 7.46125,
+       "hi": 7.54513
       },
       "depth_ppm": {
-       "value": 8165.41,
-       "lo": 8038.54,
-       "hi": 8299.65
+       "value": 8294.33,
+       "lo": 8188.47,
+       "hi": 8403.83
       },
       "per": {
-       "value": 17.85522076,
-       "lo": 17.855206783,
-       "hi": 17.855234244
+       "value": 17.855218282,
+       "lo": 17.855206279,
+       "hi": 17.855231636
       },
       "t0": {
-       "value": 2459639.81053,
-       "lo": 2459639.80996,
-       "hi": 2459639.81108
+       "value": 2459639.81041,
+       "lo": 2459639.80985,
+       "hi": 2459639.81093
       },
       "warnings": []
      },
-     "fold_rms_ppm": 216.8
+     "fold_rms_ppm": 214.8
     },
     {
      "mission": "Kepler",
@@ -465,51 +488,51 @@
       "converged": false,
       "windows": 74,
       "rprs": {
-       "value": 0.09005464,
-       "lo": 0.09005464,
-       "hi": 0.09005464
+       "value": 0.0902032,
+       "lo": 0.09008125,
+       "hi": 0.09030981
       },
       "inc": {
-       "value": 89.2517,
-       "lo": 89.2517,
-       "hi": 89.2517
+       "value": 89.2314,
+       "lo": 89.2121,
+       "hi": 89.2583
       },
       "b": {
-       "value": 0.36584,
-       "lo": 0.36584,
-       "hi": 0.36584
+       "value": 0.37459,
+       "lo": 0.36297,
+       "hi": 0.38262
       },
       "ars": {
-       "value": 23.6711,
-       "lo": 23.6711,
-       "hi": 23.6711
+       "value": 23.5958,
+       "lo": 23.5159,
+       "hi": 23.6988
       },
       "t14_h": {
-       "value": 7.44894,
-       "lo": 7.44894,
-       "hi": 7.44894
+       "value": 7.45148,
+       "lo": 7.44612,
+       "hi": 7.45647
       },
       "depth_ppm": {
-       "value": 8109.84,
-       "lo": 8109.84,
-       "hi": 8109.84
+       "value": 8136.62,
+       "lo": 8114.63,
+       "hi": 8155.86
       },
       "per": {
-       "value": 17.85522928,
-       "lo": 17.85522928,
-       "hi": 17.85522928
+       "value": 17.855229051,
+       "lo": 17.855227338,
+       "hi": 17.855230954
       },
       "t0": {
-       "value": 2455675.95001,
-       "lo": 2455675.95001,
-       "hi": 2455675.95001
+       "value": 2455675.94996,
+       "lo": 2455675.94992,
+       "hi": 2455675.95
       },
       "warnings": [
        "Short cadence binned to 300 s in 74 windows (the model integrates over the longer exposure).",
        "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
       ]
      },
-     "fold_rms_ppm": 27.2
+     "fold_rms_ppm": 27.1
     }
    ],
    "timing": {
@@ -540,6 +563,120 @@
      "d_bic": 4.101
     },
     "ambiguous": 0
+   },
+   "multi": {
+    "status": "ok",
+    "missions": [
+     "Kepler",
+     "TESS"
+    ],
+    "converged": true,
+    "windows": 46,
+    "bands": [
+     {
+      "label": "Kepler",
+      "windows": 37,
+      "windows_available": 74,
+      "points": 19234,
+      "chi2": 7924.869287747948
+     },
+     {
+      "label": "TESS",
+      "windows": 9,
+      "windows_available": 9,
+      "points": 11078,
+      "chi2": 8269.554075035827
+     }
+    ],
+    "rprs": {
+     "value": 0.09015005,
+     "lo": 0.09000268,
+     "hi": 0.09028204
+    },
+    "inc": {
+     "value": 89.2364,
+     "lo": 89.2072,
+     "hi": 89.2676
+    },
+    "b": {
+     "value": 0.37261,
+     "lo": 0.35917,
+     "hi": 0.38492
+    },
+    "ars": {
+     "value": 23.623,
+     "lo": 23.5061,
+     "hi": 23.7422
+    },
+    "t14_h": {
+     "value": 7.44764,
+     "lo": 7.44067,
+     "hi": 7.455
+    },
+    "depth_ppm": {
+     "value": 8127.03,
+     "lo": 8100.48,
+     "hi": 8150.85
+    },
+    "per": {
+     "value": 17.855227627,
+     "lo": 17.855226248,
+     "hi": 17.855228982
+    },
+    "t0": {
+     "value": 2457765.01159,
+     "lo": 2457765.01141,
+     "hi": 2457765.01175
+    },
+    "single": [
+     {
+      "mission": "Kepler",
+      "rprs": 0.0902032,
+      "rprs_err": 0.000114
+     },
+     {
+      "mission": "TESS",
+      "rprs": 0.0910732,
+      "rprs_err": 0.000591
+     }
+    ],
+    "rprs_between_missions_sigma": -1.45,
+    "warnings": [
+     "Kepler and TESS fitted together with one Rp/R★: light of another star that differs between the missions' apertures is not modelled.",
+     "Short cadence binned to 300 s in 74 windows (the model integrates over the longer exposure).",
+     "46 of 83 windows fitted (one in 2), to keep the fit under 60000 points."
+    ]
+   },
+   "baseline_figure": true,
+   "baseline": {
+    "n": 154,
+    "span_years": 15.3,
+    "groups": {
+     "Kepler": 74,
+     "literature": 71,
+     "TESS": 9
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 17.855230453275695,
+    "per_err": 0.00000247,
+    "t0": 2455693.80532875,
+    "t0_err": 0.0000621,
+    "quadratic": {
+     "dPdt_ms_yr": 98.2,
+     "err_ms_yr": 91.1,
+     "d_bic": 3.874,
+     "sigma_min": 0.226
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "no useful velocities",
+    "sets_left": [
+     "Gaia RVS"
+    ]
    }
   }
  ],

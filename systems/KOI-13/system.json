@@ -1,9 +1,33 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.2",
+ "built": "2026-12-16",
  "host": "KOI-13",
  "tic": 158324245,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 7500,
+   "lo": 7159,
+   "hi": 7794
+  },
+  "rstar": {
+   "value": 2.621,
+   "lo": 2.487,
+   "hi": 2.768
+  },
+  "lum": {
+   "value": 18.88,
+   "lo": 16.65,
+   "hi": 21.81
+  },
+  "scatter_mag": 0.19,
+  "notes": [
+   "Distance 492 pc: some dust is likely; extinction up to 0.45 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "1 Gaia source within 6\" and 3 mag of the star: 2MASS and WISE may include it."
+  ],
+  "file": "stars/158324245.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -377,54 +401,53 @@
      },
      "fit": {
       "status": "ok",
-      "converged": false,
+      "converged": true,
       "windows": 82,
       "rprs": {
-       "value": 0.08417952,
-       "lo": 0.08387596,
-       "hi": 0.08444279
+       "value": 0.08417381,
+       "lo": 0.08386536,
+       "hi": 0.08444759
       },
       "inc": {
-       "value": 85.1875,
-       "lo": 84.639,
-       "hi": 85.8562
+       "value": 85.1975,
+       "lo": 84.6291,
+       "hi": 85.8801
       },
       "b": {
-       "value": 0.35814,
-       "lo": 0.31264,
-       "hi": 0.3927
+       "value": 0.35707,
+       "lo": 0.31144,
+       "hi": 0.39328
       },
       "ars": {
        "value": 4.26404,
-       "lo": 4.2074,
-       "hi": 4.32943
+       "lo": 4.20631,
+       "hi": 4.33191
       },
       "t14_h": {
-       "value": 3.27736,
-       "lo": 3.26771,
-       "hi": 3.28708
+       "value": 3.27782,
+       "lo": 3.26811,
+       "hi": 3.28745
       },
       "depth_ppm": {
-       "value": 7086.19,
-       "lo": 7035.18,
-       "hi": 7130.58
+       "value": 7085.23,
+       "lo": 7033.4,
+       "hi": 7131.4
       },
       "per": {
-       "value": 1.7635877901,
-       "lo": 1.7635875655,
-       "hi": 1.7635880167
+       "value": 1.7635877713,
+       "lo": 1.7635875471,
+       "hi": 1.7635880163
       },
       "t0": {
-       "value": 2459621.7824,
+       "value": 2459621.78241,
        "lo": 2459621.78232,
        "hi": 2459621.78249
       },
       "warnings": [
-       "82 of 163 windows fitted (one in 2), to keep the fit under 60000 points.",
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
+       "82 of 163 windows fitted (one in 2), to keep the fit under 60000 points."
       ]
      },
-     "fold_rms_ppm": 80.7
+     "fold_rms_ppm": 80.8
     },
     {
      "mission": "Kepler",
@@ -448,56 +471,23 @@
       "flags": []
      },
      "fit": {
-      "status": "ok",
+      "status": "no posterior",
       "converged": false,
       "windows": 232,
-      "rprs": {
-       "value": 0.06460989,
-       "lo": 0.06460989,
-       "hi": 0.06460989
-      },
-      "inc": {
-       "value": 82.4763,
-       "lo": 82.4763,
-       "hi": 82.4763
-      },
-      "b": {
-       "value": 0.52289,
-       "lo": 0.52289,
-       "hi": 0.52289
-      },
-      "ars": {
-       "value": 3.99364,
-       "lo": 3.99364,
-       "hi": 3.99364
-      },
-      "t14_h": {
-       "value": 3.18507,
-       "lo": 3.18507,
-       "hi": 3.18507
-      },
-      "depth_ppm": {
-       "value": 4174.44,
-       "lo": 4174.44,
-       "hi": 4174.44
-      },
-      "per": {
-       "value": 1.7635879242,
-       "lo": 1.7635879242,
-       "hi": 1.7635879242
-      },
-      "t0": {
-       "value": 2455683.69129,
-       "lo": 2455683.69129,
-       "hi": 2455683.69129
-      },
+      "rprs": null,
+      "inc": null,
+      "b": null,
+      "ars": null,
+      "t14_h": null,
+      "depth_ppm": null,
+      "per": null,
+      "t0": null,
       "warnings": [
        "Short cadence binned to 300 s in 589 windows (the model integrates over the longer exposure).",
        "232 of 696 windows fitted (one in 3), to keep the fit under 60000 points.",
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
+       "The sampler stopped (time limit reached) with 1.1 effective samples: no uncertainties can be given. Run it for longer."
       ]
-     },
-     "fold_rms_ppm": 23.7
+     }
     }
    ],
    "timing": {
@@ -525,6 +515,36 @@
      "d_bic": 6.518
     },
     "ambiguous": 0
+   },
+   "baseline_figure": true,
+   "baseline": {
+    "n": 859,
+    "span_years": 15.34,
+    "groups": {
+     "Kepler": 696,
+     "TESS": 163
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 1.7635876173259306,
+    "per_err": 1.38e-8,
+    "t0": 2455807.1424208167,
+    "t0_err": 0.00000366,
+    "quadratic": {
+     "dPdt_ms_yr": -0.2042,
+     "err_ms_yr": 0.447,
+     "d_bic": 6.547,
+     "sigma_min": 0.326
+    },
+    "q_star": null,
+    "q_star_lower95": 5140000
+   },
+   "joint": {
+    "status": "no useful velocities",
+    "sets_left": [
+     "Gaia RVS"
+    ]
    }
   }
  ],

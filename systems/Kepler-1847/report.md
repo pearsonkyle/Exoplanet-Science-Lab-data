@@ -12,7 +12,7 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 118 | folded (SNR 12.4) | — | 0.01818 +0.00135 −0.00107 | 88.62 +0.80 −0.88 | 0.574 +0.180 −0.300 | 23.41 +3.84 −4.36 | 3.030 +0.177 −0.126 | 331 +51 −38 | ok, 112 windows |
+| Kepler | 118 | folded (SNR 12.4) | — | 0.01907 +0.00108 −0.00092 | 87.73 +0.37 −0.35 | 0.751 +0.054 −0.074 | 18.92 +1.78 −1.58 | 3.077 +0.181 −0.120 | 364 +42 −34 | ok, 112 windows |
 
 Kepler: too shallow to time transit by transit; all 130 transits folded at one period: T0 2455695.00712 ± 0.00216, P 11.1296033 ± 0.0000572 d, 322 ppm in the fold.
 

@@ -1,6 +1,6 @@
 # Kepler-101
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -13,8 +13,8 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 84 | folded (SNR 7.66) | — | 0.02871 +0.00268 −0.00264 | 85.50 +2.57 −2.23 | 0.537 +0.183 −0.296 | 6.74 +0.78 −0.81 | 3.458 +0.355 −0.372 | 824 +161 −145 | ok, 83 windows |
-| Kepler | 344 | 343 | 3.68 | 0.03318 +0.00000 −0.00000 | 86.63 +0.00 −0.00 | 0.438 +0.000 −0.000 | 7.00 +0.00 −0.00 | 3.818 +0.000 −0.000 | 1101 +0 −0 | ok, not converged, 172 windows |
+| TESS | 84 | folded (SNR 7.66) | — | 0.02894 +0.00253 −0.00251 | 84.15 +1.68 −1.07 | 0.633 +0.101 −0.169 | 6.24 +0.27 −0.25 | 3.498 +0.395 −0.357 | 837 +153 −139 | ok, 83 windows |
+| Kepler | 344 | 343 | 3.68 | 0.03418 +0.00035 −0.00034 | 84.81 +0.53 −0.55 | 0.600 +0.039 −0.042 | 6.23 +0.22 −0.23 | 3.873 +0.019 −0.017 | 1168 +24 −23 | ok, not converged, 172 windows |
 
 TESS: too shallow to time transit by transit; all 97 transits folded at one period: T0 2459621.63248 ± 0.00553, P 3.4877262 ± 0.0000356 d, 822 ppm in the fold.
 
@@ -32,6 +32,8 @@ Period change (not significant): -194.9 ± 206 ms/yr (ΔBIC 4.812).
 
 ![O − C of Kepler-101 b](figures/Kepler-101_b_oc.svg)
 
+**Velocities:** no useful velocities.
+
 ![Kepler-101 b folded, TESS](figures/Kepler-101_b_tess_fold.svg)
 
 ![Kepler-101 b folded, Kepler](figures/Kepler-101_b_kepler_fold.svg)
@@ -41,7 +43,7 @@ Period change (not significant): -194.9 ± 206 ms/yr (ΔBIC 4.812).
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 49 | not recovered (fold SNR 3.82) | — | — | — | — | — | — | — | not run |
-| Kepler | 198 | folded (SNR 11.3) | — | 0.00683 +0.00060 −0.00059 | 86.89 +1.78 −1.56 | 0.529 +0.191 −0.289 | 9.71 +1.20 −1.13 | 4.003 +0.424 −0.470 | 47 +9 −8 | ok, 99 windows |
+| Kepler | 198 | folded (SNR 11.3) | — | 0.00692 +0.00062 −0.00067 | 86.00 +1.12 −0.80 | 0.628 +0.112 −0.165 | 9.03 +0.38 −0.38 | 4.056 +0.470 −0.531 | 48 +9 −9 | ok, 99 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.82; 7.1 and above the same search at other phases are needed).
 
@@ -50,6 +52,8 @@ Kepler: too shallow to time transit by transit; all 216 transits folded at one p
 Kepler fit: 99 of 197 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no useful velocities.
 
 ![Kepler-101 c folded, Kepler](figures/Kepler-101_c_kepler_fold.svg)
 

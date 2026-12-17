@@ -1,6 +1,6 @@
 # HAT-P-11
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,8 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 59 | 59 | 0.561 | 0.05987 +0.00000 −0.00000 | 89.94 +0.00 −0.00 | 0.012 +0.000 −0.000 | 14.93 +0.00 −0.00 | 2.297 +0.000 −0.000 | 3584 +0 −0 | ok, not converged, 59 windows |
-| Kepler | 205 | 205 | 0.305 | 0.05871 +0.00000 −0.00000 | 89.84 +0.00 −0.00 | 0.036 +0.000 −0.000 | 15.32 +0.00 −0.00 | 2.235 +0.000 −0.000 | 3446 +0 −0 | ok, not converged, 205 windows |
-
-TESS fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+| TESS | 59 | 59 | 0.561 | 0.05856 +0.00029 −0.00022 | 89.35 +0.46 −0.46 | 0.138 +0.095 −0.097 | 14.48 +0.11 −0.24 | 2.347 +0.005 −0.005 | 3429 +34 −25 | ok, 59 windows |
+| Kepler | 205 | 205 | 0.305 | 0.05910 +0.00014 −0.00012 | 88.59 +0.10 −0.11 | 0.288 +0.020 −0.019 | 13.98 +0.08 −0.09 | 2.361 +0.002 −0.002 | 3493 +17 −14 | ok, not converged, 205 windows |
 
 Kepler fit: Short cadence binned to 300 s in 205 windows (the model integrates over the longer exposure).
 
@@ -29,6 +27,14 @@ No period stands out in the O − C.
 Period change (not significant): -1.64 ± 2.19 ms/yr (ΔBIC 4.914).
 
 ![O − C of HAT-P-11 b](figures/HAT-P-11_b_oc.svg)
+
+**Kepler and TESS in one fit** (Kepler 103 transits, TESS 59 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.05880 +0.00019 −0.00017, i 88.84 +0.19 −0.16°, P 4.887802309 d (+5.9e-8 −5.5e-8), not converged. Each mission alone: Kepler 0.0591005 ± 0.000129, TESS 0.0585606 ± 0.000252 (1.91σ apart).
+
+**Transits and velocities in one fit** (49 velocities: HIRES · Bakos 2010, 49): K 12.20 +1.13 −1.05 m/s, mass 0.0868 +0.0077 −0.0077 M Jup (27.6 M⊕), e 0.230 +0.038 −0.039, ω 20.3 +8.9 −8.6°. The catalogue: K 10.42 m/s, 0.0787 M Jup, e 0.251. Also fitted as velocity signals: HAT-P-11 c (K 34.3 m/s).
+
+**Long baseline:** 266 times over 15.4 yr (Kepler 205, literature 2, TESS 59): dP/dt -0.9176 ± 2.2 ms/yr (ΔBIC 5.409). No flag; Q′★ above 4.8e+1 (95%) if the planet raises the tide.
+
+![All published times of HAT-P-11 b](figures/HAT-P-11_b_baseline.svg)
 
 ![HAT-P-11 b folded, TESS](figures/HAT-P-11_b_tess_fold.svg)
 

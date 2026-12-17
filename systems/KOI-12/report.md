@@ -1,6 +1,6 @@
 # KOI-12
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -13,8 +13,8 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 9 | 9 | 2.13 | 0.09036 +0.00074 −0.00070 | 89.37 +0.27 −0.20 | 0.315 +0.087 −0.128 | 24.09 +0.78 −0.81 | 7.444 +0.046 −0.046 | 8165 +134 −127 | ok, 9 windows |
-| Kepler | 74 | 74 | 0.558 | 0.09005 +0.00000 −0.00000 | 89.25 +0.00 −0.00 | 0.366 +0.000 −0.000 | 23.67 +0.00 −0.00 | 7.449 +0.000 −0.000 | 8110 +0 −0 | ok, not converged, 74 windows |
+| TESS | 9 | 9 | 2.13 | 0.09107 +0.00060 −0.00058 | 89.11 +0.13 −0.13 | 0.425 +0.048 −0.052 | 23.00 +0.51 −0.60 | 7.499 +0.046 −0.038 | 8294 +110 −106 | ok, 9 windows |
+| Kepler | 74 | 74 | 0.558 | 0.09020 +0.00011 −0.00012 | 89.23 +0.03 −0.02 | 0.375 +0.008 −0.012 | 23.60 +0.10 −0.08 | 7.451 +0.005 −0.005 | 8137 +19 −22 | ok, not converged, 74 windows |
 
 Kepler fit: Short cadence binned to 300 s in 74 windows (the model integrates over the longer exposure).
 
@@ -25,6 +25,14 @@ Kepler fit: The sampler stopped before it converged (time limit reached): the un
 Strongest period in the O − C: 1375.3 d, half-amplitude 1.022 ± 0.0859 min (a sinusoid: the real curve of a resonant pair is not one), false-alarm probability 0.000189.
 
 ![O − C of KOI-12 b](figures/KOI-12_b_oc.svg)
+
+**Kepler and TESS in one fit** (Kepler 37 transits, TESS 9 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.09015 +0.00013 −0.00015, i 89.24 +0.03 −0.03°, P 17.855227627 d (+1.4e-6 −1.4e-6), converged. Each mission alone: Kepler 0.0902032 ± 0.000114, TESS 0.0910732 ± 0.000591 (1.45σ apart).
+
+**Velocities:** no useful velocities.
+
+**Long baseline:** 154 times over 15.3 yr (Kepler 74, literature 71, TESS 9): dP/dt 98.2 ± 91.1 ms/yr (ΔBIC 3.874). No flag.
+
+![All published times of KOI-12 b](figures/KOI-12_b_baseline.svg)
 
 ![KOI-12 b folded, TESS](figures/KOI-12_b_tess_fold.svg)
 

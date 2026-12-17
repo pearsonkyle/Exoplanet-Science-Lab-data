@@ -1,0 +1,260 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.2",
+ "built": "2026-12-15",
+ "host": "Kepler-1939",
+ "tic": 120578688,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 4339,
+   "lo": 4302,
+   "hi": 4378
+  },
+  "rstar": {
+   "value": 0.7118,
+   "lo": 0.7036,
+   "hi": 0.7207
+  },
+  "lum": {
+   "value": 0.1602,
+   "lo": 0.1568,
+   "hi": 0.1641
+  },
+  "scatter_mag": 0.0049,
+  "notes": [
+   "Gaia's RUWE is 1.485: the astrometry fits a single star poorly (often an unresolved companion); the parallax and the magnitudes may be affected.",
+   "Distance 189 pc: some dust is likely; extinction up to 0.15 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/120578688.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 120578688",
+   "files": [
+    {
+     "part": 14,
+     "author": "QLP",
+     "cadence_s": 1800,
+     "name": "hlsp_qlp_tess_ffi_s0014-0000000120578688_tess_v01_llc.fits"
+    },
+    {
+     "part": 26,
+     "author": "QLP",
+     "cadence_s": 1800,
+     "name": "hlsp_qlp_tess_ffi_s0026-0000000120578688_tess_v01_llc.fits"
+    },
+    {
+     "part": 40,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021175071901-s0040-0000000120578688-0211-s_lc.fits"
+    },
+    {
+     "part": 41,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021204101404-s0041-0000000120578688-0212-s_lc.fits"
+    },
+    {
+     "part": 53,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2022164095748-s0053-0000000120578688-0226-s_lc.fits"
+    },
+    {
+     "part": 54,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2022190063128-s0054-0000000120578688-0227-s_lc.fits"
+    },
+    {
+     "part": 75,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024030031500-s0075-0000000120578688-0270-s_lc.fits"
+    },
+    {
+     "part": 80,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024170053053-s0080-0000000120578688-0275-s_lc.fits"
+    },
+    {
+     "part": 81,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024196212429-s0081-0000000120578688-0276-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 9,
+    "points": 127153,
+    "bytes": 1122556,
+    "from": 2458683.364004195,
+    "to": 2460533.1787091284
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "Kepler-1939 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 63,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 7,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.0136,
+      "ars": 32.62,
+      "inc": 87.73
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 4.05,
+      "fold_depth_ppm": 826,
+      "transits": 0,
+      "ephemeris": null
+     }
+    }
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 126637,
+   "span_days": 1849.77,
+   "white_ppm": 4952,
+   "floor_snr": 28.9,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 47183,
+   "subtracted": [
+    "Kepler-1939 b"
+   ],
+   "strongest": [
+    {
+     "per": 83.71806,
+     "depth_ppm": 155200,
+     "dur_h": 0.462,
+     "snr": 82.08,
+     "transits": 0,
+     "flag": "threshold",
+     "note": "0 transits with data"
+    },
+    {
+     "per": 70.94652,
+     "depth_ppm": 144500,
+     "dur_h": 0.617,
+     "snr": 82.08,
+     "transits": 0,
+     "flag": "alias",
+     "note": "0 transits with data"
+    },
+    {
+     "per": 86.60094,
+     "depth_ppm": 147200,
+     "dur_h": 0.608,
+     "snr": 82.07,
+     "transits": 0,
+     "flag": "alias",
+     "note": "0 transits with data"
+    },
+    {
+     "per": 85.69222,
+     "depth_ppm": 93150,
+     "dur_h": 0.27,
+     "snr": 67.28,
+     "transits": 1,
+     "flag": "alias",
+     "note": "1 transit with data"
+    },
+    {
+     "per": 88.47639,
+     "depth_ppm": 88010,
+     "dur_h": 0.27,
+     "snr": 65.03,
+     "transits": 1,
+     "flag": "alias",
+     "note": "1 transit with data"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00042060647923245495,
+     "depth_flag": 0.00023696139675067886
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00047849480873813884,
+     "depth_flag": 0.00026957454013416273
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0005432816239918265,
+     "depth_flag": 0.0003060741543615924
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0005894236511537192,
+     "depth_flag": 0.00033206966262181364
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0006816371927548914,
+     "depth_flag": 0.00038402095366472754
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.0007451914303120411,
+     "depth_flag": 0.0004198261579222767
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000785737258106791,
+     "depth_flag": 0.00044266887780664287
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0008300076616046182,
+     "depth_flag": 0.0004676099501997849
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.0008772280815728238,
+     "depth_flag": 0.0004942130037029994
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0009972235981175865,
+     "depth_flag": 0.0005618161116155417
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0012585217705678203,
+     "depth_flag": 0.0007090263496156735
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0011989916084060085,
+     "depth_flag": 0.0006754882300878921
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

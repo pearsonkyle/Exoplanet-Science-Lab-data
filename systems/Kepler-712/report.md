@@ -1,0 +1,60 @@
+# Kepler-712
+
+Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+
+## Data
+
+| Mission | Target | Light curves | Cadences | Points | Span (BJD) |
+|---|---|---|---|---|---|
+| Kepler | kplr007373451 | 26 | 29 min, 59 s | 669,786 | 2454965 to 2456424 |
+
+## Kepler-712 b
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kepler | 62 | 58 | 10.5 | 0.03831 +0.00065 −0.00058 | 89.61 +0.22 −0.15 | 0.270 +0.096 −0.148 | 39.30 +1.11 −1.27 | 4.093 +0.046 −0.035 | 1468 +50 −44 | ok, 58 windows |
+
+Kepler fit: Short cadence binned to 300 s in 21 windows (the model integrates over the longer exposure).
+
+**All missions on one line:** 58 times over 3.9 yr; T0 2455692.373162 ± 0.000944, P 21.02251006 ± 5.2e-5 d; χ²ᵣ 1.296, scatter 13.25 min (median error 10.5 min). No flag.
+
+No period stands out in the O − C.
+
+Period change (not significant): 4837 ± 8270 ms/yr (ΔBIC 3.617).
+
+![O − C of Kepler-712 b](figures/Kepler-712_b_oc.svg)
+
+**Velocities:** no velocities.
+
+![Kepler-712 b folded, Kepler](figures/Kepler-712_b_kepler_fold.svg)
+
+## Kepler-712 c
+
+| Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Kepler | 7 | 7 | 7.92 | 0.05438 +0.00092 −0.00097 | 89.80 +0.02 −0.02 | 0.668 +0.030 −0.034 | 189.09 +5.92 −6.04 | 7.481 +0.135 −0.141 | 2957 +101 −104 | ok, 7 windows |
+
+**All missions on one line:** 7 times over 3.7 yr; T0 2455721.031459 ± 0.002220, P 226.89072925 ± 1.1e-3 d; χ²ᵣ 1.12, scatter 7.929 min (median error 7.92 min). No flag.
+
+![O − C of Kepler-712 c](figures/Kepler-712_c_oc.svg)
+
+**Velocities:** no velocities.
+
+![Kepler-712 c folded, Kepler](figures/Kepler-712_c_kepler_fold.svg)
+
+## Search with the known planets subtracted
+
+A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**Kepler:** Kepler-712 b, Kepler-712 c subtracted; 668,093 points over 1459.45 d, white noise 558.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.31. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 90.83244 d | 382.3 | 3.37 | 6.217 | 14 | alias |
+| 1.058323 d | 106.3 | 0.471 | 5.956 | 409 | alias |
+| 9.516777 d | 229.3 | 0.863 | 5.81 | 47 | alias |
+| 8.903019 d | 218.7 | 0.846 | 5.66 | 48 | candidate |
+| 3.580145 d | 112.9 | 1.25 | 5.616 | 231 | candidate |
+
+![Periodogram, Kepler](figures/residual_kepler.svg)
+

@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.2",
+ "built": "2026-12-16",
  "host": "Kepler-101",
  "tic": 48304653,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6063,
+   "lo": 5738,
+   "hi": 6430
+  },
+  "rstar": {
+   "value": 1.64,
+   "lo": 1.597,
+   "hi": 1.68
+  },
+  "lum": {
+   "value": 3.236,
+   "lo": 2.715,
+   "hi": 3.896
+  },
+  "scatter_mag": 0.0044,
+  "notes": [
+   "Distance 922 pc: some dust is likely; extinction up to 0.90 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/48304653.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -259,44 +282,44 @@
       "converged": true,
       "windows": 83,
       "rprs": {
-       "value": 0.02871148,
-       "lo": 0.02607242,
-       "hi": 0.03139071
+       "value": 0.02893562,
+       "lo": 0.02642286,
+       "hi": 0.03146553
       },
       "inc": {
-       "value": 85.4967,
-       "lo": 83.2638,
-       "hi": 88.0654
+       "value": 84.1539,
+       "lo": 83.0851,
+       "hi": 85.8364
       },
       "b": {
-       "value": 0.53722,
-       "lo": 0.24155,
-       "hi": 0.72005
+       "value": 0.6329,
+       "lo": 0.46392,
+       "hi": 0.73346
       },
       "ars": {
-       "value": 6.73796,
-       "lo": 5.92697,
-       "hi": 7.5175
+       "value": 6.24135,
+       "lo": 5.98989,
+       "hi": 6.50802
       },
       "t14_h": {
-       "value": 3.45807,
-       "lo": 3.0857,
-       "hi": 3.81276
+       "value": 3.4982,
+       "lo": 3.14148,
+       "hi": 3.89294
       },
       "depth_ppm": {
-       "value": 824.349,
-       "lo": 679.771,
-       "hi": 985.377
+       "value": 837.27,
+       "lo": 698.167,
+       "hi": 990.079
       },
       "per": {
-       "value": 3.4877089527,
-       "lo": 3.487669881,
-       "hi": 3.4877524161
+       "value": 3.4877108933,
+       "lo": 3.4876730336,
+       "hi": 3.4877518759
       },
       "t0": {
-       "value": 2459621.63572,
-       "lo": 2459621.62618,
-       "hi": 2459621.64316
+       "value": 2459621.63544,
+       "lo": 2459621.62728,
+       "hi": 2459621.6423
       },
       "warnings": []
      },
@@ -312,7 +335,7 @@
        "per_err": 0.0000356
       }
      },
-     "fold_rms_ppm": 349.7
+     "fold_rms_ppm": 355
     },
     {
      "mission": "Kepler",
@@ -340,44 +363,44 @@
       "converged": false,
       "windows": 172,
       "rprs": {
-       "value": 0.03318437,
-       "lo": 0.03318437,
-       "hi": 0.03318437
+       "value": 0.03417935,
+       "lo": 0.03383826,
+       "hi": 0.03453229
       },
       "inc": {
-       "value": 86.6278,
-       "lo": 86.6278,
-       "hi": 86.6278
+       "value": 84.8063,
+       "lo": 84.2526,
+       "hi": 85.3385
       },
       "b": {
-       "value": 0.43825,
-       "lo": 0.43825,
-       "hi": 0.43825
+       "value": 0.60012,
+       "lo": 0.558,
+       "hi": 0.63939
       },
       "ars": {
-       "value": 7.00422,
-       "lo": 7.00422,
-       "hi": 7.00422
+       "value": 6.22993,
+       "lo": 6.00037,
+       "hi": 6.45189
       },
       "t14_h": {
-       "value": 3.81782,
-       "lo": 3.81782,
-       "hi": 3.81782
+       "value": 3.87314,
+       "lo": 3.85663,
+       "hi": 3.89234
       },
       "depth_ppm": {
-       "value": 1101.2,
-       "lo": 1101.2,
-       "hi": 1101.2
+       "value": 1168.23,
+       "lo": 1145.03,
+       "hi": 1192.48
       },
       "per": {
-       "value": 3.487690648,
-       "lo": 3.487690648,
-       "hi": 3.487690648
+       "value": 3.4876882181,
+       "lo": 3.487686724,
+       "hi": 3.4876897682
       },
       "t0": {
-       "value": 2455694.49483,
-       "lo": 2455694.49483,
-       "hi": 2455694.49483
+       "value": 2455694.4942,
+       "lo": 2455694.49401,
+       "hi": 2455694.49439
       },
       "warnings": [
        "Short cadence binned to 300 s in 84 windows (the model integrates over the longer exposure).",
@@ -385,7 +408,7 @@
        "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
       ]
      },
-     "fold_rms_ppm": 26.3
+     "fold_rms_ppm": 23.4
     }
    ],
    "timing": {
@@ -413,6 +436,34 @@
      "d_bic": 4.812
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 343,
+    "span_years": 3.991,
+    "groups": {
+     "Kepler": 343
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 3.487687563699349,
+    "per_err": 0.00000117,
+    "t0": 2455638.691209933,
+    "t0_err": 0.000135,
+    "quadratic": {
+     "dPdt_ms_yr": -194.9,
+     "err_ms_yr": 206,
+     "d_bic": 4.944,
+     "sigma_min": null
+    },
+    "q_star": null,
+    "q_star_lower95": 34.5
+   },
+   "joint": {
+    "status": "no useful velocities",
+    "sets_left": [
+     "Gaia RVS"
+    ]
    }
   },
   {
@@ -460,44 +511,44 @@
       "converged": true,
       "windows": 99,
       "rprs": {
-       "value": 0.006829648,
-       "lo": 0.006237128,
-       "hi": 0.007428797
+       "value": 0.006924902,
+       "lo": 0.006251566,
+       "hi": 0.007548235
       },
       "inc": {
-       "value": 86.8868,
-       "lo": 85.3248,
-       "hi": 88.6661
+       "value": 86.0047,
+       "lo": 85.2024,
+       "hi": 87.1208
       },
       "b": {
-       "value": 0.52889,
-       "lo": 0.2396,
-       "hi": 0.72025
+       "value": 0.62849,
+       "lo": 0.46358,
+       "hi": 0.74074
       },
       "ars": {
-       "value": 9.71038,
-       "lo": 8.57919,
-       "hi": 10.9059
+       "value": 9.02682,
+       "lo": 8.64505,
+       "hi": 9.4093
       },
       "t14_h": {
-       "value": 4.00282,
-       "lo": 3.53255,
-       "hi": 4.42672
+       "value": 4.05572,
+       "lo": 3.52481,
+       "hi": 4.52581
       },
       "depth_ppm": {
-       "value": 46.6441,
-       "lo": 38.9018,
-       "hi": 55.187
+       "value": 47.9543,
+       "lo": 39.0821,
+       "hi": 56.9758
       },
       "per": {
-       "value": 6.0297605095,
-       "lo": 6.0296529277,
-       "hi": 6.029866396
+       "value": 6.0297550944,
+       "lo": 6.0296559313,
+       "hi": 6.0298609839
       },
       "t0": {
-       "value": 2455689.05317,
-       "lo": 2455689.0449,
-       "hi": 2455689.06151
+       "value": 2455689.05296,
+       "lo": 2455689.04445,
+       "hi": 2455689.06076
       },
       "warnings": [
        "99 of 197 windows fitted (one in 2), to keep the fit under 60000 points."
@@ -515,9 +566,15 @@
        "per_err": 0.0000549
       }
      },
-     "fold_rms_ppm": 20.3
+     "fold_rms_ppm": 20.9
     }
-   ]
+   ],
+   "joint": {
+    "status": "no useful velocities",
+    "sets_left": [
+     "Gaia RVS"
+    ]
+   }
   }
  ],
  "residual": [

@@ -1,6 +1,6 @@
 # Kepler-1655
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -14,17 +14,15 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 17 | folded (SNR 7.27) | — | 0.02040 +0.00150 −0.00175 | 87.83 +0.19 −0.15 | 0.807 +0.034 −0.054 | 21.23 +0.78 −0.70 | 2.658 +0.268 −0.164 | 416 +63 −68 | ok, 17 windows |
-| Kepler | 95 | folded (SNR 112) | — | 0.01947 +0.00024 −0.00014 | 87.64 +0.09 −0.13 | 0.853 +0.012 −0.010 | 20.73 +0.60 −0.78 | 2.447 +0.014 −0.017 | 379 +9 −5 | ok, not converged, 96 windows |
+| Kepler | 95 | folded (SNR 112) | — | 0.01950 +0.00020 −0.00019 | 87.64 +0.09 −0.09 | 0.854 +0.009 −0.010 | 20.69 +0.60 −0.57 | 2.446 +0.015 −0.014 | 380 +8 −7 | ok, 96 windows |
 
 TESS: too shallow to time transit by transit; all 22 transits folded at one period: T0 2459608.67412 ± 0.00366, P 11.8728150 ± 0.0000814 d, 351 ppm in the fold.
 
 Kepler: too shallow to time transit by transit; all 111 transits folded at one period: T0 2455690.65125 ± 0.00211, P 11.8728915 ± 0.0000589 d, 306 ppm in the fold.
 
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
-
 **Timing:** no transit could be timed one by one.
 
-**Transits and velocities in one fit** (98 velocities: HARPN HARPN · DRS 3.3.12, 98; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 2.61 m/s, mass < 0.02998 M Jup (95%), e 0.102 +0.208 −0.000 (consistent with zero: under 0.31 at 95%). The catalogue: K 1.51 m/s, 0.0169903 M Jup, e 0.19. The sampler did not converge: the uncertainties are approximate.
+**Transits and velocities in one fit** (98 velocities: HARPN HARPN · DRS 3.3.12, 98; left out as too coarse for this planet: Gaia RVS): K 1.65 +0.46 −0.48 m/s, mass 0.0186 +0.0054 −0.0057 M Jup (5.9 M⊕), e 0.097 +0.106 −0.066 (consistent with zero: under 0.304 at 95%). The catalogue: K 1.51 m/s, 0.0169903 M Jup, e 0.19.
 
 ![Kepler-1655 b folded, TESS](figures/Kepler-1655_b_tess_fold.svg)
 

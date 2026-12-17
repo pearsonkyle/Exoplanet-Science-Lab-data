@@ -1,6 +1,6 @@
 # Kepler-1487
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -31,15 +31,11 @@ Kepler: too shallow to time transit by transit; all 164 transits folded at one p
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 5 | not recovered (fold SNR 2.78) | — | — | — | — | — | — | — | not run |
-| Kepler | 33 | 21 | 22.5 | 0.08580 +0.00000 −0.00000 | 87.23 +0.00 −0.00 | 1.023 +0.000 −0.000 | 21.16 +0.00 −0.00 | 4.723 +0.000 −0.000 | 7361 +0 −0 | ok, not converged, 21 windows |
+| Kepler | 33 | 21 | 22.5 | — | — | — | — | — | — | no posterior, 21 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.78; 7.1 and above the same search at other phases are needed).
 
-Kepler fit: The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
-
-Kepler fit: rprs sits at the edge of its prior.
-
-Kepler fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
+Kepler fit: The sampler stopped (max calls reached) with 1.1 effective samples: no uncertainties can be given. Run it for longer.
 
 **All missions on one line:** 21 times over 3.6 yr; T0 2455837.213416 ± 0.049500, P 35.79048391 ± 4.6e-3 d; χ²ᵣ 193.8, scatter 361 min (median error 22.5 min). Flags: excess scatter.
 
@@ -49,9 +45,7 @@ Period change (not significant): 1185000 ± 820000 ms/yr (ΔBIC -401.9).
 
 ![O − C of Kepler-1487 c](figures/Kepler-1487_c_oc.svg)
 
-**Velocities:** no useful velocities.
-
-![Kepler-1487 c folded, Kepler](figures/Kepler-1487_c_kepler_fold.svg)
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
 
 ## Search with the known planets subtracted
 

@@ -1,6 +1,6 @@
 # Kepler-1876
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -24,7 +24,7 @@ Kepler fit: 88 of 176 windows fitted (one in 2), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
-**Transits and velocities in one fit** (70 velocities: HARPN HARPN · DRS 3.3.12, 70; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 1.879 m/s, mass < 0.01544 M Jup (95%), e 0.376 +0.328 −0.287 (consistent with zero: under 0.808 at 95%). The catalogue: K 0.71 m/s, 0.00755124 M Jup, e 0.098. The sampler did not converge: the uncertainties are approximate.
+**Transits and velocities in one fit** (70 velocities: HARPN HARPN · DRS 3.3.12, 70; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 1.675 m/s, mass < 0.01613 M Jup (95%), e 0.408 +0.336 −0.278 (consistent with zero: under 0.84 at 95%). The catalogue: K 0.71 m/s, 0.00755124 M Jup, e 0.098.
 
 ![Kepler-1876 b folded, Kepler](figures/Kepler-1876_b_kepler_fold.svg)
 
