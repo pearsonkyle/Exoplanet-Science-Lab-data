@@ -1,6 +1,6 @@
 # Kepler-1328
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,16 +13,16 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 56 | not recovered (fold SNR 3.55) | — | — | — | — | — | — | — | not run |
-| Kepler | 293 | folded (SNR 21.1) | — | 0.00922 +0.00027 −0.00028 | 87.50 +1.06 −0.74 | 0.391 +0.096 −0.154 | 9.01 +0.38 −0.42 | 3.590 +0.076 −0.070 | 85 +5 −5 | ok, 287 windows |
+| TESS | 56 | not recovered (fold SNR 3.54) | — | — | — | — | — | — | — | not run |
+| Kepler | 293 | folded (SNR 21.1) | — | 0.00944 +0.00030 −0.00029 | 87.12 +0.98 −0.62 | 0.452 +0.082 −0.139 | 9.00 +0.40 −0.37 | 3.485 +0.119 −0.111 | 89 +6 −5 | ok, 288 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.55; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.54; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 321 transits folded at one period: T0 2455694.19236 ± 0.00303, P 4.5215678 ± 0.0000325 d, 81.6 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (21 velocities: Gaia RVS, 21): the sets are too coarse for this planet: K < 4080 m/s, mass < 34.25 M Jup (95%), e held.
 
 ![Kepler-1328 b folded, Kepler](figures/Kepler-1328_b_kepler_fold.svg)
 

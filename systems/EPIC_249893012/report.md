@@ -1,6 +1,6 @@
 # EPIC 249893012
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,17 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 5 | not recovered (fold SNR 2.84) | — | — | — | — | — | — | — | not run |
-| K2 | 24 | folded (SNR 8.08) | — | 0.01063 +0.00085 −0.00087 | 86.25 +2.39 −1.85 | 0.385 +0.181 −0.243 | 5.88 +0.17 −0.16 | 4.377 +0.312 −0.423 | 113 +19 −18 | ok, 22 windows |
+| K2 | 24 | folded (SNR 8.08) | — | 0.01075 +0.00088 −0.00090 | 85.71 +2.70 −1.85 | 0.437 +0.173 −0.271 | 5.79 +0.21 −0.20 | 4.350 +0.357 −0.490 | 115 +20 −18 | ok, 22 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.84; 7.1 and above the same search at other phases are needed).
 
 K2: too shallow to time transit by transit; all 25 transits folded at one period: T0 2458033.95901 ± 0.0053, P 3.5967248 ± 0.000756 d, 125 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (K2; one stellar density, 0.289 +0.027 −0.027 g/cm³, every a/R★ from it): Rp/R★ 0.01087 +0.00080 −0.00082, i 85.60 +2.67 −1.86°, b 0.447 +0.179 −0.268, a/R★ 5.83 +0.18 −0.19.
+
+**Transits and velocities in one fit** (106 velocities: HARPS15 · DRS 3.3.6 · DACE, 8; HARPS post-2015, 65; ESPRESSO19 SINGLEHR21 · DRS 3.3.10, 33; left out as too coarse for this planet: Gaia RVS): K 3.54 +0.46 −0.41 m/s, mass 0.0275 +0.0036 −0.0034 M Jup (8.7 M⊕), e 0.088 +0.073 −0.058 (consistent with zero: under 0.213 at 95%). The catalogue: K 3.55 m/s, 0.02753044 M Jup, e 0.06. Also fitted as velocity signals: EPIC 249893012 c (K 3.3 m/s), EPIC 249893012 d (K 2.4 m/s).
 
 ![EPIC 249893012 b folded, K2](figures/EPIC_249893012_b_k2_fold.svg)
 
@@ -29,13 +33,17 @@ K2: too shallow to time transit by transit; all 25 transits folded at one period
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 2 | not recovered (fold SNR 4.39) | — | — | — | — | — | — | — | not run |
-| K2 | 6 | 5 | 12.2 | 0.02078 +0.00071 −0.00090 | 87.91 +0.27 −0.22 | 0.594 +0.053 −0.068 | 15.64 +0.46 −0.39 | 6.615 +0.286 −0.276 | 432 +30 −36 | ok, 5 windows |
+| K2 | 6 | 5 | 12.2 | 0.02079 +0.00079 −0.00082 | 87.83 +0.28 −0.26 | 0.611 +0.052 −0.066 | 15.46 +0.59 −0.52 | 6.583 +0.305 −0.243 | 432 +33 −34 | ok, 5 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.39; 7.1 and above the same search at other phases are needed).
 
 **All missions on one line:** 5 times over 0.2 yr; T0 2458045.708638 ± 0.017700, P 15.63483413 ± 9.1e-3 d; χ²ᵣ 24.51, scatter 72.86 min (median error 12.2 min). Flags: excess scatter.
 
 ![O − C of EPIC 249893012 c](figures/EPIC_249893012_c_oc.svg)
+
+**All 3 planets of the star in one fit** (K2; one stellar density, 0.289 +0.027 −0.027 g/cm³, every a/R★ from it): Rp/R★ 0.02083 +0.00068 −0.00069, i 87.82 +0.23 −0.24°, b 0.590 +0.051 −0.052, a/R★ 15.52 +0.46 −0.51.
+
+**Transits and velocities in one fit** (109 velocities: HARPS15 · DRS 3.3.6 · DACE, 8; HARPS post-2015, 70; ESPRESSO19 SINGLEHR21 · DRS 3.3.10, 31; left out as too coarse for this planet: Gaia RVS): K 3.25 +0.44 −0.45 m/s, mass 0.0403 +0.0054 −0.0060 M Jup (12.8 M⊕), e 0.202 +0.086 −0.090 (consistent with zero: under 0.343 at 95%). The catalogue: K 3.66 m/s, 0.04615675 M Jup, e 0.07. Also fitted as velocity signals: EPIC 249893012 b (K 3.6 m/s), EPIC 249893012 d (K 2.0 m/s).
 
 ![EPIC 249893012 c folded, K2](figures/EPIC_249893012_c_k2_fold.svg)
 
@@ -44,11 +52,15 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 1 | not recovered (fold SNR 3.79) | — | — | — | — | — | — | — | not run |
-| K2 | 2 | 2 | 6.48 | 0.02678 +0.00083 −0.00080 | 89.54 +0.29 −0.28 | 0.214 +0.123 −0.134 | 27.15 +0.60 −0.74 | 9.956 +0.194 −0.183 | 717 +45 −42 | ok, 2 windows |
+| K2 | 2 | 2 | 6.48 | 0.02681 +0.00080 −0.00090 | 89.43 +0.36 −0.29 | 0.260 +0.123 −0.161 | 26.81 +0.86 −0.96 | 9.971 +0.211 −0.190 | 719 +44 −47 | ok, 2 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.79; 7.1 and above the same search at other phases are needed).
 
 **Timing:** 2 times: too few for a line.
+
+**All 3 planets of the star in one fit** (K2; one stellar density, 0.289 +0.027 −0.027 g/cm³, every a/R★ from it): Rp/R★ 0.02666 +0.00080 −0.00079, i 89.45 +0.32 −0.28°, b 0.260 +0.120 −0.148, a/R★ 26.92 +0.81 −0.88.
+
+**Transits and velocities in one fit** (110 velocities: HARPS15 · DRS 3.3.6 · DACE, 7; HARPS post-2015, 70; ESPRESSO19 SINGLEHR21 · DRS 3.3.10, 33; left out as too coarse for this planet: Gaia RVS): K 2.23 +0.52 −0.51 m/s, mass 0.0370 +0.0090 −0.0086 M Jup (11.8 M⊕), e 0.067 +0.089 −0.048 (consistent with zero: under 0.249 at 95%). The catalogue: K 1.97 m/s, 0.0320297 M Jup, e 0.15. Also fitted as velocity signals: EPIC 249893012 c (K 3.4 m/s), EPIC 249893012 b (K 3.6 m/s).
 
 ![EPIC 249893012 d folded, K2](figures/EPIC_249893012_d_k2_fold.svg)
 

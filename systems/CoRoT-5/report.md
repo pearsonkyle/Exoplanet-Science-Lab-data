@@ -1,6 +1,6 @@
 # CoRoT-5
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 16 | 16 | 6.23 | 0.12272 +0.00312 −0.00280 | 85.13 +0.26 −0.26 | 0.814 +0.020 −0.023 | 8.99 +0.29 −0.29 | 2.858 +0.067 −0.069 | 15059 +775 −678 | ok, 16 windows |
+| TESS | 16 | 16 | 6.23 | 0.12277 +0.00332 −0.00306 | 85.13 +0.31 −0.30 | 0.816 +0.021 −0.027 | 9.01 +0.36 −0.35 | 2.847 +0.078 −0.069 | 15072 +825 −742 | ok, 16 windows |
 
 **All missions on one line:** 16 times over 6.1 yr; T0 2459544.505847 ± 0.001100, P 4.03792386 ± 5.1e-6 d; χ²ᵣ 0.941, scatter 6.088 min (median error 6.23 min). No flag.
 
@@ -21,6 +21,12 @@ No period stands out in the O − C.
 Period change (not significant): 407.6 ± 555 ms/yr (ΔBIC 2.233).
 
 ![O − C of CoRoT-5 b](figures/CoRoT-5_b_oc.svg)
+
+**Transits and velocities in one fit** (5 velocities: SOPHIE · Rauer 2009, 5; left out as too coarse for this planet: HARPS03 · DRS 3.3.6, Gaia RVS): K 80.87 +15.68 −17.61 m/s, mass 0.6324 +0.1237 −0.1375 M Jup (201.0 M⊕), e held. The catalogue: K 59.1 m/s, 0.467 M Jup, e 0.09.
+
+**Long baseline:** 50 times over 17.21 yr (literature 34, TESS 16): dP/dt 49.44 ± 27.3 ms/yr (ΔBIC 0.6214). No flag; Q′★ above 4.3e+23 (95%) if the planet raises the tide.
+
+![All published times of CoRoT-5 b](figures/CoRoT-5_b_baseline.svg)
 
 ![CoRoT-5 b folded, TESS](figures/CoRoT-5_b_tess_fold.svg)
 

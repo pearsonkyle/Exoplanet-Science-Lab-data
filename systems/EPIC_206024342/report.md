@@ -1,6 +1,6 @@
 # EPIC 206024342
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -22,6 +22,8 @@ K2: too shallow to time transit by transit, and not recovered in the fold either
 
 **Timing:** no transit could be timed one by one.
 
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
+
 ## EPIC 206024342 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
@@ -35,6 +37,8 @@ K2: too shallow to time transit by transit, and not recovered in the fold either
 
 **Timing:** no transit could be timed one by one.
 
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
+
 ## EPIC 206024342 d
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
@@ -47,6 +51,8 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 K2: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.01; 7.1 and above the same search at other phases are needed).
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
 
 ## Search with the known planets subtracted
 

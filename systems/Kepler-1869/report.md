@@ -1,6 +1,6 @@
 # Kepler-1869
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 29 | not recovered (fold SNR 2.24) | — | — | — | — | — | — | — | not run |
-| Kepler | 138 | folded (SNR 17.5) | — | 0.00940 +0.00028 −0.00027 | 89.46 +0.37 −0.47 | 0.168 +0.142 −0.114 | 17.62 +0.55 −0.52 | 3.498 +0.107 −0.119 | 88 +5 −5 | ok, 140 windows |
+| Kepler | 138 | folded (SNR 17.5) | — | 0.00957 +0.00031 −0.00030 | 89.30 +0.46 −0.46 | 0.220 +0.139 −0.145 | 17.81 +0.56 −0.58 | 3.423 +0.112 −0.104 | 92 +6 −6 | ok, 141 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.24; 7.1 and above the same search at other phases are needed).
 
@@ -22,7 +22,9 @@ Kepler: too shallow to time transit by transit; all 152 transits folded at one p
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.592 +0.158 −0.145 g/cm³, every a/R★ from it): Rp/R★ 0.00853 +0.00059 −0.00058, i 89.09 +0.61 −0.57°, b 0.285 +0.175 −0.188, a/R★ 17.77 +0.57 −0.56.
+
+**Transits and velocities in one fit** (32 velocities: Gaia RVS, 32): the sets are too coarse for this planet: K < 227.4 m/s, mass < 2.152 M Jup (95%), e held.
 
 ![Kepler-1869 b folded, Kepler](figures/Kepler-1869_b_kepler_fold.svg)
 
@@ -31,17 +33,19 @@ Kepler: too shallow to time transit by transit; all 152 transits folded at one p
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 135 | not recovered (fold SNR 1.81) | — | — | — | — | — | — | — | not run |
-| Kepler | 640 | folded (SNR 32) | — | 0.00665 +0.00024 −0.00025 | 87.65 +1.53 −1.43 | 0.262 +0.144 −0.170 | 6.35 +0.20 −0.20 | 2.000 +0.058 −0.061 | 44 +3 −3 | ok, 133 windows |
+| Kepler | 640 | folded (SNR 32) | — | 0.00686 +0.00018 −0.00019 | 88.17 +1.26 −1.28 | 0.202 +0.135 −0.138 | 6.32 +0.17 −0.19 | 2.044 +0.048 −0.054 | 47 +2 −3 | ok, 327 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.81; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 697 transits folded at one period: T0 2455672.36434 ± 0.00155, P 1.7168417 ± 0.00000642 d, 50.1 ppm in the fold.
 
-Kepler fit: 133 of 265 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 327 of 654 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.592 +0.158 −0.145 g/cm³, every a/R★ from it): Rp/R★ 0.00647 +0.00040 −0.00044, i 87.66 +1.52 −1.66°, b 0.258 +0.177 −0.169, a/R★ 6.28 +0.20 −0.20.
+
+**Transits and velocities in one fit** (33 velocities: Gaia RVS, 33): the sets are too coarse for this planet: K < 242.6 m/s, mass < 1.415 M Jup (95%), e held.
 
 ![Kepler-1869 c folded, Kepler](figures/Kepler-1869_c_kepler_fold.svg)
 

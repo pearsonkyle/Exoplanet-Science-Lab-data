@@ -1,6 +1,6 @@
 # EPIC 248847494
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -21,6 +21,8 @@ K2 fit: The sampler stopped before it converged (likelihood is flat over the who
 K2 fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (27 velocities: Gaia RVS, 27): the sets are too coarse for this planet: K < 1281 m/s, mass < 101.8 M Jup (95%), e held.
 
 ![EPIC 248847494 b folded, K2](figures/EPIC_248847494_b_k2_fold.svg)
 

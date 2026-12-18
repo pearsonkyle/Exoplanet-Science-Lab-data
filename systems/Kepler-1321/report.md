@@ -1,6 +1,6 @@
 # Kepler-1321
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -22,6 +22,8 @@ Period change (not significant): 6712 ± 5920 ms/yr (ΔBIC 1.525).
 
 ![O − C of Kepler-1321 b](figures/Kepler-1321_b_oc.svg)
 
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.971 +0.335 −0.321 g/cm³, every a/R★ from it): Rp/R★ 0.07900 +0.00137 −0.00125, i 88.10 +0.17 −0.19°, b 0.778 +0.029 −0.030, a/R★ 23.46 +1.26 −1.35 (not converged: the uncertainties are approximate). The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+
 **Velocities:** no velocities.
 
 ![Kepler-1321 b folded, Kepler](figures/Kepler-1321_b_kepler_fold.svg)
@@ -30,11 +32,13 @@ Period change (not significant): 6712 ± 5920 ms/yr (ΔBIC 1.525).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 242 | folded (SNR 30.9) | — | 0.03737 +0.00372 −0.00393 | 84.54 +1.10 −0.93 | 0.725 +0.066 −0.118 | 7.52 +0.51 −0.49 | 1.685 +0.190 −0.117 | 1396 +292 −279 | ok, 12 windows |
+| Kepler | 242 | folded (SNR 30.9) | — | 0.04212 +0.00114 −0.00109 | 84.53 +0.78 −0.77 | 0.713 +0.052 −0.061 | 7.51 +0.53 −0.50 | 1.733 +0.048 −0.048 | 1774 +97 −90 | ok, 241 windows |
 
-Kepler: too shallow to time transit by transit; all 265 transits folded at one period: T0 2455899.27184 ± 0.00138, P 2.2264977 ± 0.0000101 d, 1550 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 267 transits folded at one period: T0 2455899.27184 ± 0.00138, P 2.2264977 ± 0.0000101 d, 1550 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.971 +0.335 −0.321 g/cm³, every a/R★ from it): Rp/R★ 0.04225 +0.00122 −0.00131, i 85.16 +0.68 −0.65°, b 0.674 +0.053 −0.064, a/R★ 8.02 +0.43 −0.46 (not converged: the uncertainties are approximate). The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **Velocities:** no velocities.
 
@@ -44,11 +48,13 @@ Kepler: too shallow to time transit by transit; all 265 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 94 | folded (SNR 16.1) | — | 0.03243 +0.00129 −0.00127 | 87.92 +0.65 −0.58 | 0.517 +0.101 −0.134 | 14.24 +0.99 −0.94 | 2.740 +0.106 −0.104 | 1052 +85 −81 | ok, 88 windows |
+| Kepler | 94 | folded (SNR 16.1) | — | 0.03360 +0.00127 −0.00135 | 87.70 +0.66 −0.49 | 0.566 +0.086 −0.140 | 14.18 +1.04 −0.89 | 2.672 +0.126 −0.118 | 1129 +87 −89 | ok, 93 windows |
 
 Kepler: too shallow to time transit by transit; all 105 transits folded at one period: T0 2455900.16175 ± 0.00234, P 5.7208410 ± 0.000044 d, 996 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.971 +0.335 −0.321 g/cm³, every a/R★ from it): Rp/R★ 0.03322 +0.00127 −0.00118, i 88.14 +0.63 −0.49°, b 0.490 +0.098 −0.155, a/R★ 15.05 +0.81 −0.87 (not converged: the uncertainties are approximate). The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **Velocities:** no velocities.
 

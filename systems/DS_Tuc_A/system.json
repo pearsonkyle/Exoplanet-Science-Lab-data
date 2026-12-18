@@ -1,9 +1,33 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "DS Tuc A",
  "tic": 410214986,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5448,
+   "lo": 5410,
+   "hi": 5488
+  },
+  "rstar": {
+   "value": 0.9507,
+   "lo": 0.9339,
+   "hi": 0.9665
+  },
+  "lum": {
+   "value": 0.7081,
+   "lo": 0.6989,
+   "hi": 0.7179
+  },
+  "scatter_mag": 0.031,
+  "notes": [
+   "Distance 44.2 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero.",
+   "1 Gaia source within 6\" and 3 mag of the star: 2MASS and WISE may include it."
+  ],
+  "file": "stars/410214986.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -111,48 +135,48 @@
       "converged": true,
       "windows": 23,
       "rprs": {
-       "value": 0.06178714,
-       "lo": 0.06038227,
-       "hi": 0.06333797
+       "value": 0.06155562,
+       "lo": 0.06013548,
+       "hi": 0.06291871
       },
       "inc": {
-       "value": 88.7317,
-       "lo": 88.3957,
-       "hi": 89.173
+       "value": 88.7505,
+       "lo": 88.4441,
+       "hi": 89.2031
       },
       "b": {
-       "value": 0.38802,
-       "lo": 0.26167,
-       "hi": 0.47374
+       "value": 0.38228,
+       "lo": 0.25256,
+       "hi": 0.46128
       },
       "ars": {
-       "value": 17.5435,
-       "lo": 16.8868,
-       "hi": 18.1803
+       "value": 17.5187,
+       "lo": 16.9057,
+       "hi": 18.1562
       },
       "t14_h": {
-       "value": 3.50369,
-       "lo": 3.43701,
-       "hi": 3.57359
+       "value": 3.52078,
+       "lo": 3.45197,
+       "hi": 3.58703
       },
       "depth_ppm": {
-       "value": 3817.65,
-       "lo": 3646.02,
-       "hi": 4011.7
+       "value": 3789.09,
+       "lo": 3616.28,
+       "hi": 3958.76
       },
       "per": {
-       "value": 8.138212797,
-       "lo": 8.1382058615,
-       "hi": 8.1382200398
+       "value": 8.1382130179,
+       "lo": 8.1382052992,
+       "hi": 8.1382202918
       },
       "t0": {
-       "value": 2459764.63574,
-       "lo": 2459764.6347,
-       "hi": 2459764.63691
+       "value": 2459764.63661,
+       "lo": 2459764.63542,
+       "hi": 2459764.63776
       },
       "warnings": []
      },
-     "fold_rms_ppm": 1035.1
+     "fold_rms_ppm": 1034.5
     }
    ],
    "timing": {
@@ -182,6 +206,116 @@
      "d_bic": 0.03733
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 23,
+    "span_years": 7.843,
+    "groups": {
+     "TESS": 23
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 8.138214667198167,
+    "per_err": 0.0000227,
+    "t0": 2460277.342540585,
+    "t0_err": 0.00296,
+    "quadratic": {
+     "dPdt_ms_yr": 1001,
+     "err_ms_yr": 2040,
+     "d_bic": 2.896,
+     "sigma_min": 0
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 188,
+    "sets": [
+     {
+      "name": "HARPS pre-2015",
+      "n": 5,
+      "rms": 153,
+      "jitter": 208
+     },
+     {
+      "name": "Gaia RVS",
+      "n": 35,
+      "rms": 807,
+      "jitter": 690
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 89,
+      "rms": 146,
+      "jitter": 148
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR21 · DRS 3.3.10",
+      "n": 59,
+      "rms": 39.1,
+      "jitter": 40.2
+     }
+    ],
+    "sets_left": [
+     "CORAVEL · Baranne 1979",
+     "HARPS15 · DRS 3.3.6 · DACE"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 4.546,
+     "lo": 1.006,
+     "hi": 12.63,
+     "upper95": 19.81
+    },
+    "mplanet": {
+     "value": 0.04213,
+     "lo": 0.009789,
+     "hi": 0.1146,
+     "upper95": 0.1913
+    },
+    "mplanet_earth": {
+     "value": 13.39,
+     "lo": 3.111,
+     "hi": 36.44,
+     "upper95": 60.8
+    },
+    "ecc": {
+     "value": 0.193,
+     "lo": 0.0636,
+     "hi": 0.407,
+     "upper95": 0.611
+    },
+    "omega": {
+     "value": -36.87,
+     "lo": -139,
+     "hi": 110.4
+    },
+    "rprs": {
+     "value": 0.064777,
+     "lo": 0.061926,
+     "hi": 0.068127
+    },
+    "inc": {
+     "value": 88.21,
+     "lo": 87.9,
+     "hi": 88.84
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 1.3,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "8 of 23 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.8σ): the mass is an upper limit, 0.191 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.611 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

@@ -1,6 +1,6 @@
 # EPIC 228836835
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,17 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 49 | not recovered (fold SNR 3.16) | — | — | — | — | — | — | — | not run |
-| K2 | 23 | folded (SNR 9.27) | — | — | — | — | — | — | — | no windows, 0 windows |
+| K2 | 23 | folded (SNR 9.27) | — | 0.03673 +0.01587 −0.00638 | 82.58 +3.77 −1.78 | 0.760 +0.178 −0.388 | 5.86 +0.28 −0.26 | 0.681 +0.221 −0.219 | 1349 +1418 −428 | ok, 19 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.16; 7.1 and above the same search at other phases are needed).
 
 K2: too shallow to time transit by transit; all 94 transits folded at one period: T0 2457617.47874 ± 0.000735, P 0.7279868 ± 0.0000269 d, 1050 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (13 velocities: Gaia RVS, 13): the sets are too coarse for this planet: K < 146400 m/s, mass < 684.7 M Jup (95%), e held.
+
+![EPIC 228836835 b folded, K2](figures/EPIC_228836835_b_k2_fold.svg)
 
 ## Search with the known planets subtracted
 

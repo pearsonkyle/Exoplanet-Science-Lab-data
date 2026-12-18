@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "EPIC 206215704",
  "tic": 38355468,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3367,
+   "lo": 3322,
+   "hi": 3419
+  },
+  "rstar": {
+   "value": 0.2446,
+   "lo": 0.2375,
+   "hi": 0.2518
+  },
+  "lum": {
+   "value": 0.006904,
+   "lo": 0.006711,
+   "hi": 0.007103
+  },
+  "scatter_mag": 0.055,
+  "notes": [
+   "Distance 111 pc: some dust is likely; extinction up to 0.10 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/38355468.json"
+ },
  "data": [
   {
    "mission": "K2",
@@ -44,16 +67,49 @@
      },
      "ephemeris": null,
      "fit": {
-      "status": "no windows",
-      "converged": false,
-      "rprs": null,
-      "inc": null,
-      "b": null,
-      "ars": null,
-      "t14_h": null,
-      "depth_ppm": null,
-      "per": null,
-      "t0": null,
+      "status": "ok",
+      "converged": true,
+      "windows": 24,
+      "rprs": {
+       "value": 0.03951307,
+       "lo": 0.03681079,
+       "hi": 0.04248332
+      },
+      "inc": {
+       "value": 89.3014,
+       "lo": 88.6455,
+       "hi": 89.7803
+      },
+      "b": {
+       "value": 0.24731,
+       "lo": 0.077891,
+       "hi": 0.46543
+      },
+      "ars": {
+       "value": 20.4936,
+       "lo": 18.8436,
+       "hi": 22.069
+      },
+      "t14_h": {
+       "value": 0.835583,
+       "lo": 0.759994,
+       "hi": 0.912681
+      },
+      "depth_ppm": {
+       "value": 1561.28,
+       "lo": 1355.03,
+       "hi": 1804.83
+      },
+      "per": {
+       "value": 2.2554238789,
+       "lo": 2.2551775295,
+       "hi": 2.25564214
+      },
+      "t0": {
+       "value": 2457012.26539,
+       "lo": 2457012.26354,
+       "hi": 2457012.26713
+      },
       "warnings": []
      },
      "shallow": {
@@ -67,9 +123,14 @@
        "t0_err": 0.000945,
        "per_err": 0.000107
       }
-     }
+     },
+     "fold_rms_ppm": 572.9
     }
-   ]
+   ],
+   "joint": {
+    "status": "no velocities",
+    "sets_left": []
+   }
   }
  ],
  "residual": [

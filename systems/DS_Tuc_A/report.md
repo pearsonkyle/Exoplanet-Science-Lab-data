@@ -1,6 +1,6 @@
 # DS Tuc A
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 24 | 23 | 8.48 | 0.06179 +0.00155 −0.00140 | 88.73 +0.44 −0.34 | 0.388 +0.086 −0.126 | 17.54 +0.64 −0.66 | 3.504 +0.070 −0.067 | 3818 +194 −172 | ok, 23 windows |
+| TESS | 24 | 23 | 8.48 | 0.06156 +0.00136 −0.00142 | 88.75 +0.45 −0.31 | 0.382 +0.079 −0.130 | 17.52 +0.64 −0.61 | 3.521 +0.066 −0.069 | 3789 +170 −173 | ok, 23 windows |
 
 **All missions on one line:** 23 times over 7.8 yr; T0 2460277.342541 ± 0.002960, P 8.13821467 ± 2.3e-5 d; χ²ᵣ 12.46, scatter 46.74 min (median error 8.48 min). Flags: excess scatter.
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): 1001 ± 2010 ms/yr (ΔBIC 0.03733).
 
 ![O − C of DS Tuc A b](figures/DS_Tuc_A_b_oc.svg)
+
+**Transits and velocities in one fit** (188 velocities: HARPS pre-2015, 5; Gaia RVS, 35; HARPS post-2015, 89; ESPRESSO19 SINGLEHR21 · DRS 3.3.10, 59; left out as too coarse for this planet: CORAVEL · Baranne 1979, HARPS15 · DRS 3.3.6 · DACE): the amplitude is not measured: K < 19.81 m/s, mass < 0.1913 M Jup (95%), e 0.193 +0.214 −0.129 (consistent with zero: under 0.611 at 95%).
 
 ![DS Tuc A b folded, TESS](figures/DS_Tuc_A_b_tess_fold.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-134
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 54 | not recovered (fold SNR 5.26) | — | — | — | — | — | — | — | not run |
+| TESS | 54 | not recovered (fold SNR 5.3) | — | — | — | — | — | — | — | not run |
 | Kepler | 175 | 151 | 7.4 | 0.01638 +0.00016 −0.00018 | 88.17 +0.44 −0.35 | 0.418 +0.063 −0.089 | 13.10 +0.49 −0.44 | 2.875 +0.025 −0.019 | 268 +5 −6 | ok, 151 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.26; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.3; 7.1 and above the same search at other phases are needed).
 
 **All missions on one line:** 151 times over 4.0 yr; T0 2455685.508231 ± 0.000475, P 5.31742444 ± 6.0e-6 d; χ²ᵣ 1.445, scatter 10.01 min (median error 7.4 min). Flags: excess scatter.
 
@@ -26,7 +26,9 @@ Period change (not significant): -627.4 ± 1020 ms/yr (ΔBIC 4.465).
 
 ![O − C of Kepler-134 b](figures/Kepler-134_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.495 +0.167 −0.146 g/cm³, every a/R★ from it): Rp/R★ 0.01661 +0.00025 −0.00025, i 88.15 +0.42 −0.38°, b 0.421 +0.070 −0.084, a/R★ 13.07 +0.47 −0.44.
+
+**Transits and velocities in one fit** (39 velocities: Gaia RVS, 39): the sets are too coarse for this planet: K < 2104 m/s, mass < 17.63 M Jup (95%), e held.
 
 ![Kepler-134 b folded, Kepler](figures/Kepler-134_b_kepler_fold.svg)
 
@@ -34,16 +36,18 @@ Period change (not significant): -627.4 ± 1020 ms/yr (ΔBIC 4.465).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 31 | not recovered (fold SNR 2.36) | — | — | — | — | — | — | — | not run |
-| Kepler | 98 | folded (SNR 19.2) | — | 0.01072 +0.00059 −0.00060 | 87.50 +0.12 −0.12 | 0.873 +0.015 −0.018 | 20.00 +0.71 −0.66 | 1.972 +0.091 −0.091 | 115 +13 −12 | ok, 36 windows |
+| TESS | 31 | not recovered (fold SNR 2.39) | — | — | — | — | — | — | — | not run |
+| Kepler | 98 | folded (SNR 19.1) | — | 0.01103 +0.00042 −0.00040 | 87.51 +0.12 −0.13 | 0.867 +0.014 −0.017 | 19.96 +0.69 −0.68 | 2.009 +0.087 −0.072 | 122 +10 −9 | ok, 98 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.36; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.39; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 102 transits folded at one period: T0 2455686.01748 ± 0.00165, P 10.1057832 ± 0.0000392 d, 103 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 102 transits folded at one period: T0 2455686.01748 ± 0.00165, P 10.1057832 ± 0.0000393 d, 103 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.495 +0.167 −0.146 g/cm³, every a/R★ from it): Rp/R★ 0.01169 +0.00050 −0.00046, i 87.50 +0.12 −0.13°, b 0.878 +0.016 −0.019, a/R★ 20.06 +0.72 −0.68.
+
+**Transits and velocities in one fit** (39 velocities: Gaia RVS, 39): the sets are too coarse for this planet: K < 1272 m/s, mass < 13.19 M Jup (95%), e held.
 
 ![Kepler-134 c folded, Kepler](figures/Kepler-134_c_kepler_fold.svg)
 

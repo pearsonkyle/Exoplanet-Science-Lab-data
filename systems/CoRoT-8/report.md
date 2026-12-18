@@ -1,6 +1,6 @@
 # CoRoT-8
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -17,6 +17,8 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 TESS: too shallow to time transit by transit; all 10 transits folded at one period: T0 2460153.26654 ± 0.00246, P 6.2123724 ± 0.0000695 d, 6980 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (18 velocities: HARPS03 · DRS 3.3.6, 18; left out as too coarse for this planet: SOPHIE · Borde 2010, Gaia RVS): K 31.76 +9.18 −7.83 m/s, mass 0.2586 +0.0720 −0.0611 M Jup (82.2 M⊕), e 0.170 +0.127 −0.111 (consistent with zero: under 0.392 at 95%). The catalogue: K 26 m/s, 0.22 M Jup, e 0.
 
 ![CoRoT-8 b folded, TESS](figures/CoRoT-8_b_tess_fold.svg)
 

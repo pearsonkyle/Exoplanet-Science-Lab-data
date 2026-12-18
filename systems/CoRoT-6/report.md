@@ -1,6 +1,6 @@
 # CoRoT-6
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,9 +12,11 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 1 | 1 | 4.25 | 0.11453 +0.00571 −0.00547 | 89.41 +0.40 −0.60 | 0.181 +0.184 −0.124 | 17.63 +0.51 −0.56 | 4.209 +0.155 −0.206 | 13117 +1341 −1223 | ok, 1 window |
+| TESS | 1 | 1 | 4.25 | 0.11318 +0.00613 −0.00593 | 89.28 +0.51 −0.62 | 0.207 +0.178 −0.146 | 16.46 +0.63 −0.58 | 4.476 +0.190 −0.236 | 12809 +1424 −1307 | ok, 1 window |
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (22 velocities: SOPHIE · Fridlund 2010, 14; HARPS03 · DRS 3.3.6, 8; left out as too coarse for this planet: Gaia RVS): K 296.60 +21.90 −24.00 m/s, mass 3.0950 +0.2710 −0.2680 M Jup (983.8 M⊕), e 0.042 +0.046 −0.029 (consistent with zero: under 0.13 at 95%). The catalogue: K 280 m/s, 2.96 M Jup, e 0.1.
 
 ![CoRoT-6 b folded, TESS](figures/CoRoT-6_b_tess_fold.svg)
 

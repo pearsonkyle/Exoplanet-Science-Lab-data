@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "EPIC 249893012",
  "tic": 432254760,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5459,
+   "lo": 5358,
+   "hi": 5573
+  },
+  "rstar": {
+   "value": 1.735,
+   "lo": 1.711,
+   "hi": 1.757
+  },
+  "lum": {
+   "value": 2.378,
+   "lo": 2.25,
+   "hi": 2.546
+  },
+  "scatter_mag": 0.004,
+  "notes": [
+   "Distance 323 pc: some dust is likely; extinction up to 0.30 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/432254760.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -99,44 +122,44 @@
       "converged": true,
       "windows": 22,
       "rprs": {
-       "value": 0.01062842,
-       "lo": 0.009761931,
-       "hi": 0.01148263
+       "value": 0.01074619,
+       "lo": 0.009849365,
+       "hi": 0.01162227
       },
       "inc": {
-       "value": 86.2533,
-       "lo": 84.406,
-       "hi": 88.6421
+       "value": 85.7105,
+       "lo": 83.8563,
+       "hi": 88.4092
       },
       "b": {
-       "value": 0.38477,
-       "lo": 0.14137,
-       "hi": 0.5661
+       "value": 0.43676,
+       "lo": 0.16598,
+       "hi": 0.61017
       },
       "ars": {
-       "value": 5.87525,
-       "lo": 5.71979,
-       "hi": 6.04623
+       "value": 5.78813,
+       "lo": 5.59035,
+       "hi": 5.99624
       },
       "t14_h": {
-       "value": 4.37703,
-       "lo": 3.95446,
-       "hi": 4.68857
+       "value": 4.34967,
+       "lo": 3.85994,
+       "hi": 4.70716
       },
       "depth_ppm": {
-       "value": 112.963,
-       "lo": 95.2953,
-       "hi": 131.851
+       "value": 115.481,
+       "lo": 97.01,
+       "hi": 135.077
       },
       "per": {
-       "value": 3.5966380454,
-       "lo": 3.5949871058,
-       "hi": 3.597997498
+       "value": 3.5964822668,
+       "lo": 3.594744882,
+       "hi": 3.5977924138
       },
       "t0": {
-       "value": 2458033.96039,
-       "lo": 2458033.95039,
-       "hi": 2458033.9699
+       "value": 2458033.96108,
+       "lo": 2458033.95066,
+       "hi": 2458033.97092
       },
       "warnings": []
      },
@@ -152,9 +175,159 @@
        "per_err": 0.000756
       }
      },
-     "fold_rms_ppm": 33.2
+     "fold_rms_ppm": 39.8
     }
-   ]
+   ],
+   "system_fit": {
+    "mission": "K2",
+    "planets": 3,
+    "converged": true,
+    "windows": 22,
+    "rprs": {
+     "value": 0.01086615,
+     "lo": 0.01004876,
+     "hi": 0.01166502
+    },
+    "inc": {
+     "value": 85.599,
+     "lo": 83.7395,
+     "hi": 88.2656
+    },
+    "b": {
+     "value": 0.44721,
+     "lo": 0.17966,
+     "hi": 0.62635
+    },
+    "ars": {
+     "value": 5.82518,
+     "lo": 5.63624,
+     "hi": 6.00115
+    },
+    "t14_h": {
+     "value": 4.29829,
+     "lo": 3.81389,
+     "hi": 4.6869
+    },
+    "depth_ppm": {
+     "value": 118.073,
+     "lo": 100.978,
+     "hi": 136.073
+    },
+    "per": {
+     "value": 3.5966773114,
+     "lo": 3.5950287337,
+     "hi": 3.5978811033
+    },
+    "t0": {
+     "value": 2458033.96181,
+     "lo": 2458033.95217,
+     "hi": 2458033.97131
+    },
+    "rho_star": {
+     "value": 0.2892,
+     "lo": 0.2618,
+     "hi": 0.3161
+    },
+    "warnings": []
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 106,
+    "sets": [
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 8,
+      "rms": 1.94,
+      "jitter": 1.61
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 65,
+      "rms": 3.2,
+      "jitter": 2.41
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR21 · DRS 3.3.10",
+      "n": 33,
+      "rms": 2.59,
+      "jitter": 2.69
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 3.54,
+     "lo": 3.13,
+     "hi": 4,
+     "upper95": 4.28
+    },
+    "mplanet": {
+     "value": 0.02752,
+     "lo": 0.02416,
+     "hi": 0.03114,
+     "upper95": 0.0335
+    },
+    "mplanet_earth": {
+     "value": 8.748,
+     "lo": 7.679,
+     "hi": 9.897,
+     "upper95": 10.65
+    },
+    "ecc": {
+     "value": 0.0881,
+     "lo": 0.0298,
+     "hi": 0.161,
+     "upper95": 0.213
+    },
+    "omega": {
+     "value": -14.7,
+     "lo": -148,
+     "hi": 153.7
+    },
+    "rprs": {
+     "value": 0.010848,
+     "lo": 0.0099899,
+     "hi": 0.01182
+    },
+    "inc": {
+     "value": 85.42,
+     "lo": 83.73,
+     "hi": 88.13
+    },
+    "others": [
+     {
+      "name": "EPIC 249893012 c",
+      "suffix": "c",
+      "k_ms": 3.2638279360364155,
+      "k_sigma": 7.46,
+      "per": 15.624,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "EPIC 249893012 d",
+      "suffix": "d",
+      "k_ms": 2.3817359869456762,
+      "k_sigma": 5.26,
+      "per": 35.747,
+      "ephemeris_held": true,
+      "ecc_held": 0.15
+     }
+    ],
+    "catalogue": {
+     "k_ms": 3.55,
+     "mass_mjup": 0.02753044,
+     "ecc": 0.06,
+     "omega": 225
+    },
+    "warnings": [
+     "The eccentricity is consistent with zero (under 0.213 at 95%); ω is then not defined."
+    ]
+   }
   },
   {
    "planet": "EPIC 249893012 c",
@@ -210,48 +383,48 @@
       "converged": true,
       "windows": 5,
       "rprs": {
-       "value": 0.02077754,
-       "lo": 0.01988194,
-       "hi": 0.0214848
+       "value": 0.02078928,
+       "lo": 0.01996574,
+       "hi": 0.02157561
       },
       "inc": {
-       "value": 87.9088,
-       "lo": 87.6873,
-       "hi": 88.1811
+       "value": 87.8292,
+       "lo": 87.5737,
+       "hi": 88.1112
       },
       "b": {
-       "value": 0.5942,
-       "lo": 0.52582,
-       "hi": 0.64736
+       "value": 0.61088,
+       "lo": 0.54443,
+       "hi": 0.6624
       },
       "ars": {
-       "value": 15.6372,
-       "lo": 15.2435,
-       "hi": 16.099
+       "value": 15.4557,
+       "lo": 14.935,
+       "hi": 16.0491
       },
       "t14_h": {
-       "value": 6.61535,
-       "lo": 6.3391,
-       "hi": 6.90111
+       "value": 6.58273,
+       "lo": 6.33988,
+       "hi": 6.88814
       },
       "depth_ppm": {
-       "value": 431.706,
-       "lo": 395.292,
-       "hi": 461.597
+       "value": 432.194,
+       "lo": 398.631,
+       "hi": 465.507
       },
       "per": {
-       "value": 15.63290305,
-       "lo": 15.630891867,
-       "hi": 15.634989277
+       "value": 15.632853285,
+       "lo": 15.630680671,
+       "hi": 15.635086159
       },
       "t0": {
-       "value": 2458030.07567,
-       "lo": 2458030.07104,
-       "hi": 2458030.08079
+       "value": 2458030.0761,
+       "lo": 2458030.0713,
+       "hi": 2458030.08052
       },
       "warnings": []
      },
-     "fold_rms_ppm": 90.1
+     "fold_rms_ppm": 89.6
     }
    ],
    "timing": {
@@ -270,6 +443,175 @@
     "periodic": null,
     "quadratic": null,
     "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "K2",
+    "planets": 3,
+    "converged": true,
+    "windows": 5,
+    "rprs": {
+     "value": 0.02082697,
+     "lo": 0.02013931,
+     "hi": 0.02150975
+    },
+    "inc": {
+     "value": 87.8165,
+     "lo": 87.5792,
+     "hi": 88.0483
+    },
+    "b": {
+     "value": 0.59012,
+     "lo": 0.53825,
+     "hi": 0.64137
+    },
+    "ars": {
+     "value": 15.5183,
+     "lo": 15.0105,
+     "hi": 15.9822
+    },
+    "t14_h": {
+     "value": 6.4106,
+     "lo": 6.2018,
+     "hi": 6.64065
+    },
+    "depth_ppm": {
+     "value": 433.763,
+     "lo": 405.592,
+     "hi": 462.669
+    },
+    "per": {
+     "value": 15.63286673,
+     "lo": 15.630882081,
+     "hi": 15.634864017
+    },
+    "t0": {
+     "value": 2458030.07545,
+     "lo": 2458030.07143,
+     "hi": 2458030.07942
+    },
+    "rho_star": {
+     "value": 0.2892,
+     "lo": 0.2618,
+     "hi": 0.3161
+    },
+    "warnings": []
+   },
+   "baseline": {
+    "n": 5,
+    "span_years": 0.2141,
+    "groups": {
+     "K2": 5
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 5 over 0.2"
+    ],
+    "per": 15.634834127754695,
+    "per_err": 0.00911,
+    "t0": 2458045.708638384,
+    "t0_err": 0.0177,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 109,
+    "sets": [
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 8,
+      "rms": 2.28,
+      "jitter": 2.12
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 70,
+      "rms": 4.08,
+      "jitter": 2.46
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR21 · DRS 3.3.10",
+      "n": 31,
+      "rms": 2.63,
+      "jitter": 2.78
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 3.252,
+     "lo": 2.798,
+     "hi": 3.69,
+     "upper95": 3.975
+    },
+    "mplanet": {
+     "value": 0.04028,
+     "lo": 0.03429,
+     "hi": 0.04569,
+     "upper95": 0.04963
+    },
+    "mplanet_earth": {
+     "value": 12.8,
+     "lo": 10.9,
+     "hi": 14.52,
+     "upper95": 15.77
+    },
+    "ecc": {
+     "value": 0.202,
+     "lo": 0.112,
+     "hi": 0.288,
+     "upper95": 0.343
+    },
+    "omega": {
+     "value": 139.5,
+     "lo": 102.8,
+     "hi": 158.6
+    },
+    "rprs": {
+     "value": 0.019843,
+     "lo": 0.019126,
+     "hi": 0.020588
+    },
+    "inc": {
+     "value": 88.77,
+     "lo": 88.05,
+     "hi": 89.6
+    },
+    "others": [
+     {
+      "name": "EPIC 249893012 b",
+      "suffix": "b",
+      "k_ms": 3.613449427687875,
+      "k_sigma": 8.19,
+      "per": 3.595318986549874,
+      "ephemeris_held": false,
+      "ecc_held": 0.06
+     },
+     {
+      "name": "EPIC 249893012 d",
+      "suffix": "d",
+      "k_ms": 1.9907425544981527,
+      "k_sigma": 4.22,
+      "per": 35.747,
+      "ephemeris_held": true,
+      "ecc_held": 0.15
+     }
+    ],
+    "catalogue": {
+     "k_ms": 3.66,
+     "mass_mjup": 0.04615675,
+     "ecc": 0.07,
+     "omega": 217
+    },
+    "warnings": [
+     "The eccentricity is consistent with zero (under 0.343 at 95%); ω is then not defined."
+    ]
    }
   },
   {
@@ -317,53 +659,203 @@
       "converged": true,
       "windows": 2,
       "rprs": {
-       "value": 0.0267832,
-       "lo": 0.02598355,
-       "hi": 0.02761611
+       "value": 0.02680726,
+       "lo": 0.0259075,
+       "hi": 0.02761056
       },
       "inc": {
-       "value": 89.5411,
-       "lo": 89.2602,
-       "hi": 89.8301
+       "value": 89.4349,
+       "lo": 89.1413,
+       "hi": 89.7914
       },
       "b": {
-       "value": 0.21393,
-       "lo": 0.080049,
-       "hi": 0.33682
+       "value": 0.26002,
+       "lo": 0.099232,
+       "hi": 0.3829
       },
       "ars": {
-       "value": 27.1515,
-       "lo": 26.4124,
-       "hi": 27.7534
+       "value": 26.8068,
+       "lo": 25.8458,
+       "hi": 27.668
       },
       "t14_h": {
-       "value": 9.9561,
-       "lo": 9.77354,
-       "hi": 10.1496
+       "value": 9.97133,
+       "lo": 9.78173,
+       "hi": 10.1822
       },
       "depth_ppm": {
-       "value": 717.34,
-       "lo": 675.145,
-       "hi": 762.65
+       "value": 718.629,
+       "lo": 671.198,
+       "hi": 762.343
       },
       "per": {
-       "value": 35.728805178,
-       "lo": 35.727683374,
-       "hi": 35.730991842
+       "value": 35.728738644,
+       "lo": 35.727710359,
+       "hi": 35.731144382
       },
       "t0": {
-       "value": 2458008.65184,
-       "lo": 2458008.64826,
-       "hi": 2458008.65556
+       "value": 2458008.65194,
+       "lo": 2458008.64836,
+       "hi": 2458008.65601
       },
       "warnings": []
      },
-     "fold_rms_ppm": 142.8
+     "fold_rms_ppm": 146.6
     }
    ],
    "timing": {
     "status": "too few",
     "n": 2
+   },
+   "system_fit": {
+    "mission": "K2",
+    "planets": 3,
+    "converged": true,
+    "windows": 2,
+    "rprs": {
+     "value": 0.02665855,
+     "lo": 0.02586757,
+     "hi": 0.0274549
+    },
+    "inc": {
+     "value": 89.4517,
+     "lo": 89.1715,
+     "hi": 89.7679
+    },
+    "b": {
+     "value": 0.26022,
+     "lo": 0.11224,
+     "hi": 0.37976
+    },
+    "ars": {
+     "value": 26.9244,
+     "lo": 26.0431,
+     "hi": 27.7326
+    },
+    "t14_h": {
+     "value": 10.0043,
+     "lo": 9.81952,
+     "hi": 10.2447
+    },
+    "depth_ppm": {
+     "value": 710.679,
+     "lo": 669.131,
+     "hi": 753.772
+    },
+    "per": {
+     "value": 35.728828869,
+     "lo": 35.727741217,
+     "hi": 35.731219069
+    },
+    "t0": {
+     "value": 2458008.65213,
+     "lo": 2458008.64871,
+     "hi": 2458008.65602
+    },
+    "rho_star": {
+     "value": 0.2892,
+     "lo": 0.2618,
+     "hi": 0.3161
+    },
+    "warnings": []
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 110,
+    "sets": [
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 7,
+      "rms": 2.05,
+      "jitter": 2.02
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 70,
+      "rms": 4.14,
+      "jitter": 2.66
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR21 · DRS 3.3.10",
+      "n": 33,
+      "rms": 2.36,
+      "jitter": 2.45
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 2.232,
+     "lo": 1.725,
+     "hi": 2.752,
+     "upper95": 3.098
+    },
+    "mplanet": {
+     "value": 0.03702,
+     "lo": 0.02837,
+     "hi": 0.04599,
+     "upper95": 0.05207
+    },
+    "mplanet_earth": {
+     "value": 11.77,
+     "lo": 9.016,
+     "hi": 14.62,
+     "upper95": 16.55
+    },
+    "ecc": {
+     "value": 0.0672,
+     "lo": 0.019,
+     "hi": 0.156,
+     "upper95": 0.249
+    },
+    "omega": {
+     "value": -7.983,
+     "lo": -102.3,
+     "hi": 127.8
+    },
+    "rprs": {
+     "value": 0.026924,
+     "lo": 0.026057,
+     "hi": 0.027812
+    },
+    "inc": {
+     "value": 89.3,
+     "lo": 88.99,
+     "hi": 89.66
+    },
+    "others": [
+     {
+      "name": "EPIC 249893012 c",
+      "suffix": "c",
+      "k_ms": 3.41583490848443,
+      "k_sigma": 7.97,
+      "per": 15.624,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "EPIC 249893012 b",
+      "suffix": "b",
+      "k_ms": 3.567691433702202,
+      "k_sigma": 8.85,
+      "per": 3.595308080193854,
+      "ephemeris_held": false,
+      "ecc_held": 0.06
+     }
+    ],
+    "catalogue": {
+     "k_ms": 1.97,
+     "mass_mjup": 0.0320297,
+     "ecc": 0.15,
+     "omega": 181
+    },
+    "warnings": [
+     "The eccentricity is consistent with zero (under 0.249 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

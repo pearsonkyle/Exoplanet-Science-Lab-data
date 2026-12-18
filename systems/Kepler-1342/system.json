@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1342",
  "tic": 272942844,
  "star": {
@@ -49,8 +49,8 @@
     "parts": 2,
     "points": 36547,
     "bytes": 334305,
-    "from": 2460506.5551093426,
-    "to": 2460559.248035036
+    "from": 2460506.555109,
+    "to": 2460559.248035
    }
   },
   {
@@ -143,11 +143,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 14,
+    "parts": 13,
     "points": 54968,
     "bytes": 468406,
-    "from": 2455185.3973197625,
-    "to": 2456424.000963605
+    "from": 2455185.39732,
+    "to": 2456424.000964
    }
   }
  ],
@@ -173,7 +173,7 @@
      "shallow": {
       "mode": "none",
       "fold_snr": 1.75,
-      "fold_depth_ppm": 3250,
+      "fold_depth_ppm": 3260,
       "transits": 0,
       "ephemeris": null
      }
@@ -193,21 +193,54 @@
      },
      "ephemeris": null,
      "fit": {
-      "status": "no windows",
-      "converged": false,
-      "rprs": null,
-      "inc": null,
-      "b": null,
-      "ars": null,
-      "t14_h": null,
-      "depth_ppm": null,
-      "per": null,
-      "t0": null,
+      "status": "ok",
+      "converged": true,
+      "windows": 512,
+      "rprs": {
+       "value": 0.01540581,
+       "lo": 0.01479347,
+       "hi": 0.01601963
+      },
+      "inc": {
+       "value": 87.0015,
+       "lo": 86.1004,
+       "hi": 88.3293
+      },
+      "b": {
+       "value": 0.43718,
+       "lo": 0.24874,
+       "hi": 0.54557
+      },
+      "ars": {
+       "value": 8.32548,
+       "lo": 7.93762,
+       "hi": 8.70006
+      },
+      "t14_h": {
+       "value": 1.87147,
+       "lo": 1.78321,
+       "hi": 1.96088
+      },
+      "depth_ppm": {
+       "value": 237.339,
+       "lo": 218.847,
+       "hi": 256.629
+      },
+      "per": {
+       "value": 2.2157133326,
+       "lo": 2.2157061237,
+       "hi": 2.2157208655
+      },
+      "t0": {
+       "value": 2455804.57673,
+       "lo": 2455804.57522,
+       "hi": 2455804.57798
+      },
       "warnings": []
      },
      "shallow": {
       "mode": "folded",
-      "fold_snr": 20.6,
+      "fold_snr": 20.7,
       "fold_depth_ppm": 237,
       "transits": 552,
       "ephemeris": {
@@ -216,9 +249,14 @@
        "t0_err": 0.00156,
        "per_err": 0.00000967
       }
-     }
+     },
+     "fold_rms_ppm": 36.6
     }
-   ]
+   ],
+   "joint": {
+    "status": "no velocities",
+    "sets_left": []
+   }
   }
  ],
  "residual": [

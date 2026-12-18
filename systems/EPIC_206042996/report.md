@@ -1,6 +1,6 @@
 # EPIC 206042996
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,15 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 7 | not recovered (fold SNR 3.03) | — | — | — | — | — | — | — | not run |
-| K2 | 13 | folded (SNR 10.4) | — | 0.03343 +0.00181 −0.00209 | 89.48 +0.39 −0.48 | 0.173 +0.151 −0.128 | 18.96 +1.29 −1.11 | 2.146 +0.137 −0.139 | 1118 +124 −135 | ok, 10 windows |
+| K2 | 13 | folded (SNR 10.4) | — | 0.03524 +0.00189 −0.00196 | 89.30 +0.46 −0.69 | 0.196 +0.187 −0.129 | 16.04 +0.78 −0.68 | 2.529 +0.133 −0.134 | 1242 +137 −135 | ok, 13 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.03; 7.1 and above the same search at other phases are needed).
 
 K2: too shallow to time transit by transit; all 13 transits folded at one period: T0 2457010.25083 ± 0.00199, P 5.3022110 ± 0.000529 d, 1340 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no velocities.
 
 ![EPIC 206042996 b folded, K2](figures/EPIC_206042996_b_k2_fold.svg)
 
@@ -36,6 +38,8 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 K2: too shallow to time transit by transit, and not recovered in the fold either (SNR 12.9; 7.1 and above the same search at other phases are needed).
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
 
 ## Search with the known planets subtracted
 

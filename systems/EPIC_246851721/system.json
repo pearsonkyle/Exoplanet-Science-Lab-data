@@ -1,9 +1,33 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "EPIC 246851721",
  "tic": 411839167,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6103,
+   "lo": 5919,
+   "hi": 6217
+  },
+  "rstar": {
+   "value": 1.798,
+   "lo": 1.77,
+   "hi": 1.829
+  },
+  "lum": {
+   "value": 3.959,
+   "lo": 3.609,
+   "hi": 4.203
+  },
+  "scatter_mag": 0.0064,
+  "notes": [
+   "Gaia's RUWE is 1.476: the astrometry fits a single star poorly (often an unresolved companion); the parallax and the magnitudes may be affected.",
+   "Distance 378 pc: some dust is likely; extinction up to 0.35 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/411839167.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -244,6 +268,169 @@
      "d_bic": -1.652
     },
     "ambiguous": 0
+   },
+   "multi": {
+    "status": "ok",
+    "missions": [
+     "TESS",
+     "K2"
+    ],
+    "converged": true,
+    "windows": 34,
+    "bands": [
+     {
+      "label": "TESS",
+      "windows": 22,
+      "windows_available": 22,
+      "points": 15866,
+      "chi2": 14056.668815279732
+     },
+     {
+      "label": "K2",
+      "windows": 12,
+      "windows_available": 12,
+      "points": 525,
+      "chi2": 521.523080551578
+     }
+    ],
+    "rprs": {
+     "value": 0.07205029,
+     "lo": 0.07170418,
+     "hi": 0.07238466
+    },
+    "inc": {
+     "value": 86.197,
+     "lo": 86.0345,
+     "hi": 86.372
+    },
+    "b": {
+     "value": 0.65058,
+     "lo": 0.63186,
+     "hi": 0.66637
+    },
+    "ars": {
+     "value": 9.80128,
+     "lo": 9.63165,
+     "hi": 9.98169
+    },
+    "t14_h": {
+     "value": 4.11967,
+     "lo": 4.10137,
+     "hi": 4.13899
+    },
+    "depth_ppm": {
+     "value": 5191.24,
+     "lo": 5141.49,
+     "hi": 5239.54
+    },
+    "per": {
+     "value": 6.1802666547,
+     "lo": 6.1802657196,
+     "hi": 6.1802676154
+    },
+    "t0": {
+     "value": 2459447.25845,
+     "lo": 2459447.25824,
+     "hi": 2459447.25867
+    },
+    "single": [
+     {
+      "mission": "TESS",
+      "rprs": 0.0719437,
+      "rprs_err": 0.000424
+     },
+     {
+      "mission": "K2",
+      "rprs": 0.0719802,
+      "rprs_err": 0.000427
+     }
+    ],
+    "rprs_between_missions_sigma": -0.06,
+    "warnings": [
+     "TESS and K2 fitted together with one Rp/R★: light of another star that differs between the missions' apertures is not modelled."
+    ]
+   },
+   "baseline_figure": true,
+   "baseline": {
+    "n": 34,
+    "span_years": 8.85,
+    "groups": {
+     "K2": 12,
+     "TESS": 22
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 6.180266796240804,
+    "per_err": 0.00000145,
+    "t0": 2458575.8408604856,
+    "t0_err": 0.000256,
+    "quadratic": {
+     "dPdt_ms_yr": -178.6,
+     "err_ms_yr": 112,
+     "d_bic": 0.9817,
+     "sigma_min": 0.336
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 34,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 34,
+      "rms": 4210,
+      "jitter": 1350
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 1085,
+     "lo": 388.9,
+     "hi": 2062,
+     "upper95": 2781
+    },
+    "mplanet": {
+     "value": 12.05,
+     "lo": 4.251,
+     "hi": 22.59,
+     "upper95": 29.87
+    },
+    "mplanet_earth": {
+     "value": 3831,
+     "lo": 1351,
+     "hi": 7181,
+     "upper95": 9494
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.074371,
+     "lo": 0.073621,
+     "hi": 0.075046
+    },
+    "inc": {
+     "value": 86.12,
+     "lo": 85.91,
+     "hi": 86.33
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 270,
+     "mass_mjup": 3,
+     "ecc": null,
+     "omega": null
+    },
+    "warnings": [
+     "6 of 22 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.3σ): the mass is an upper limit, 29.9 M Jup at 95%."
+    ]
    }
   }
  ],

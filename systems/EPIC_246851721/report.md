@@ -1,6 +1,6 @@
 # EPIC 246851721
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -23,6 +23,14 @@ No period stands out in the O − C.
 Period change (not significant): -178.6 ± 115 ms/yr (ΔBIC -1.652).
 
 ![O − C of EPIC 246851721 b](figures/EPIC_246851721_b_oc.svg)
+
+**TESS and K2 in one fit** (TESS 22 transits, K2 12 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.07205 +0.00033 −0.00035, i 86.20 +0.17 −0.16°, P 6.1802666547 d (+9.6e-7 −9.4e-7), converged. Each mission alone: TESS 0.0719437 ± 0.000424, K2 0.0719802 ± 0.000427 (0.06σ apart).
+
+**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the sets are too coarse for this planet: K < 2781 m/s, mass < 29.87 M Jup (95%), e held. The catalogue: K 270 m/s, 3 M Jup.
+
+**Long baseline:** 34 times over 8.85 yr (K2 12, TESS 22): dP/dt -178.6 ± 112 ms/yr (ΔBIC 0.9817). No flag.
+
+![All published times of EPIC 246851721 b](figures/EPIC_246851721_b_baseline.svg)
 
 ![EPIC 246851721 b folded, TESS](figures/EPIC_246851721_b_tess_fold.svg)
 

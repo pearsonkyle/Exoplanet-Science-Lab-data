@@ -1,6 +1,6 @@
 # EPIC 206215704
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,15 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| K2 | 27 | folded (SNR 9.29) | — | — | — | — | — | — | — | no windows, 0 windows |
+| K2 | 27 | folded (SNR 9.29) | — | 0.03951 +0.00297 −0.00270 | 89.30 +0.48 −0.66 | 0.247 +0.218 −0.169 | 20.49 +1.58 −1.65 | 0.836 +0.077 −0.076 | 1561 +244 −206 | ok, 24 windows |
 
 K2: too shallow to time transit by transit; all 31 transits folded at one period: T0 2457012.26392 ± 0.000945, P 2.2553105 ± 0.000107 d, 1550 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no velocities.
+
+![EPIC 206215704 b folded, K2](figures/EPIC_206215704_b_k2_fold.svg)
 
 ## Search with the known planets subtracted
 

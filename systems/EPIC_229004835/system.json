@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "EPIC 229004835",
  "tic": 94924543,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5939,
+   "lo": 5883,
+   "hi": 5991
+  },
+  "rstar": {
+   "value": 0.9921,
+   "lo": 0.982,
+   "hi": 1.002
+  },
+  "lum": {
+   "value": 1.088,
+   "lo": 1.056,
+   "hi": 1.117
+  },
+  "scatter_mag": 0.0042,
+  "notes": [
+   "Distance 122 pc: some dust is likely; extinction up to 0.10 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/94924543.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -103,48 +126,48 @@
       "converged": true,
       "windows": 3,
       "rprs": {
-       "value": 0.02162694,
-       "lo": 0.02107003,
-       "hi": 0.02233171
+       "value": 0.02164116,
+       "lo": 0.02099559,
+       "hi": 0.02234797
       },
       "inc": {
-       "value": 88.0831,
-       "lo": 88.039,
-       "hi": 88.1241
+       "value": 88.1056,
+       "lo": 88.0209,
+       "hi": 88.186
       },
       "b": {
-       "value": 0.89158,
-       "lo": 0.88288,
-       "hi": 0.90012
+       "value": 0.88945,
+       "lo": 0.87777,
+       "hi": 0.89975
       },
       "ars": {
-       "value": 26.65,
-       "lo": 26.2037,
-       "hi": 27.0689
+       "value": 26.8878,
+       "lo": 25.9962,
+       "hi": 27.8341
       },
       "t14_h": {
-       "value": 2.30766,
-       "lo": 2.24585,
-       "hi": 2.38027
+       "value": 2.3031,
+       "lo": 2.24223,
+       "hi": 2.37271
       },
       "depth_ppm": {
-       "value": 467.725,
-       "lo": 443.946,
-       "hi": 498.705
+       "value": 468.34,
+       "lo": 440.815,
+       "hi": 499.432
       },
       "per": {
-       "value": 16.137762304,
-       "lo": 16.13644743,
-       "hi": 16.138948733
+       "value": 16.137663027,
+       "lo": 16.136436407,
+       "hi": 16.138871422
       },
       "t0": {
-       "value": 2457629.90386,
-       "lo": 2457629.90285,
-       "hi": 2457629.90491
+       "value": 2457629.90399,
+       "lo": 2457629.90296,
+       "hi": 2457629.90505
       },
       "warnings": []
      },
-     "fold_rms_ppm": 39.8
+     "fold_rms_ppm": 40.3
     }
    ],
    "timing": {
@@ -161,6 +184,98 @@
     "periodic": null,
     "quadratic": null,
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 3,
+    "span_years": 0.08836,
+    "groups": {
+     "K2": 3
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 3 over 0.1"
+    ],
+    "per": 16.13741119303721,
+    "per_err": 0.00108,
+    "t0": 2457629.903754078,
+    "t0_err": 0.000941,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 150,
+    "sets": [
+     {
+      "name": "HIRES · Howard 2025",
+      "n": 22,
+      "rms": 4.49,
+      "jitter": 4.6
+     },
+     {
+      "name": "HARPN HARPN · DRS 3.3.12",
+      "n": 128,
+      "rms": 8.35,
+      "jitter": 4.63
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 3.531,
+     "lo": 2.922,
+     "hi": 4.138,
+     "upper95": 4.554
+    },
+    "mplanet": {
+     "value": 0.04119,
+     "lo": 0.03431,
+     "hi": 0.04912,
+     "upper95": 0.05314
+    },
+    "mplanet_earth": {
+     "value": 13.09,
+     "lo": 10.9,
+     "hi": 15.61,
+     "upper95": 16.89
+    },
+    "ecc": {
+     "value": 0.252,
+     "lo": 0.142,
+     "hi": 0.4,
+     "upper95": 0.508
+    },
+    "omega": {
+     "value": 114.9,
+     "lo": 91.34,
+     "hi": 144.3
+    },
+    "rprs": {
+     "value": 0.020584,
+     "lo": 0.01971,
+     "hi": 0.02136
+    },
+    "inc": {
+     "value": 87.78,
+     "lo": 87.48,
+     "hi": 88.01
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 2.76,
+     "mass_mjup": 0.03272206,
+     "ecc": 0.23,
+     "omega": null
+    },
+    "warnings": [
+     "The eccentricity is consistent with zero (under 0.508 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

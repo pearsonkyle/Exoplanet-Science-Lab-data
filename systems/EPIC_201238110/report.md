@@ -1,6 +1,6 @@
 # EPIC 201238110
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,11 +14,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 1 | not recovered (fold SNR 1.32) | — | — | — | — | — | — | — | not run |
-| K2 | 3 | 2 | 13.4 | 0.06244 +0.00409 −0.00465 | 89.77 +0.16 −0.24 | 0.283 +0.248 −0.196 | 67.83 +6.94 −6.24 | 3.158 +0.304 −0.294 | 3898 +527 −559 | ok, 2 windows |
+| K2 | 3 | 2 | 13.4 | 0.06173 +0.00444 −0.00411 | 89.69 +0.20 −0.20 | 0.350 +0.203 −0.220 | 64.47 +4.34 −4.57 | 3.307 +0.248 −0.281 | 3810 +568 −490 | ok, 2 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.32; 7.1 and above the same search at other phases are needed).
 
 **Timing:** 2 times: too few for a line.
+
+**Velocities:** no velocities.
 
 ![EPIC 201238110 b folded, K2](figures/EPIC_201238110_b_k2_fold.svg)
 

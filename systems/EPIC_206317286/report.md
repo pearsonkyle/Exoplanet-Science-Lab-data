@@ -1,6 +1,6 @@
 # EPIC 206317286
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -22,12 +22,14 @@ K2: too shallow to time transit by transit, and not recovered in the fold either
 
 **Timing:** no transit could be timed one by one.
 
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
+
 ## EPIC 206317286 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 2 | not recovered (fold SNR 3.47) | — | — | — | — | — | — | — | not run |
-| K2 | 4 | folded (SNR 9.3) | — | 0.47852 +0.21947 −0.24810 | 87.76 +0.41 −0.37 | 1.442 +0.221 −0.254 | 36.62 +3.05 −2.03 | 1.206 +0.132 −0.113 | 228978 +258207 −175884 | ok, 3 windows |
+| K2 | 4 | folded (SNR 9.3) | — | 0.45516 +0.23687 −0.23374 | 87.51 +0.42 −0.44 | 1.423 +0.236 −0.246 | 32.72 +1.40 −1.33 | 1.344 +0.136 −0.123 | 207173 +271743 −158145 | ok, 3 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.47; 7.1 and above the same search at other phases are needed).
 
@@ -36,6 +38,8 @@ K2: too shallow to time transit by transit; all 4 transits folded at one period:
 K2 fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (32 velocities: Gaia RVS, 32): the sets are too coarse for this planet: K < 9326 m/s, mass < 104.1 M Jup (95%), e held.
 
 ![EPIC 206317286 c folded, K2](figures/EPIC_206317286_c_k2_fold.svg)
 

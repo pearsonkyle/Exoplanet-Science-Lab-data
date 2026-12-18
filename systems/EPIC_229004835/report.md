@@ -1,6 +1,6 @@
 # EPIC 229004835
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,15 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 2 | not recovered (fold SNR 4.6) | — | — | — | — | — | — | — | not run |
-| K2 | 3 | 3 | 2.6 | 0.02163 +0.00070 −0.00056 | 88.08 +0.04 −0.04 | 0.892 +0.009 −0.009 | 26.65 +0.42 −0.45 | 2.308 +0.073 −0.062 | 468 +31 −24 | ok, 3 windows |
+| K2 | 3 | 3 | 2.6 | 0.02164 +0.00071 −0.00065 | 88.11 +0.08 −0.08 | 0.889 +0.010 −0.012 | 26.89 +0.95 −0.89 | 2.303 +0.070 −0.061 | 468 +31 −28 | ok, 3 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.6; 7.1 and above the same search at other phases are needed).
 
 **All missions on one line:** 3 times over 0.1 yr; T0 2457629.903754 ± 0.000941, P 16.13741119 ± 1.1e-3 d; χ²ᵣ 0.8353, scatter 1.352 min (median error 2.6 min). No flag.
 
 ![O − C of EPIC 229004835 b](figures/EPIC_229004835_b_oc.svg)
+
+**Transits and velocities in one fit** (150 velocities: HIRES · Howard 2025, 22; HARPN HARPN · DRS 3.3.12, 128; left out as too coarse for this planet: Gaia RVS): K 3.53 +0.61 −0.61 m/s, mass 0.0412 +0.0079 −0.0069 M Jup (13.1 M⊕), e 0.252 +0.148 −0.110 (consistent with zero: under 0.508 at 95%). The catalogue: K 2.76 m/s, 0.03272206 M Jup, e 0.23.
 
 ![EPIC 229004835 b folded, K2](figures/EPIC_229004835_b_k2_fold.svg)
 

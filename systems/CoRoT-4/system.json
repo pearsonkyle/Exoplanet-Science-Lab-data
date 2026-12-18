@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "CoRoT-4",
  "tic": 36440357,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6492,
+   "lo": 6149,
+   "hi": 6880
+  },
+  "rstar": {
+   "value": 1.121,
+   "lo": 1.092,
+   "hi": 1.15
+  },
+  "lum": {
+   "value": 1.991,
+   "lo": 1.66,
+   "hi": 2.376
+  },
+  "scatter_mag": 0.0056,
+  "notes": [
+   "Distance 734 pc: some dust is likely; extinction up to 0.70 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/36440357.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -67,48 +90,48 @@
       "converged": true,
       "windows": 7,
       "rprs": {
-       "value": 0.1092326,
-       "lo": 0.1068185,
-       "hi": 0.1114124
+       "value": 0.1093528,
+       "lo": 0.1073812,
+       "hi": 0.1113263
       },
       "inc": {
-       "value": 89.0712,
-       "lo": 88.7631,
-       "hi": 89.4953
+       "value": 89.4787,
+       "lo": 89.0291,
+       "hi": 89.8327
       },
       "b": {
-       "value": 0.26992,
-       "lo": 0.14907,
-       "hi": 0.35585
+       "value": 0.15623,
+       "lo": 0.051094,
+       "hi": 0.28483
       },
       "ars": {
-       "value": 16.7015,
-       "lo": 16.3929,
-       "hi": 16.9992
+       "value": 17.1801,
+       "lo": 16.7309,
+       "hi": 17.5332
       },
       "t14_h": {
-       "value": 4.52947,
-       "lo": 4.45991,
-       "hi": 4.59292
+       "value": 4.47673,
+       "lo": 4.41067,
+       "hi": 4.54888
       },
       "depth_ppm": {
-       "value": 11931.8,
-       "lo": 11410.2,
-       "hi": 12412.7
+       "value": 11958,
+       "lo": 11530.7,
+       "hi": 12393.5
       },
       "per": {
-       "value": 9.2016249813,
-       "lo": 9.2016121207,
-       "hi": 9.2016370759
+       "value": 9.2016256584,
+       "lo": 9.2016113827,
+       "hi": 9.2016390047
       },
       "t0": {
-       "value": 2459579.52543,
-       "lo": 2459579.5242,
-       "hi": 2459579.5267
+       "value": 2459579.5255,
+       "lo": 2459579.52426,
+       "hi": 2459579.52667
       },
       "warnings": []
      },
-     "fold_rms_ppm": 1391.8
+     "fold_rms_ppm": 1389.3
     }
    ],
    "timing": {
@@ -125,6 +148,99 @@
     "periodic": null,
     "quadratic": null,
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 7,
+    "span_years": 6.046,
+    "groups": {
+     "TESS": 7
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 7 over 6.0"
+    ],
+    "per": 9.20162465125653,
+    "per_err": 0.0000136,
+    "t0": 2459303.4767692112,
+    "t0_err": 0.00121,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 30,
+    "sets": [
+     {
+      "name": "SOPHIE · Moutou 2008",
+      "n": 7,
+      "rms": 16.9,
+      "jitter": 13.8
+     },
+     {
+      "name": "HARPS03 · DRS 3.3.6",
+      "n": 23,
+      "rms": 19900,
+      "jitter": 21200
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 47.36,
+     "lo": 32.75,
+     "hi": 61.25,
+     "upper95": 73.37
+    },
+    "mplanet": {
+     "value": 0.5328,
+     "lo": 0.3665,
+     "hi": 0.6849,
+     "upper95": 0.8244
+    },
+    "mplanet_earth": {
+     "value": 169.3,
+     "lo": 116.5,
+     "hi": 217.7,
+     "upper95": 262
+    },
+    "ecc": {
+     "value": 0.0996,
+     "lo": 0.0322,
+     "hi": 0.204,
+     "upper95": 0.282
+    },
+    "omega": {
+     "value": -97.61,
+     "lo": -157,
+     "hi": 20.48
+    },
+    "rprs": {
+     "value": 0.1069,
+     "lo": 0.10436,
+     "hi": 0.10971
+    },
+    "inc": {
+     "value": 89.33,
+     "lo": 88.74,
+     "hi": 89.77
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 63,
+     "mass_mjup": 0.72,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "4 of 7 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.282 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

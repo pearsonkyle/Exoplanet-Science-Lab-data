@@ -1,6 +1,6 @@
 # CoRoT-4
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 7 | 7 | 3.98 | 0.10923 +0.00218 −0.00241 | 89.07 +0.42 −0.31 | 0.270 +0.086 −0.121 | 16.70 +0.30 −0.31 | 4.529 +0.063 −0.070 | 11932 +481 −522 | ok, 7 windows |
+| TESS | 7 | 7 | 3.98 | 0.10935 +0.00197 −0.00197 | 89.48 +0.35 −0.45 | 0.156 +0.129 −0.105 | 17.18 +0.35 −0.45 | 4.477 +0.072 −0.066 | 11958 +436 −427 | ok, 7 windows |
 
 **All missions on one line:** 7 times over 6.0 yr; T0 2459303.476769 ± 0.001210, P 9.20162465 ± 1.4e-5 d; χ²ᵣ 1.193, scatter 5.498 min (median error 3.98 min). No flag.
 
 ![O − C of CoRoT-4 b](figures/CoRoT-4_b_oc.svg)
+
+**Transits and velocities in one fit** (30 velocities: SOPHIE · Moutou 2008, 7; HARPS03 · DRS 3.3.6, 23; left out as too coarse for this planet: Gaia RVS): K 47.36 +13.89 −14.61 m/s, mass 0.5328 +0.1521 −0.1663 M Jup (169.3 M⊕), e 0.100 +0.104 −0.067 (consistent with zero: under 0.282 at 95%). The catalogue: K 63 m/s, 0.72 M Jup, e 0.
 
 ![CoRoT-4 b folded, TESS](figures/CoRoT-4_b_tess_fold.svg)
 

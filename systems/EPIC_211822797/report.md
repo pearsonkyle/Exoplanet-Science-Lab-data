@@ -1,6 +1,6 @@
 # EPIC 211822797
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 3 | not recovered (fold SNR 3.2) | — | — | — | — | — | — | — | not run |
-| K2 | 10 | 8 | 6.67 | 0.03185 +0.00105 −0.00095 | 89.65 +0.17 −0.12 | 0.287 +0.094 −0.136 | 47.51 +0.98 −0.97 | 3.363 +0.067 −0.074 | 1014 +68 −60 | ok, 8 windows |
+| K2 | 10 | 8 | 6.67 | 0.03206 +0.00095 −0.00094 | 89.62 +0.21 −0.14 | 0.315 +0.102 −0.167 | 47.20 +1.62 −1.57 | 3.351 +0.074 −0.071 | 1028 +62 −59 | ok, 8 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.2; 7.1 and above the same search at other phases are needed).
 
@@ -23,6 +23,8 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 Period change (not significant): 1430000 ± 954000 ms/yr (ΔBIC -2021).
 
 ![O − C of EPIC 211822797 b](figures/EPIC_211822797_b_oc.svg)
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 6758 m/s, mass < 71.62 M Jup (95%), e held.
 
 ![EPIC 211822797 b folded, K2](figures/EPIC_211822797_b_k2_fold.svg)
 

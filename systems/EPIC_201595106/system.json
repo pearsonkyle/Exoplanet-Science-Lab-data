@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "EPIC 201595106",
  "tic": 397052808,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5819,
+   "lo": 5735,
+   "hi": 5908
+  },
+  "rstar": {
+   "value": 0.9727,
+   "lo": 0.9613,
+   "hi": 0.9837
+  },
+  "lum": {
+   "value": 0.9657,
+   "lo": 0.9213,
+   "hi": 1.01
+  },
+  "scatter_mag": 0.0037,
+  "notes": [
+   "Distance 234 pc: some dust is likely; extinction up to 0.20 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/397052808.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -92,16 +115,49 @@
      },
      "ephemeris": null,
      "fit": {
-      "status": "no windows",
-      "converged": false,
-      "rprs": null,
-      "inc": null,
-      "b": null,
-      "ars": null,
-      "t14_h": null,
-      "depth_ppm": null,
-      "per": null,
-      "t0": null,
+      "status": "ok",
+      "converged": true,
+      "windows": 48,
+      "rprs": {
+       "value": 0.01376359,
+       "lo": 0.01215719,
+       "hi": 0.01548594
+      },
+      "inc": {
+       "value": 78.7402,
+       "lo": 77.2432,
+       "hi": 80.8473
+      },
+      "b": {
+       "value": 0.7666,
+       "lo": 0.63059,
+       "hi": 0.8506
+      },
+      "ars": {
+       "value": 3.91003,
+       "lo": 3.78117,
+       "hi": 4.06277
+      },
+      "t14_h": {
+       "value": 1.15705,
+       "lo": 0.978976,
+       "hi": 1.36572
+      },
+      "depth_ppm": {
+       "value": 189.437,
+       "lo": 147.797,
+       "hi": 239.814
+      },
+      "per": {
+       "value": 0.87718165111,
+       "lo": 0.87705711047,
+       "hi": 0.87729124171
+      },
+      "t0": {
+       "value": 2457617.25435,
+       "lo": 2457617.25167,
+       "hi": 2457617.25672
+      },
       "warnings": []
      },
      "shallow": {
@@ -115,9 +171,87 @@
        "t0_err": 0.00139,
        "per_err": 0.0000614
       }
-     }
+     },
+     "fold_rms_ppm": 47.4
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 63,
+    "sets": [
+     {
+      "name": "HARPS15 · DRS 3.3.6",
+      "n": 63,
+      "rms": 4.84,
+      "jitter": 4.47
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 4.862,
+     "lo": 3.773,
+     "hi": 6.285,
+     "upper95": 7.043
+    },
+    "mplanet": {
+     "value": 0.02179,
+     "lo": 0.01682,
+     "hi": 0.02823,
+     "upper95": 0.03227
+    },
+    "mplanet_earth": {
+     "value": 6.926,
+     "lo": 5.345,
+     "hi": 8.971,
+     "upper95": 10.26
+    },
+    "ecc": {
+     "value": 0.243,
+     "lo": 0.0812,
+     "hi": 0.403,
+     "upper95": 0.522
+    },
+    "omega": {
+     "value": 54.64,
+     "lo": 3.639,
+     "hi": 98.21
+    },
+    "rprs": {
+     "value": 0.013157,
+     "lo": 0.011934,
+     "hi": 0.014387
+    },
+    "inc": {
+     "value": 78.95,
+     "lo": 76.2,
+     "hi": 82.33
+    },
+    "others": [
+     {
+      "name": "K2-360 c",
+      "suffix": "c",
+      "k_ms": 4.579521426394353,
+      "k_sigma": 3.62,
+      "per": 9.67528613819844,
+      "ephemeris_held": false,
+      "ecc_held": 0.11
+     }
+    ],
+    "catalogue": {
+     "k_ms": 5.19,
+     "mass_mjup": 0.02413252,
+     "ecc": 0,
+     "omega": 0
+    },
+    "warnings": [
+     "The eccentricity is consistent with zero (under 0.522 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [
