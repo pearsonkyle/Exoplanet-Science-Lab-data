@@ -1,6 +1,6 @@
 # Kepler-67
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,13 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 70 | folded (SNR 28.3) | — | 0.03094 +0.00070 −0.00067 | 89.56 +0.30 −0.30 | 0.246 +0.147 −0.165 | 32.12 +0.98 −1.52 | 3.737 +0.052 −0.049 | 957 +44 −41 | ok, 70 windows |
+| Kepler | 70 | folded (SNR 28.3) | — | 0.03114 +0.00083 −0.00082 | 89.53 +0.32 −0.31 | 0.262 +0.150 −0.176 | 32.01 +1.16 −1.64 | 3.725 +0.081 −0.075 | 969 +52 −50 | ok, 70 windows |
 
 Kepler: too shallow to time transit by transit; all 73 transits folded at one period: T0 2455847.63486 ± 0.00324, P 15.7258564 ± 0.000154 d, 953 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-67 b folded, Kepler](figures/Kepler-67_b_kepler_fold.svg)
 

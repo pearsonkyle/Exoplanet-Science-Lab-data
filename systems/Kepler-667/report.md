@@ -1,6 +1,6 @@
 # Kepler-667
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -26,7 +26,7 @@ Period change (not significant): -1489 ± 15100 ms/yr (ΔBIC 3.484).
 
 ![O − C of Kepler-667 b](figures/Kepler-667_b_oc.svg)
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-667 b folded, Kepler](figures/Kepler-667_b_kepler_fold.svg)
 

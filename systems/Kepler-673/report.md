@@ -1,6 +1,6 @@
 # Kepler-673
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -14,11 +14,9 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 16 | not recovered (fold SNR 4.84) | — | — | — | — | — | — | — | not run |
-| Kepler | 358 | 357 | 2.85 | 0.06429 +0.00057 −0.00048 | 89.46 +0.36 −0.64 | 0.108 +0.123 −0.071 | 11.38 +0.11 −0.20 | 2.649 +0.018 −0.017 | 4133 +73 −62 | ok, not converged, 357 windows |
+| Kepler | 358 | 357 | 2.85 | 0.06430 +0.00056 −0.00049 | 89.45 +0.37 −0.63 | 0.110 +0.121 −0.074 | 11.38 +0.11 −0.20 | 2.648 +0.018 −0.016 | 4134 +72 −62 | ok, 357 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.84; 7.1 and above the same search at other phases are needed).
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **All missions on one line:** 357 times over 4.0 yr; T0 2455679.693751 ± 0.000110, P 3.72873170 ± 9.9e-7 d; χ²ᵣ 1.106, scatter 3.213 min (median error 2.85 min). No flag.
 
@@ -28,7 +26,7 @@ Period change (not significant): -130.3 ± 170 ms/yr (ΔBIC 5.231).
 
 ![O − C of Kepler-673 b](figures/Kepler-673_b_oc.svg)
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-673 b folded, Kepler](figures/Kepler-673_b_kepler_fold.svg)
 
