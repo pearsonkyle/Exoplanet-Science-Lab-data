@@ -1,6 +1,6 @@
 # GJ 341
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 23 | folded (SNR 19.9) | — | 0.01581 +0.00041 −0.00045 | 89.29 +0.39 −0.29 | 0.315 +0.113 −0.167 | 25.34 +0.92 −1.00 | 2.195 +0.060 −0.042 | 250 +13 −14 | ok, 23 windows |
+| TESS | 23 | folded (SNR 19.9) | — | 0.01610 +0.00040 −0.00043 | 88.56 +0.21 −0.19 | 0.561 +0.049 −0.066 | 22.25 +0.89 −0.92 | 2.204 +0.058 −0.040 | 259 +13 −14 | ok, 23 windows |
 
 TESS: too shallow to time transit by transit; all 27 transits folded at one period: T0 2459642.73115 ± 0.00198, P 7.5768700 ± 0.0000236 d, 233 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (137 velocities: HARPS pre-2015, 56; ESPRESSO18 SINGLEHR11 · DRS 3.3.10, 14; ESPRESSO19 SINGLEHR11 · DRS 3.3.10, 67; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 0.8379 m/s, mass < 0.004771 M Jup (95%), e 0.182 +0.179 −0.111 (consistent with zero: under 0.515 at 95%).
 
 ![GJ 341 b folded, TESS](figures/GJ_341_b_tess_fold.svg)
 

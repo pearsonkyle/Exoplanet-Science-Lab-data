@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-15",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1879",
  "tic": 121944984,
  "star": {
@@ -258,15 +258,126 @@
       "inc": 88.53
      },
      "ephemeris": null,
-     "fit": null,
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 123,
+      "rprs": {
+       "value": 0.02182293,
+       "lo": 0.01695225,
+       "hi": 0.03101649
+      },
+      "inc": {
+       "value": 86.0046,
+       "lo": 85.788,
+       "hi": 86.1995
+      },
+      "b": {
+       "value": 0.99457,
+       "lo": 0.98674,
+       "hi": 1.0059
+      },
+      "ars": {
+       "value": 14.2861,
+       "lo": 13.6184,
+       "hi": 14.9419
+      },
+      "t14_h": {
+       "value": 1.34126,
+       "lo": 1.2516,
+       "hi": 1.42295
+      },
+      "depth_ppm": {
+       "value": 476.24,
+       "lo": 287.379,
+       "hi": 962.023
+      },
+      "per": {
+       "value": 10.613473929,
+       "lo": 10.613448741,
+       "hi": 10.613495103
+      },
+      "t0": {
+       "value": 2455690.404,
+       "lo": 2455690.40302,
+       "hi": 2455690.4051
+      },
+      "warnings": [
+       "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
+      ]
+     },
      "shallow": {
-      "mode": "not run"
-     }
+      "mode": "folded",
+      "fold_snr": 18.9,
+      "fold_depth_ppm": 120,
+      "transits": 138,
+      "ephemeris": {
+       "t0": 2455690.403967,
+       "per": 10.6133929,
+       "t0_err": 0.00102,
+       "per_err": 0.0000256
+      }
+     },
+     "fold_rms_ppm": 17.7
     }
    ],
    "joint": {
-    "status": "not fitted: no fit of single transits to join the velocities to",
-    "sets_left": []
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 41,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 41,
+      "rms": 4420,
+      "jitter": 1580
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 939.6,
+     "lo": 352.1,
+     "hi": 1879,
+     "upper95": 2350
+    },
+    "mplanet": {
+     "value": 10.67,
+     "lo": 3.738,
+     "hi": 20.72,
+     "upper95": 26.99
+    },
+    "mplanet_earth": {
+     "value": 3391,
+     "lo": 1188,
+     "hi": 6585,
+     "upper95": 8579
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.021185,
+     "lo": 0.016374,
+     "hi": 0.028911
+    },
+    "inc": {
+     "value": 86.06,
+     "lo": 85.84,
+     "hi": 86.26
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0155,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (1.2σ): the mass is an upper limit, 27.0 M Jup at 95%.",
+     "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
+    ]
    }
   }
  ],
@@ -396,7 +507,126 @@
   },
   {
    "mission": "Kepler",
-   "status": "not run"
+   "points": 65057,
+   "span_days": 1470.42,
+   "white_ppm": 97.5,
+   "floor_snr": 3.13,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 699168,
+   "subtracted": [
+    "Kepler-1879 b"
+   ],
+   "strongest": [
+    {
+     "per": 70.75929,
+     "depth_ppm": 62.78,
+     "dur_h": 3.05,
+     "snr": 6.507,
+     "transits": 20,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 8.302674,
+     "depth_ppm": 27.58,
+     "dur_h": 1.69,
+     "snr": 5.899,
+     "transits": 159,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 59.13664,
+     "depth_ppm": 54.01,
+     "dur_h": 2.99,
+     "snr": 5.858,
+     "transits": 24,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 2.014928,
+     "depth_ppm": 17.55,
+     "dur_h": 0.935,
+     "snr": 5.682,
+     "transits": 0,
+     "flag": null,
+     "note": "0 transits with data"
+    },
+    {
+     "per": 7.35735,
+     "depth_ppm": 16.33,
+     "dur_h": 3.83,
+     "snr": 5.585,
+     "transits": 184,
+     "flag": "candidate",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000008288048405504744,
+     "depth_flag": 0.000004669323045354786
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.000009388131286815021,
+     "depth_flag": 0.0000052890880489098715
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000010761975983882348,
+     "depth_flag": 0.000006063085061342168
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.000011936920348749376,
+     "depth_flag": 0.0000067250255485911976
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.000013734022914416047,
+     "depth_flag": 0.000007737477698262563
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.000015092068967657296,
+     "depth_flag": 0.000008502574066285801
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000016207543625165675,
+     "depth_flag": 0.000009131010493051086
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.000017087100516773315,
+     "depth_flag": 0.000009626535502407502
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000018018780864341282,
+     "depth_flag": 0.000010151425839065512
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.000020367729523455334,
+     "depth_flag": 0.000011474777196312865
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00002342371317064726,
+     "depth_flag": 0.000013196458124308316
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.000025234849012425518,
+     "depth_flag": 0.00001421681634502846
+    }
+   ]
   }
  ],
  "note": "A dip listed by the residual search is a candidate to look at, never a detection."

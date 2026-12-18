@@ -1,6 +1,6 @@
 # Kepler-1340
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,19 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 75 | not recovered (fold SNR 3.06) | — | — | — | — | — | — | — | not run |
-| Kepler | 2022 | folded (SNR 23.8) | — | — | — | — | — | — | — | no windows, 0 windows |
+| Kepler | 2022 | folded (SNR 23.8) | — | 0.00950 +0.00027 −0.00027 | 87.19 +1.95 −2.70 | 0.150 +0.139 −0.105 | 3.07 +0.10 −0.12 | 1.676 +0.060 −0.052 | 90 +5 −5 | ok, not converged, 2010 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.06; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 2143 transits folded at one period: T0 2455694.19534 ± 0.00151, P 0.6650254 ± 0.00000238 d, 87.8 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 2144 transits folded at one period: T0 2455694.19534 ± 0.00151, P 0.6650254 ± 0.00000238 d, 87.7 ppm in the fold.
+
+Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no velocities.
+
+![Kepler-1340 b folded, Kepler](figures/Kepler-1340_b_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

@@ -1,6 +1,6 @@
 # Kepler-1350
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,27 +13,39 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 38 | not recovered (fold SNR 2.98) | — | — | — | — | — | — | — | not run |
-| Kepler | 115 | folded (SNR 36.5) | — | — | — | — | — | — | — | no windows, 0 windows |
+| TESS | 38 | not recovered (fold SNR 2.64) | — | — | — | — | — | — | — | not run |
+| Kepler | 115 | folded (SNR 36.4) | — | 0.04074 +0.00101 −0.00105 | 88.88 +0.52 −0.45 | 0.370 +0.123 −0.165 | 18.95 +0.85 −0.98 | 1.763 +0.042 −0.045 | 1660 +83 −85 | ok, 113 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.98; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.64; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 125 transits folded at one period: T0 2455996.98690 ± 0.00151, P 4.4968609 ± 0.0000275 d, 1660 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 6.165 +0.716 −0.731 g/cm³, every a/R★ from it): Rp/R★ 0.04090 +0.00095 −0.00101, i 88.79 +0.41 −0.35°, b 0.396 +0.095 −0.123, a/R★ 18.75 +0.70 −0.77.
+
+**Velocities:** no velocities.
+
+![Kepler-1350 b folded, Kepler](figures/Kepler-1350_b_kepler_fold.svg)
+
 ## Kepler-1350 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 103 | not recovered (fold SNR 2.97) | — | — | — | — | — | — | — | not run |
-| Kepler | 285 | folded (SNR 24.6) | — | — | — | — | — | — | — | no windows, 0 windows |
+| TESS | 103 | not recovered (fold SNR 2.95) | — | — | — | — | — | — | — | not run |
+| Kepler | 285 | folded (SNR 24.7) | — | 0.02824 +0.00085 −0.00079 | 88.59 +0.90 −0.89 | 0.246 +0.150 −0.154 | 9.96 +0.37 −0.36 | 1.343 +0.044 −0.047 | 798 +49 −44 | ok, 283 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.97; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.95; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 318 transits folded at one period: T0 2455996.11954 ± 0.00116, P 1.7667878 ± 0.00000832 d, 807 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 6.165 +0.716 −0.731 g/cm³, every a/R★ from it): Rp/R★ 0.02819 +0.00078 −0.00077, i 88.73 +0.84 −0.95°, b 0.225 +0.153 −0.149, a/R★ 10.06 +0.38 −0.41.
+
+**Velocities:** no velocities.
+
+![Kepler-1350 c folded, Kepler](figures/Kepler-1350_c_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

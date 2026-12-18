@@ -1,6 +1,6 @@
 # GJ 1132
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -17,6 +17,8 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 TESS: too shallow to time transit by transit; all 96 transits folded at one period: T0 2459808.76291 ± 0.000665, P 1.6289291 ± 0.00000148 d, 2540 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (139 velocities: HARPS post-2015, 118; ESPRESSO18 SINGLEHR11 · DRS 3.3.10, 5; ESPRESSO18 SINGLEHR21 · DRS 3.3.10, 16; left out as too coarse for this planet: Gaia RVS): K 2.51 +0.73 −0.72 m/s, mass 0.0048 +0.0013 −0.0013 M Jup (1.5 M⊕), e 0.179 +0.155 −0.095 (consistent with zero: under 0.431 at 95%). The catalogue: K 2.98 m/s, 0.00578 M Jup, e 0.0118. Also fitted as velocity signals: GJ 1132 c (K 2.8 m/s).
 
 ![GJ 1132 b folded, TESS](figures/GJ_1132_b_tess_fold.svg)
 

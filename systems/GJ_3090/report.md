@@ -1,6 +1,6 @@
 # GJ 3090
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 56 | 55 | 1.8 | 0.03785 +0.00041 −0.00045 | 87.86 +0.67 −0.48 | 0.371 +0.070 −0.107 | 13.30 +0.46 −0.45 | 1.235 +0.009 −0.009 | 1433 +31 −34 | ok, 55 windows |
+| TESS | 56 | 55 | 1.8 | 0.03791 +0.00042 −0.00045 | 87.73 +0.70 −0.60 | 0.390 +0.083 −0.110 | 13.17 +0.55 −0.55 | 1.235 +0.010 −0.009 | 1437 +32 −34 | ok, 55 windows |
 
 **All missions on one line:** 55 times over 7.9 yr; T0 2460025.217296 ± 0.000182, P 2.85310088 ± 4.4e-7 d; χ²ᵣ 1.203, scatter 2.417 min (median error 1.8 min). No flag.
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): -76.64 ± 45.5 ms/yr (ΔBIC 0.5969).
 
 ![O − C of GJ 3090 b](figures/GJ_3090_b_oc.svg)
+
+**Transits and velocities in one fit** (81 velocities: HARPS post-2015, 63; HARPS15 · DRS 3.3.6 · DACE, 18; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 5.45 m/s, mass < 0.02378 M Jup (95%), e 0.220 +0.116 −0.135 (consistent with zero: under 0.395 at 95%). The catalogue: K 3.15 m/s, 0.01422151 M Jup, e 0.25. Also fitted as velocity signals: GJ 3090 c (K 4.1 m/s).
 
 ![GJ 3090 b folded, TESS](figures/GJ_3090_b_tess_fold.svg)
 

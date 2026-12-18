@@ -1,6 +1,6 @@
 # Kepler-42
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -30,7 +30,7 @@ TESS: too shallow to time transit by transit; all 538 transits folded at one per
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 201600 m/s, mass < 624.9 M Jup (95%), e held.
 
 ![Kepler-42 c folded, TESS](figures/Kepler-42_c_tess_fold.svg)
 

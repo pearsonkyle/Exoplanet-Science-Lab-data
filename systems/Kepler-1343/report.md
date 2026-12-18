@@ -1,6 +1,6 @@
 # Kepler-1343
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,14 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 28 | not recovered (fold SNR 2.6) | — | — | — | — | — | — | — | not run |
-| Kepler | 393 | folded (SNR 18) | — | — | — | — | — | — | — | no windows, 0 windows |
+| TESS | 28 | not recovered (fold SNR 2.62) | — | — | — | — | — | — | — | not run |
+| Kepler | 393 | folded (SNR 18) | — | 0.01991 +0.00076 −0.00071 | 82.70 +0.65 −0.62 | 0.862 +0.022 −0.026 | 6.79 +0.46 −0.41 | 2.077 +0.087 −0.087 | 396 +31 −28 | ok, 389 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.6; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.62; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 419 transits folded at one period: T0 2455712.10672 ± 0.0016, P 3.3518375 ± 0.0000131 d, 301 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no velocities.
+
+![Kepler-1343 b folded, Kepler](figures/Kepler-1343_b_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

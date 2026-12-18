@@ -1,6 +1,6 @@
 # Kepler-1347
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 18 | not recovered (fold SNR 4.18) | — | — | — | — | — | — | — | not run |
-| Kepler | 93 | folded (SNR 17.9) | — | 0.01145 +0.00039 −0.00035 | 89.35 +0.36 −0.25 | 0.332 +0.112 −0.178 | 29.29 +1.12 −1.12 | 3.477 +0.103 −0.080 | 131 +9 −8 | ok, 92 windows |
+| Kepler | 93 | folded (SNR 17.9) | — | 0.01165 +0.00042 −0.00043 | 89.28 +0.34 −0.26 | 0.371 +0.116 −0.172 | 29.33 +1.06 −1.26 | 3.428 +0.130 −0.132 | 136 +10 −10 | ok, 92 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.18; 7.1 and above the same search at other phases are needed).
 
@@ -22,7 +22,7 @@ Kepler: too shallow to time transit by transit; all 105 transits folded at one p
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (28 velocities: Gaia RVS, 28): the sets are too coarse for this planet: K < 5233 m/s, mass < 56.25 M Jup (95%), e held.
 
 ![Kepler-1347 b folded, Kepler](figures/Kepler-1347_b_kepler_fold.svg)
 

@@ -1,6 +1,6 @@
 # GJ 1252
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 341 | folded (SNR 49.1) | — | 0.02792 +0.00038 −0.00037 | 85.56 +1.10 −0.88 | 0.393 +0.064 −0.088 | 5.07 +0.17 −0.15 | 0.748 +0.007 −0.007 | 780 +21 −21 | ok, 339 windows |
+| TESS | 341 | folded (SNR 49.1) | — | 0.02791 +0.00039 −0.00041 | 85.62 +1.21 −0.98 | 0.387 +0.072 −0.098 | 5.09 +0.18 −0.17 | 0.748 +0.007 −0.007 | 779 +22 −23 | ok, 339 windows |
 
 TESS: too shallow to time transit by transit; all 393 transits folded at one period: T0 2459943.49096 ± 0.000657, P 0.5182419 ± 4.57e-7 d, 832 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (55 velocities: HARPS pre-2015, 5; HARPS post-2015, 50; left out as too coarse for this planet: Gaia RVS, ESPRESSO19 SINGLEHR21 · DRS 3.3.10): K 2.90 +0.93 −0.90 m/s, mass 0.0060 +0.0018 −0.0018 M Jup (1.9 M⊕), e 0.122 +0.195 −0.087 (consistent with zero: under 0.466 at 95%). The catalogue: K 2.36 m/s, 0.00484538 M Jup, e 0.
 
 ![GJ 1252 b folded, TESS](figures/GJ_1252_b_tess_fold.svg)
 

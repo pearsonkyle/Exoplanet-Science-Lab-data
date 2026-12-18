@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "GJ 1132",
  "tic": 101955023,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3139,
+   "lo": 3103,
+   "hi": 3171
+  },
+  "rstar": {
+   "value": 0.2269,
+   "lo": 0.2213,
+   "hi": 0.2325
+  },
+  "lum": {
+   "value": 0.004476,
+   "lo": 0.004367,
+   "hi": 0.004578
+  },
+  "scatter_mag": 0.058,
+  "notes": [
+   "Distance 12.6 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/101955023.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -140,7 +163,97 @@
      },
      "fold_rms_ppm": 140
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 139,
+    "sets": [
+     {
+      "name": "HARPS post-2015",
+      "n": 118,
+      "rms": 5.07,
+      "jitter": 4.83
+     },
+     {
+      "name": "ESPRESSO18 SINGLEHR11 · DRS 3.3.10",
+      "n": 5,
+      "rms": 250,
+      "jitter": 320
+     },
+     {
+      "name": "ESPRESSO18 SINGLEHR21 · DRS 3.3.10",
+      "n": 16,
+      "rms": 125,
+      "jitter": 136
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 2.514,
+     "lo": 1.791,
+     "hi": 3.239,
+     "upper95": 3.708
+    },
+    "mplanet": {
+     "value": 0.004773,
+     "lo": 0.003426,
+     "hi": 0.006024,
+     "upper95": 0.006996
+    },
+    "mplanet_earth": {
+     "value": 1.517,
+     "lo": 1.089,
+     "hi": 1.915,
+     "upper95": 2.224
+    },
+    "ecc": {
+     "value": 0.179,
+     "lo": 0.0837,
+     "hi": 0.334,
+     "upper95": 0.431
+    },
+    "omega": {
+     "value": 15.81,
+     "lo": -8.472,
+     "hi": 59.04
+    },
+    "rprs": {
+     "value": 0.048594,
+     "lo": 0.047839,
+     "hi": 0.049456
+    },
+    "inc": {
+     "value": 88.98,
+     "lo": 88.25,
+     "hi": 89.69
+    },
+    "others": [
+     {
+      "name": "GJ 1132 c",
+      "suffix": "c",
+      "k_ms": 2.815813365202691,
+      "k_sigma": 4.07,
+      "per": 8.92990445672817,
+      "ephemeris_held": false,
+      "ecc_held": 0.19
+     }
+    ],
+    "catalogue": {
+     "k_ms": 2.98,
+     "mass_mjup": 0.00578,
+     "ecc": 0.0118,
+     "omega": -95.8
+    },
+    "warnings": [
+     "42 of 83 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.431 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [

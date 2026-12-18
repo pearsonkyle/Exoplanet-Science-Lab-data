@@ -1,6 +1,6 @@
 # Kepler-1349
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,18 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 111 | not recovered (fold SNR 3.51) | — | — | — | — | — | — | — | not run |
-| Kepler | 395 | folded (SNR 17.9) | — | 0.00477 +0.00019 −0.00019 | 87.83 +1.59 −2.24 | 0.184 +0.166 −0.133 | 4.76 +0.25 −0.28 | 3.359 +0.190 −0.152 | 23 +2 −2 | ok, 203 windows |
+| TESS | 111 | not recovered (fold SNR 3.5) | — | — | — | — | — | — | — | not run |
+| Kepler | 395 | folded (SNR 17.8) | — | 0.00481 +0.00019 −0.00018 | 87.69 +1.57 −2.45 | 0.198 +0.201 −0.135 | 4.96 +0.27 −0.30 | 3.213 +0.154 −0.166 | 23 +2 −2 | ok, 201 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.51; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.5; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 439 transits folded at one period: T0 2455689.07570 ± 0.00273, P 2.1282135 ± 0.0000137 d, 22.1 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 433 transits folded at one period: T0 2455689.07570 ± 0.00273, P 2.1282135 ± 0.0000137 d, 22 ppm in the fold.
 
-Kepler fit: 203 of 405 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 201 of 401 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (41 velocities: Gaia RVS, 41): the sets are too coarse for this planet: K < 424 m/s, mass < 2.93 M Jup (95%), e held.
 
 ![Kepler-1349 b folded, Kepler](figures/Kepler-1349_b_kepler_fold.svg)
 

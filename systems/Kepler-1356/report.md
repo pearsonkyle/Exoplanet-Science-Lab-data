@@ -1,6 +1,6 @@
 # Kepler-1356
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,15 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 1001 | folded (SNR 18.2) | — | — | — | — | — | — | — | no windows, 0 windows |
+| Kepler | 1001 | folded (SNR 18.2) | — | 0.01713 +0.00087 −0.00081 | 80.69 +1.61 −1.39 | 0.651 +0.070 −0.099 | 4.01 +0.19 −0.19 | 0.964 +0.065 −0.058 | 293 +31 −27 | ok, 872 windows |
 
 Kepler: too shallow to time transit by transit; all 1102 transits folded at one period: T0 2455697.16858 ± 0.000781, P 0.6340028 ± 0.00000124 d, 256 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no velocities.
+
+![Kepler-1356 b folded, Kepler](figures/Kepler-1356_b_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

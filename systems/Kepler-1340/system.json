@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1340",
  "tic": 272183546,
  "star": {
@@ -49,8 +49,8 @@
     "parts": 2,
     "points": 36547,
     "bytes": 321097,
-    "from": 2460506.555200598,
-    "to": 2460559.2480447832
+    "from": 2460506.555201,
+    "to": 2460559.248045
    }
   },
   {
@@ -161,11 +161,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 17,
+    "parts": 16,
     "points": 64794,
     "bytes": 525879,
-    "from": 2454964.5120650474,
-    "to": 2456424.001030771
+    "from": 2454964.512065,
+    "to": 2456424.001031
    }
   }
  ],
@@ -191,7 +191,7 @@
      "shallow": {
       "mode": "none",
       "fold_snr": 3.06,
-      "fold_depth_ppm": 2440,
+      "fold_depth_ppm": 2380,
       "transits": 0,
       "ephemeris": null
      }
@@ -211,32 +211,72 @@
      },
      "ephemeris": null,
      "fit": {
-      "status": "no windows",
+      "status": "ok",
       "converged": false,
-      "rprs": null,
-      "inc": null,
-      "b": null,
-      "ars": null,
-      "t14_h": null,
-      "depth_ppm": null,
-      "per": null,
-      "t0": null,
-      "warnings": []
+      "windows": 2010,
+      "rprs": {
+       "value": 0.009504451,
+       "lo": 0.009232163,
+       "hi": 0.009772149
+      },
+      "inc": {
+       "value": 87.1916,
+       "lo": 84.4929,
+       "hi": 89.1465
+      },
+      "b": {
+       "value": 0.15033,
+       "lo": 0.04572,
+       "hi": 0.28934
+      },
+      "ars": {
+       "value": 3.06583,
+       "lo": 2.95023,
+       "hi": 3.16335
+      },
+      "t14_h": {
+       "value": 1.67601,
+       "lo": 1.62361,
+       "hi": 1.73611
+      },
+      "depth_ppm": {
+       "value": 90.3346,
+       "lo": 85.2328,
+       "hi": 95.4949
+      },
+      "per": {
+       "value": 0.66502649835,
+       "lo": 0.66502502654,
+       "hi": 0.66502801006
+      },
+      "t0": {
+       "value": 2455694.19293,
+       "lo": 2455694.19198,
+       "hi": 2455694.19394
+      },
+      "warnings": [
+       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
+      ]
      },
      "shallow": {
       "mode": "folded",
       "fold_snr": 23.8,
-      "fold_depth_ppm": 87.8,
-      "transits": 2143,
+      "fold_depth_ppm": 87.7,
+      "transits": 2144,
       "ephemeris": {
        "t0": 2455694.195341,
        "per": 0.6650254,
        "t0_err": 0.00151,
        "per_err": 0.00000238
       }
-     }
+     },
+     "fold_rms_ppm": 10.9
     }
-   ]
+   ],
+   "joint": {
+    "status": "no velocities",
+    "sets_left": []
+   }
   }
  ],
  "residual": [

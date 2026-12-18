@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "GJ 3090",
  "tic": 262530407,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3655,
+   "lo": 3605,
+   "hi": 3700
+  },
+  "rstar": {
+   "value": 0.5212,
+   "lo": 0.5099,
+   "hi": 0.5354
+  },
+  "lum": {
+   "value": 0.04361,
+   "lo": 0.04291,
+   "hi": 0.04423
+  },
+  "scatter_mag": 0.016,
+  "notes": [
+   "Distance 22.5 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/262530407.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -97,48 +120,48 @@
       "converged": true,
       "windows": 55,
       "rprs": {
-       "value": 0.03784856,
-       "lo": 0.037401,
-       "hi": 0.03826142
+       "value": 0.03791326,
+       "lo": 0.03746248,
+       "hi": 0.038331
       },
       "inc": {
-       "value": 87.8612,
-       "lo": 87.382,
-       "hi": 88.5331
+       "value": 87.7323,
+       "lo": 87.1314,
+       "hi": 88.4366
       },
       "b": {
-       "value": 0.37132,
-       "lo": 0.26418,
-       "hi": 0.44114
+       "value": 0.39039,
+       "lo": 0.27989,
+       "hi": 0.47336
       },
       "ars": {
-       "value": 13.2981,
-       "lo": 12.8438,
-       "hi": 13.7536
+       "value": 13.1706,
+       "lo": 12.6165,
+       "hi": 13.7224
       },
       "t14_h": {
-       "value": 1.23457,
-       "lo": 1.22592,
-       "hi": 1.24309
+       "value": 1.23541,
+       "lo": 1.22637,
+       "hi": 1.24521
       },
       "depth_ppm": {
-       "value": 1432.51,
-       "lo": 1398.83,
-       "hi": 1463.94
+       "value": 1437.42,
+       "lo": 1403.44,
+       "hi": 1469.27
       },
       "per": {
-       "value": 2.8531010235,
-       "lo": 2.8531006952,
-       "hi": 2.8531013461
+       "value": 2.8531010128,
+       "lo": 2.8531006989,
+       "hi": 2.8531013346
       },
       "t0": {
-       "value": 2459808.38153,
+       "value": 2459808.38154,
        "lo": 2459808.38138,
-       "hi": 2459808.38167
+       "hi": 2459808.38169
       },
       "warnings": []
      },
-     "fold_rms_ppm": 75.4
+     "fold_rms_ppm": 73.9
     }
    ],
    "timing": {
@@ -166,6 +189,113 @@
      "d_bic": 0.5969
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 55,
+    "span_years": 7.944,
+    "groups": {
+     "TESS": 55
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 2.8531008758411702,
+    "per_err": 4.37e-7,
+    "t0": 2460025.2172962534,
+    "t0_err": 0.000182,
+    "quadratic": {
+     "dPdt_ms_yr": -76.64,
+     "err_ms_yr": 44.7,
+     "d_bic": 1.069,
+     "sigma_min": 0.72
+    },
+    "q_star": null,
+    "q_star_lower95": 0.586
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 81,
+    "sets": [
+     {
+      "name": "HARPS post-2015",
+      "n": 63,
+      "rms": 7.31,
+      "jitter": 7.55
+     },
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 18,
+      "rms": 58.8,
+      "jitter": 2.6
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 3.052,
+     "lo": 1.986,
+     "hi": 4.389,
+     "upper95": 5.45
+    },
+    "mplanet": {
+     "value": 0.01359,
+     "lo": 0.008648,
+     "hi": 0.01926,
+     "upper95": 0.02378
+    },
+    "mplanet_earth": {
+     "value": 4.318,
+     "lo": 2.749,
+     "hi": 6.121,
+     "upper95": 7.559
+    },
+    "ecc": {
+     "value": 0.22,
+     "lo": 0.085,
+     "hi": 0.336,
+     "upper95": 0.395
+    },
+    "omega": {
+     "value": 76.45,
+     "lo": 18.47,
+     "hi": 136.2
+    },
+    "rprs": {
+     "value": 0.039224,
+     "lo": 0.038327,
+     "hi": 0.040126
+    },
+    "inc": {
+     "value": 87.07,
+     "lo": 86.72,
+     "hi": 87.87
+    },
+    "others": [
+     {
+      "name": "GJ 3090 c",
+      "suffix": "c",
+      "k_ms": 4.08746167289985,
+      "k_sigma": 3.41,
+      "per": 15.949290546635915,
+      "ephemeris_held": false,
+      "ecc_held": 0
+     }
+    ],
+    "catalogue": {
+     "k_ms": 3.15,
+     "mass_mjup": 0.01422151,
+     "ecc": 0.25,
+     "omega": 90
+    },
+    "warnings": [
+     "19 of 55 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (2.5σ): the mass is an upper limit, 0.0238 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.395 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

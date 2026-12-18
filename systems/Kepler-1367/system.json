@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1367",
  "tic": 158731868,
  "star": {
@@ -55,8 +55,8 @@
     "parts": 3,
     "points": 45792,
     "bytes": 408477,
-    "from": 2460479.8903910317,
-    "to": 2460559.247329426
+    "from": 2460479.890391,
+    "to": 2460559.247329
    }
   },
   {
@@ -167,11 +167,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 17,
+    "parts": 16,
     "points": 64793,
     "bytes": 556592,
-    "from": 2454964.5122782965,
-    "to": 2456424.001521462
+    "from": 2454964.512278,
+    "to": 2456424.001521
    }
   }
  ],
@@ -196,8 +196,8 @@
      "fit": null,
      "shallow": {
       "mode": "none",
-      "fold_snr": 2.27,
-      "fold_depth_ppm": 1790,
+      "fold_snr": 2.25,
+      "fold_depth_ppm": 1810,
       "transits": 0,
       "ephemeris": null
      }
@@ -217,16 +217,49 @@
      },
      "ephemeris": null,
      "fit": {
-      "status": "no windows",
-      "converged": false,
-      "rprs": null,
-      "inc": null,
-      "b": null,
-      "ars": null,
-      "t14_h": null,
-      "depth_ppm": null,
-      "per": null,
-      "t0": null,
+      "status": "ok",
+      "converged": true,
+      "windows": 848,
+      "rprs": {
+       "value": 0.01335599,
+       "lo": 0.01274795,
+       "hi": 0.01403108
+      },
+      "inc": {
+       "value": 87.0641,
+       "lo": 85.8242,
+       "hi": 88.7975
+      },
+      "b": {
+       "value": 0.37627,
+       "lo": 0.1556,
+       "hi": 0.52553
+      },
+      "ars": {
+       "value": 7.34361,
+       "lo": 7.05772,
+       "hi": 7.64717
+      },
+      "t14_h": {
+       "value": 1.53984,
+       "lo": 1.44641,
+       "hi": 1.62079
+      },
+      "depth_ppm": {
+       "value": 178.382,
+       "lo": 162.51,
+       "hi": 196.871
+      },
+      "per": {
+       "value": 1.5740896719,
+       "lo": 1.5740840614,
+       "hi": 1.5740953277
+      },
+      "t0": {
+       "value": 2455693.6653,
+       "lo": 2455693.66376,
+       "hi": 2455693.66681
+      },
       "warnings": []
      },
      "shallow": {
@@ -240,9 +273,14 @@
        "t0_err": 0.00117,
        "per_err": 0.00000437
       }
-     }
+     },
+     "fold_rms_ppm": 27.1
     }
-   ]
+   ],
+   "joint": {
+    "status": "no velocities",
+    "sets_left": []
+   }
   }
  ],
  "residual": [

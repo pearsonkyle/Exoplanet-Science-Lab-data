@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-14",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1489",
  "tic": 123312978,
  "star": {
@@ -28,6 +28,25 @@
   "file": "stars/123312978.json"
  },
  "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 123312978",
+   "files": [
+    {
+     "part": 74,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024003055635-s0074-0000000123312978-0269-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 1,
+    "points": 15522,
+    "bytes": 132549,
+    "from": 2460312.862113147,
+    "to": 2460339.5663495767
+   }
+  },
   {
    "mission": "Kepler",
    "target": "kplr008409295",
@@ -167,44 +186,44 @@
       "converged": true,
       "windows": 16,
       "rprs": {
-       "value": 0.01603739,
-       "lo": 0.01492499,
-       "hi": 0.01703235
+       "value": 0.01597783,
+       "lo": 0.0148525,
+       "hi": 0.01706562
       },
       "inc": {
-       "value": 89.3073,
-       "lo": 89.2363,
-       "hi": 89.3751
+       "value": 89.3025,
+       "lo": 89.2366,
+       "hi": 89.3738
       },
       "b": {
-       "value": 0.744,
-       "lo": 0.69356,
-       "hi": 0.78521
+       "value": 0.74719,
+       "lo": 0.69314,
+       "hi": 0.78846
       },
       "ars": {
-       "value": 61.2474,
-       "lo": 58.7049,
-       "hi": 64.2488
+       "value": 61.1407,
+       "lo": 58.555,
+       "hi": 63.9542
       },
       "t14_h": {
-       "value": 7.11684,
-       "lo": 6.736,
-       "hi": 7.44637
+       "value": 7.08552,
+       "lo": 6.69578,
+       "hi": 7.48808
       },
       "depth_ppm": {
-       "value": 257.198,
-       "lo": 222.755,
-       "hi": 290.101
+       "value": 255.291,
+       "lo": 220.597,
+       "hi": 291.235
       },
       "per": {
-       "value": 82.292734527,
-       "lo": 82.291515794,
-       "hi": 82.294082877
+       "value": 82.292874995,
+       "lo": 82.291523813,
+       "hi": 82.294350648
       },
       "t0": {
-       "value": 2455703.37499,
-       "lo": 2455703.36712,
-       "hi": 2455703.38192
+       "value": 2455703.37529,
+       "lo": 2455703.36669,
+       "hi": 2455703.3822
       },
       "warnings": []
      },
@@ -220,7 +239,7 @@
        "per_err": 0.00202
       }
      },
-     "fold_rms_ppm": 93.9
+     "fold_rms_ppm": 97.2
     }
    ],
    "joint": {
@@ -231,6 +250,29 @@
   {
    "planet": "Kepler-1489 c",
    "missions": [
+    {
+     "mission": "TESS",
+     "transits": 33,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 1,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.1,
+      "ars": 3.3,
+      "inc": 81.29
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 1.16,
+      "fold_depth_ppm": 684,
+      "transits": 0,
+      "ephemeris": null
+     }
+    },
     {
      "mission": "Kepler",
      "transits": 1969,
@@ -254,10 +296,128 @@
       "ephemeris": null
      }
     }
-   ]
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
   }
  ],
  "residual": [
+  {
+   "mission": "TESS",
+   "points": 15420,
+   "span_days": 26.6653,
+   "white_ppm": 17500,
+   "floor_snr": 3.05,
+   "pmin": 0.5,
+   "pmax": 13.333,
+   "trial_periods": 15283,
+   "subtracted": [
+    "Kepler-1489 b",
+    "Kepler-1489 c"
+   ],
+   "strongest": [
+    {
+     "per": 13.12796,
+     "depth_ppm": 15570,
+     "dur_h": 1.55,
+     "snr": 6.223,
+     "transits": 3,
+     "flag": "candidate",
+     "note": "single event: one transit carries 94% of the SNR²; one transit deviates (epoch 0, 3.2σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 11.27988,
+     "depth_ppm": 11360,
+     "dur_h": 1.48,
+     "snr": 5.397,
+     "transits": 3,
+     "flag": "alias",
+     "note": "single event: one transit carries 92% of the SNR²; one transit deviates (epoch 0, 4.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.6σ; odd/even depths differ by 3.0σ (4008 and 17522 ppm): an eclipsing binary at 22.5598 d?"
+    },
+    {
+     "per": 7.148207,
+     "depth_ppm": 9079,
+     "dur_h": 1.76,
+     "snr": 5.383,
+     "transits": 4,
+     "flag": "alias",
+     "note": "single event: one transit carries 86% of the SNR²; one transit deviates (epoch 0, 4.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.8σ (3444 and 16287 ppm): an eclipsing binary at 14.2964 d?"
+    },
+    {
+     "per": 2.383011,
+     "depth_ppm": 3376,
+     "dur_h": 4.06,
+     "snr": 5.082,
+     "transits": 10,
+     "flag": "alias",
+     "note": "single event: one transit carries 75% of the SNR²; one transit deviates (epoch -1, 6.8σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 4.757579,
+     "depth_ppm": 4215,
+     "dur_h": 4.33,
+     "snr": 5.018,
+     "transits": 6,
+     "flag": "candidate",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.004501002360967062,
+     "depth_flag": 0.0025357759780096126
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.005051323873662179,
+     "depth_flag": 0.0028458162668519318
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.005933544312094029,
+     "depth_flag": 0.003342841865968467
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.007083838240631639,
+     "depth_flag": 0.003990894783454445
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.008009348799403277,
+     "depth_flag": 0.00451230918276241
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.007569035520232226,
+     "depth_flag": 0.004264245363511113
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.010258085987902229,
+     "depth_flag": 0.005779203373466045
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.009381718869375947,
+     "depth_flag": 0.005285475419366731
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.011734423234697698,
+     "depth_flag": 0.006610942667435323
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.008940856656142302,
+     "depth_flag": 0.005037102341488621
+    }
+   ]
+  },
   {
    "mission": "Kepler",
    "points": 64604,

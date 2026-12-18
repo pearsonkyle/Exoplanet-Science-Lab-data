@@ -1,6 +1,6 @@
 # GJ 3470
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 34 | 34 | 0.738 | 0.07640 +0.00057 −0.00053 | 89.06 +0.52 −0.44 | 0.235 +0.098 −0.129 | 14.35 +0.31 −0.41 | 1.866 +0.009 −0.009 | 5837 +87 −81 | ok, 34 windows |
+| TESS | 34 | 34 | 0.738 | 0.07614 +0.00053 −0.00047 | 89.37 +0.42 −0.44 | 0.161 +0.107 −0.107 | 14.57 +0.16 −0.33 | 1.863 +0.008 −0.009 | 5797 +81 −71 | ok, 34 windows |
 
 **All missions on one line:** 34 times over 4.3 yr; T0 2459840.874131 ± 0.000097, P 3.33665180 ± 8.1e-7 d; χ²ᵣ 1.219, scatter 0.8419 min (median error 0.738 min). No flag.
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): -63.03 ± 119 ms/yr (ΔBIC 3.187).
 
 ![O − C of GJ 3470 b](figures/GJ_3470_b_oc.svg)
+
+**Transits and velocities in one fit** (148 velocities: HARPS pre-2015, 95; HIRES post-2004, 14; HARPS post-2015, 24; HARPS15 · DRS 3.3.6 · DACE, 15; left out as too coarse for this planet: Gaia RVS, ESPRESSO18 SINGLEHR21 · DRS 3.3.10): K 10.02 +1.81 −1.95 m/s, mass 0.0488 +0.0091 −0.0098 M Jup (15.5 M⊕), e 0.071 +0.067 −0.047 (consistent with zero: under 0.181 at 95%). The catalogue: K 13.4 m/s, 0.04373407 M Jup, e 0.017.
 
 ![GJ 3470 b folded, TESS](figures/GJ_3470_b_tess_fold.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-136
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 17 | not recovered (fold SNR 3.11) | — | — | — | — | — | — | — | not run |
+| TESS | 17 | not recovered | — | — | — | — | — | — | — | not run |
 | Kepler | 90 | 80 | 9.23 | 0.01715 +0.00032 −0.00031 | 86.73 +0.15 −0.14 | 0.876 +0.009 −0.011 | 15.35 +0.54 −0.49 | 2.983 +0.047 −0.039 | 294 +11 −10 | ok, 80 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.11; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either.
 
 **All missions on one line:** 80 times over 4.0 yr; T0 2455738.058038 ± 0.001070, P 11.57885011 ± 2.7e-5 d; χ²ᵣ 2.995, scatter 18.88 min (median error 9.23 min). Flags: excess scatter.
 
@@ -26,7 +26,9 @@ Period change (not significant): -3934 ± 4320 ms/yr (ΔBIC 1.903).
 
 ![O − C of Kepler-136 b](figures/Kepler-136_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.515 +0.056 −0.050 g/cm³, every a/R★ from it): Rp/R★ 0.01724 +0.00044 −0.00044, i 86.72 +0.14 −0.15°, b 0.880 +0.009 −0.011, a/R★ 15.39 +0.54 −0.52.
+
+**Transits and velocities in one fit** (35 velocities: Gaia RVS, 35): the sets are too coarse for this planet: K < 1525 m/s, mass < 19.27 M Jup (95%), e held.
 
 ![Kepler-136 b folded, Kepler](figures/Kepler-136_b_kepler_fold.svg)
 
@@ -34,10 +36,10 @@ Period change (not significant): -3934 ± 4320 ms/yr (ΔBIC 1.903).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 14 | not recovered (fold SNR 3.53) | — | — | — | — | — | — | — | not run |
+| TESS | 14 | not recovered | — | — | — | — | — | — | — | not run |
 | Kepler | 61 | 59 | 11.2 | 0.01573 +0.00029 −0.00027 | 87.47 +0.13 −0.12 | 0.853 +0.012 −0.013 | 19.31 +0.71 −0.64 | 3.583 +0.047 −0.045 | 247 +9 −8 | ok, 59 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.53; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either.
 
 **All missions on one line:** 59 times over 4.0 yr; T0 2455653.737436 ± 0.001170, P 16.39924181 ± 4.4e-5 d; χ²ᵣ 1.859, scatter 17.32 min (median error 11.2 min). Flags: excess scatter.
 
@@ -47,7 +49,9 @@ Period change (not significant): -3008 ± 6810 ms/yr (ΔBIC 3.715).
 
 ![O − C of Kepler-136 c](figures/Kepler-136_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.515 +0.056 −0.050 g/cm³, every a/R★ from it): Rp/R★ 0.01578 +0.00041 −0.00041, i 87.47 +0.12 −0.12°, b 0.856 +0.013 −0.014, a/R★ 19.41 +0.68 −0.65.
+
+**Transits and velocities in one fit** (35 velocities: Gaia RVS, 35): the sets are too coarse for this planet: K < 1334 m/s, mass < 18.98 M Jup (95%), e held.
 
 ![Kepler-136 c folded, Kepler](figures/Kepler-136_c_kepler_fold.svg)
 

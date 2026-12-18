@@ -1,6 +1,6 @@
 # GJ 238
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,15 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 584 | folded (SNR 24.5) | — | 0.01290 +0.00037 −0.00039 | 87.88 +0.54 −0.39 | 0.392 +0.066 −0.097 | 10.62 +0.20 −0.21 | 1.175 +0.036 −0.030 | 167 +10 −10 | ok, 292 windows |
+| TESS | 584 | folded (SNR 24.5) | — | 0.01289 +0.00039 −0.00041 | 88.00 +0.88 −0.68 | 0.375 +0.102 −0.159 | 10.68 +0.44 −0.45 | 1.176 +0.030 −0.029 | 166 +10 −10 | ok, 292 windows |
 
 TESS: too shallow to time transit by transit; all 693 transits folded at one period: T0 2459686.10327 ± 0.00105, P 1.7446994 ± 0.00000233 d, 153 ppm in the fold.
 
 TESS fit: 292 of 584 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (34 velocities: HARPS pre-2015, 8; Gaia RVS, 26): the sets are too coarse for this planet: K < 8.987 m/s, mass < 0.02937 M Jup (95%), e held.
 
 ![GJ 238 b folded, TESS](figures/GJ_238_b_tess_fold.svg)
 

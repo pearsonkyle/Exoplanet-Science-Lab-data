@@ -1,6 +1,6 @@
 # Kepler-1360
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 7 | not recovered (fold SNR 2.68) | — | — | — | — | — | — | — | not run |
+| TESS | 7 | not recovered | — | — | — | — | — | — | — | not run |
 | Kepler | 34 | 22 | 35.6 | 0.01863 +0.00051 −0.00043 | 89.52 +0.31 −0.42 | 0.230 +0.177 −0.149 | 27.67 +0.92 −1.46 | 11.033 +0.267 −0.290 | 347 +19 −16 | ok, 22 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.68; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either.
 
 **All missions on one line:** 22 times over 3.6 yr; T0 2455649.467437 ± 0.007610, P 40.53012925 ± 7.2e-4 d; χ²ᵣ 3.132, scatter 67.05 min (median error 35.6 min). Flags: excess scatter.
 
