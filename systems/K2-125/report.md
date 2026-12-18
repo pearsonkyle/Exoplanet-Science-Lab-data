@@ -1,6 +1,6 @@
 # K2-125
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -18,7 +18,7 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 ![O − C of K2-125 b](figures/K2-125_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (20 velocities: Gaia RVS, 20): the amplitude is not measured: K < 15630 m/s, mass < 155.9 M Jup (95%), e held.
 
 ![K2-125 b folded, K2](figures/K2-125_b_k2_fold.svg)
 

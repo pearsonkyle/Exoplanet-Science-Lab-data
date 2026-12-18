@@ -1,6 +1,6 @@
 # Kepler-1270
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,18 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 44 | not recovered (fold SNR 3.08) | — | — | — | — | — | — | — | not run |
-| Kepler | 182 | folded (SNR 15.5) | — | 0.00801 +0.00050 −0.00048 | 86.17 +2.50 −2.25 | 0.322 +0.179 −0.211 | 4.79 +0.20 −0.18 | 9.168 +0.509 −0.593 | 64 +8 −7 | ok, 61 windows |
+| TESS | 44 | not recovered (fold SNR 3.09) | — | — | — | — | — | — | — | not run |
+| Kepler | 182 | folded (SNR 15.4) | — | 0.00804 +0.00052 −0.00050 | 85.75 +2.75 −1.93 | 0.359 +0.148 −0.232 | 4.79 +0.18 −0.16 | 9.027 +0.575 −0.517 | 65 +9 −8 | ok, 61 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.08; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.09; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 190 transits folded at one period: T0 2455694.13142 ± 0.00748, P 6.0333817 ± 0.000107 d, 66.2 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 190 transits folded at one period: T0 2455694.13142 ± 0.00748, P 6.0333817 ± 0.000107 d, 66.3 ppm in the fold.
 
 Kepler fit: 61 of 181 windows fitted (one in 3), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (39 velocities: Gaia RVS, 39): the sets are too coarse for this planet: K < 1614 m/s, mass < 17.35 M Jup (95%), e held.
 
 ![Kepler-1270 b folded, Kepler](figures/Kepler-1270_b_kepler_fold.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-712
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 62 | 58 | 10.5 | 0.03831 +0.00065 −0.00058 | 89.61 +0.22 −0.15 | 0.270 +0.096 −0.148 | 39.30 +1.11 −1.27 | 4.093 +0.046 −0.035 | 1468 +50 −44 | ok, 58 windows |
+| Kepler | 62 | 58 | 10.5 | 0.03822 +0.00053 −0.00053 | 89.79 +0.14 −0.21 | 0.149 +0.142 −0.101 | 40.33 +0.63 −1.08 | 4.077 +0.041 −0.035 | 1461 +41 −40 | ok, 58 windows |
 
 Kepler fit: Short cadence binned to 300 s in 21 windows (the model integrates over the longer exposure).
 
@@ -24,6 +24,8 @@ Period change (not significant): 4837 ± 8270 ms/yr (ΔBIC 3.617).
 
 ![O − C of Kepler-712 b](figures/Kepler-712_b_oc.svg)
 
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.824 +0.183 −0.235 g/cm³, every a/R★ from it): Rp/R★ 0.03714 +0.00070 −0.00067, i 89.76 +0.15 −0.20°, b 0.167 +0.135 −0.108, a/R★ 40.41 +0.86 −1.15.
+
 **Velocities:** no velocities.
 
 ![Kepler-712 b folded, Kepler](figures/Kepler-712_b_kepler_fold.svg)
@@ -32,11 +34,13 @@ Period change (not significant): 4837 ± 8270 ms/yr (ΔBIC 3.617).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 7 | 7 | 7.92 | 0.05438 +0.00092 −0.00097 | 89.80 +0.02 −0.02 | 0.668 +0.030 −0.034 | 189.09 +5.92 −6.04 | 7.481 +0.135 −0.141 | 2957 +101 −104 | ok, 7 windows |
+| Kepler | 7 | 7 | 7.92 | 0.05335 +0.00115 −0.00119 | 89.83 +0.02 −0.02 | 0.608 +0.051 −0.062 | 201.17 +10.27 −9.46 | 7.404 +0.140 −0.127 | 2847 +124 −125 | ok, 7 windows |
 
 **All missions on one line:** 7 times over 3.7 yr; T0 2455721.031459 ± 0.002220, P 226.89072925 ± 1.1e-3 d; χ²ᵣ 1.12, scatter 7.929 min (median error 7.92 min). No flag.
 
 ![O − C of Kepler-712 c](figures/Kepler-712_c_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.824 +0.183 −0.235 g/cm³, every a/R★ from it): Rp/R★ 0.05383 +0.00090 −0.00084, i 89.82 +0.01 −0.01°, b 0.634 +0.032 −0.027, a/R★ 197.33 +4.19 −5.63.
 
 **Velocities:** no velocities.
 

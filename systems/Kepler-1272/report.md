@@ -1,6 +1,6 @@
 # Kepler-1272
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 2 | not recovered (fold SNR 3.57) | — | — | — | — | — | — | — | not run |
-| Kepler | 28 | folded (SNR 14.9) | — | 0.01891 +0.00067 −0.00069 | 88.86 +0.09 −0.09 | 0.815 +0.025 −0.026 | 40.77 +2.14 −2.06 | 5.856 +0.155 −0.155 | 357 +26 −26 | ok, 28 windows |
+| Kepler | 28 | folded (SNR 14.9) | — | 0.01894 +0.00071 −0.00069 | 88.86 +0.09 −0.09 | 0.813 +0.026 −0.026 | 41.00 +2.16 −2.13 | 5.835 +0.191 −0.165 | 359 +28 −26 | ok, 28 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.57; 7.1 and above the same search at other phases are needed).
 

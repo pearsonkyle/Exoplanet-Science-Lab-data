@@ -1,6 +1,6 @@
 # K2-129
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 3 | not recovered (fold SNR 4.81) | — | — | — | — | — | — | — | not run |
-| K2 | 8 | folded (SNR 14.1) | — | — | — | — | — | — | — | no windows, 0 windows |
+| K2 | 8 | folded (SNR 14.1) | — | 0.02558 +0.00163 −0.00182 | 88.93 +0.31 −0.27 | 0.635 +0.112 −0.155 | 33.84 +2.65 −2.58 | 1.501 +0.137 −0.139 | 655 +86 −90 | ok, 7 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.81; 7.1 and above the same search at other phases are needed).
 
@@ -22,7 +22,9 @@ K2: too shallow to time transit by transit; all 10 transits folded at one period
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** not fitted: no fit of single transits to join the velocities to.
+**Transits and velocities in one fit** (89 velocities: ESPRESSO18 SINGLEHR21 · DRS 3.3.10, 10; ESPRESSO19 SINGLEHR21 · DRS 3.3.10, 79; left out as too coarse for this planet: Gaia RVS, HARPS post-2015): the amplitude is not measured: K < 3.025 m/s, mass < 0.006518 M Jup (95%), e 0.487 +0.421 −0.284 (consistent with zero: under 0.951 at 95%).
+
+![K2-129 b folded, K2](figures/K2-129_b_k2_fold.svg)
 
 ## Search with the known planets subtracted
 

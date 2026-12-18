@@ -1,6 +1,6 @@
 # Kepler-101
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 84 | folded (SNR 7.66) | — | 0.02894 +0.00253 −0.00251 | 84.15 +1.68 −1.07 | 0.633 +0.101 −0.169 | 6.24 +0.27 −0.25 | 3.498 +0.395 −0.357 | 837 +153 −139 | ok, 83 windows |
+| TESS | 84 | folded (SNR 7.71) | — | 0.02847 +0.00299 −0.00283 | 84.32 +1.53 −1.30 | 0.621 +0.119 −0.163 | 6.25 +0.27 −0.27 | 3.523 +0.404 −0.410 | 810 +179 −153 | ok, 84 windows |
 | Kepler | 344 | 343 | 3.68 | 0.03418 +0.00035 −0.00034 | 84.81 +0.53 −0.55 | 0.600 +0.039 −0.042 | 6.23 +0.22 −0.23 | 3.873 +0.019 −0.017 | 1168 +24 −23 | ok, not converged, 172 windows |
 
-TESS: too shallow to time transit by transit; all 97 transits folded at one period: T0 2459621.63248 ± 0.00553, P 3.4877262 ± 0.0000356 d, 822 ppm in the fold.
+TESS: too shallow to time transit by transit; all 97 transits folded at one period: T0 2459621.63500 ± 0.0055, P 3.4877121 ± 0.0000354 d, 827 ppm in the fold.
 
 Kepler fit: Short cadence binned to 300 s in 84 windows (the model integrates over the longer exposure).
 
@@ -32,7 +32,9 @@ Period change (not significant): -194.9 ± 206 ms/yr (ΔBIC 4.812).
 
 ![O − C of Kepler-101 b](figures/Kepler-101_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.376 +0.047 −0.045 g/cm³, every a/R★ from it): Rp/R★ 0.03369 +0.00038 −0.00035, i 85.22 +0.73 −0.73°, b 0.519 +0.055 −0.063, a/R★ 6.23 +0.25 −0.26.
+
+**Transits and velocities in one fit** (36 velocities: Gaia RVS, 36): the amplitude is not measured: K < 4150 m/s, mass < 35.62 M Jup (95%), e held. The catalogue: K 19.4 m/s, 0.16 M Jup, e 0.086.
 
 ![Kepler-101 b folded, TESS](figures/Kepler-101_b_tess_fold.svg)
 
@@ -42,18 +44,20 @@ Period change (not significant): -194.9 ± 206 ms/yr (ΔBIC 4.812).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 49 | not recovered (fold SNR 3.82) | — | — | — | — | — | — | — | not run |
-| Kepler | 198 | folded (SNR 11.3) | — | 0.00692 +0.00062 −0.00067 | 86.00 +1.12 −0.80 | 0.628 +0.112 −0.165 | 9.03 +0.38 −0.38 | 4.056 +0.470 −0.531 | 48 +9 −9 | ok, 99 windows |
+| TESS | 49 | not recovered (fold SNR 3.86) | — | — | — | — | — | — | — | not run |
+| Kepler | 198 | folded (SNR 11.3) | — | 0.00690 +0.00065 −0.00063 | 86.01 +1.21 −0.79 | 0.626 +0.113 −0.182 | 9.02 +0.41 −0.40 | 4.056 +0.497 −0.501 | 48 +9 −8 | ok, 99 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.82; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.86; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 216 transits folded at one period: T0 2455695.08408 ± 0.00384, P 6.0297412 ± 0.0000549 d, 51.5 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 216 transits folded at one period: T0 2455695.08408 ± 0.00383, P 6.0297412 ± 0.0000548 d, 51.5 ppm in the fold.
 
 Kepler fit: 99 of 197 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.376 +0.047 −0.045 g/cm³, every a/R★ from it): Rp/R★ 0.00670 +0.00184 −0.00172, i 85.09 +2.95 −0.94°, b 0.768 +0.137 −0.453, a/R★ 8.98 +0.36 −0.37.
+
+**Transits and velocities in one fit** (37 velocities: Gaia RVS, 37): the amplitude is not measured: K < 4797 m/s, mass < 48.62 M Jup (95%), e held. The catalogue: K 1.17 m/s, 0.01 M Jup, e 0.
 
 ![Kepler-101 c folded, Kepler](figures/Kepler-101_c_kepler_fold.svg)
 

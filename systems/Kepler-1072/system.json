@@ -1,6 +1,6 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
+ "version": "esl-survey 0.3",
  "built": "2026-12-18",
  "host": "Kepler-1072",
  "tic": 63072565,
@@ -97,8 +97,8 @@
     "parts": 10,
     "points": 87217,
     "bytes": 736694,
-    "from": 2458683.3637178685,
-    "to": 2460559.2476092814
+    "from": 2458683.363718,
+    "to": 2460559.247609
    }
   },
   {
@@ -209,11 +209,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 17,
+    "parts": 16,
     "points": 64797,
     "bytes": 512014,
-    "from": 2454964.512166724,
-    "to": 2456424.0013150955
+    "from": 2454964.512167,
+    "to": 2456424.001315
    }
   }
  ],
@@ -238,8 +238,8 @@
      "fit": null,
      "shallow": {
       "mode": "none",
-      "fold_snr": 4.36,
-      "fold_depth_ppm": 865,
+      "fold_snr": 4.49,
+      "fold_depth_ppm": 871,
       "transits": 0,
       "ephemeris": null
      }
@@ -261,53 +261,53 @@
      "fit": {
       "status": "ok",
       "converged": true,
-      "windows": 823,
+      "windows": 847,
       "rprs": {
-       "value": 0.0106374,
-       "lo": 0.01044691,
-       "hi": 0.01080362
+       "value": 0.01103297,
+       "lo": 0.0108437,
+       "hi": 0.01125053
       },
       "inc": {
-       "value": 88.1992,
-       "lo": 86.3256,
-       "hi": 89.4156
+       "value": 88.0041,
+       "lo": 86.0305,
+       "hi": 89.358
       },
       "b": {
-       "value": 0.13361,
-       "lo": 0.043777,
-       "hi": 0.26716
+       "value": 0.15192,
+       "lo": 0.048801,
+       "hi": 0.29562
       },
       "ars": {
-       "value": 4.24637,
-       "lo": 4.13229,
-       "hi": 4.31601
+       "value": 4.33461,
+       "lo": 4.19899,
+       "hi": 4.44307
       },
       "t14_h": {
-       "value": 2.84136,
-       "lo": 2.81359,
-       "hi": 2.88177
+       "value": 2.77173,
+       "lo": 2.7173,
+       "hi": 2.83068
       },
       "depth_ppm": {
-       "value": 113.154,
-       "lo": 109.138,
-       "hi": 116.718
+       "value": 121.726,
+       "lo": 117.586,
+       "hi": 126.574
       },
       "per": {
-       "value": 1.5690605218,
-       "lo": 1.5690584463,
-       "hi": 1.5690634158
+       "value": 1.5690662149,
+       "lo": 1.5690633145,
+       "hi": 1.5690690816
       },
       "t0": {
-       "value": 2455694.08782,
-       "lo": 2455694.08721,
-       "hi": 2455694.08839
+       "value": 2455694.08751,
+       "lo": 2455694.08674,
+       "hi": 2455694.08829
       },
       "warnings": []
      },
      "shallow": {
       "mode": "folded",
       "fold_snr": 42.3,
-      "fold_depth_ppm": 120,
+      "fold_depth_ppm": 121,
       "transits": 914,
       "ephemeris": {
        "t0": 2455694.087337,
@@ -316,13 +316,65 @@
        "per_err": 0.000009
       }
      },
-     "fold_rms_ppm": 8.9
+     "fold_rms_ppm": 8.6
     }
    ],
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 15,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 15,
+      "rms": 8790,
+      "jitter": 4600
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 1408,
+     "lo": 350.8,
+     "hi": 3569,
+     "upper95": 5330
+    },
+    "mplanet": {
+     "value": 8.273,
+     "lo": 2.144,
+     "hi": 21.42,
+     "upper95": 32.78
+    },
+    "mplanet_earth": {
+     "value": 2629,
+     "lo": 681.4,
+     "hi": 6808,
+     "upper95": 10420
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.011153,
+     "lo": 0.010822,
+     "hi": 0.011481
+    },
+    "inc": {
+     "value": 88.13,
+     "lo": 86.47,
+     "hi": 89.39
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.00982,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "170 of 847 windows fitted (one in 5), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 32.8 M Jup at 95%."
     ]
    }
   }

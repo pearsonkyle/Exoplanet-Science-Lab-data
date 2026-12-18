@@ -1,6 +1,6 @@
 # K2-128
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,16 +13,16 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 3 | not recovered (fold SNR 1.99) | — | — | — | — | — | — | — | not run |
-| K2 | 26 | folded (SNR 9.62) | — | 0.01587 +0.00147 −0.00144 | 88.33 +0.89 −0.54 | 0.533 +0.146 −0.292 | 17.99 +0.87 −0.84 | 2.076 +0.279 −0.235 | 252 +49 −44 | ok, 12 windows |
+| TESS | 3 | not recovered (fold SNR 1.95) | — | — | — | — | — | — | — | not run |
+| K2 | 26 | folded (SNR 9.6) | — | 0.01553 +0.00122 −0.00119 | 88.16 +0.64 −0.37 | 0.579 +0.102 −0.200 | 18.02 +0.90 −0.83 | 2.011 +0.218 −0.185 | 241 +39 −36 | ok, 26 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.99; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.95; 7.1 and above the same search at other phases are needed).
 
-K2: too shallow to time transit by transit; all 26 transits folded at one period: T0 2457732.26833 ± 0.00151, P 5.6757803 ± 0.0000289 d, 287 ppm in the fold.
+K2: too shallow to time transit by transit; all 26 transits folded at one period: T0 2457732.26950 ± 0.00141, P 5.6757803 ± 0.0000269 d, 290 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (23 velocities: Gaia RVS, 23): the amplitude is not measured: K < 1407 m/s, mass < 9.348 M Jup (95%), e held.
 
 ![K2-128 b folded, K2](figures/K2-128_b_k2_fold.svg)
 

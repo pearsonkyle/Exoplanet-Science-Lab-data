@@ -1,6 +1,6 @@
 # K2-124
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -28,7 +28,7 @@ Period change (not significant): 5884 ± 2420 ms/yr (ΔBIC -7.709).
 
 ![O − C of K2-124 b](figures/K2-124_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (17 velocities: Gaia RVS, 17): the sets are too coarse for this planet: K < 71350 m/s, mass < 635.9 M Jup (95%); the velocities vary far beyond what the planet can cause (another star, or the sets' own noise), e held.
 
 ![K2-124 b folded, TESS](figures/K2-124_b_tess_fold.svg)
 

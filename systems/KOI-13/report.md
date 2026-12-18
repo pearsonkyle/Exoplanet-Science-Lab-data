@@ -1,6 +1,6 @@
 # KOI-13
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -32,7 +32,7 @@ Period change (not significant): -0.2042 ± 0.446 ms/yr (ΔBIC 6.518).
 
 ![O − C of KOI-13 b](figures/KOI-13_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the amplitude is not measured: K < 9246 m/s, mass < 83.76 M Jup (95%), e held.
 
 **Long baseline:** 859 times over 15.34 yr (Kepler 696, TESS 163): dP/dt -0.2042 ± 0.447 ms/yr (ΔBIC 6.547). No flag; Q′★ above 5.1e+6 (95%) if the planet raises the tide.
 

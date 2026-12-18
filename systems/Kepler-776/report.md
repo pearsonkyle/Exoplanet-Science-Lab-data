@@ -1,6 +1,6 @@
 # Kepler-776
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 10 | not recovered (fold SNR 3.68) | — | — | — | — | — | — | — | not run |
-| Kepler | 259 | folded (SNR 13.9) | — | 0.01386 +0.00177 −0.00131 | 87.73 +1.18 −0.73 | 0.567 +0.177 −0.300 | 14.27 +0.61 −0.58 | 2.208 +0.330 −0.399 | 192 +52 −35 | ok, 59 windows |
+| Kepler | 259 | folded (SNR 13.9) | — | 0.01650 +0.00071 −0.00069 | 86.92 +0.25 −0.25 | 0.772 +0.031 −0.043 | 14.27 +0.59 −0.59 | 1.729 +0.110 −0.068 | 272 +24 −22 | ok, 255 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.68; 7.1 and above the same search at other phases are needed).
 
@@ -22,7 +22,7 @@ Kepler: too shallow to time transit by transit; all 281 transits folded at one p
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-776 b folded, Kepler](figures/Kepler-776_b_kepler_fold.svg)
 

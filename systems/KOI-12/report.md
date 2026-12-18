@@ -1,6 +1,6 @@
 # KOI-12
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -28,7 +28,7 @@ Strongest period in the O − C: 1375.3 d, half-amplitude 1.022 ± 0.0859 min (a
 
 **Kepler and TESS in one fit** (Kepler 37 transits, TESS 9 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.09015 +0.00013 −0.00015, i 89.24 +0.03 −0.03°, P 17.855227627 d (+1.4e-6 −1.4e-6), converged. Each mission alone: Kepler 0.0902032 ± 0.000114, TESS 0.0910732 ± 0.000591 (1.45σ apart).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the amplitude is not measured: K < 3906 m/s, mass < 66.28 M Jup (95%), e held. The catalogue: K 800 m/s, 1.1 M Jup, e 0.34.
 
 **Long baseline:** 154 times over 15.3 yr (Kepler 74, literature 71, TESS 9): dP/dt 98.2 ± 91.1 ms/yr (ΔBIC 3.874). No flag.
 

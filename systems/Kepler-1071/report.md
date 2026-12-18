@@ -1,6 +1,6 @@
 # Kepler-1071
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 218 | folded (SNR 29.3) | — | 0.02798 +0.00187 −0.00124 | 87.17 +0.32 −0.36 | 0.769 +0.088 −0.052 | 15.72 +0.87 −0.77 | 2.075 +0.079 −0.347 | 783 +108 −68 | ok, 57 windows |
+| Kepler | 218 | folded (SNR 29.3) | — | 0.02667 +0.00067 −0.00064 | 87.32 +0.29 −0.26 | 0.739 +0.037 −0.045 | 15.77 +0.88 −0.79 | 2.134 +0.069 −0.062 | 711 +36 −34 | ok, 215 windows |
 
 Kepler: too shallow to time transit by transit; all 234 transits folded at one period: T0 2455694.95936 ± 0.00172, P 6.1799949 ± 0.0000252 d, 598 ppm in the fold.
 

@@ -1,6 +1,6 @@
 # Kepler-127
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,16 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 15 | not recovered (fold SNR 3.53) | — | — | — | — | — | — | — | not run |
-| Kepler | 75 | folded (SNR 21.5) | — | 0.01036 +0.00026 −0.00028 | 87.67 +0.13 −0.12 | 0.793 +0.019 −0.021 | 19.55 +0.68 −0.62 | 3.535 +0.092 −0.088 | 107 +6 −6 | ok, 74 windows |
+| TESS | 15 | not recovered (fold SNR 3.54) | — | — | — | — | — | — | — | not run |
+| Kepler | 75 | folded (SNR 21.3) | — | 0.01035 +0.00030 −0.00028 | 87.68 +0.12 −0.13 | 0.794 +0.018 −0.020 | 19.59 +0.62 −0.65 | 3.517 +0.084 −0.081 | 107 +6 −6 | ok, 74 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.53; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.54; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 85 transits folded at one period: T0 2455681.87170 ± 0.00298, P 14.4359153 ± 0.000101 d, 88 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 85 transits folded at one period: T0 2455681.87170 ± 0.00297, P 14.4359153 ± 0.000101 d, 87.8 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.693 +0.045 −0.063 g/cm³, every a/R★ from it): Rp/R★ 0.01071 +0.00065 −0.00065, i 87.74 +0.13 −0.13°, b 0.777 +0.026 −0.035, a/R★ 19.69 +0.42 −0.61.
+
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 578 m/s, mass < 7.087 M Jup (95%), e held.
 
 ![Kepler-127 b folded, Kepler](figures/Kepler-127_b_kepler_fold.svg)
 
@@ -30,10 +32,10 @@ Kepler: too shallow to time transit by transit; all 85 transits folded at one pe
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 9 | not recovered (fold SNR 4.15) | — | — | — | — | — | — | — | not run |
+| TESS | 9 | not recovered (fold SNR 4.17) | — | — | — | — | — | — | — | not run |
 | Kepler | 41 | 40 | 6.09 | 0.01662 +0.00016 −0.00015 | 89.55 +0.26 −0.22 | 0.246 +0.108 −0.143 | 31.57 +0.78 −1.11 | 7.015 +0.033 −0.030 | 276 +5 −5 | ok, 40 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.15; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.17; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 26 windows (the model integrates over the longer exposure).
 
@@ -45,7 +47,9 @@ Period change (not significant): 32870 ± 13500 ms/yr (ΔBIC -25.48).
 
 ![O − C of Kepler-127 c](figures/Kepler-127_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.693 +0.045 −0.063 g/cm³, every a/R★ from it): Rp/R★ 0.01590 +0.00028 −0.00029, i 89.62 +0.24 −0.23°, b 0.211 +0.119 −0.131, a/R★ 31.63 +0.68 −0.99.
+
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 854 m/s, mass < 15.14 M Jup (95%), e held.
 
 ![Kepler-127 c folded, Kepler](figures/Kepler-127_c_kepler_fold.svg)
 
@@ -68,7 +72,9 @@ Period change (not significant): -63350 ± 33100 ms/yr (ΔBIC -5.323).
 
 ![O − C of Kepler-127 d](figures/Kepler-127_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.693 +0.045 −0.063 g/cm³, every a/R★ from it): Rp/R★ 0.01759 +0.00024 −0.00026, i 89.26 +0.05 −0.07°, b 0.570 +0.036 −0.031, a/R★ 44.25 +0.95 −1.38.
+
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 712.8 m/s, mass < 15.08 M Jup (95%), e held.
 
 ![Kepler-127 d folded, Kepler](figures/Kepler-127_d_kepler_fold.svg)
 
