@@ -1,6 +1,6 @@
 # Kepler-665
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
 
 ## Data
 
@@ -22,7 +22,7 @@ Kepler: too shallow to time transit by transit; all 69 transits folded at one pe
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-665 b folded, Kepler](figures/Kepler-665_b_kepler_fold.svg)
 
