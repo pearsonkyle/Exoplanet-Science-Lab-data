@@ -1,6 +1,6 @@
 # Kepler-1311
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,15 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 112 | folded (SNR 13.7) | — | 0.00774 +0.00036 −0.00035 | 88.05 +0.77 −0.55 | 0.439 +0.101 −0.167 | 12.69 +0.60 −0.54 | 6.078 +0.311 −0.242 | 60 +6 −5 | ok, 112 windows |
+| Kepler | 112 | folded (SNR 13.8) | — | 0.00773 +0.00032 −0.00034 | 88.10 +0.80 −0.57 | 0.421 +0.105 −0.167 | 12.69 +0.52 −0.54 | 6.131 +0.309 −0.234 | 60 +5 −5 | ok, 112 windows |
 
-Kepler: too shallow to time transit by transit; all 123 transits folded at one period: T0 2455688.06109 ± 0.00534, P 11.1727770 ± 0.000141 d, 57.9 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 123 transits folded at one period: T0 2455688.06109 ± 0.00534, P 11.1727770 ± 0.000141 d, 58.4 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.317 +0.025 −0.022 g/cm³, every a/R★ from it): Rp/R★ 0.00794 +0.00049 −0.00054, i 88.58 +0.94 −0.96°, b 0.315 +0.216 −0.209, a/R★ 12.79 +0.32 −0.30.
+
+**Transits and velocities in one fit** (37 velocities: Gaia RVS, 37): the sets are too coarse for this planet: K < 3473 m/s, mass < 40.8 M Jup (95%), e held.
 
 ![Kepler-1311 b folded, Kepler](figures/Kepler-1311_b_kepler_fold.svg)
 
@@ -26,15 +28,17 @@ Kepler: too shallow to time transit by transit; all 123 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 493 | folded (SNR 21.1) | — | 0.00748 +0.00028 −0.00025 | 87.01 +1.99 −2.04 | 0.246 +0.155 −0.163 | 4.68 +0.16 −0.18 | 4.040 +0.137 −0.133 | 56 +4 −4 | ok, 244 windows |
+| Kepler | 493 | folded (SNR 21.2) | — | 0.00744 +0.00026 −0.00027 | 87.44 +1.69 −2.03 | 0.210 +0.158 −0.139 | 4.66 +0.14 −0.17 | 4.091 +0.136 −0.144 | 55 +4 −4 | ok, 245 windows |
 
-Kepler: too shallow to time transit by transit; all 533 transits folded at one period: T0 2455688.69836 ± 0.00359, P 2.5357387 ± 0.0000215 d, 53.7 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 533 transits folded at one period: T0 2455688.69836 ± 0.00359, P 2.5357387 ± 0.0000215 d, 53.8 ppm in the fold.
 
-Kepler fit: 244 of 487 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 245 of 490 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.317 +0.025 −0.022 g/cm³, every a/R★ from it): Rp/R★ 0.00866 +0.00052 −0.00055, i 85.17 +3.08 −2.25°, b 0.405 +0.178 −0.258, a/R★ 4.76 +0.12 −0.11.
+
+**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the sets are too coarse for this planet: K < 3249 m/s, mass < 23.25 M Jup (95%), e held.
 
 ![Kepler-1311 c folded, Kepler](figures/Kepler-1311_c_kepler_fold.svg)
 
@@ -48,7 +52,9 @@ Kepler fit: 244 of 487 windows fitted (one in 2), to keep the fit under 60000 po
 
 ![O − C of Kepler-1311 d](figures/Kepler-1311_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.317 +0.025 −0.022 g/cm³, every a/R★ from it): Rp/R★ 0.05271 +0.00038 −0.00039, i 89.45 +0.02 −0.02°, b 0.834 +0.010 −0.011, a/R★ 86.77 +2.19 −2.07.
+
+**Transits and velocities in one fit** (37 velocities: Gaia RVS, 37): the sets are too coarse for this planet: K < 4010 m/s, mass < 126.1 M Jup (95%), e held.
 
 ![Kepler-1311 d folded, Kepler](figures/Kepler-1311_d_kepler_fold.svg)
 

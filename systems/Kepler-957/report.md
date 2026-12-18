@@ -1,6 +1,6 @@
 # Kepler-957
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -26,7 +26,7 @@ Strongest period in the O − C: 23.555 d, half-amplitude 2.29 ± 0.291 min (a s
 
 ![O − C of Kepler-957 b](figures/Kepler-957_b_oc.svg)
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-957 b folded, Kepler](figures/Kepler-957_b_kepler_fold.svg)
 

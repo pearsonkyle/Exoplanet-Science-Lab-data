@@ -1,6 +1,6 @@
 # Kepler-1313
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 51 | not recovered (fold SNR 5.53) | — | — | — | — | — | — | — | not run |
+| TESS | 51 | not recovered | — | — | — | — | — | — | — | not run |
 | Kepler | 325 | 275 | 5.01 | 0.02265 +0.00028 −0.00031 | 86.11 +0.18 −0.20 | 0.838 +0.012 −0.012 | 12.36 +0.40 −0.43 | 1.391 +0.018 −0.016 | 513 +13 −14 | ok, 275 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.53; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either.
 
 **All missions on one line:** 275 times over 3.9 yr; T0 2455715.920024 ± 0.000189, P 3.83308825 ± 1.6e-6 d; χ²ᵣ 1.136, scatter 7.792 min (median error 5.01 min). No flag.
 
@@ -26,7 +26,7 @@ Period change (not significant): -198.8 ± 289 ms/yr (ΔBIC 5.079).
 
 ![O − C of Kepler-1313 b](figures/Kepler-1313_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (41 velocities: Gaia RVS, 41): the sets are too coarse for this planet: K < 842.2 m/s, mass < 6.126 M Jup (95%), e held.
 
 ![Kepler-1313 b folded, Kepler](figures/Kepler-1313_b_kepler_fold.svg)
 

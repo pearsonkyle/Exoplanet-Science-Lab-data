@@ -1,6 +1,6 @@
 # Kepler-131
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -28,7 +28,9 @@ Period change (not significant): 2003 ± 1650 ms/yr (ΔBIC 2.211).
 
 ![O − C of Kepler-131 b](figures/Kepler-131_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.414 +0.178 −0.150 g/cm³, every a/R★ from it): Rp/R★ 0.02097 +0.00031 −0.00030, i 88.31 +0.11 −0.10°, b 0.794 +0.017 −0.019, a/R★ 26.85 +1.08 −0.98.
+
+**Transits and velocities in one fit** (39 velocities: Gaia RVS, 39): the sets are too coarse for this planet: K < 527.7 m/s, mass < 6.681 M Jup (95%), e held. The catalogue: K 3.95 m/s, 0.051 M Jup, e 0.
 
 ![Kepler-131 b folded, Kepler](figures/Kepler-131_b_kepler_fold.svg)
 
@@ -37,15 +39,17 @@ Period change (not significant): 2003 ± 1650 ms/yr (ΔBIC 2.211).
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 8 | not recovered (fold SNR 1.82) | — | — | — | — | — | — | — | not run |
-| Kepler | 45 | folded (SNR 11.3) | — | 0.00662 +0.00041 −0.00037 | 89.35 +0.31 −0.26 | 0.415 +0.165 −0.187 | 36.57 +1.41 −1.34 | 4.909 +0.238 −0.497 | 44 +6 −5 | ok, 47 windows |
+| Kepler | 45 | folded (SNR 11) | — | 0.00657 +0.00041 −0.00034 | 89.37 +0.34 −0.27 | 0.400 +0.170 −0.212 | 36.64 +1.33 −1.27 | 4.935 +0.243 −0.500 | 43 +6 −4 | ok, 47 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.82; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 54 transits folded at one period: T0 2455676.37868 ± 0.00483, P 25.5172946 ± 0.00029 d, 40.4 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 54 transits folded at one period: T0 2455676.37868 ± 0.00507, P 25.5174689 ± 0.000305 d, 39.4 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.414 +0.178 −0.150 g/cm³, every a/R★ from it): Rp/R★ 0.00835 +0.00122 −0.00104, i 88.97 +0.44 −0.27°, b 0.658 +0.170 −0.276, a/R★ 36.51 +1.48 −1.33.
+
+**Transits and velocities in one fit** (39 velocities: Gaia RVS, 39): the sets are too coarse for this planet: K < 1034 m/s, mass < 15.46 M Jup (95%), e held. The catalogue: K 3.58 m/s, 0.026 M Jup, e 0.
 
 ![Kepler-131 c folded, Kepler](figures/Kepler-131_c_kepler_fold.svg)
 

@@ -1,0 +1,337 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "TIC 139702105",
+ "tic": 139702105,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5555,
+   "lo": 5522,
+   "hi": 5588
+  },
+  "rstar": {
+   "value": 1.137,
+   "lo": 1.125,
+   "hi": 1.15
+  },
+  "lum": {
+   "value": 1.093,
+   "lo": 1.078,
+   "hi": 1.109
+  },
+  "scatter_mag": 0.0043,
+  "notes": [
+   "Distance 92.4 pc: some dust is likely; extinction up to 0.05 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/139702105.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 139702105",
+   "files": [
+    {
+     "part": 5,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2018319095959-s0005-0000000139702105-0125-s_lc.fits"
+    },
+    {
+     "part": 32,
+     "author": "TESS-SPOC",
+     "cadence_s": 600,
+     "name": "hlsp_tess-spoc_tess_phot_0000000139702105-s0032_tess_v1_lc.fits"
+    },
+    {
+     "part": 98,
+     "author": "QLP",
+     "cadence_s": 200,
+     "name": "hlsp_qlp_tess_ffi_s0098-0000000139702105_tess_v01_llc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 3,
+    "points": 44878,
+    "bytes": 333558,
+    "from": 2458438.125097555,
+    "to": 2461045.90045538
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "TIC 139702105 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 16,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 3,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.01838,
+      "ars": 27.1,
+      "inc": 90
+     },
+     "ephemeris": null,
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 16,
+      "rprs": {
+       "value": 0.01995403,
+       "lo": 0.01897124,
+       "hi": 0.0209836
+      },
+      "inc": {
+       "value": 86.1921,
+       "lo": 85.8933,
+       "hi": 86.4664
+      },
+      "b": {
+       "value": 0.8583,
+       "lo": 0.83619,
+       "hi": 0.87925
+      },
+      "ars": {
+       "value": 12.8948,
+       "lo": 12.2214,
+       "hi": 13.6068
+      },
+      "t14_h": {
+       "value": 2.23233,
+       "lo": 2.13898,
+       "hi": 2.33312
+      },
+      "depth_ppm": {
+       "value": 398.163,
+       "lo": 359.908,
+       "hi": 440.312
+      },
+      "per": {
+       "value": 6.8360073148,
+       "lo": 6.8359938968,
+       "hi": 6.8360196046
+      },
+      "t0": {
+       "value": 2459744.01334,
+       "lo": 2459744.01141,
+       "hi": 2459744.01523
+      },
+      "warnings": []
+     },
+     "shallow": {
+      "mode": "folded",
+      "fold_snr": 12.6,
+      "fold_depth_ppm": 351,
+      "transits": 18,
+      "ephemeris": {
+       "t0": 2459744.012574,
+       "per": 6.8360038,
+       "t0_err": 0.00175,
+       "per_err": 0.0000159
+      }
+     },
+     "fold_rms_ppm": 78.9
+    }
+   ],
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 18,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 18,
+      "rms": 523,
+      "jitter": 346
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 72.1,
+     "lo": 17.74,
+     "hi": 184.6,
+     "upper95": 272.6
+    },
+    "mplanet": {
+     "value": 0.6178,
+     "lo": 0.1581,
+     "hi": 1.624,
+     "upper95": 2.453
+    },
+    "mplanet_earth": {
+     "value": 196.4,
+     "lo": 50.24,
+     "hi": 516.2,
+     "upper95": 779.8
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.02006,
+     "lo": 0.018959,
+     "hi": 0.021017
+    },
+    "inc": {
+     "value": 86.18,
+     "lo": 85.92,
+     "hi": 86.47
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0207,
+     "ecc": null,
+     "omega": null
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 2.45 M Jup at 95%."
+    ]
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 44585,
+   "span_days": 2607.73,
+   "white_ppm": 618.7,
+   "floor_snr": 8.13,
+   "pmin": 0.5,
+   "pmax": 69.312,
+   "trial_periods": 25841,
+   "subtracted": [
+    "TIC 139702105 b"
+   ],
+   "strongest": [
+    {
+     "per": 29.51075,
+     "depth_ppm": 4142,
+     "dur_h": 0.992,
+     "snr": 31.49,
+     "transits": 2,
+     "flag": "threshold",
+     "note": "single event: one transit carries 98% of the SNR²; one transit deviates (epoch 87, 18.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 25.0σ; odd/even depths differ by 25.0σ (7672 and 1054 ppm): an eclipsing binary at 59.0215 d?"
+    },
+    {
+     "per": 62.63371,
+     "depth_ppm": 3575,
+     "dur_h": 0.961,
+     "snr": 28.54,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 99% of the SNR²; one transit deviates (epoch 41, 21.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 28.1σ; odd/even depths differ by 28.2σ (7722 and 530 ppm): an eclipsing binary at 125.2674 d?"
+    },
+    {
+     "per": 57.06627,
+     "depth_ppm": 3574,
+     "dur_h": 0.961,
+     "snr": 28.53,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 99% of the SNR²; one transit deviates (epoch 45, 21.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 28.1σ; odd/even depths differ by 28.2σ (7723 and 530 ppm): an eclipsing binary at 114.1325 d?"
+    },
+    {
+     "per": 67.57836,
+     "depth_ppm": 3607,
+     "dur_h": 0.961,
+     "snr": 28.53,
+     "transits": 2,
+     "flag": "untested",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 38, 21.1σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 64.19944,
+     "depth_ppm": 3607,
+     "dur_h": 0.961,
+     "snr": 28.53,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 40, 21.1σ; another planet's transit or a gap's edge?)"
+    }
+   ],
+   "listed": [
+    {
+     "per": 29.51075,
+     "depth_ppm": 4142,
+     "dur_h": 0.992,
+     "snr": 31.49,
+     "transits": 2,
+     "flag": "threshold",
+     "note": "single event: one transit carries 98% of the SNR²; one transit deviates (epoch 87, 18.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 25.0σ; odd/even depths differ by 25.0σ (7672 and 1054 ppm): an eclipsing binary at 59.0215 d?"
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00006415151420576677,
+     "depth_flag": 0.00003614169814409395
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00007272979681780826,
+     "depth_flag": 0.00004097453341848353
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00008300902359390553,
+     "depth_flag": 0.000046765647095158046
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00009385242739508992,
+     "depth_flag": 0.00005287460698314925
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00010775929427678546,
+     "depth_flag": 0.000060709461564386176
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00011581855350429641,
+     "depth_flag": 0.00006524988929819517
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0001226473333939282,
+     "depth_flag": 0.0000690970892360159
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00013248692707123891,
+     "depth_flag": 0.00007464052229365573
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00013563440007066603,
+     "depth_flag": 0.00007641374651868509
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00015272598713264875,
+     "depth_flag": 0.00008604280965219648
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00016969436706453612,
+     "depth_flag": 0.00009560246031804853
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0001955405547129999,
+     "depth_flag": 0.00011016369279605628
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

@@ -1,6 +1,6 @@
 # Kepler-937
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -22,7 +22,7 @@ Period change (not significant): 103900 ± 92000 ms/yr (ΔBIC 1.124).
 
 ![O − C of Kepler-937 b](figures/Kepler-937_b_oc.svg)
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-937 b folded, Kepler](figures/Kepler-937_b_kepler_fold.svg)
 

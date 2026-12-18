@@ -1,6 +1,6 @@
 # Kepler-925
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,13 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 41 | folded (SNR 18.5) | — | 0.02703 +0.00098 −0.00089 | 89.38 +0.08 −0.07 | 0.635 +0.050 −0.058 | 58.33 +2.59 −2.46 | 3.576 +0.117 −0.113 | 730 +54 −47 | ok, 40 windows |
+| Kepler | 41 | folded (SNR 18.5) | — | 0.02753 +0.00090 −0.00091 | 89.35 +0.08 −0.07 | 0.656 +0.046 −0.054 | 57.83 +2.47 −2.28 | 3.525 +0.123 −0.107 | 758 +50 −49 | ok, 40 windows |
 
 Kepler: too shallow to time transit by transit; all 43 transits folded at one period: T0 2455681.73872 ± 0.00302, P 33.8679446 ± 0.000243 d, 659 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-925 b folded, Kepler](figures/Kepler-925_b_kepler_fold.svg)
 

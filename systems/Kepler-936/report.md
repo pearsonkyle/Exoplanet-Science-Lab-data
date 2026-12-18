@@ -1,6 +1,6 @@
 # Kepler-936
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,13 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 128 | folded (SNR 18.1) | — | 0.01400 +0.00075 −0.00070 | 88.53 +0.56 −0.43 | 0.583 +0.111 −0.189 | 22.69 +2.31 −2.01 | 2.942 +0.165 −0.154 | 196 +21 −19 | ok, 126 windows |
+| Kepler | 128 | folded (SNR 18.1) | — | 0.01446 +0.00066 −0.00063 | 88.43 +0.51 −0.42 | 0.625 +0.091 −0.169 | 22.75 +2.74 −2.13 | 2.835 +0.141 −0.130 | 209 +19 −18 | ok, 128 windows |
 
 Kepler: too shallow to time transit by transit; all 137 transits folded at one period: T0 2455695.50044 ± 0.00226, P 10.5614112 ± 0.0000567 d, 191 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-936 b folded, Kepler](figures/Kepler-936_b_kepler_fold.svg)
 

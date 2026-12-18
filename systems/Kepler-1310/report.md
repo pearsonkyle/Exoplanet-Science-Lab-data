@@ -1,6 +1,6 @@
 # Kepler-1310
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 255 | part by part | — | 0.02961 +0.00013 −0.00028 | 88.64 +0.97 −1.58 | 0.082 +0.097 −0.058 | 3.45 +0.14 −0.14 | 1.558 +0.069 −0.065 | 877 +8 −17 | ok, 255 windows |
-| Kepler | 1519 | folded (SNR 37.3) | — | — | — | — | — | — | — | no windows, 0 windows |
+| TESS | 255 | part by part | — | 0.02957 +0.00016 −0.00032 | 88.55 +1.04 −1.56 | 0.087 +0.096 −0.063 | 3.46 +0.15 −0.14 | 1.552 +0.070 −0.069 | 874 +10 −19 | ok, 255 windows |
+| Kepler | 1519 | folded (SNR 37.4) | — | 0.01449 +0.00034 −0.00039 | 81.74 +1.65 −1.39 | 0.529 +0.070 −0.089 | 3.68 +0.16 −0.14 | 1.243 +0.039 −0.035 | 210 +10 −11 | ok, 1497 windows |
 
-TESS: too shallow to time transit by transit; each part searched for its local period and phase: T0 2459433.30507 ± null, P 0.6771805 ± 0.0000129 d, 655 ppm in the fold.
+TESS: too shallow to time transit by transit; each part searched for its local period and phase: T0 2459433.30377 ± null, P 0.6771814 ± 0.0000136 d, 650 ppm in the fold.
 
 Kepler: too shallow to time transit by transit; all 1633 transits folded at one period: T0 2455677.80098 ± 0.00107, P 0.6793352 ± 0.00000177 d, 203 ppm in the fold.
 
@@ -24,9 +24,11 @@ TESS fit: rprs sits at the edge of its prior.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (12 velocities: Gaia RVS, 12): the sets are too coarse for this planet: K < 23200 m/s, mass < 101.4 M Jup (95%), e held.
 
 ![Kepler-1310 b folded, TESS](figures/Kepler-1310_b_tess_fold.svg)
+
+![Kepler-1310 b folded, Kepler](figures/Kepler-1310_b_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

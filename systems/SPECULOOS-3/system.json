@@ -1,0 +1,229 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "SPECULOOS-3",
+ "tic": 230741378,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 2611,
+   "lo": 2571,
+   "hi": 2640
+  },
+  "rstar": {
+   "value": 0.141,
+   "lo": 0.1374,
+   "hi": 0.1454
+  },
+  "lum": {
+   "value": 0.0008405,
+   "lo": 0.0008231,
+   "hi": 0.0008569
+  },
+  "scatter_mag": 0.046,
+  "notes": [
+   "Distance 16.8 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/230741378.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 230741378",
+   "files": [
+    {
+     "part": 41,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021204101404-s0041-0000000230741378-0212-s_lc.fits"
+    },
+    {
+     "part": 55,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2022217014003-s0055-0000000230741378-0242-s_lc.fits"
+    },
+    {
+     "part": 75,
+     "author": "QLP",
+     "cadence_s": 200,
+     "name": "hlsp_qlp_tess_ffi_s0075-0000000230741378_tess_v02_llc.fits"
+    },
+    {
+     "part": 82,
+     "author": "QLP",
+     "cadence_s": 200,
+     "name": "hlsp_qlp_tess_ffi_s0082-0000000230741378_tess_v01_llc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 4,
+    "points": 53010,
+    "bytes": 448403,
+    "from": 2459419.9930995954,
+    "to": 2460559.2484646253
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "SPECULOOS-3 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 130,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 4,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.08407,
+      "ars": 13.07,
+      "inc": 89.88
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 5.47,
+      "fold_depth_ppm": 6030,
+      "transits": 0,
+      "ephemeris": null
+     }
+    }
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 52783,
+   "span_days": 1139.22,
+   "white_ppm": 18370,
+   "floor_snr": 7.69,
+   "pmin": 0.5,
+   "pmax": 64.843,
+   "trial_periods": 55959,
+   "subtracted": [
+    "SPECULOOS-3 b"
+   ],
+   "strongest": [
+    {
+     "per": 0.5071131,
+     "depth_ppm": 9923,
+     "dur_h": 0.822,
+     "snr": 16,
+     "transits": 186,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 3.2; secondary eclipse at phase 0.169, 86% of the transit's depth (SNR 13.9): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 0.6764639,
+     "depth_ppm": 10090,
+     "dur_h": 0.979,
+     "snr": 15.21,
+     "transits": 135,
+     "flag": "unstable",
+     "note": "inconsistent depths: χ²/dof 3.7; secondary eclipse at phase 0.875, 94% of the transit's depth (SNR 14.4): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 0.5916337,
+     "depth_ppm": 9077,
+     "dur_h": 0.861,
+     "snr": 13.84,
+     "transits": 160,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 2.7; secondary eclipse at phase 0.859, 98% of the transit's depth (SNR 13.7): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 1.267781,
+     "depth_ppm": 12930,
+     "dur_h": 0.888,
+     "snr": 13.79,
+     "transits": 74,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 3.3; secondary eclipse at phase 0.870, 92% of the transit's depth (SNR 12.7): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 0.7610185,
+     "depth_ppm": 9782,
+     "dur_h": 0.795,
+     "snr": 12.78,
+     "transits": 124,
+     "flag": "unstable",
+     "note": "inconsistent depths: χ²/dof 3.0; secondary eclipse at phase 0.776, 90% of the transit's depth (SNR 11.4): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.007139880577148602,
+     "depth_flag": 0.004022467930787945
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.008010364613876574,
+     "depth_flag": 0.004512881472606521
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00914988561982901,
+     "depth_flag": 0.005154865137931837
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.010426290026684257,
+     "depth_flag": 0.005873966212216483
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.012092008642132206,
+     "depth_flag": 0.00681239923500406
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.01313351393175642,
+     "depth_flag": 0.007399162778454322
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.01406544470721762,
+     "depth_flag": 0.007924194201249363
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.013412502844806471,
+     "depth_flag": 0.007556339630876886
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.015807348394170976,
+     "depth_flag": 0.00890554839108224
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.015721868314245685,
+     "depth_flag": 0.008857390599575033
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0161340763601731,
+     "depth_flag": 0.009089620484604564
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.02522192279560276,
+     "depth_flag": 0.014209533969353668
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1313",
  "tic": 63213622,
  "star": {
@@ -85,8 +85,8 @@
     "parts": 8,
     "points": 147342,
     "bytes": 1166860,
-    "from": 2459390.6558043067,
-    "to": 2460559.2478390117
+    "from": 2459390.655804,
+    "to": 2460559.247839
    }
   },
   {
@@ -227,11 +227,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 22,
+    "parts": 17,
     "points": 414911,
     "bytes": 3216972,
-    "from": 2454953.5390398004,
-    "to": 2456390.96883784
+    "from": 2454953.53904,
+    "to": 2456390.968838
    }
   }
  ],
@@ -255,11 +255,7 @@
      "ephemeris": null,
      "fit": null,
      "shallow": {
-      "mode": "none",
-      "fold_snr": 5.53,
-      "fold_depth_ppm": 519,
-      "transits": 0,
-      "ephemeris": null
+      "mode": "not run"
      }
     },
     {
@@ -381,9 +377,61 @@
     "q_star_lower95": 0.46
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 41,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 41,
+      "rms": 2250,
+      "jitter": 1150
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 257.3,
+     "lo": 58.21,
+     "hi": 563.6,
+     "upper95": 842.2
+    },
+    "mplanet": {
+     "value": 1.892,
+     "lo": 0.4321,
+     "hi": 4.073,
+     "upper95": 6.126
+    },
+    "mplanet_earth": {
+     "value": 601.3,
+     "lo": 137.3,
+     "hi": 1294,
+     "upper95": 1947
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.022621,
+     "lo": 0.022084,
+     "hi": 0.023135
+    },
+    "inc": {
+     "value": 86.07,
+     "lo": 85.88,
+     "hi": 86.28
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0118,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "40 of 275 windows fitted (one in 7), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.0σ): the mass is an upper limit, 6.13 M Jup at 95%."
     ]
    }
   }
