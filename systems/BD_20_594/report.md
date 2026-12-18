@@ -1,6 +1,6 @@
 # BD+20 594
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,11 +14,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 1 | not recovered (fold SNR 4.53) | — | — | — | — | — | — | — | not run |
-| K2 | 2 | 2 | 5.02 | 0.02421 +0.00064 −0.00057 | 89.08 +0.09 −0.08 | 0.705 +0.034 −0.042 | 44.12 +2.04 −1.79 | 5.367 +0.121 −0.124 | 586 +31 −27 | ok, 2 windows |
+| K2 | 2 | 2 | 5.02 | 0.02435 +0.00059 −0.00056 | 89.05 +0.07 −0.07 | 0.716 +0.027 −0.032 | 43.40 +1.59 −1.45 | 5.378 +0.118 −0.120 | 593 +29 −27 | ok, 2 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.53; 7.1 and above the same search at other phases are needed).
 
 **Timing:** 2 times: too few for a line.
+
+**Transits and velocities in one fit** (43 velocities: HARPS post-2015, 28; ESPRESSO18 SINGLEHR11 · DRS 3.3.10, 11; ESPRESSO19 SINGLEHR11 · DRS 3.3.10, 4; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 5.811 m/s, mass < 0.05828 M Jup (95%), e 0.409 +0.250 −0.207 (consistent with zero: under 0.808 at 95%). The catalogue: K 1.08 m/s, 0.01636103 M Jup, e 0.
 
 ![BD+20 594 b folded, K2](figures/BD_20_594_b_k2_fold.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-1315
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,27 +13,39 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 55 | not recovered (fold SNR 1.74) | — | — | — | — | — | — | — | not run |
-| Kepler | 1576 | folded (SNR 50.5) | — | — | — | — | — | — | — | no windows, 0 windows |
+| TESS | 55 | not recovered (fold SNR 1.68) | — | — | — | — | — | — | — | not run |
+| Kepler | 1576 | folded (SNR 50.5) | — | 0.01648 +0.00032 −0.00032 | 88.51 +1.04 −1.48 | 0.119 +0.118 −0.083 | 4.62 +0.11 −0.10 | 1.412 +0.030 −0.033 | 271 +11 −11 | ok, 1570 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.74; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.68; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 1698 transits folded at one period: T0 2455694.49001 ± 0.00121, P 0.8433790 ± 0.00000243 d, 278 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 1698 transits folded at one period: T0 2455694.49001 ± 0.00121, P 0.8433790 ± 0.00000243 d, 277 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.578 +0.214 −0.191 g/cm³, every a/R★ from it): Rp/R★ 0.01675 +0.00042 −0.00036, i 88.59 +1.00 −1.38°, b 0.114 +0.112 −0.080, a/R★ 4.59 +0.12 −0.12.
+
+**Velocities:** no velocities.
+
+![Kepler-1315 b folded, Kepler](figures/Kepler-1315_b_kepler_fold.svg)
 
 ## Kepler-1315 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 8 | not recovered (fold SNR 2.6) | — | — | — | — | — | — | — | not run |
-| Kepler | 205 | folded (SNR 24.1) | — | — | — | — | — | — | — | no windows, 0 windows |
+| TESS | 8 | not recovered (fold SNR 2.62) | — | — | — | — | — | — | — | not run |
+| Kepler | 205 | folded (SNR 24.1) | — | 0.01988 +0.00064 −0.00069 | 87.74 +0.19 −0.16 | 0.749 +0.033 −0.041 | 18.98 +0.79 −0.68 | 1.831 +0.087 −0.075 | 395 +26 −27 | ok, 204 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.6; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.62; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 220 transits folded at one period: T0 2455696.32949 ± 0.00135, P 6.5660431 ± 0.000021 d, 350 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.578 +0.214 −0.191 g/cm³, every a/R★ from it): Rp/R★ 0.02022 +0.00058 −0.00060, i 87.50 +0.12 −0.11°, b 0.785 +0.022 −0.026, a/R★ 18.04 +0.49 −0.46.
+
+**Velocities:** no velocities.
+
+![Kepler-1315 c folded, Kepler](figures/Kepler-1315_c_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

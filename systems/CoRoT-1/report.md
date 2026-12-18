@@ -1,6 +1,6 @@
 # CoRoT-1
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 41 | 41 | 2.12 | 0.14032 +0.00142 −0.00151 | 84.55 +1.00 −1.00 | 0.462 +0.066 −0.072 | 4.86 +0.16 −0.17 | 2.502 +0.025 −0.028 | 19688 +400 −420 | ok, 41 windows |
+| TESS | 41 | 41 | 2.12 | 0.14126 +0.00131 −0.00130 | 83.65 +0.78 −0.75 | 0.521 +0.045 −0.051 | 4.71 +0.14 −0.14 | 2.521 +0.025 −0.026 | 19954 +371 −365 | ok, 41 windows |
 
 **All missions on one line:** 41 times over 6.1 yr; T0 2459378.975782 ± 0.000229, P 1.50896825 ± 4.0e-7 d; χ²ᵣ 0.7773, scatter 1.865 min (median error 2.12 min). No flag.
 
@@ -21,6 +21,12 @@ No period stands out in the O − C.
 Period change (not significant): 6.196 ± 41.7 ms/yr (ΔBIC 3.692).
 
 ![O − C of CoRoT-1 b](figures/CoRoT-1_b_oc.svg)
+
+**Transits and velocities in one fit** (48 velocities: SOPHIE · Barge 2008, 9; HARPS03 · DRS 3.3.6, 39; left out as too coarse for this planet: Gaia RVS): K 197.10 +3.70 −4.00 m/s, mass 1.1230 +0.0900 −0.0880 M Jup (356.9 M⊕), e 0.024 +0.013 −0.012 (consistent with zero: under 0.0473 at 95%). The catalogue: K 188 m/s, 1.03 M Jup, e 0.
+
+**Long baseline:** 43 times over 15.13 yr (literature 2, TESS 41): dP/dt -10.79 ± 6.35 ms/yr (ΔBIC 0.8699). No flag; Q′★ above 2.7e+4 (95%) if the planet raises the tide.
+
+![All published times of CoRoT-1 b](figures/CoRoT-1_b_baseline.svg)
 
 ![CoRoT-1 b folded, TESS](figures/CoRoT-1_b_tess_fold.svg)
 

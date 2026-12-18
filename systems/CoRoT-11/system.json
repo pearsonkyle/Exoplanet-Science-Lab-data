@@ -1,9 +1,33 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "CoRoT-11",
  "tic": 110178537,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5833,
+   "lo": 5587,
+   "hi": 6207
+  },
+  "rstar": {
+   "value": 1.665,
+   "lo": 1.582,
+   "hi": 1.744
+  },
+  "lum": {
+   "value": 2.865,
+   "lo": 2.508,
+   "hi": 3.417
+  },
+  "scatter_mag": 0.061,
+  "notes": [
+   "Distance 652 pc: some dust is likely; extinction up to 0.65 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "1 Gaia source within 6\" and 3 mag of the star: 2MASS and WISE may include it."
+  ],
+  "file": "stars/110178537.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -113,6 +137,99 @@
     "periodic": null,
     "quadratic": null,
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 5,
+    "span_years": 0.05737,
+    "groups": {
+     "TESS": 5
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 5 over 0.1"
+    ],
+    "per": 2.9933745795946987,
+    "per_err": 0.000438,
+    "t0": 2460493.4160380475,
+    "t0_err": 0.00122,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 15,
+    "sets": [
+     {
+      "name": "HARPS03 EGGS · DRS 3.3.6",
+      "n": 8,
+      "rms": 10700,
+      "jitter": 14000
+     },
+     {
+      "name": "HARPS03 · DRS 3.3.6",
+      "n": 7,
+      "rms": 773,
+      "jitter": 1140
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 677.8,
+     "lo": 194.3,
+     "hi": 1641,
+     "upper95": 3575
+    },
+    "mplanet": {
+     "value": 5.32,
+     "lo": 1.534,
+     "hi": 12.56,
+     "upper95": 23.87
+    },
+    "mplanet_earth": {
+     "value": 1691,
+     "lo": 487.5,
+     "hi": 3991,
+     "upper95": 7587
+    },
+    "ecc": {
+     "value": 0.269,
+     "lo": 0.0636,
+     "hi": 0.584,
+     "upper95": 0.712
+    },
+    "omega": {
+     "value": 10.34,
+     "lo": -65.53,
+     "hi": 149.6
+    },
+    "rprs": {
+     "value": 0.12141,
+     "lo": 0.11376,
+     "hi": 0.12677
+    },
+    "inc": {
+     "value": 82.73,
+     "lo": 81.69,
+     "hi": 83.31
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 280,
+     "mass_mjup": 2.33,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 23.9 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.712 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

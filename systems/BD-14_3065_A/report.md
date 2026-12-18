@@ -1,6 +1,6 @@
 # BD-14 3065 A
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): -118.1 ± 147 ms/yr (ΔBIC 2.229).
 
 ![O − C of BD-14 3065 b](figures/BD-14_3065_b_oc.svg)
+
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the amplitude is not measured: K < 5156 m/s, mass < 53 M Jup (95%), e 0.273 +0.041 −0.040, ω 79.8 +19.3 −16.9°. The catalogue: K 1210 m/s, 12.37 M Jup, e 0.066.
 
 ![BD-14 3065 b folded, TESS](figures/BD-14_3065_b_tess_fold.svg)
 

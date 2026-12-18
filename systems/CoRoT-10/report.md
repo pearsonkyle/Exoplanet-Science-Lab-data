@@ -1,6 +1,6 @@
 # CoRoT-10
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 2 | 2 | 5.98 | 0.22088 +0.10260 −0.06902 | 88.15 +0.27 −0.27 | 0.993 +0.127 −0.121 | 28.52 +1.83 −1.81 | 3.273 +0.211 −0.221 | 48787 +55852 −25727 | ok, 2 windows |
+| TESS | 2 | 2 | 5.98 | 0.24027 +0.08691 −0.07805 | 87.87 +0.27 −0.23 | 1.024 +0.104 −0.121 | 25.60 +1.10 −1.05 | 3.588 +0.176 −0.196 | 57732 +49316 −31414 | ok, 2 windows |
 
 TESS fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
 **Timing:** 2 times: too few for a line.
+
+**Transits and velocities in one fit** (35 velocities: HARPS03 · DRS 3.3.6, 32; HARPS15 EGGS · DRS 3.3.6, 3; left out as too coarse for this planet: Gaia RVS): K 239.90 +38.50 −35.70 m/s, mass 2.1770 +0.3260 −0.3120 M Jup (692.0 M⊕), e 0.532 +0.079 −0.097, ω 207.6 +24.4 −17.5°. The catalogue: K 301 m/s, 2.75 M Jup, e 0.53.
 
 ![CoRoT-10 b folded, TESS](figures/CoRoT-10_b_tess_fold.svg)
 

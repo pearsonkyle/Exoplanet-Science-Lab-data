@@ -1,9 +1,33 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "BD-14 3065 A",
  "tic": 293607057,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 7106,
+   "lo": 6763,
+   "hi": 7440
+  },
+  "rstar": {
+   "value": 2.474,
+   "lo": 2.385,
+   "hi": 2.569
+  },
+  "lum": {
+   "value": 13.75,
+   "lo": 11.54,
+   "hi": 15.94
+  },
+  "scatter_mag": 0.026,
+  "notes": [
+   "Gaia's RUWE is 3.508: the astrometry fits a single star poorly (often an unresolved companion); the parallax and the magnitudes may be affected.",
+   "Distance 567 pc: some dust is likely; extinction up to 0.55 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/293607057.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -148,6 +172,94 @@
      "d_bic": 2.229
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 27,
+    "span_years": 6.987,
+    "groups": {
+     "TESS": 27
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 4.288975840077294,
+    "per_err": 0.00000179,
+    "t0": 2460149.8360821926,
+    "t0_err": 0.000359,
+    "quadratic": {
+     "dPdt_ms_yr": -118.1,
+     "err_ms_yr": 148,
+     "d_bic": 2.657,
+     "sigma_min": 0.0394
+    },
+    "q_star": null,
+    "q_star_lower95": 3280
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 15,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 15,
+      "rms": 2430,
+      "jitter": 1690
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 2843,
+     "lo": 1476,
+     "hi": 4200,
+     "upper95": 5156
+    },
+    "mplanet": {
+     "value": 28.79,
+     "lo": 15.08,
+     "hi": 43.36,
+     "upper95": 53
+    },
+    "mplanet_earth": {
+     "value": 9151,
+     "lo": 4791,
+     "hi": 13780,
+     "upper95": 16850
+    },
+    "ecc": {
+     "value": 0.273,
+     "lo": 0.233,
+     "hi": 0.314,
+     "upper95": 0.339
+    },
+    "omega": {
+     "value": 79.79,
+     "lo": 62.88,
+     "hi": 99.1
+    },
+    "rprs": {
+     "value": 0.078777,
+     "lo": 0.077491,
+     "hi": 0.080158
+    },
+    "inc": {
+     "value": 77.12,
+     "lo": 76.01,
+     "hi": 78.05
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 1210,
+     "mass_mjup": 12.37,
+     "ecc": 0.066,
+     "omega": 54
+    },
+    "warnings": [
+     "14 of 27 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (2.1σ): the mass is an upper limit, 53.0 M Jup at 95%."
+    ]
    }
   }
  ],

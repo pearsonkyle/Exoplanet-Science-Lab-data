@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "CoRoT-20",
  "tic": 234825296,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5655,
+   "lo": 5424,
+   "hi": 5803
+  },
+  "rstar": {
+   "value": 1.339,
+   "lo": 1.307,
+   "hi": 1.375
+  },
+  "lum": {
+   "value": 1.615,
+   "lo": 1.41,
+   "hi": 1.771
+  },
+  "scatter_mag": 0.0059,
+  "notes": [
+   "Distance 892 pc: some dust is likely; extinction up to 0.85 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/234825296.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -60,44 +83,44 @@
       "converged": true,
       "windows": 7,
       "rprs": {
-       "value": 0.1268413,
-       "lo": 0.1058789,
-       "hi": 0.1930704
+       "value": 0.2196292,
+       "lo": 0.1594313,
+       "hi": 0.2673989
       },
       "inc": {
-       "value": 87.1305,
-       "lo": 86.7347,
-       "hi": 87.4512
+       "value": 85.8973,
+       "lo": 85.5951,
+       "hi": 86.2187
       },
       "b": {
-       "value": 0.92865,
-       "lo": 0.87074,
-       "hi": 1.0238
+       "value": 1.0742,
+       "lo": 0.99742,
+       "hi": 1.1308
       },
       "ars": {
-       "value": 18.6511,
-       "lo": 17.7701,
-       "hi": 19.7812
+       "value": 14.9256,
+       "lo": 14.3561,
+       "hi": 15.5922
       },
       "t14_h": {
-       "value": 2.43387,
-       "lo": 2.32064,
-       "hi": 2.54185
+       "value": 2.75167,
+       "lo": 2.62981,
+       "hi": 2.88807
       },
       "depth_ppm": {
-       "value": 16088.7,
-       "lo": 11210.3,
-       "hi": 37276.2
+       "value": 48237,
+       "lo": 25418.4,
+       "hi": 71502.2
       },
       "per": {
-       "value": 9.2431737875,
-       "lo": 9.2431489317,
-       "hi": 9.2431968748
+       "value": 9.243165969,
+       "lo": 9.2431412584,
+       "hi": 9.2431934377
       },
       "t0": {
-       "value": 2459582.56687,
-       "lo": 2459582.56464,
-       "hi": 2459582.56903
+       "value": 2459582.56657,
+       "lo": 2459582.56393,
+       "hi": 2459582.56924
       },
       "warnings": [
        "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
@@ -115,9 +138,75 @@
        "per_err": 0.0000228
       }
      },
-     "fold_rms_ppm": 1684.8
+     "fold_rms_ppm": 1824.1
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 16,
+    "sets": [
+     {
+      "name": "HARPS03 · DRS 3.3.6",
+      "n": 16,
+      "rms": 9290,
+      "jitter": 11300
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 13240,
+     "lo": 4962,
+     "hi": 39450,
+     "upper95": 63670
+    },
+    "mplanet": {
+     "value": 104.3,
+     "lo": 41.2,
+     "hi": 270.8,
+     "upper95": 374.3
+    },
+    "mplanet_earth": {
+     "value": 33140,
+     "lo": 13100,
+     "hi": 86070,
+     "upper95": 119000
+    },
+    "ecc": {
+     "value": 0.784,
+     "lo": 0.609,
+     "hi": 0.881,
+     "upper95": 0.915
+    },
+    "omega": {
+     "value": 35.43,
+     "lo": 5.403,
+     "hi": 154.6
+    },
+    "rprs": {
+     "value": 0.093619,
+     "lo": 0.088302,
+     "hi": 0.10225
+    },
+    "inc": {
+     "value": 84.27,
+     "lo": 81.94,
+     "hi": 86.39
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 467,
+     "mass_mjup": 4.3,
+     "ecc": 0.59,
+     "omega": 60.1
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (0.8σ): the mass is an upper limit, 374 M Jup at 95%.",
+     "1 of the star's other planets is not in the velocity model: 16 velocities are too few to place it. The signal is then left in the scatter and the jitter."
+    ]
+   }
   }
  ],
  "residual": [

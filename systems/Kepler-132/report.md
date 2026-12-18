@@ -1,6 +1,6 @@
 # Kepler-132
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,15 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 154 | folded (SNR 35.9) | — | 0.00944 +0.00043 −0.00035 | 87.77 +1.50 −1.46 | 0.491 +0.198 −0.308 | 12.76 +1.57 −2.09 | 3.280 +0.064 −0.083 | 89 +8 −6 | ok, 77 windows |
+| Kepler | 154 | folded (SNR 35.7) | — | 0.00952 +0.00052 −0.00034 | 87.58 +1.53 −1.51 | 0.530 +0.186 −0.305 | 12.49 +1.85 −2.15 | 3.248 +0.083 −0.102 | 91 +10 −6 | ok, 77 windows |
 
-Kepler: too shallow to time transit by transit; all 170 transits folded at one period: T0 2455675.28677 ± 0.00283, P 6.1781487 ± 0.0000422 d, 87.4 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 173 transits folded at one period: T0 2455675.28677 ± 0.00283, P 6.1781487 ± 0.0000422 d, 87.1 ppm in the fold.
 
 Kepler fit: 77 of 153 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.190 +0.337 −0.433 g/cm³, every a/R★ from it): Rp/R★ 0.00994 +0.00068 −0.00068, i 87.33 +0.78 −1.02°, b 0.629 +0.122 −0.156, a/R★ 13.39 +1.16 −1.87 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
 
 **Velocities:** no velocities.
 
@@ -28,13 +30,15 @@ Kepler fit: 77 of 153 windows fitted (one in 2), to keep the fit under 60000 poi
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 148 | folded (SNR 41.7) | — | 0.01057 +0.00039 −0.00035 | 87.71 +1.35 −1.35 | 0.517 +0.176 −0.277 | 12.93 +1.69 −2.03 | 3.286 +0.057 −0.041 | 112 +8 −7 | ok, 74 windows |
+| Kepler | 148 | folded (SNR 42) | — | 0.01049 +0.00040 −0.00029 | 87.85 +1.48 −1.46 | 0.490 +0.197 −0.319 | 13.03 +1.68 −2.09 | 3.328 +0.043 −0.049 | 110 +9 −6 | ok, 74 windows |
 
-Kepler: too shallow to time transit by transit; all 164 transits folded at one period: T0 2455669.79032 ± 0.00293, P 6.4149208 ± 0.0000453 d, 103 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 166 transits folded at one period: T0 2455669.79032 ± 0.00293, P 6.4149208 ± 0.0000453 d, 103 ppm in the fold.
 
 Kepler fit: 74 of 147 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.190 +0.337 −0.433 g/cm³, every a/R★ from it): Rp/R★ 0.01027 +0.00058 −0.00055, i 88.33 +1.06 −1.33°, b 0.403 +0.221 −0.248, a/R★ 13.73 +1.19 −1.92 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
 
 **Velocities:** no velocities.
 
@@ -44,11 +48,13 @@ Kepler fit: 74 of 147 windows fitted (one in 2), to keep the fit under 60000 poi
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 55 | folded (SNR 37.2) | — | 0.01460 +0.00131 −0.00203 | 87.93 +1.08 −0.74 | 0.845 +0.065 −0.240 | 23.41 +11.46 −4.90 | 3.295 +0.093 −0.097 | 213 +40 −55 | ok, 53 windows |
+| Kepler | 55 | folded (SNR 37) | — | 0.01477 +0.00160 −0.00151 | 87.89 +0.77 −1.08 | 0.852 +0.079 −0.134 | 23.18 +7.53 −6.44 | 3.263 +0.103 −0.082 | 218 +50 −42 | ok, 54 windows |
 
-Kepler: too shallow to time transit by transit; all 64 transits folded at one period: T0 2455678.79701 ± 0.00253, P 18.0102495 ± 0.00011 d, 159 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 64 transits folded at one period: T0 2455678.79890 ± 0.00246, P 18.0102021 ± 0.000107 d, 161 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.190 +0.337 −0.433 g/cm³, every a/R★ from it): Rp/R★ 0.01363 +0.00064 −0.00062, i 88.29 +0.23 −0.40°, b 0.819 +0.050 −0.052, a/R★ 27.32 +2.37 −3.82 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
 
 **Velocities:** no velocities.
 
@@ -58,11 +64,13 @@ Kepler: too shallow to time transit by transit; all 64 transits folded at one pe
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 8 | folded (SNR 11.8) | — | 0.01218 +0.00088 −0.00085 | 89.39 +0.17 −0.15 | 0.908 +0.033 −0.068 | 84.68 +24.95 −13.80 | 4.471 +0.191 −0.275 | 148 +22 −20 | ok, 7 windows |
+| Kepler | 8 | folded (SNR 11.6) | — | 0.01219 +0.00086 −0.00071 | 89.39 +0.14 −0.14 | 0.910 +0.029 −0.052 | 84.92 +18.98 −13.64 | 4.432 +0.219 −0.298 | 149 +22 −17 | ok, 7 windows |
 
-Kepler: too shallow to time transit by transit; all 13 transits folded at one period: T0 2455623.65458 ± 0.00393, P 110.2861729 ± 0.00105 d, 104 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 13 transits folded at one period: T0 2455623.65458 ± 0.00399, P 110.2861729 ± 0.00106 d, 103 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.190 +0.337 −0.433 g/cm³, every a/R★ from it): Rp/R★ 0.01232 +0.00088 −0.00079, i 89.44 +0.06 −0.11°, b 0.904 +0.027 −0.027, a/R★ 91.45 +7.95 −12.78 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
 
 **Velocities:** no velocities.
 

@@ -1,6 +1,6 @@
 # CoRoT-24
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -18,6 +18,8 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 **Timing:** no transit could be timed one by one.
 
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
+
 ## CoRoT-24 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
@@ -27,6 +29,8 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.89; 7.1 and above the same search at other phases are needed).
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
 
 ## Search with the known planets subtracted
 

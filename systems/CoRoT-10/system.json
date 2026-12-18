@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "CoRoT-10",
  "tic": 405010127,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 4096,
+   "lo": 4027,
+   "hi": 4168
+  },
+  "rstar": {
+   "value": 0.8907,
+   "lo": 0.8663,
+   "hi": 0.9196
+  },
+  "lum": {
+   "value": 0.2004,
+   "lo": 0.1928,
+   "hi": 0.2099
+  },
+  "scatter_mag": 0.011,
+  "notes": [
+   "Distance 343 pc: some dust is likely; extinction up to 0.30 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/405010127.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -54,55 +77,128 @@
       "converged": true,
       "windows": 2,
       "rprs": {
-       "value": 0.2208773,
-       "lo": 0.1518557,
-       "hi": 0.3234794
+       "value": 0.2402746,
+       "lo": 0.1622283,
+       "hi": 0.3271824
       },
       "inc": {
-       "value": 88.1451,
-       "lo": 87.8758,
-       "hi": 88.4174
+       "value": 87.8739,
+       "lo": 87.6462,
+       "hi": 88.1439
       },
       "b": {
-       "value": 0.99302,
-       "lo": 0.87211,
-       "hi": 1.1202
+       "value": 1.0239,
+       "lo": 0.90339,
+       "hi": 1.1275
       },
       "ars": {
-       "value": 28.5225,
-       "lo": 26.7168,
-       "hi": 30.3514
+       "value": 25.5986,
+       "lo": 24.5468,
+       "hi": 26.6989
       },
       "t14_h": {
-       "value": 3.2726,
-       "lo": 3.0518,
-       "hi": 3.48397
+       "value": 3.5879,
+       "lo": 3.39189,
+       "hi": 3.76436
       },
       "depth_ppm": {
-       "value": 48786.8,
-       "lo": 23060.1,
-       "hi": 104639
+       "value": 57731.9,
+       "lo": 26318,
+       "hi": 107048
       },
       "per": {
-       "value": 13.228868105,
-       "lo": 13.223774424,
-       "hi": 13.235906485
+       "value": 13.229512316,
+       "lo": 13.224021521,
+       "hi": 13.236277673
       },
       "t0": {
-       "value": 2460509.50761,
-       "lo": 2460509.50449,
-       "hi": 2460509.5119
+       "value": 2460509.50773,
+       "lo": 2460509.50446,
+       "hi": 2460509.51251
       },
       "warnings": [
        "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
       ]
      },
-     "fold_rms_ppm": 5336.5
+     "fold_rms_ppm": 5651.6
     }
    ],
    "timing": {
     "status": "too few",
     "n": 2
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 35,
+    "sets": [
+     {
+      "name": "HARPS03 · DRS 3.3.6",
+      "n": 32,
+      "rms": 108,
+      "jitter": 122
+     },
+     {
+      "name": "HARPS15 EGGS · DRS 3.3.6",
+      "n": 3,
+      "rms": 99.6,
+      "jitter": 242
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 239.9,
+     "lo": 204.2,
+     "hi": 278.4,
+     "upper95": 309.4
+    },
+    "mplanet": {
+     "value": 2.177,
+     "lo": 1.865,
+     "hi": 2.503,
+     "upper95": 2.714
+    },
+    "mplanet_earth": {
+     "value": 692,
+     "lo": 592.9,
+     "hi": 795.7,
+     "upper95": 862.5
+    },
+    "ecc": {
+     "value": 0.532,
+     "lo": 0.435,
+     "hi": 0.611,
+     "upper95": 0.67
+    },
+    "omega": {
+     "value": -152.4,
+     "lo": -169.9,
+     "hi": -128
+    },
+    "rprs": {
+     "value": 0.14756,
+     "lo": 0.12528,
+     "hi": 0.20854
+    },
+    "inc": {
+     "value": 87.9,
+     "lo": 87.54,
+     "hi": 88.2
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 301,
+     "mass_mjup": 2.75,
+     "ecc": 0.53,
+     "omega": 218.9
+    },
+    "warnings": [
+     "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
+    ]
    }
   }
  ],

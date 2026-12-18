@@ -1,0 +1,1423 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "TOI-1136",
+ "tic": 142276270,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5844,
+   "lo": 5809,
+   "hi": 5882
+  },
+  "rstar": {
+   "value": 0.9554,
+   "lo": 0.9454,
+   "hi": 0.9647
+  },
+  "lum": {
+   "value": 0.9478,
+   "lo": 0.9348,
+   "hi": 0.962
+  },
+  "scatter_mag": 0.0042,
+  "notes": [
+   "Distance 84.6 pc: some dust is likely; extinction up to 0.05 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/142276270.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 142276270",
+   "files": [
+    {
+     "part": 14,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019198215352-s0014-0000000142276270-0150-s_lc.fits"
+    },
+    {
+     "part": 15,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019226182529-s0015-0000000142276270-0151-s_lc.fits"
+    },
+    {
+     "part": 21,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2020020091053-s0021-0000000142276270-0167-s_lc.fits"
+    },
+    {
+     "part": 22,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2020049080258-s0022-0000000142276270-0174-s_lc.fits"
+    },
+    {
+     "part": 41,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021204101404-s0041-0000000142276270-0212-s_lc.fits"
+    },
+    {
+     "part": 48,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2022027120115-s0048-0000000142276270-0219-s_lc.fits"
+    },
+    {
+     "part": 75,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024030031500-s0075-0000000142276270-0270-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 7,
+    "points": 120046,
+    "bytes": 936003,
+    "from": 2458683.352794553,
+    "to": 2460367.485148918
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "TOI-1136 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 40,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 7,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.009413,
+      "ars": 12.12,
+      "inc": 84.53
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 3.37,
+      "fold_depth_ppm": 147,
+      "transits": 0,
+      "ephemeris": null
+     }
+    }
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
+  },
+  {
+   "planet": "TOI-1136 c",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 29,
+     "timed": 24,
+     "median_err_min": 15.4,
+     "parts": 7,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.03495,
+      "ars": 4.517,
+      "inc": 76.62
+     },
+     "ephemeris": {
+      "t0": 2459420.980933109,
+      "per": 6.2586202384620195,
+      "t0_err": 0.00868,
+      "per_err": 0.0000836,
+      "rms_min": 114,
+      "flags": [
+       "excess scatter"
+      ]
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 24,
+      "rprs": {
+       "value": 0.02796986,
+       "lo": 0.02747786,
+       "hi": 0.02849719
+      },
+      "inc": {
+       "value": 89.7459,
+       "lo": 89.4437,
+       "hi": 89.9188
+      },
+      "b": {
+       "value": 0.052195,
+       "lo": 0.016651,
+       "hi": 0.11346
+      },
+      "ars": {
+       "value": 13.1229,
+       "lo": 12.9416,
+       "hi": 13.3199
+      },
+      "t14_h": {
+       "value": 3.36836,
+       "lo": 3.31963,
+       "hi": 3.41544
+      },
+      "depth_ppm": {
+       "value": 782.313,
+       "lo": 755.033,
+       "hi": 812.09
+      },
+      "per": {
+       "value": 6.2586127053,
+       "lo": 6.2585991805,
+       "hi": 6.2586237434
+      },
+      "t0": {
+       "value": 2459533.63459,
+       "lo": 2459533.63319,
+       "hi": 2459533.63555
+      },
+      "warnings": []
+     },
+     "fold_rms_ppm": 277.6
+    }
+   ],
+   "timing": {
+    "n": 24,
+    "span_days": 1671.053,
+    "t0": 2459420.980933109,
+    "t0_err": 0.00868,
+    "per": 6.2586202384620195,
+    "per_err": 0.0000836,
+    "chi2r": 26.96,
+    "rms_min": 113.8,
+    "median_err_min": 15.4,
+    "flags": [
+     "excess scatter"
+    ],
+    "periodic": {
+     "period_days": 12.642,
+     "amp_min": 55.07,
+     "amp_err_min": 4.52,
+     "fap": 1,
+     "d_bic": -164.8,
+     "alias_risk": false
+    },
+    "quadratic": {
+     "dPdt_ms_yr": -14110,
+     "err_ms_yr": 12200,
+     "d_bic": -32.92
+    },
+    "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 6,
+    "rprs": {
+     "value": 0.02492249,
+     "lo": 0.0245558,
+     "hi": 0.02589719
+    },
+    "inc": {
+     "value": 89.393,
+     "lo": 88.9536,
+     "hi": 89.8514
+    },
+    "b": {
+     "value": 0.14049,
+     "lo": 0.034074,
+     "hi": 0.24149
+    },
+    "ars": {
+     "value": 13.2145,
+     "lo": 13.0474,
+     "hi": 13.3196
+    },
+    "t14_h": {
+     "value": 3.67166,
+     "lo": 3.58182,
+     "hi": 3.73158
+    },
+    "depth_ppm": {
+     "value": 621.13,
+     "lo": 602.987,
+     "hi": 670.664
+    },
+    "per": {
+     "value": 6.258624787,
+     "lo": 6.2585559478,
+     "hi": 6.2586699294
+    },
+    "t0": {
+     "value": 2459521.11637,
+     "lo": 2459521.11547,
+     "hi": 2459521.1194
+    },
+    "rho_star": {
+     "value": 1.114,
+     "lo": 1.073,
+     "hi": 1.141
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "TOI-1136 c and TOI-1136 d alone give stellar densities 3.1σ apart (1.09 and 1.64 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 c and TOI-1136 f alone give stellar densities 4.1σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 d and TOI-1136 e alone give stellar densities 3.0σ apart (1.64 and 1.09 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 e and TOI-1136 f alone give stellar densities 3.9σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 f and TOI-1136 g alone give stellar densities 3.4σ apart (1.61 and 1.15 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 24,
+    "span_years": 4.575,
+    "groups": {
+     "TESS": 24
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 6.2586202384620195,
+    "per_err": 0.0000836,
+    "t0": 2459420.980933109,
+    "t0_err": 0.00868,
+    "quadratic": {
+     "dPdt_ms_yr": -14110,
+     "err_ms_yr": 12100,
+     "d_bic": 1.817,
+     "sigma_min": 0.464
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 27,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 27,
+      "rms": 493,
+      "jitter": 218
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 205.7,
+     "lo": 84.16,
+     "hi": 347.8,
+     "upper95": 445.3
+    },
+    "mplanet": {
+     "value": 1.857,
+     "lo": 0.7655,
+     "hi": 3.159,
+     "upper95": 4.061
+    },
+    "mplanet_earth": {
+     "value": 590.2,
+     "lo": 243.3,
+     "hi": 1004,
+     "upper95": 1291
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.026627,
+     "lo": 0.025769,
+     "hi": 0.027527
+    },
+    "inc": {
+     "value": 89.63,
+     "lo": 89.26,
+     "hi": 89.89
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 2.6,
+     "mass_mjup": 0.01988494,
+     "ecc": 0.11,
+     "omega": 70
+    },
+    "warnings": [
+     "8 of 24 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.6σ): the mass is an upper limit, 4.06 M Jup at 95%."
+    ]
+   }
+  },
+  {
+   "planet": "TOI-1136 d",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 13,
+     "timed": 12,
+     "median_err_min": 4.3,
+     "parts": 7,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.04903,
+      "ars": 12.47,
+      "inc": 86.14
+     },
+     "ephemeris": {
+      "t0": 2459224.4072743123,
+      "per": 12.520315129310296,
+      "t0_err": 0.0161,
+      "per_err": 0.000347,
+      "rms_min": 71.6,
+      "flags": [
+       "excess scatter",
+       "period change candidate",
+       "periodic candidate"
+      ]
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 12,
+      "rprs": {
+       "value": 0.04430822,
+       "lo": 0.04370468,
+       "hi": 0.04492585
+      },
+      "inc": {
+       "value": 89.2792,
+       "lo": 89.0273,
+       "hi": 89.6221
+      },
+      "b": {
+       "value": 0.31148,
+       "lo": 0.16699,
+       "hi": 0.40528
+      },
+      "ars": {
+       "value": 23.8483,
+       "lo": 23.0147,
+       "hi": 24.6568
+      },
+      "t14_h": {
+       "value": 4.15519,
+       "lo": 4.11792,
+       "hi": 4.19671
+      },
+      "depth_ppm": {
+       "value": 1963.22,
+       "lo": 1910.1,
+       "hi": 2018.33
+      },
+      "per": {
+       "value": 12.520302733,
+       "lo": 12.520290735,
+       "hi": 12.520313829
+      },
+      "t0": {
+       "value": 2459524.89526,
+       "lo": 2459524.89465,
+       "hi": 2459524.89585
+      },
+      "warnings": []
+     },
+     "fold_rms_ppm": 198.5
+    }
+   ],
+   "timing": {
+    "n": 12,
+    "span_days": 1677.763,
+    "t0": 2459224.4072743123,
+    "t0_err": 0.0161,
+    "per": 12.520315129310296,
+    "per_err": 0.000347,
+    "chi2r": 441.7,
+    "rms_min": 71.58,
+    "median_err_min": 4.3,
+    "flags": [
+     "excess scatter",
+     "period change candidate",
+     "periodic candidate"
+    ],
+    "periodic": {
+     "period_days": 1773.1,
+     "amp_min": 103.3,
+     "amp_err_min": 2.29,
+     "fap": 0.00000282,
+     "d_bic": -4389,
+     "alias_risk": true
+    },
+    "quadratic": {
+     "dPdt_ms_yr": 145500,
+     "err_ms_yr": 46500,
+     "d_bic": -4314
+    },
+    "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 4,
+    "rprs": {
+     "value": 0.04451383,
+     "lo": 0.04406493,
+     "hi": 0.04513353
+    },
+    "inc": {
+     "value": 88.6206,
+     "lo": 88.5736,
+     "hi": 88.6732
+    },
+    "b": {
+     "value": 0.50528,
+     "lo": 0.48958,
+     "hi": 0.51694
+    },
+    "ars": {
+     "value": 20.9803,
+     "lo": 20.7148,
+     "hi": 21.1471
+    },
+    "t14_h": {
+     "value": 4.16882,
+     "lo": 4.15495,
+     "hi": 4.20083
+    },
+    "depth_ppm": {
+     "value": 1981.48,
+     "lo": 1941.72,
+     "hi": 2037.04
+    },
+    "per": {
+     "value": 12.520300859,
+     "lo": 12.520285194,
+     "hi": 12.520318953
+    },
+    "t0": {
+     "value": 2459149.2868,
+     "lo": 2459149.28631,
+     "hi": 2459149.28739
+    },
+    "rho_star": {
+     "value": 1.114,
+     "lo": 1.073,
+     "hi": 1.141
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "TOI-1136 c and TOI-1136 d alone give stellar densities 3.1σ apart (1.09 and 1.64 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 c and TOI-1136 f alone give stellar densities 4.1σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 d and TOI-1136 e alone give stellar densities 3.0σ apart (1.64 and 1.09 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 e and TOI-1136 f alone give stellar densities 3.9σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 f and TOI-1136 g alone give stellar densities 3.4σ apart (1.61 and 1.15 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 12,
+    "span_years": 4.593,
+    "groups": {
+     "TESS": 12
+    },
+    "n_clipped": 0,
+    "flags": [
+     "period change candidate"
+    ],
+    "notes": [],
+    "per": 12.520315129310296,
+    "per_err": 0.000347,
+    "t0": 2459224.4072743123,
+    "t0_err": 0.0161,
+    "quadratic": {
+     "dPdt_ms_yr": 145500,
+     "err_ms_yr": 7420,
+     "d_bic": -382.5,
+     "sigma_min": 11.8
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 27,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 27,
+      "rms": 515,
+      "jitter": 265
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 91.75,
+     "lo": 25.1,
+     "hi": 208.5,
+     "upper95": 302.3
+    },
+    "mplanet": {
+     "value": 1.055,
+     "lo": 0.2923,
+     "hi": 2.423,
+     "upper95": 3.506
+    },
+    "mplanet_earth": {
+     "value": 335.5,
+     "lo": 92.91,
+     "hi": 770,
+     "upper95": 1114
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.045269,
+     "lo": 0.044544,
+     "hi": 0.045976
+    },
+    "inc": {
+     "value": 89.29,
+     "lo": 89.05,
+     "hi": 89.61
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.02627204,
+     "ecc": 0.042,
+     "omega": -67
+    },
+    "warnings": [
+     "6 of 12 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.0σ): the mass is an upper limit, 3.51 M Jup at 95%."
+    ]
+   }
+  },
+  {
+   "planet": "TOI-1136 e",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 9,
+     "timed": 7,
+     "median_err_min": 13.2,
+     "parts": 7,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.04393,
+      "ars": 9.252,
+      "inc": 90
+     },
+     "ephemeris": {
+      "t0": 2459111.2836137395,
+      "per": 18.788493492243216,
+      "t0_err": 0.0881,
+      "per_err": 0.00442,
+      "rms_min": 323,
+      "flags": [
+       "excess scatter"
+      ]
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 7,
+      "rprs": {
+       "value": 0.03296873,
+       "lo": 0.03214177,
+       "hi": 0.03380789
+      },
+      "inc": {
+       "value": 89.8954,
+       "lo": 89.7831,
+       "hi": 89.9682
+      },
+      "b": {
+       "value": 0.051645,
+       "lo": 0.015817,
+       "hi": 0.10751
+      },
+      "ars": {
+       "value": 27.3085,
+       "lo": 26.8672,
+       "hi": 27.9157
+      },
+      "t14_h": {
+       "value": 5.62983,
+       "lo": 5.50737,
+       "hi": 5.72632
+      },
+      "depth_ppm": {
+       "value": 1086.94,
+       "lo": 1033.09,
+       "hi": 1142.97
+      },
+      "per": {
+       "value": 18.791907345,
+       "lo": 18.791812773,
+       "hi": 18.791953627
+      },
+      "t0": {
+       "value": 2459167.67425,
+       "lo": 2459167.66462,
+       "hi": 2459167.67852
+      },
+      "warnings": [
+       "per sits at the edge of its prior."
+      ]
+     },
+     "fold_rms_ppm": 469.4
+    }
+   ],
+   "timing": {
+    "n": 7,
+    "span_days": 920.4281,
+    "t0": 2459111.2836137395,
+    "t0_err": 0.0881,
+    "per": 18.788493492243216,
+    "per_err": 0.00442,
+    "chi2r": 645.8,
+    "rms_min": 322.6,
+    "median_err_min": 13.2,
+    "flags": [
+     "excess scatter"
+    ],
+    "periodic": null,
+    "quadratic": null,
+    "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 4,
+    "rprs": {
+     "value": 0.03093955,
+     "lo": 0.02916905,
+     "hi": 0.03206053
+    },
+    "inc": {
+     "value": 89.7003,
+     "lo": 89.56,
+     "hi": 89.9272
+    },
+    "b": {
+     "value": 0.14582,
+     "lo": 0.034478,
+     "hi": 0.21197
+    },
+    "ars": {
+     "value": 27.5037,
+     "lo": 27.1554,
+     "hi": 27.7224
+    },
+    "t14_h": {
+     "value": 5.30822,
+     "lo": 5.25094,
+     "hi": 5.43133
+    },
+    "depth_ppm": {
+     "value": 957.256,
+     "lo": 850.834,
+     "hi": 1027.88
+    },
+    "per": {
+     "value": 18.792499081,
+     "lo": 18.792405132,
+     "hi": 18.792573464
+    },
+    "t0": {
+     "value": 2459167.61199,
+     "lo": 2459167.60916,
+     "hi": 2459167.6207
+    },
+    "rho_star": {
+     "value": 1.114,
+     "lo": 1.073,
+     "hi": 1.141
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "TOI-1136 c and TOI-1136 d alone give stellar densities 3.1σ apart (1.09 and 1.64 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 c and TOI-1136 f alone give stellar densities 4.1σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 d and TOI-1136 e alone give stellar densities 3.0σ apart (1.64 and 1.09 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 e and TOI-1136 f alone give stellar densities 3.9σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 f and TOI-1136 g alone give stellar densities 3.4σ apart (1.61 and 1.15 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 7,
+    "span_years": 2.52,
+    "groups": {
+     "TESS": 7
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 7 over 2.5"
+    ],
+    "per": 18.78849349224322,
+    "per_err": 0.00442,
+    "t0": 2459111.2836137395,
+    "t0_err": 0.0881,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 25,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 25,
+      "rms": 528,
+      "jitter": 295
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 149.3,
+     "lo": 51.13,
+     "hi": 301,
+     "upper95": 408.6
+    },
+    "mplanet": {
+     "value": 1.959,
+     "lo": 0.6733,
+     "hi": 3.961,
+     "upper95": 5.43
+    },
+    "mplanet_earth": {
+     "value": 622.5,
+     "lo": 214,
+     "hi": 1259,
+     "upper95": 1726
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.030929,
+     "lo": 0.029434,
+     "hi": 0.032359
+    },
+    "inc": {
+     "value": 89.83,
+     "lo": 89.66,
+     "hi": 89.95
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.01909836,
+     "ecc": 0.0425,
+     "omega": -67
+    },
+    "warnings": [
+     "4 of 7 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.2σ): the mass is an upper limit, 5.43 M Jup at 95%."
+    ]
+   }
+  },
+  {
+   "planet": "TOI-1136 f",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 6,
+     "timed": 4,
+     "median_err_min": 14.4,
+     "parts": 6,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.07228,
+      "ars": 10.24,
+      "inc": 84.32
+     },
+     "ephemeris": {
+      "t0": 2459199.432707325,
+      "per": 26.317040973979495,
+      "t0_err": 0.00973,
+      "per_err": 0.000615,
+      "rms_min": 24.6,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 4,
+      "rprs": {
+       "value": 0.03474348,
+       "lo": 0.03382342,
+       "hi": 0.03558179
+      },
+      "inc": {
+       "value": 89.7618,
+       "lo": 89.5766,
+       "hi": 89.9211
+      },
+      "b": {
+       "value": 0.16222,
+       "lo": 0.055046,
+       "hi": 0.28209
+      },
+      "ars": {
+       "value": 38.922,
+       "lo": 37.8858,
+       "hi": 39.7693
+      },
+      "t14_h": {
+       "value": 5.25043,
+       "lo": 5.16159,
+       "hi": 5.35627
+      },
+      "depth_ppm": {
+       "value": 1207.11,
+       "lo": 1144.02,
+       "hi": 1266.06
+      },
+      "per": {
+       "value": 26.317689659,
+       "lo": 26.31753374,
+       "hi": 26.317837542
+      },
+      "t0": {
+       "value": 2459146.79866,
+       "lo": 2459146.79593,
+       "hi": 2459146.80111
+      },
+      "warnings": []
+     },
+     "fold_rms_ppm": 201.7
+    }
+   ],
+   "timing": {
+    "n": 4,
+    "span_days": 921.0868,
+    "t0": 2459199.432707325,
+    "t0_err": 0.00973,
+    "per": 26.317040973979495,
+    "per_err": 0.000615,
+    "chi2r": 6.349,
+    "rms_min": 24.56,
+    "median_err_min": 14.4,
+    "flags": [],
+    "periodic": null,
+    "quadratic": null,
+    "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 4,
+    "rprs": {
+     "value": 0.03563193,
+     "lo": 0.03475109,
+     "hi": 0.03622953
+    },
+    "inc": {
+     "value": 89.2277,
+     "lo": 89.1466,
+     "hi": 89.2635
+    },
+    "b": {
+     "value": 0.46522,
+     "lo": 0.44411,
+     "hi": 0.50867
+    },
+    "ars": {
+     "value": 34.427,
+     "lo": 33.9915,
+     "hi": 34.7008
+    },
+    "t14_h": {
+     "value": 5.38979,
+     "lo": 5.27135,
+     "hi": 5.4579
+    },
+    "depth_ppm": {
+     "value": 1269.63,
+     "lo": 1207.64,
+     "hi": 1312.58
+    },
+    "per": {
+     "value": 26.317682122,
+     "lo": 26.317549679,
+     "hi": 26.317760251
+    },
+    "t0": {
+     "value": 2459146.79916,
+     "lo": 2459146.79665,
+     "hi": 2459146.80059
+    },
+    "rho_star": {
+     "value": 1.114,
+     "lo": 1.073,
+     "hi": 1.141
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "TOI-1136 c and TOI-1136 d alone give stellar densities 3.1σ apart (1.09 and 1.64 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 c and TOI-1136 f alone give stellar densities 4.1σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 d and TOI-1136 e alone give stellar densities 3.0σ apart (1.64 and 1.09 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 e and TOI-1136 f alone give stellar densities 3.9σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 f and TOI-1136 g alone give stellar densities 3.4σ apart (1.61 and 1.15 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 4,
+    "span_years": 2.522,
+    "groups": {
+     "TESS": 4
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 4 over 2.5"
+    ],
+    "per": 26.317040973979495,
+    "per_err": 0.000615,
+    "t0": 2459199.432707325,
+    "t0_err": 0.00973,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 27,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 27,
+      "rms": 508,
+      "jitter": 265
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 149.2,
+     "lo": 52.7,
+     "hi": 298.7,
+     "upper95": 381.1
+    },
+    "mplanet": {
+     "value": 2.211,
+     "lo": 0.7951,
+     "hi": 4.427,
+     "upper95": 5.693
+    },
+    "mplanet_earth": {
+     "value": 702.8,
+     "lo": 252.7,
+     "hi": 1407,
+     "upper95": 1810
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.034767,
+     "lo": 0.033797,
+     "hi": 0.035578
+    },
+    "inc": {
+     "value": 89.76,
+     "lo": 89.57,
+     "hi": 89.92
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.03051961,
+     "ecc": 0.001,
+     "omega": -45
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (1.2σ): the mass is an upper limit, 5.69 M Jup at 95%."
+    ]
+   }
+  },
+  {
+   "planet": "TOI-1136 g",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 4,
+     "timed": 3,
+     "median_err_min": 13.8,
+     "parts": 4,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.0507,
+      "ars": 14.23,
+      "inc": 86.62
+     },
+     "ephemeris": {
+      "t0": 2458949.137985959,
+      "per": 39.55472397051222,
+      "t0_err": 0.00754,
+      "per_err": 0.00118,
+      "rms_min": 10.6,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 3,
+      "rprs": {
+       "value": 0.04020686,
+       "lo": 0.03925596,
+       "hi": 0.04115208
+      },
+      "inc": {
+       "value": 89.9324,
+       "lo": 89.8591,
+       "hi": 89.9785
+      },
+      "b": {
+       "value": 0.056071,
+       "lo": 0.017928,
+       "hi": 0.11659
+      },
+      "ars": {
+       "value": 45.6395,
+       "lo": 44.776,
+       "hi": 46.5494
+      },
+      "t14_h": {
+       "value": 7.14411,
+       "lo": 6.99767,
+       "hi": 7.28143
+      },
+      "depth_ppm": {
+       "value": 1616.59,
+       "lo": 1541.03,
+       "hi": 1693.49
+      },
+      "per": {
+       "value": 39.54780174,
+       "lo": 39.546320871,
+       "hi": 39.548429104
+      },
+      "t0": {
+       "value": 2459067.80613,
+       "lo": 2459067.79871,
+       "hi": 2459067.81037
+      },
+      "warnings": []
+     },
+     "fold_rms_ppm": 365.5
+    }
+   ],
+   "timing": {
+    "n": 3,
+    "span_days": 711.9892,
+    "t0": 2458949.137985959,
+    "t0_err": 0.00754,
+    "per": 39.55472397051222,
+    "per_err": 0.00118,
+    "chi2r": 2.129,
+    "rms_min": 10.61,
+    "median_err_min": 13.8,
+    "flags": [],
+    "periodic": null,
+    "quadratic": null,
+    "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 3,
+    "rprs": {
+     "value": 0.03998299,
+     "lo": 0.03935188,
+     "hi": 0.04060036
+    },
+    "inc": {
+     "value": 89.9064,
+     "lo": 89.8417,
+     "hi": 89.9387
+    },
+    "b": {
+     "value": 0.074291,
+     "lo": 0.048512,
+     "hi": 0.12524
+    },
+    "ars": {
+     "value": 45.166,
+     "lo": 44.5938,
+     "hi": 45.5246
+    },
+    "t14_h": {
+     "value": 6.92611,
+     "lo": 6.86201,
+     "hi": 7.01554
+    },
+    "depth_ppm": {
+     "value": 1598.64,
+     "lo": 1548.57,
+     "hi": 1648.39
+    },
+    "per": {
+     "value": 39.547340483,
+     "lo": 39.546035246,
+     "hi": 39.548378577
+    },
+    "t0": {
+     "value": 2459067.80303,
+     "lo": 2459067.79641,
+     "hi": 2459067.80687
+    },
+    "rho_star": {
+     "value": 1.114,
+     "lo": 1.073,
+     "hi": 1.141
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "TOI-1136 c and TOI-1136 d alone give stellar densities 3.1σ apart (1.09 and 1.64 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 c and TOI-1136 f alone give stellar densities 4.1σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 d and TOI-1136 e alone give stellar densities 3.0σ apart (1.64 and 1.09 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 e and TOI-1136 f alone give stellar densities 3.9σ apart (1.09 and 1.61 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "TOI-1136 f and TOI-1136 g alone give stellar densities 3.4σ apart (1.61 and 1.15 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 3,
+    "span_years": 1.949,
+    "groups": {
+     "TESS": 3
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 3 over 1.9"
+    ],
+    "per": 39.55472397051222,
+    "per_err": 0.00118,
+    "t0": 2458949.137985959,
+    "t0_err": 0.00754,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 27,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 27,
+      "rms": 513,
+      "jitter": 273
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 50.15,
+     "lo": 12.09,
+     "hi": 116.5,
+     "upper95": 182.8
+    },
+    "mplanet": {
+     "value": 0.8311,
+     "lo": 0.2016,
+     "hi": 1.939,
+     "upper95": 3.072
+    },
+    "mplanet_earth": {
+     "value": 264.1,
+     "lo": 64.07,
+     "hi": 616.3,
+     "upper95": 976.5
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.040358,
+     "lo": 0.03941,
+     "hi": 0.041238
+    },
+    "inc": {
+     "value": 89.93,
+     "lo": 89.85,
+     "hi": 89.98
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 2.2,
+     "mass_mjup": 0.01761957,
+     "ecc": 0.04,
+     "omega": -81
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (1.0σ): the mass is an upper limit, 3.07 M Jup at 95%."
+    ]
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 118795,
+   "span_days": 1684.09,
+   "white_ppm": 636.1,
+   "floor_snr": 10.6,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 34204,
+   "subtracted": [
+    "TOI-1136 b",
+    "TOI-1136 c",
+    "TOI-1136 d",
+    "TOI-1136 e",
+    "TOI-1136 f",
+    "TOI-1136 g"
+   ],
+   "strongest": [
+    {
+     "per": 84.48889,
+     "depth_ppm": 3068,
+     "dur_h": 5.09,
+     "snr": 17.96,
+     "transits": 3,
+     "flag": "residue",
+     "note": "single event: one transit carries 51% of the SNR²"
+    },
+    {
+     "per": 87.94168,
+     "depth_ppm": 2968,
+     "dur_h": 5.09,
+     "snr": 17.33,
+     "transits": 2,
+     "flag": "residue",
+     "note": "single event: one transit carries 55% of the SNR²"
+    },
+    {
+     "per": 98.31166,
+     "depth_ppm": 2224,
+     "dur_h": 12.8,
+     "snr": 16.44,
+     "transits": 2,
+     "flag": "residue",
+     "note": "single event: one transit carries 60% of the SNR²"
+    },
+    {
+     "per": 75.14315,
+     "depth_ppm": 2340,
+     "dur_h": 14,
+     "snr": 16.37,
+     "transits": 2,
+     "flag": "residue",
+     "note": "single event: one transit carries 62% of the SNR²"
+    },
+    {
+     "per": 37.55362,
+     "depth_ppm": 1624,
+     "dur_h": 10.8,
+     "snr": 15.22,
+     "transits": 4,
+     "flag": "residue",
+     "note": "one transit deviates (epoch 0, -3.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.8σ; odd/even depths differ by 4.9σ (2196 and 1160 ppm): an eclipsing binary at 75.1072 d?; odd/even transits offset by 160.2 min (4.0σ): an eccentric eclipsing binary at 75.1072 d?"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00013426214522769373,
+     "depth_flag": 0.0000756406451987007
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00015855679295059707,
+     "depth_flag": 0.00008932777067639272
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00018669123490592038,
+     "depth_flag": 0.00010517816051037768
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00021352304140349405,
+     "depth_flag": 0.00012029467121323609
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0002472512481379955,
+     "depth_flag": 0.0001392964778242228
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00030008354912994126,
+     "depth_flag": 0.00016906115443940354
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0003015922632843181,
+     "depth_flag": 0.00016991113424468627
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00034762293310019137,
+     "depth_flag": 0.00019584390597193882
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000364174876933956,
+     "depth_flag": 0.00020516894475152453
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0004529739114851243,
+     "depth_flag": 0.0002551965698507743
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0005558311495409015,
+     "depth_flag": 0.0003131443096005079
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0005976500104585565,
+     "depth_flag": 0.0003367042312442572
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

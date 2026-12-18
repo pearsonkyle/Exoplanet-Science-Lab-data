@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "CoRoT-1",
  "tic": 36352297,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6580,
+   "lo": 6205,
+   "hi": 6939
+  },
+  "rstar": {
+   "value": 1.246,
+   "lo": 1.216,
+   "hi": 1.279
+  },
+  "lum": {
+   "value": 2.565,
+   "lo": 2.121,
+   "hi": 3.057
+  },
+  "scatter_mag": 0.0042,
+  "notes": [
+   "Distance 769 pc: some dust is likely; extinction up to 0.75 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/36352297.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -67,48 +90,48 @@
       "converged": true,
       "windows": 41,
       "rprs": {
-       "value": 0.1403155,
-       "lo": 0.13881,
-       "hi": 0.141734
+       "value": 0.1412581,
+       "lo": 0.1399598,
+       "hi": 0.1425645
       },
       "inc": {
-       "value": 84.5465,
-       "lo": 83.5424,
-       "hi": 85.5472
+       "value": 83.6521,
+       "lo": 82.9046,
+       "hi": 84.43
       },
       "b": {
-       "value": 0.46205,
-       "lo": 0.39003,
-       "hi": 0.52772
+       "value": 0.52107,
+       "lo": 0.46992,
+       "hi": 0.56579
       },
       "ars": {
-       "value": 4.86053,
-       "lo": 4.6935,
-       "hi": 5.02435
+       "value": 4.71045,
+       "lo": 4.57252,
+       "hi": 4.84985
       },
       "t14_h": {
-       "value": 2.50247,
-       "lo": 2.4745,
-       "hi": 2.52771
+       "value": 2.52087,
+       "lo": 2.49522,
+       "hi": 2.54596
       },
       "depth_ppm": {
-       "value": 19688.4,
-       "lo": 19268.2,
-       "hi": 20088.5
+       "value": 19953.9,
+       "lo": 19588.8,
+       "hi": 20324.6
       },
       "per": {
-       "value": 1.5089682395,
-       "lo": 1.5089678298,
-       "hi": 1.5089686246
+       "value": 1.5089681998,
+       "lo": 1.5089678049,
+       "hi": 1.5089685935
       },
       "t0": {
-       "value": 2459578.15958,
-       "lo": 2459578.15936,
-       "hi": 2459578.15982
+       "value": 2459578.15957,
+       "lo": 2459578.15932,
+       "hi": 2459578.15981
       },
       "warnings": []
      },
-     "fold_rms_ppm": 655.6
+     "fold_rms_ppm": 650.9
     }
    ],
    "timing": {
@@ -136,6 +159,104 @@
      "d_bic": 3.692
     },
     "ambiguous": 0
+   },
+   "baseline_figure": true,
+   "baseline": {
+    "n": 43,
+    "span_years": 15.13,
+    "groups": {
+     "literature": 2,
+     "TESS": 41
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 1.5089688882373065,
+    "per_err": 1.91e-7,
+    "t0": 2458761.807430466,
+    "t0_err": 0.00021,
+    "quadratic": {
+     "dPdt_ms_yr": -10.79,
+     "err_ms_yr": 6.35,
+     "d_bic": 0.8699,
+     "sigma_min": 1.05
+    },
+    "q_star": null,
+    "q_star_lower95": 26700
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 48,
+    "sets": [
+     {
+      "name": "SOPHIE · Barge 2008",
+      "n": 9,
+      "rms": 112,
+      "jitter": 122
+     },
+     {
+      "name": "HARPS03 · DRS 3.3.6",
+      "n": 39,
+      "rms": 48.1,
+      "jitter": 14.4
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 197.1,
+     "lo": 193.1,
+     "hi": 200.8,
+     "upper95": 203.4
+    },
+    "mplanet": {
+     "value": 1.123,
+     "lo": 1.035,
+     "hi": 1.213,
+     "upper95": 1.26
+    },
+    "mplanet_earth": {
+     "value": 356.9,
+     "lo": 328.9,
+     "hi": 385.4,
+     "upper95": 400.6
+    },
+    "ecc": {
+     "value": 0.0235,
+     "lo": 0.0114,
+     "hi": 0.0367,
+     "upper95": 0.0473
+    },
+    "omega": {
+     "value": 119,
+     "lo": -153.7,
+     "hi": 158.4
+    },
+    "rprs": {
+     "value": 0.14591,
+     "lo": 0.14345,
+     "hi": 0.14806
+    },
+    "inc": {
+     "value": 82.48,
+     "lo": 81.38,
+     "hi": 83.71
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 188,
+     "mass_mjup": 1.03,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "11 of 41 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.047 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

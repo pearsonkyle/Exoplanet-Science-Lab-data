@@ -1,6 +1,6 @@
 # CoRoT-11
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -17,6 +17,8 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 **All missions on one line:** 5 times over 0.1 yr; T0 2460493.416038 ± 0.001220, P 2.99337458 ± 4.4e-4 d; χ²ᵣ 0.2159, scatter 1.438 min (median error 3.93 min). No flag.
 
 ![O − C of CoRoT-11 b](figures/CoRoT-11_b_oc.svg)
+
+**Transits and velocities in one fit** (15 velocities: HARPS03 EGGS · DRS 3.3.6, 8; HARPS03 · DRS 3.3.6, 7; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 3575 m/s, mass < 23.87 M Jup (95%), e 0.269 +0.315 −0.205 (consistent with zero: under 0.712 at 95%). The catalogue: K 280 m/s, 2.33 M Jup, e 0.
 
 ![CoRoT-11 b folded, TESS](figures/CoRoT-11_b_tess_fold.svg)
 

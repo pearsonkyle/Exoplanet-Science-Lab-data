@@ -1,6 +1,6 @@
 # CoRoT-2
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -21,6 +21,12 @@ No period stands out in the O − C.
 Period change (not significant): 755.3 ± 2110 ms/yr (ΔBIC 2.762).
 
 ![O − C of CoRoT-2 b](figures/CoRoT-2_b_oc.svg)
+
+**Transits and velocities in one fit** (51 velocities: SOPHIE · Alonso 2008, 10; HARPS03 · DRS 3.3.6, 24; CORALIE · Alonso 2008, 3; HARPS15 · DRS 3.3.6, 14; left out as too coarse for this planet: Gaia RVS): K 600.00 +26.30 −29.40 m/s, mass 3.4880 +0.2330 −0.2370 M Jup (1108.0 M⊕), e 0.032 +0.024 −0.021 (consistent with zero: under 0.0727 at 95%). The catalogue: K 603 m/s, 3.47 M Jup, e 0.0143.
+
+**Long baseline:** 135 times over 19.07 yr (literature 117, TESS 18): dP/dt -38.35 ± 12.5 ms/yr (ΔBIC -4.459). No flag; Q′★ above 5.7e+3 (95%) if the planet raises the tide.
+
+![All published times of CoRoT-2 b](figures/CoRoT-2_b_baseline.svg)
 
 ![CoRoT-2 b folded, TESS](figures/CoRoT-2_b_tess_fold.svg)
 

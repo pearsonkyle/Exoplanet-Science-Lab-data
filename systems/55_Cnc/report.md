@@ -1,6 +1,6 @@
 # 55 Cnc
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 129 | 127 | 1.32 | 0.01801 +0.00014 −0.00007 | 86.67 +1.92 −1.92 | 0.196 +0.104 −0.112 | 3.54 +0.06 −0.09 | 1.536 +0.004 −0.004 | 324 +5 −3 | ok, not converged, 127 windows |
+| TESS | 129 | 127 | 1.32 | 0.01802 +0.00012 −0.00009 | 86.45 +1.92 −1.75 | 0.208 +0.095 −0.111 | 3.53 +0.06 −0.08 | 1.537 +0.004 −0.004 | 325 +4 −3 | ok, not converged, 127 windows |
 
 TESS fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
@@ -23,6 +23,8 @@ No period stands out in the O − C.
 Period change (not significant): 4.479 ± 11.9 ms/yr (ΔBIC 4.654).
 
 ![O − C of 55 Cnc e](figures/55_Cnc_e_oc.svg)
+
+**Velocities:** no posterior.
 
 ![55 Cnc e folded, TESS](figures/55_Cnc_e_tess_fold.svg)
 

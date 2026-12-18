@@ -1,6 +1,6 @@
 # BD+05 4868 A
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 33 | 33 | 3.92 | 0.07465 +0.00038 −0.00026 | 89.85 +0.10 −0.16 | 0.013 +0.015 −0.009 | 5.28 +0.00 −0.00 | 1.992 +0.001 −0.001 | 5572 +57 −38 | ok, 33 windows |
+| TESS | 33 | 33 | 3.92 | 0.07465 +0.00035 −0.00027 | 89.86 +0.10 −0.16 | 0.013 +0.015 −0.009 | 5.28 +0.00 −0.00 | 1.992 +0.001 −0.001 | 5572 +52 −40 | ok, 33 windows |
 
 TESS fit: rprs sits at the edge of its prior.
 
@@ -23,6 +23,8 @@ No period stands out in the O − C.
 Period change (not significant): -22190 ± 12300 ms/yr (ΔBIC -8.551).
 
 ![O − C of BD+05 4868 A b](figures/BD_05_4868_A_b_oc.svg)
+
+**Transits and velocities in one fit** (39 velocities: Gaia RVS, 39): the sets are too coarse for this planet: K < 109.5 m/s, mass < 0.4155 M Jup (95%), e held. The catalogue: K 4.5 m/s, 0.01950738 M Jup.
 
 ![BD+05 4868 A b folded, TESS](figures/BD_05_4868_A_b_tess_fold.svg)
 

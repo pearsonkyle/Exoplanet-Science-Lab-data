@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "AU Mic",
  "tic": 441420236,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3455,
+   "lo": 3433,
+   "hi": 3486
+  },
+  "rstar": {
+   "value": 0.8854,
+   "lo": 0.8645,
+   "hi": 0.9029
+  },
+  "lum": {
+   "value": 0.09996,
+   "lo": 0.09813,
+   "hi": 0.1018
+  },
+  "scatter_mag": 0.014,
+  "notes": [
+   "Distance 9.7 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/441420236.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -69,48 +92,48 @@
       "converged": true,
       "windows": 6,
       "rprs": {
-       "value": 0.05049766,
-       "lo": 0.04891418,
-       "hi": 0.05209348
+       "value": 0.0502849,
+       "lo": 0.0488453,
+       "hi": 0.05186501
       },
       "inc": {
-       "value": 89.2479,
-       "lo": 88.6084,
-       "hi": 89.7503
+       "value": 89.1804,
+       "lo": 88.6299,
+       "hi": 89.7235
       },
       "b": {
-       "value": 0.23975,
-       "lo": 0.081077,
-       "hi": 0.42076
+       "value": 0.25826,
+       "lo": 0.086802,
+       "hi": 0.41384
       },
       "ars": {
-       "value": 16.9941,
-       "lo": 16.0969,
-       "hi": 17.7762
+       "value": 16.8715,
+       "lo": 16.1816,
+       "hi": 17.5131
       },
       "t14_h": {
-       "value": 4.06409,
-       "lo": 3.91862,
-       "hi": 4.22426
+       "value": 4.08622,
+       "lo": 3.94612,
+       "hi": 4.23375
       },
       "depth_ppm": {
-       "value": 2550.01,
-       "lo": 2392.6,
-       "hi": 2713.73
+       "value": 2528.57,
+       "lo": 2385.86,
+       "hi": 2689.98
       },
       "per": {
-       "value": 8.4630859505,
-       "lo": 8.4630597391,
-       "hi": 8.463107857
+       "value": 8.4630867784,
+       "lo": 8.4630616084,
+       "hi": 8.4631077037
       },
       "t0": {
-       "value": 2459616.77539,
-       "lo": 2459616.77199,
-       "hi": 2459616.7785
+       "value": 2459616.77553,
+       "lo": 2459616.7723,
+       "hi": 2459616.77856
       },
       "warnings": []
      },
-     "fold_rms_ppm": 809.6
+     "fold_rms_ppm": 779
     }
    ],
    "timing": {
@@ -129,6 +152,214 @@
     "periodic": null,
     "quadratic": null,
     "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 2,
+    "converged": true,
+    "windows": 6,
+    "rprs": {
+     "value": 0.05071682,
+     "lo": 0.04910475,
+     "hi": 0.0523202
+    },
+    "inc": {
+     "value": 88.4878,
+     "lo": 88.1127,
+     "hi": 89.0886
+    },
+    "b": {
+     "value": 0.39881,
+     "lo": 0.24697,
+     "hi": 0.49162
+    },
+    "ars": {
+     "value": 15.1203,
+     "lo": 14.75,
+     "hi": 15.5748
+    },
+    "t14_h": {
+     "value": 4.15685,
+     "lo": 3.99086,
+     "hi": 4.32713
+    },
+    "depth_ppm": {
+     "value": 2572.2,
+     "lo": 2411.28,
+     "hi": 2737.4
+    },
+    "per": {
+     "value": 8.463087146,
+     "lo": 8.4630640291,
+     "hi": 8.4631072153
+    },
+    "t0": {
+     "value": 2459616.77479,
+     "lo": 2459616.7716,
+     "hi": 2459616.77781
+    },
+    "rho_star": {
+     "value": 0.913,
+     "lo": 0.8475,
+     "hi": 0.9978
+    },
+    "warnings": [
+     "AU Mic b and AU Mic c alone give stellar densities 3.6σ apart (1.27 and 0.660 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 6,
+    "span_years": 7.044,
+    "groups": {
+     "TESS": 6
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 6 over 7.0"
+    ],
+    "per": 8.463105534408427,
+    "per_err": 0.000165,
+    "t0": 2459295.176037867,
+    "t0_err": 0.0198,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 493,
+    "sets": [
+     {
+      "name": "HARPS pre-2015",
+      "n": 25,
+      "rms": 192,
+      "jitter": 203
+     },
+     {
+      "name": "HIRES post-2004",
+      "n": 14,
+      "rms": 191,
+      "jitter": 235
+     },
+     {
+      "name": "HIRES post-2004 · CLS",
+      "n": 10,
+      "rms": 109,
+      "jitter": 121
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 22,
+      "rms": 102,
+      "jitter": 108
+     },
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 142,
+      "rms": 176,
+      "jitter": 180
+     },
+     {
+      "name": "CARMENES VIS",
+      "n": 100,
+      "rms": 121,
+      "jitter": 121
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 28,
+      "rms": 18,
+      "jitter": 16.9
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR21 · DRS 3.3.10",
+      "n": 152,
+      "rms": 69,
+      "jitter": 70.6
+     }
+    ],
+    "sets_left": [
+     "HIRES pre-2004"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 123.4,
+     "lo": 108.5,
+     "hi": 138.7,
+     "upper95": 151.7
+    },
+    "mplanet": {
+     "value": 0.6149,
+     "lo": 0.5375,
+     "hi": 0.6988,
+     "upper95": 0.7623
+    },
+    "mplanet_earth": {
+     "value": 195.4,
+     "lo": 170.8,
+     "hi": 222.1,
+     "upper95": 242.3
+    },
+    "ecc": {
+     "value": 0.736,
+     "lo": 0.699,
+     "hi": 0.773,
+     "upper95": 0.795
+    },
+    "omega": {
+     "value": -137.8,
+     "lo": -143.4,
+     "hi": -132.9
+    },
+    "rprs": {
+     "value": 0.053285,
+     "lo": 0.051077,
+     "hi": 0.0556
+    },
+    "inc": {
+     "value": 87.55,
+     "lo": 87.18,
+     "hi": 88.03
+    },
+    "others": [
+     {
+      "name": "AU Mic e",
+      "suffix": "e",
+      "k_ms": 74.94031052400493,
+      "k_sigma": 6.88,
+      "per": 33.26456045315446,
+      "ephemeris_held": false,
+      "ecc_held": 0
+     },
+     {
+      "name": "AU Mic c",
+      "suffix": "c",
+      "k_ms": 17.34228796289466,
+      "k_sigma": 1.6,
+      "per": 18.859023,
+      "ephemeris_held": true,
+      "ecc_held": 0.18
+     },
+     {
+      "name": "AU Mic d",
+      "suffix": "d",
+      "k_ms": 37.39610935674506,
+      "k_sigma": 2.78,
+      "per": 12.769076641650592,
+      "ephemeris_held": false,
+      "ecc_held": 0.00305
+     }
+    ],
+    "catalogue": {
+     "k_ms": 3.8,
+     "mass_mjup": 0.0282857,
+     "ecc": 0.07,
+     "omega": -52
+    },
+    "warnings": []
    }
   },
   {
@@ -160,48 +391,48 @@
       "converged": true,
       "windows": 3,
       "rprs": {
-       "value": 0.06431094,
-       "lo": 0.06266731,
-       "hi": 0.06602945
+       "value": 0.06459589,
+       "lo": 0.062999,
+       "hi": 0.06617993
       },
       "inc": {
-       "value": 89.7607,
-       "lo": 89.5191,
-       "hi": 89.9256
+       "value": 89.7964,
+       "lo": 89.5957,
+       "hi": 89.9336
       },
       "b": {
-       "value": 0.078094,
-       "lo": 0.024165,
-       "hi": 0.15559
+       "value": 0.067782,
+       "lo": 0.022035,
+       "hi": 0.13506
       },
       "ars": {
-       "value": 22.4687,
-       "lo": 21.7981,
-       "hi": 23.3015
+       "value": 23.1486,
+       "lo": 22.3724,
+       "hi": 24.0993
       },
       "t14_h": {
-       "value": 5.70339,
-       "lo": 5.50008,
-       "hi": 5.87433
+       "value": 5.5419,
+       "lo": 5.32102,
+       "hi": 5.73654
       },
       "depth_ppm": {
-       "value": 4135.9,
-       "lo": 3927.19,
-       "hi": 4359.89
+       "value": 4172.63,
+       "lo": 3968.87,
+       "hi": 4379.78
       },
       "per": {
-       "value": 18.859100988,
-       "lo": 18.859049517,
-       "hi": 18.859156872
+       "value": 18.859126911,
+       "lo": 18.859058624,
+       "hi": 18.859194665
       },
       "t0": {
-       "value": 2459624.75517,
-       "lo": 2459624.75165,
-       "hi": 2459624.7583
+       "value": 2459624.7549,
+       "lo": 2459624.75054,
+       "hi": 2459624.75825
       },
       "warnings": []
      },
-     "fold_rms_ppm": 1165.5
+     "fold_rms_ppm": 1151.4
     }
    ],
    "timing": {
@@ -218,6 +449,214 @@
     "periodic": null,
     "quadratic": null,
     "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 2,
+    "converged": true,
+    "windows": 3,
+    "rprs": {
+     "value": 0.06341666,
+     "lo": 0.06171249,
+     "hi": 0.06513334
+    },
+    "inc": {
+     "value": 89.7934,
+     "lo": 89.5781,
+     "hi": 89.9381
+    },
+    "b": {
+     "value": 0.093229,
+     "lo": 0.028143,
+     "hi": 0.19031
+    },
+    "ars": {
+     "value": 25.7961,
+     "lo": 25.1644,
+     "hi": 26.5715
+    },
+    "t14_h": {
+     "value": 5.89704,
+     "lo": 5.72379,
+     "hi": 6.04049
+    },
+    "depth_ppm": {
+     "value": 4021.67,
+     "lo": 3808.43,
+     "hi": 4242.35
+    },
+    "per": {
+     "value": 18.859101098,
+     "lo": 18.85905996,
+     "hi": 18.859145967
+    },
+    "t0": {
+     "value": 2459624.75616,
+     "lo": 2459624.75344,
+     "hi": 2459624.75891
+    },
+    "rho_star": {
+     "value": 0.913,
+     "lo": 0.8475,
+     "hi": 0.9978
+    },
+    "warnings": [
+     "AU Mic b and AU Mic c alone give stellar densities 3.6σ apart (1.27 and 0.660 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
+   "baseline": {
+    "n": 3,
+    "span_years": 6.969,
+    "groups": {
+     "TESS": 3
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 3 over 7.0"
+    ],
+    "per": 18.85511868106451,
+    "per_err": 0.00169,
+    "t0": 2458964.6125956904,
+    "t0_err": 0.0737,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 497,
+    "sets": [
+     {
+      "name": "HARPS pre-2015",
+      "n": 23,
+      "rms": 161,
+      "jitter": 167
+     },
+     {
+      "name": "HIRES post-2004",
+      "n": 14,
+      "rms": 250,
+      "jitter": 261
+     },
+     {
+      "name": "HIRES post-2004 · CLS",
+      "n": 10,
+      "rms": 145,
+      "jitter": 172
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 22,
+      "rms": 109,
+      "jitter": 126
+     },
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 143,
+      "rms": 224,
+      "jitter": 229
+     },
+     {
+      "name": "CARMENES VIS",
+      "n": 100,
+      "rms": 157,
+      "jitter": 156
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 92,
+      "rms": 24.8,
+      "jitter": 25.1
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR21 · DRS 3.3.10",
+      "n": 93,
+      "rms": 23.2,
+      "jitter": 24
+     }
+    ],
+    "sets_left": [
+     "HIRES pre-2004"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 173,
+     "lo": 162.2,
+     "hi": 186.3,
+     "upper95": 196.3
+    },
+    "mplanet": {
+     "value": 0.5244,
+     "lo": 0.479,
+     "hi": 0.573,
+     "upper95": 0.6163
+    },
+    "mplanet_earth": {
+     "value": 166.7,
+     "lo": 152.3,
+     "hi": 182.1,
+     "upper95": 195.9
+    },
+    "ecc": {
+     "value": 0.948,
+     "lo": 0.944,
+     "hi": 0.952,
+     "upper95": 0.954
+    },
+    "omega": {
+     "value": -48.87,
+     "lo": -50.84,
+     "hi": -47
+    },
+    "rprs": {
+     "value": 0.063913,
+     "lo": 0.062279,
+     "hi": 0.065701
+    },
+    "inc": {
+     "value": 89.06,
+     "lo": 88.26,
+     "hi": 89.71
+    },
+    "others": [
+     {
+      "name": "AU Mic e",
+      "suffix": "e",
+      "k_ms": 158.65629606075407,
+      "k_sigma": 12.97,
+      "per": 33.3790263592982,
+      "ephemeris_held": false,
+      "ecc_held": 0
+     },
+     {
+      "name": "AU Mic b",
+      "suffix": "b",
+      "k_ms": 7.592774499040284,
+      "k_sigma": 1.09,
+      "per": 8.463446,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "AU Mic d",
+      "suffix": "d",
+      "k_ms": 116.87990208719718,
+      "k_sigma": 9.61,
+      "per": 12.74167037697503,
+      "ephemeris_held": false,
+      "ecc_held": 0.00305
+     }
+    ],
+    "catalogue": {
+     "k_ms": 4.696,
+     "mass_mjup": 0.04549625,
+     "ecc": 0.18,
+     "omega": 72.8
+    },
+    "warnings": []
    }
   }
  ],

@@ -1,6 +1,6 @@
 # CoRoT-28
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 4 | folded (SNR 8.58) | — | 0.06263 +0.00533 −0.00486 | 85.34 +1.69 −1.53 | 0.591 +0.157 −0.188 | 7.28 +0.58 −0.57 | 4.915 +0.328 −0.666 | 3923 +696 −585 | ok, 4 windows |
+| TESS | 4 | folded (SNR 8.58) | — | 0.07155 +0.01481 −0.00689 | 80.15 +1.09 −1.25 | 0.865 +0.071 −0.063 | 5.06 +0.30 −0.29 | 5.093 +0.492 −0.630 | 5119 +2338 −938 | ok, 4 windows |
 
 TESS: too shallow to time transit by transit; all 5 transits folded at one period: T0 2460495.42451 ± 0.00594, P 5.2209537 ± 0.00407 d, 3220 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (7 velocities: HARPS03 · DRS 3.3.6, 7; left out as too coarse for this planet: Gaia RVS): K 66.16 +6.50 −6.31 m/s, mass 0.5842 +0.0844 −0.0700 M Jup (185.7 M⊕), e held. The catalogue: K 56.4 m/s, 0.484 M Jup, e 0.047.
 
 ![CoRoT-28 b folded, TESS](figures/CoRoT-28_b_tess_fold.svg)
 

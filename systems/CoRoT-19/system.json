@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "CoRoT-19",
  "tic": 42821097,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5658,
+   "lo": 5457,
+   "hi": 5766
+  },
+  "rstar": {
+   "value": 1.732,
+   "lo": 1.695,
+   "hi": 1.772
+  },
+  "lum": {
+   "value": 2.713,
+   "lo": 2.426,
+   "hi": 2.906
+  },
+  "scatter_mag": 0.0041,
+  "notes": [
+   "Distance 840 pc: some dust is likely; extinction up to 0.80 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/42821097.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -69,48 +92,48 @@
       "converged": true,
       "windows": 17,
       "rprs": {
-       "value": 0.07898987,
-       "lo": 0.07756822,
-       "hi": 0.0803655
+       "value": 0.07906849,
+       "lo": 0.07748208,
+       "hi": 0.08054202
       },
       "inc": {
-       "value": 88.5817,
-       "lo": 87.5441,
-       "hi": 89.5385
+       "value": 87.5541,
+       "lo": 86.3984,
+       "hi": 89.036
       },
       "b": {
-       "value": 0.16639,
-       "lo": 0.055037,
-       "hi": 0.28116
+       "value": 0.27912,
+       "lo": 0.11286,
+       "hi": 0.39731
       },
       "ars": {
-       "value": 6.71174,
-       "lo": 6.56428,
-       "hi": 6.8224
+       "value": 6.51997,
+       "lo": 6.27596,
+       "hi": 6.73203
       },
       "t14_h": {
-       "value": 4.73586,
-       "lo": 4.67188,
-       "hi": 4.79751
+       "value": 4.77689,
+       "lo": 4.70865,
+       "hi": 4.84723
       },
       "depth_ppm": {
-       "value": 6239.4,
-       "lo": 6016.83,
-       "hi": 6458.61
+       "value": 6251.83,
+       "lo": 6003.47,
+       "hi": 6487.02
       },
       "per": {
-       "value": 3.897138237,
-       "lo": 3.8971336075,
-       "hi": 3.8971433573
+       "value": 3.8971383456,
+       "lo": 3.8971329242,
+       "hi": 3.8971431375
       },
       "t0": {
-       "value": 2459579.36527,
-       "lo": 2459579.364,
-       "hi": 2459579.36644
+       "value": 2459579.36545,
+       "lo": 2459579.36425,
+       "hi": 2459579.36664
       },
       "warnings": []
      },
-     "fold_rms_ppm": 790
+     "fold_rms_ppm": 793.4
     }
    ],
    "timing": {
@@ -140,6 +163,110 @@
      "d_bic": -0.2583
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 17,
+    "span_years": 6.071,
+    "groups": {
+     "TESS": 17
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 3.8971367831052883,
+    "per_err": 0.00000897,
+    "t0": 2459333.8457238013,
+    "t0_err": 0.002,
+    "quadratic": {
+     "dPdt_ms_yr": 1004,
+     "err_ms_yr": 947,
+     "d_bic": 1.708,
+     "sigma_min": 0.23
+    },
+    "q_star": null,
+    "q_star_lower95": 187
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 21,
+    "sets": [
+     {
+      "name": "SOPHIE · Guenther 2012",
+      "n": 6,
+      "rms": 44.7,
+      "jitter": 57
+     },
+     {
+      "name": "HARPS03 · DRS 3.3.6",
+      "n": 10,
+      "rms": 14000,
+      "jitter": 16500
+     },
+     {
+      "name": "FIES · Guenther 2012",
+      "n": 5,
+      "rms": 11.3,
+      "jitter": 20.6
+     }
+    ],
+    "sets_left": [
+     "SANDIFORD CASSEGRAIN · Guenther 2012",
+     "Sandiford · Guenther 2012",
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 132.1,
+     "lo": 110.5,
+     "hi": 154.8,
+     "upper95": 170.1
+    },
+    "mplanet": {
+     "value": 1.156,
+     "lo": 0.9612,
+     "hi": 1.351,
+     "upper95": 1.467
+    },
+    "mplanet_earth": {
+     "value": 367.4,
+     "lo": 305.5,
+     "hi": 429.3,
+     "upper95": 466.4
+    },
+    "ecc": {
+     "value": 0.0721,
+     "lo": 0.0199,
+     "hi": 0.166,
+     "upper95": 0.256
+    },
+    "omega": {
+     "value": -21.1,
+     "lo": -132.2,
+     "hi": 123.5
+    },
+    "rprs": {
+     "value": 0.079571,
+     "lo": 0.077018,
+     "hi": 0.081986
+    },
+    "inc": {
+     "value": 87.1,
+     "lo": 85.71,
+     "hi": 88.89
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 126,
+     "mass_mjup": 1.11,
+     "ecc": 0.047,
+     "omega": null
+    },
+    "warnings": [
+     "6 of 17 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.256 at 95%); ω is then not defined."
+    ]
    }
   }
  ],

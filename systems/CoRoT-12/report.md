@@ -1,6 +1,6 @@
 # CoRoT-12
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 23 | folded (SNR 19.7) | — | 0.16318 +0.00575 −0.00606 | 86.21 +1.49 −1.08 | 0.528 +0.100 −0.177 | 7.97 +0.76 −0.63 | 2.822 +0.115 −0.112 | 26628 +1910 −1942 | ok, 23 windows |
+| TESS | 23 | folded (SNR 19.7) | — | 0.16107 +0.00558 −0.00553 | 86.98 +1.30 −0.95 | 0.444 +0.105 −0.180 | 8.39 +0.53 −0.48 | 2.775 +0.092 −0.085 | 25943 +1828 −1752 | ok, 23 windows |
 
 TESS: too shallow to time transit by transit; all 28 transits folded at one period: T0 2459579.62022 ± 0.00206, P 2.8280591 ± 0.00000909 d, 24700 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (14 velocities: HARPS03 EGGS · DRS 3.3.6, 4; HARPS03 · DRS 3.3.6, 10): the amplitude is not measured: K < 361.7 m/s, mass < 2.034 M Jup (95%), e 0.530 +0.171 −0.418 (consistent with zero: under 0.796 at 95%). The catalogue: K 125.5 m/s, 0.917 M Jup, e 0.07.
 
 ![CoRoT-12 b folded, TESS](figures/CoRoT-12_b_tess_fold.svg)
 

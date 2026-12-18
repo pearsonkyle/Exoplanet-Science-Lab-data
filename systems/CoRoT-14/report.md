@@ -1,6 +1,6 @@
 # CoRoT-14
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,15 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 42 | folded (SNR 7.22) | — | 0.11812 +0.08510 −0.02584 | 78.70 +1.89 −2.03 | 0.916 +0.126 −0.107 | 4.72 +0.34 −0.34 | 1.639 +0.188 −0.143 | 13953 +27347 −5436 | ok, 42 windows |
+| TESS | 42 | folded (SNR 7.22) | — | 0.16596 +0.06732 −0.05469 | 73.81 +2.46 −2.04 | 1.010 +0.087 −0.088 | 3.67 +0.35 −0.33 | 1.937 +0.204 −0.173 | 27544 +26876 −15161 | ok, 42 windows |
 
 TESS: too shallow to time transit by transit; all 47 transits folded at one period: T0 2459578.04532 ± 0.00192, P 1.5121091 ± 0.00000452 d, 9740 ppm in the fold.
 
 TESS fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (9 velocities: HARPS03 · DRS 3.3.6, 9): the amplitude is not measured: K < 10880 m/s, mass < 70.55 M Jup (95%), e held. The catalogue: K 1230 m/s, 7.6 M Jup, e 0.
 
 ![CoRoT-14 b folded, TESS](figures/CoRoT-14_b_tess_fold.svg)
 

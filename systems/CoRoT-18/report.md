@@ -1,6 +1,6 @@
 # CoRoT-18
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 34 | 32 | 4.1 | 0.15050 +0.00274 −0.00267 | 88.74 +0.91 −1.34 | 0.157 +0.157 −0.113 | 7.13 +0.14 −0.24 | 2.326 +0.038 −0.033 | 22650 +834 −796 | ok, 32 windows |
+| TESS | 34 | 32 | 4.1 | 0.15072 +0.00253 −0.00247 | 88.74 +0.87 −1.20 | 0.157 +0.143 −0.107 | 7.15 +0.14 −0.22 | 2.321 +0.038 −0.032 | 22718 +770 −740 | ok, 32 windows |
 
 **All missions on one line:** 32 times over 6.1 yr; T0 2459372.717193 ± 0.000503, P 1.90008854 ± 1.1e-6 d; χ²ᵣ 0.7204, scatter 4.027 min (median error 4.1 min). No flag.
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): -65.41 ± 117 ms/yr (ΔBIC 3.152).
 
 ![O − C of CoRoT-18 b](figures/CoRoT-18_b_oc.svg)
+
+**Transits and velocities in one fit** (27 velocities: SOPHIE · Hebrard 2011, 11; HARPS pre-2015 DRS G2 mask v3.5, 5; FIES · Hebrard 2011, 5; HARPS pre-2015 EGGS DRS G2 mask v3.5, 6): K 584.00 +15.10 −16.90 m/s, mass 3.5550 +0.3220 −0.2730 M Jup (1130.0 M⊕), e 0.014 +0.018 −0.010 (consistent with zero: under 0.0483 at 95%). The catalogue: K 590 m/s, 3.47 M Jup, e 0.08.
 
 ![CoRoT-18 b folded, TESS](figures/CoRoT-18_b_tess_fold.svg)
 
