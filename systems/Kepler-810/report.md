@@ -1,6 +1,6 @@
 # Kepler-810
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 234 | folded (SNR 13.5) | — | 0.01576 +0.00066 −0.00065 | 88.30 +1.16 −1.35 | 0.333 +0.205 −0.222 | 11.10 +0.76 −1.07 | 3.024 +0.114 −0.148 | 248 +21 −20 | ok, 229 windows |
+| Kepler | 234 | folded (SNR 13.5) | — | 0.01579 +0.00064 −0.00059 | 88.88 +0.78 −0.86 | 0.236 +0.159 −0.164 | 11.82 +0.54 −0.55 | 2.910 +0.125 −0.120 | 249 +20 −18 | ok, 234 windows |
 
 Kepler: too shallow to time transit by transit; all 255 transits folded at one period: T0 2455695.84458 ± 0.00251, P 4.5972777 ± 0.0000274 d, 239 ppm in the fold.
 

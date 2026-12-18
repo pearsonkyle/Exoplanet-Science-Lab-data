@@ -1,0 +1,236 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "OGLE-TR-111",
+ "tic": 465390152,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5118,
+   "lo": 4822,
+   "hi": 5329
+  },
+  "rstar": {
+   "value": 0.86,
+   "lo": 0.816,
+   "hi": 0.91
+  },
+  "lum": {
+   "value": 0.4471,
+   "lo": 0.3686,
+   "hi": 0.5265
+  },
+  "scatter_mag": 0.024,
+  "notes": [
+   "Distance 1114 pc: some dust is likely; extinction up to 1.10 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "3 Gaia sources within 6\" and 3 mag of the star: 2MASS and WISE may include them."
+  ],
+  "file": "stars/465390152.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 465390152",
+   "files": [
+    {
+     "part": 10,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019085135100-s0010-0000000465390152-0140-s_lc.fits"
+    },
+    {
+     "part": 11,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019112060037-s0011-0000000465390152-0143-s_lc.fits"
+    },
+    {
+     "part": 63,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023069172124-s0063-0000000465390152-0255-s_lc.fits"
+    },
+    {
+     "part": 64,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023096110322-s0064-0000000465390152-0257-s_lc.fits"
+    },
+    {
+     "part": 90,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025071122000-s0090-0000000465390152-0287-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 5,
+    "points": 89670,
+    "bytes": 839216,
+    "from": 2458570.3094957517,
+    "to": 2460775.079064331
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "OGLE-TR-111 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 29,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 5,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.005002,
+      "ars": 14.41,
+      "inc": 89.36
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 2.36,
+      "fold_depth_ppm": 43500,
+      "transits": 0,
+      "ephemeris": null
+     }
+    }
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 86772,
+   "span_days": 2204.63,
+   "white_ppm": 379600,
+   "floor_snr": 4.68,
+   "pmin": 0.5,
+   "pmax": 90.487,
+   "trial_periods": 35296,
+   "subtracted": [
+    "OGLE-TR-111 b"
+   ],
+   "strongest": [
+    {
+     "per": 1.52034,
+     "depth_ppm": 154700,
+     "dur_h": 1.86,
+     "snr": 13.92,
+     "transits": 81,
+     "flag": "threshold",
+     "note": "secondary eclipse at phase 0.466, 54% of the transit's depth (SNR 7.6): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 0.7601644,
+     "depth_ppm": 88180,
+     "dur_h": 2.68,
+     "snr": 13.59,
+     "transits": 164,
+     "flag": "threshold",
+     "note": "odd/even depths differ by 4.6σ; odd/even depths differ by 3.7σ (74927 and 123360 ppm): an eclipsing binary at 1.5203 d?; odd/even transits offset by -48.6 min (6.9σ): an eccentric eclipsing binary at 1.5203 d?"
+    },
+    {
+     "per": 3.040675,
+     "depth_ppm": 160500,
+     "dur_h": 1.84,
+     "snr": 10.27,
+     "transits": 42,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.499, 93% of the transit's depth (SNR 9.4): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 0.5064272,
+     "depth_ppm": 63050,
+     "dur_h": 1.54,
+     "snr": 9.179,
+     "transits": 247,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 2.280502,
+     "depth_ppm": 97830,
+     "dur_h": 2.72,
+     "snr": 8.735,
+     "transits": 53,
+     "flag": "alias",
+     "note": "odd/even depths differ by 3.4σ; odd/even transits offset by -52.8 min (4.2σ): an eccentric eclipsing binary at 4.5610 d?; secondary eclipse at phase 0.670, 84% of the transit's depth (SNR 7.4): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.05833492779863737,
+     "depth_flag": 0.03286474805557035
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0666650548804139,
+     "depth_flag": 0.03755777739741628
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.07621806204930268,
+     "depth_flag": 0.04293975326721278
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0851882295868476,
+     "depth_flag": 0.04799336878132259
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.09578603612567967,
+     "depth_flag": 0.053963964014467417
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.1078095115633774,
+     "depth_flag": 0.060737752993452056
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.11540136646099605,
+     "depth_flag": 0.06501485434422313
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.11801036336355598,
+     "depth_flag": 0.06648471175411605
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.12044244004348965,
+     "depth_flag": 0.0678548957991491
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.147284798123427,
+     "depth_flag": 0.08297735105545184
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.14808900224380112,
+     "depth_flag": 0.08343042379932458
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.17657735888628842,
+     "depth_flag": 0.09948020218945827
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

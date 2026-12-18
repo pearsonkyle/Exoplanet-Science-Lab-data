@@ -1,0 +1,359 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "OGLE-TR-113",
+ "tic": 915110182,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3700,
+   "lo": 3459,
+   "hi": 3957
+  },
+  "rstar": {
+   "value": 1.659,
+   "lo": 1.382,
+   "hi": 2.013
+  },
+  "lum": {
+   "value": 0.4629,
+   "lo": 0.3872,
+   "hi": 0.5648
+  },
+  "scatter_mag": 0.35,
+  "notes": [
+   "Distance 592 pc: some dust is likely; extinction up to 0.55 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "2 Gaia sources within 6\" and 3 mag of the star: 2MASS and WISE may include them."
+  ],
+  "file": "stars/915110182.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 915110182",
+   "files": [
+    {
+     "part": 63,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023069172124-s0063-0000000915110182-0255-s_lc.fits"
+    },
+    {
+     "part": 64,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2023096110322-s0064-0000000915110182-0257-s_lc.fits"
+    },
+    {
+     "part": 90,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025071122000-s0090-0000000915110182-0287-s_lc.fits"
+    },
+    {
+     "part": 99,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026005125623-s0099-0000000915110182-0300-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 4,
+    "points": 70562,
+    "bytes": 606160,
+    "from": 2460014.3709667353,
+    "to": 2461073.7782313437
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "OGLE-TR-113 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 69,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 4,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.2128,
+      "ars": 6.336,
+      "inc": 89.95
+     },
+     "ephemeris": null,
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 69,
+      "rprs": {
+       "value": 0.2135091,
+       "lo": 0.2079857,
+       "hi": 0.2192841
+      },
+      "inc": {
+       "value": 88.8574,
+       "lo": 87.7543,
+       "hi": 89.6375
+      },
+      "b": {
+       "value": 0.12548,
+       "lo": 0.040628,
+       "hi": 0.24784
+      },
+      "ars": {
+       "value": 6.31788,
+       "lo": 6.20697,
+       "hi": 6.42293
+      },
+      "t14_h": {
+       "value": 2.09533,
+       "lo": 2.05883,
+       "hi": 2.13013
+      },
+      "depth_ppm": {
+       "value": 45586.2,
+       "lo": 43258.1,
+       "hi": 48085.5
+      },
+      "per": {
+       "value": 1.4324738298,
+       "lo": 1.4324709509,
+       "hi": 1.4324769957
+      },
+      "t0": {
+       "value": 2460543.90886,
+       "lo": 2460543.90799,
+       "hi": 2460543.90976
+      },
+      "warnings": []
+     },
+     "shallow": {
+      "mode": "folded",
+      "fold_snr": 22.9,
+      "fold_depth_ppm": 47700,
+      "transits": 77,
+      "ephemeris": {
+       "t0": 2460543.907291,
+       "per": 1.4324735,
+       "t0_err": 0.00154,
+       "per_err": 0.00000722
+      }
+     },
+     "fold_rms_ppm": 4916.8
+    }
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 15,
+    "sets": [
+     {
+      "name": "MIKE · Konacki 2004",
+      "n": 7,
+      "rms": 98.6,
+      "jitter": 64.2
+     },
+     {
+      "name": "UVES · Bouchy 2004",
+      "n": 8,
+      "rms": 52,
+      "jitter": 67.4
+     }
+    ],
+    "sets_left": [],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 277.8,
+     "lo": 233.9,
+     "hi": 314.8,
+     "upper95": 342.6
+    },
+    "mplanet": {
+     "value": 1.305,
+     "lo": 1.09,
+     "hi": 1.47,
+     "upper95": 1.601
+    },
+    "mplanet_earth": {
+     "value": 414.7,
+     "lo": 346.3,
+     "hi": 467.2,
+     "upper95": 508.8
+    },
+    "ecc": {
+     "value": 0.0817,
+     "lo": 0.0261,
+     "hi": 0.157,
+     "upper95": 0.216
+    },
+    "omega": {
+     "value": 78.53,
+     "lo": -131,
+     "hi": 149
+    },
+    "rprs": {
+     "value": 0.2238,
+     "lo": 0.21092,
+     "hi": 0.23787
+    },
+    "inc": {
+     "value": 87.16,
+     "lo": 85.48,
+     "hi": 89.04
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 294,
+     "mass_mjup": 1.26,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "14 of 69 windows fitted (one in 5), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.216 at 95%); ω is then not defined."
+    ]
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 70270,
+   "span_days": 1059.37,
+   "white_ppm": 104900,
+   "floor_snr": 5.31,
+   "pmin": 0.5,
+   "pmax": 71.661,
+   "trial_periods": 37264,
+   "subtracted": [
+    "OGLE-TR-113 b"
+   ],
+   "strongest": [
+    {
+     "per": 4.521174,
+     "depth_ppm": 44750,
+     "dur_h": 2.12,
+     "snr": 13.51,
+     "transits": 21,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 9.042384,
+     "depth_ppm": 48170,
+     "dur_h": 2.1,
+     "snr": 10.47,
+     "transits": 11,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.501, 80% of the transit's depth (SNR 8.0): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.260604,
+     "depth_ppm": 20410,
+     "dur_h": 2.58,
+     "snr": 9.94,
+     "transits": 44,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 3.0; odd/even depths differ by 9.3σ; odd/even depths differ by 9.1σ (40473 and 3110 ppm): an eclipsing binary at 4.5212 d?"
+    },
+    {
+     "per": 13.56365,
+     "depth_ppm": 51130,
+     "dur_h": 2.43,
+     "snr": 9.55,
+     "transits": 7,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.665, 76% of the transit's depth (SNR 7.4): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 18.08455,
+     "depth_ppm": 52690,
+     "dur_h": 2,
+     "snr": 8.4,
+     "transits": 6,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.751, 86% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [
+    {
+     "per": 4.521174,
+     "depth_ppm": 44750,
+     "dur_h": 2.12,
+     "snr": 13.51,
+     "transits": 21,
+     "flag": "threshold",
+     "note": null
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.011373132195361388,
+     "depth_flag": 0.006407398419921909
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.012772717628629469,
+     "depth_flag": 0.007195897255565899
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.014626226275327555,
+     "depth_flag": 0.008240127479057778
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.01605431608361716,
+     "depth_flag": 0.009044685117530796
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.018353287755259327,
+     "depth_flag": 0.010339880425498212
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.019650207182410825,
+     "depth_flag": 0.01107053925769624
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.021958843166012938,
+     "depth_flag": 0.012371179248457993
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.022765661170868718,
+     "depth_flag": 0.01282572460330632
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.024273280568364815,
+     "depth_flag": 0.013675087644149191
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.027426634874528257,
+     "depth_flag": 0.015451625281424372
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.027689800564407056,
+     "depth_flag": 0.015599887641919469
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.038134483342736475,
+     "depth_flag": 0.02148421596773886
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

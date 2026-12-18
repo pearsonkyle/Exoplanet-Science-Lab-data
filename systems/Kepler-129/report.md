@@ -1,6 +1,6 @@
 # Kepler-129
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,10 +13,10 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 17 | not recovered (fold SNR 3.55) | — | — | — | — | — | — | — | not run |
+| TESS | 17 | not recovered | — | — | — | — | — | — | — | not run |
 | Kepler | 64 | 59 | 12.3 | 0.01306 +0.00015 −0.00014 | 89.58 +0.29 −0.42 | 0.122 +0.116 −0.085 | 16.55 +0.21 −0.29 | 7.316 +0.058 −0.063 | 171 +4 −4 | ok, 59 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.55; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either.
 
 **All missions on one line:** 59 times over 3.9 yr; T0 2455625.705549 ± 0.001180, P 15.79193417 ± 4.9e-5 d; χ²ᵣ 1.56, scatter 17.24 min (median error 12.3 min). No flag.
 
@@ -26,7 +26,9 @@ Period change (not significant): 4571 ± 8090 ms/yr (ΔBIC 3.58).
 
 ![O − C of Kepler-129 b](figures/Kepler-129_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.347 +0.017 −0.020 g/cm³, every a/R★ from it): Rp/R★ 0.01321 +0.00022 −0.00025, i 89.58 +0.29 −0.39°, b 0.122 +0.110 −0.083, a/R★ 16.59 +0.27 −0.32.
+
+**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the sets are too coarse for this planet: K < 1357 m/s, mass < 18.8 M Jup (95%), e held. The catalogue: K 4.5 m/s, 0.06292704 M Jup, e 0.01.
 
 ![Kepler-129 b folded, Kepler](figures/Kepler-129_b_kepler_fold.svg)
 
@@ -34,10 +36,10 @@ Period change (not significant): 4571 ± 8090 ms/yr (ΔBIC 3.58).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 3 | not recovered (fold SNR 3.11) | — | — | — | — | — | — | — | not run |
+| TESS | 3 | not recovered | — | — | — | — | — | — | — | not run |
 | Kepler | 12 | 11 | 9.14 | 0.01470 +0.00022 −0.00022 | 89.35 +0.07 −0.06 | 0.577 +0.036 −0.045 | 50.65 +1.75 −1.49 | 10.333 +0.141 −0.121 | 216 +7 −6 | ok, 11 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.11; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either.
 
 **All missions on one line:** 11 times over 3.6 yr; T0 2455617.190288 ± 0.001740, P 82.20044239 ± 4.1e-4 d; χ²ᵣ 1.054, scatter 9.455 min (median error 9.14 min). No flag.
 
@@ -47,7 +49,9 @@ Period change (not significant): -16730 ± 59800 ms/yr (ΔBIC 2.315).
 
 ![O − C of Kepler-129 c](figures/Kepler-129_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.347 +0.017 −0.020 g/cm³, every a/R★ from it): Rp/R★ 0.01467 +0.00023 −0.00022, i 89.33 +0.03 −0.04°, b 0.584 +0.024 −0.023, a/R★ 49.84 +0.81 −0.98.
+
+**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the sets are too coarse for this planet: K < 924.3 m/s, mass < 22.05 M Jup (95%), e held. The catalogue: K 5.5 m/s, 0.13529313 M Jup, e 0.2.
 
 ![Kepler-129 c folded, Kepler](figures/Kepler-129_c_kepler_fold.svg)
 

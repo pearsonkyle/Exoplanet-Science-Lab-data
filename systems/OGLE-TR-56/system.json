@@ -1,0 +1,224 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "OGLE-TR-56",
+ "tic": 1425441246,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3931,
+   "lo": 3622,
+   "hi": 4262
+  },
+  "rstar": {
+   "value": 6.262,
+   "lo": 5.245,
+   "hi": 7.74
+  },
+  "lum": {
+   "value": 8.633,
+   "lo": 5.929,
+   "hi": 12.05
+  },
+  "scatter_mag": 0.4,
+  "notes": [
+   "Distance 2252 pc: some dust is likely; extinction up to 2.25 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "5 Gaia sources within 6\" and 3 mag of the star: 2MASS and WISE may include them."
+  ],
+  "file": "stars/1425441246.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 1425441246",
+   "files": [
+    {
+     "part": 39,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021146024351-s0039-0000001425441246-0210-s_lc.fits"
+    },
+    {
+     "part": 91,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025099153000-s0091-0000001425441246-0288-s_lc.fits"
+    },
+    {
+     "part": 92,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025127075000-s0092-0000001425441246-0289-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 3,
+    "points": 47997,
+    "bytes": 455787,
+    "from": 2459361.7769752312,
+    "to": 2460828.6636031447
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "OGLE-TR-56 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 56,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 3,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.1289,
+      "ars": 3.394,
+      "inc": 89.46
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 3.15,
+      "fold_depth_ppm": 55000,
+      "transits": 0,
+      "ephemeris": null
+     }
+    }
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 45677,
+   "span_days": 1466.85,
+   "white_ppm": 492600,
+   "floor_snr": 5.57,
+   "pmin": 0.5,
+   "pmax": 49.67,
+   "trial_periods": 24324,
+   "subtracted": [
+    "OGLE-TR-56 b"
+   ],
+   "strongest": [
+    {
+     "per": 46.95758,
+     "depth_ppm": 408900,
+     "dur_h": 4.74,
+     "snr": 10.61,
+     "transits": 2,
+     "flag": "untested",
+     "note": "single event: one transit carries 97% of the SNR²; one transit deviates (epoch 30, -5.1σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 44.02273,
+     "depth_ppm": 408900,
+     "dur_h": 4.74,
+     "snr": 10.61,
+     "transits": 2,
+     "flag": "untested",
+     "note": "single event: one transit carries 97% of the SNR²; one transit deviates (epoch 32, -5.1σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 41.43316,
+     "depth_ppm": 408900,
+     "dur_h": 4.74,
+     "snr": 10.61,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 97% of the SNR²; one transit deviates (epoch 34, -5.1σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 39.13132,
+     "depth_ppm": 408900,
+     "dur_h": 4.74,
+     "snr": 10.61,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 97% of the SNR²; one transit deviates (epoch 36, -5.1σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 40.24936,
+     "depth_ppm": 408700,
+     "dur_h": 4.74,
+     "snr": 10.61,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 97% of the SNR²; one transit deviates (epoch 35, -5.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.0σ; odd/even depths differ by 7.1σ (125248 and 671468 ppm): an eclipsing binary at 80.4987 d?"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.06506046122388622,
+     "depth_flag": 0.0366537809712035
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.07436259049685764,
+     "depth_flag": 0.041894417181328254
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0826749757571614,
+     "depth_flag": 0.04657745113079516
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.09160795670589562,
+     "depth_flag": 0.051610116454025703
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.10597475310171708,
+     "depth_flag": 0.0597040862544885
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.11798380384323201,
+     "depth_flag": 0.06646974864407437
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.11800629341408851,
+     "depth_flag": 0.0664824188248386
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.13285994401063475,
+     "depth_flag": 0.07485067268204774
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.13400568508527155,
+     "depth_flag": 0.0754961606114206
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.16301441966485936,
+     "depth_flag": 0.09183910967034331
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.14989934559205495,
+     "depth_flag": 0.08445033554481969
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.18655889806747653,
+     "depth_flag": 0.1051036045450572
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

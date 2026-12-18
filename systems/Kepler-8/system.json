@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-17",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-8",
  "tic": 123233041,
  "star": {
@@ -415,52 +415,51 @@
      },
      "fit": {
       "status": "ok",
-      "converged": false,
+      "converged": true,
       "windows": 172,
       "rprs": {
-       "value": 0.09494744,
-       "lo": 0.0947171,
-       "hi": 0.09519584
+       "value": 0.0949337,
+       "lo": 0.09471227,
+       "hi": 0.09520768
       },
       "inc": {
-       "value": 83.8318,
-       "lo": 83.7764,
-       "hi": 83.885
+       "value": 83.8292,
+       "lo": 83.7815,
+       "hi": 83.8822
       },
       "b": {
-       "value": 0.72817,
-       "lo": 0.72448,
-       "hi": 0.7313
+       "value": 0.72831,
+       "lo": 0.72481,
+       "hi": 0.73136
       },
       "ars": {
-       "value": 6.77701,
-       "lo": 6.75322,
-       "hi": 6.80161
+       "value": 6.77583,
+       "lo": 6.74949,
+       "hi": 6.80239
       },
       "t14_h": {
-       "value": 3.27438,
-       "lo": 3.27167,
-       "hi": 3.27859
+       "value": 3.27439,
+       "lo": 3.2704,
+       "hi": 3.27846
       },
       "depth_ppm": {
-       "value": 9015.02,
-       "lo": 8971.33,
-       "hi": 9062.25
+       "value": 9012.41,
+       "lo": 8970.41,
+       "hi": 9064.5
       },
       "per": {
-       "value": 3.5224981782,
-       "lo": 3.5224979816,
-       "hi": 3.5224984025
+       "value": 3.5224981488,
+       "lo": 3.5224979533,
+       "hi": 3.522498379
       },
       "t0": {
        "value": 2455683.27664,
-       "lo": 2455683.2766,
+       "lo": 2455683.27661,
        "hi": 2455683.27666
       },
       "warnings": [
        "Short cadence binned to 300 s in 263 windows (the model integrates over the longer exposure).",
-       "172 of 344 windows fitted (one in 2), to keep the fit under 60000 points.",
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
+       "172 of 344 windows fitted (one in 2), to keep the fit under 60000 points."
       ]
      },
      "fold_rms_ppm": 29.7
@@ -492,6 +491,89 @@
     },
     "ambiguous": 0
    },
+   "multi": {
+    "status": "ok",
+    "missions": [
+     "Kepler",
+     "TESS"
+    ],
+    "converged": true,
+    "windows": 167,
+    "bands": [
+     {
+      "label": "Kepler",
+      "windows": 115,
+      "windows_available": 344,
+      "points": 21338,
+      "chi2": 20229.29499020503
+     },
+     {
+      "label": "TESS",
+      "windows": 52,
+      "windows_available": 52,
+      "points": 26107,
+      "chi2": 22693.34921480355
+     }
+    ],
+    "rprs": {
+     "value": 0.09456424,
+     "lo": 0.09429594,
+     "hi": 0.09481848
+    },
+    "inc": {
+     "value": 83.9334,
+     "lo": 83.8696,
+     "hi": 83.9979
+    },
+    "b": {
+     "value": 0.72153,
+     "lo": 0.71729,
+     "hi": 0.7256
+    },
+    "ars": {
+     "value": 6.82724,
+     "lo": 6.79407,
+     "hi": 6.8608
+    },
+    "t14_h": {
+     "value": 3.27083,
+     "lo": 3.26612,
+     "hi": 3.27536
+    },
+    "depth_ppm": {
+     "value": 8942.4,
+     "lo": 8891.73,
+     "hi": 8990.54
+    },
+    "per": {
+     "value": 3.5224980294,
+     "lo": 3.5224977884,
+     "hi": 3.5224982454
+    },
+    "t0": {
+     "value": 2457743.93795,
+     "lo": 2457743.9378,
+     "hi": 2457743.93807
+    },
+    "single": [
+     {
+      "mission": "Kepler",
+      "rprs": 0.0949337,
+      "rprs_err": 0.000248
+     },
+     {
+      "mission": "TESS",
+      "rprs": 0.0934973,
+      "rprs_err": 0.0011
+     }
+    ],
+    "rprs_between_missions_sigma": 1.27,
+    "warnings": [
+     "Kepler and TESS fitted together with one Rp/R★: light of another star that differs between the missions' apertures is not modelled.",
+     "Short cadence binned to 300 s in 263 windows (the model integrates over the longer exposure).",
+     "167 of 396 windows fitted (one in 3), to keep the fit under 60000 points."
+    ]
+   },
    "baseline_figure": true,
    "baseline": {
     "n": 396,
@@ -514,7 +596,7 @@
      "sigma_min": 0
     },
     "q_star": null,
-    "q_star_lower95": 3270
+    "q_star_lower95": 3210
    },
    "joint": {
     "status": "ok",
@@ -524,8 +606,8 @@
      {
       "name": "HIRES · Jenkins 2010",
       "n": 15,
-      "rms": 39,
-      "jitter": 25.5
+      "rms": 38.3,
+      "jitter": 27.2
      }
     ],
     "sets_left": [
@@ -534,43 +616,43 @@
     "detected": true,
     "ecc_free": true,
     "k_ms": {
-     "value": 68.83,
-     "lo": 52.74,
-     "hi": 86.25,
-     "upper95": 96.53
+     "value": 68.67,
+     "lo": 52.95,
+     "hi": 85.41,
+     "upper95": 96.86
     },
     "mplanet": {
-     "value": 0.5937,
-     "lo": 0.4492,
-     "hi": 0.7474,
-     "upper95": 0.8431
+     "value": 0.5819,
+     "lo": 0.4464,
+     "hi": 0.7333,
+     "upper95": 0.8523
     },
     "mplanet_earth": {
-     "value": 188.7,
-     "lo": 142.8,
-     "hi": 237.5,
-     "upper95": 268
+     "value": 184.9,
+     "lo": 141.9,
+     "hi": 233.1,
+     "upper95": 270.9
     },
     "ecc": {
-     "value": 0.0215,
-     "lo": 0.00644,
-     "hi": 0.04,
-     "upper95": 0.0519
+     "value": 0.0194,
+     "lo": 0.00498,
+     "hi": 0.0366,
+     "upper95": 0.05
     },
     "omega": {
-     "value": 25.55,
-     "lo": -116.4,
-     "hi": 125.2
+     "value": 9.8,
+     "lo": -122.1,
+     "hi": 116.9
     },
     "rprs": {
-     "value": 0.09456,
-     "lo": 0.094203,
-     "hi": 0.094929
+     "value": 0.094624,
+     "lo": 0.094236,
+     "hi": 0.094946
     },
     "inc": {
      "value": 83.9,
-     "lo": 83.67,
-     "hi": 84.12
+     "lo": 83.66,
+     "hi": 84.13
     },
     "others": [],
     "catalogue": {
@@ -582,7 +664,7 @@
     "warnings": [
      "Short cadence binned to 300 s in 263 windows (the model integrates over the longer exposure).",
      "27 of 344 windows fitted (one in 13), to keep the fit under 5000 points.",
-     "The eccentricity is consistent with zero (under 0.052 at 95%); ω is then not defined."
+     "The eccentricity is consistent with zero (under 0.050 at 95%); ω is then not defined."
     ]
    }
   }

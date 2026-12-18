@@ -1,6 +1,6 @@
 # Kepler-1294
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,7 +14,7 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 1 | 1 | 18 | 0.33594 +0.01049 −0.01157 | 89.92 +0.05 −0.09 | 0.067 +0.078 −0.045 | 50.61 +1.40 −1.32 | 23.253 +0.674 −0.686 | 112856 +7158 −7637 | ok, 1 window |
-| Kepler | 11 | folded (SNR 16.8) | — | 0.03467 +0.00273 −0.00205 | 89.18 +0.05 −0.06 | 0.952 +0.010 −0.010 | 66.09 +3.56 −3.54 | 5.432 +0.199 −0.181 | 1202 +197 −138 | ok, 11 windows |
+| Kepler | 11 | folded (SNR 16.8) | — | 0.03482 +0.00294 −0.00212 | 89.17 +0.05 −0.05 | 0.953 +0.009 −0.009 | 65.89 +3.69 −3.37 | 5.417 +0.209 −0.201 | 1213 +213 −143 | ok, 11 windows |
 
 Kepler: too shallow to time transit by transit; all 11 transits folded at one period: T0 2455774.10943 ± 0.00381, P 115.6853346 ± 0.00123 d, 742 ppm in the fold.
 

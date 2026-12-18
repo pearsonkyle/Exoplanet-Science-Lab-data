@@ -1,0 +1,308 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "NGTS-32",
+ "tic": 309694541,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5818,
+   "lo": 5556,
+   "hi": 6166
+  },
+  "rstar": {
+   "value": 1.849,
+   "lo": 1.801,
+   "hi": 1.895
+  },
+  "lum": {
+   "value": 3.502,
+   "lo": 3.011,
+   "hi": 4.158
+  },
+  "scatter_mag": 0.0054,
+  "notes": [
+   "Distance 866 pc: some dust is likely; extinction up to 0.85 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/309694541.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 309694541",
+   "files": [
+    {
+     "part": 91,
+     "author": "QLP",
+     "cadence_s": 200,
+     "name": "hlsp_qlp_tess_ffi_s0091-0000000309694541_tess_v01_llc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 1,
+    "points": 9835,
+    "bytes": 78199,
+    "from": 2460775.298475355,
+    "to": 2460802.7620957233
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "NGTS-32 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 7,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 1,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.6,
+      "ars": 1.2,
+      "inc": 90
+     },
+     "ephemeris": null,
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 7,
+      "rprs": {
+       "value": 0.2320992,
+       "lo": 0.2313001,
+       "hi": 0.2329344
+      },
+      "inc": {
+       "value": 89.9105,
+       "lo": 89.8101,
+       "hi": 89.9717
+      },
+      "b": {
+       "value": 0.0061788,
+       "lo": 0.0019529,
+       "hi": 0.013109
+      },
+      "ars": {
+       "value": 3.95462,
+       "lo": 3.95415,
+       "hi": 3.95526
+      },
+      "t14_h": {
+       "value": 8.01432,
+       "lo": 8.00864,
+       "hi": 8.02028
+      },
+      "depth_ppm": {
+       "value": 53870,
+       "lo": 53499.8,
+       "hi": 54258.4
+      },
+      "per": {
+       "value": 3.3112899174,
+       "lo": 3.3110197824,
+       "hi": 3.311553727
+      },
+      "t0": {
+       "value": 2460790.30514,
+       "lo": 2460790.30511,
+       "hi": 2460790.30521
+      },
+      "warnings": []
+     },
+     "shallow": {
+      "mode": "folded",
+      "fold_snr": 8.69,
+      "fold_depth_ppm": 4570,
+      "transits": 8,
+      "ephemeris": {
+       "t0": 2460790.404045,
+       "per": 3.3088642,
+       "t0_err": 0.00495,
+       "per_err": 0.00207
+      }
+     },
+     "fold_rms_ppm": 123130
+    }
+   ],
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 22,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 22,
+      "rms": 30700,
+      "jitter": 52600
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "variation": true,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 66740,
+     "lo": 59040,
+     "hi": 72110,
+     "upper95": 73780
+    },
+    "mplanet": {
+     "value": 734.1,
+     "lo": 630.1,
+     "hi": 808.9,
+     "upper95": 830.7
+    },
+    "mplanet_earth": {
+     "value": 233300,
+     "lo": 200300,
+     "hi": 257100,
+     "upper95": 264000
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.22441,
+     "lo": 0.22407,
+     "hi": 0.22502
+    },
+    "inc": {
+     "value": 84.58,
+     "lo": 84.49,
+     "hi": 84.66
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 75.17,
+     "mass_mjup": 0.57,
+     "ecc": 0,
+     "omega": 90
+    },
+    "warnings": [
+     "The mass runs into the upper edge of its prior (the widest spread of the velocities): other signals or outliers dominate them.",
+     "per sits at the edge of its prior.",
+     "The velocities vary (K 6.67e+4 m/s) far beyond what this planet can cause: another star or the sets' own noise, not the planet. Only the upper limit is kept."
+    ]
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 9782,
+   "span_days": 27.4266,
+   "white_ppm": 7272,
+   "floor_snr": 271,
+   "pmin": 0.5,
+   "pmax": 13.713,
+   "trial_periods": 7897,
+   "subtracted": [
+    "NGTS-32 b"
+   ],
+   "strongest": [
+    {
+     "per": 13.55123,
+     "depth_ppm": 144600,
+     "dur_h": 10.9,
+     "snr": 273.2,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 88% of the SNR²; one transit deviates (epoch 0, -81.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 111.2σ; odd/even depths differ by 114.5σ (201945 and 80630 ppm): an eclipsing binary at 27.1025 d?"
+    },
+    {
+     "per": 6.805179,
+     "depth_ppm": 63920,
+     "dur_h": 8.8,
+     "snr": 171.2,
+     "transits": 4,
+     "flag": "alias",
+     "note": "single event: one transit carries 82% of the SNR²; inconsistent depths: χ²/dof 17279.4; odd/even depths differ by 211.4σ; odd/even depths differ by 210.6σ (161790 and 810 ppm): an eclipsing binary at 13.6104 d?"
+    },
+    {
+     "per": 4.489304,
+     "depth_ppm": 45330,
+     "dur_h": 12.7,
+     "snr": 159.4,
+     "transits": 5,
+     "flag": "alias",
+     "note": "single event: one transit carries 90% of the SNR²; inconsistent depths: χ²/dof 16285.8; odd/even depths differ by 132.7σ; odd/even depths differ by 132.9σ (95266 and 16778 ppm): an eclipsing binary at 8.9786 d?"
+    },
+    {
+     "per": 4.690151,
+     "depth_ppm": 41560,
+     "dur_h": 10.9,
+     "snr": 147.6,
+     "transits": 6,
+     "flag": "alias",
+     "note": "single event: one transit carries 88% of the SNR²; inconsistent depths: χ²/dof 13281.9; odd/even depths differ by 67.7σ; odd/even depths differ by 67.4σ (60211 and 22327 ppm): an eclipsing binary at 9.3803 d?"
+    },
+    {
+     "per": 2.844633,
+     "depth_ppm": 36930,
+     "dur_h": 4.65,
+     "snr": 104.2,
+     "transits": 9,
+     "flag": "unstable",
+     "note": "single event: one transit carries 75% of the SNR²; inconsistent depths: χ²/dof 6689.2; odd/even depths differ by 43.5σ; odd/even depths differ by 42.7σ (55254 and 24595 ppm): an eclipsing binary at 5.6893 d?; odd/even transits offset by -12.0 min (18.2σ): an eccentric eclipsing binary at 5.6893 d?"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0016390425409249596,
+     "depth_flag": 0.000923404248408428
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0018590653403618197,
+     "depth_flag": 0.0010473607551334196
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.002265965545281331,
+     "depth_flag": 0.00127660030720075
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.002363392438754284,
+     "depth_flag": 0.0013314886978897376
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0028487517035864227,
+     "depth_flag": 0.0016049305372317876
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.002854884784368041,
+     "depth_flag": 0.001608385794010164
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0028185098591925165,
+     "depth_flag": 0.0015878928784183192
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0033091122366449175,
+     "depth_flag": 0.0018642885840253057
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.003585700490395223,
+     "depth_flag": 0.002020112952335337
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0033216422009452727,
+     "depth_flag": 0.0018713477188424072
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

@@ -1,6 +1,6 @@
 # Kepler-832
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,13 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 185 | folded (SNR 21.4) | — | 0.01942 +0.00050 −0.00051 | 89.38 +0.45 −0.64 | 0.153 +0.147 −0.110 | 13.96 +0.43 −0.46 | 3.913 +0.103 −0.097 | 377 +20 −20 | ok, 184 windows |
+| Kepler | 185 | folded (SNR 21.4) | — | 0.02001 +0.00067 −0.00060 | 88.37 +0.95 −0.77 | 0.380 +0.140 −0.213 | 13.27 +0.77 −0.88 | 3.881 +0.120 −0.121 | 401 +27 −24 | ok, 184 windows |
 
 Kepler: too shallow to time transit by transit; all 203 transits folded at one period: T0 2455691.29468 ± 0.00332, P 7.1396729 ± 0.0000562 d, 380 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** velocity search incomplete.
+**Velocities:** no velocities.
 
 ![Kepler-832 b folded, Kepler](figures/Kepler-832_b_kepler_fold.svg)
 

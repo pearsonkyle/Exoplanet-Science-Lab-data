@@ -1,6 +1,6 @@
 # Kepler-1281
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,17 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 14 | not recovered (fold SNR 1.39) | — | — | — | — | — | — | — | not run |
-| Kepler | 420 | folded (SNR 16.5) | — | — | — | — | — | — | — | no windows, 0 windows |
+| Kepler | 420 | folded (SNR 16.5) | — | 0.01725 +0.00086 −0.00080 | 86.66 +0.90 −0.73 | 0.612 +0.086 −0.139 | 10.45 +0.86 −0.72 | 1.860 +0.106 −0.103 | 298 +30 −27 | ok, 416 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.39; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 451 transits folded at one period: T0 2455714.69746 ± 0.0017, P 3.1160310 ± 0.0000129 d, 262 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Velocities:** no velocities.
+
+![Kepler-1281 b folded, Kepler](figures/Kepler-1281_b_kepler_fold.svg)
 
 ## Search with the known planets subtracted
 

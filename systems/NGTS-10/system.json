@@ -1,0 +1,353 @@
+{
+ "format": "esl-system",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
+ "host": "NGTS-10",
+ "tic": 37348844,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 4586,
+   "lo": 4463,
+   "hi": 4712
+  },
+  "rstar": {
+   "value": 0.6093,
+   "lo": 0.5709,
+   "hi": 0.6521
+  },
+  "lum": {
+   "value": 0.1476,
+   "lo": 0.1327,
+   "hi": 0.1632
+  },
+  "scatter_mag": 0.12,
+  "notes": [
+   "Gaia's RUWE is 12.331: the astrometry fits a single star poorly (often an unresolved companion); the parallax and the magnitudes may be affected.",
+   "Distance 258 pc: some dust is likely; extinction up to 0.25 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "1 Gaia source within 6\" and 3 mag of the star: 2MASS and WISE may include it."
+  ],
+  "file": "stars/37348844.json"
+ },
+ "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 37348844",
+   "files": [
+    {
+     "part": 87,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024353092137-s0087-0000000037348844-0284-s_lc.fits"
+    },
+    {
+     "part": 98,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025312202959-s0098-0000000037348844-0298-s_lc.fits"
+    },
+    {
+     "part": 107,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026221103959-s0107-0000000037348844-0309-s_lc.fits"
+    },
+    {
+     "part": 108,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026250081459-s0108-0000000037348844-0310-s_lc.fits"
+    },
+    {
+     "part": 109,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2026277215959-s0109-0000000037348844-0311-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 5,
+    "points": 82211,
+    "bytes": 735049,
+    "from": 2460666.17293541,
+    "to": 2461345.2807843327
+   }
+  }
+ ],
+ "planets": [
+  {
+   "planet": "NGTS-10 b",
+   "missions": [
+    {
+     "mission": "TESS",
+     "transits": 157,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 5,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.3341,
+      "ars": 4.202,
+      "inc": 75.14
+     },
+     "ephemeris": {
+      "t0": 2461117.87586593,
+      "per": 0.7668935414996365,
+      "t0_err": 0.000405,
+      "per_err": 0.00000134,
+      "rms_min": 4.81,
+      "flags": []
+     },
+     "fit": {
+      "status": "ok",
+      "converged": true,
+      "windows": 155,
+      "rprs": {
+       "value": 0.5238104,
+       "lo": 0.290023,
+       "hi": 0.7033675
+      },
+      "inc": {
+       "value": 72.7893,
+       "lo": 70.6422,
+       "hi": 76.2071
+      },
+      "b": {
+       "value": 1.2943,
+       "lo": 1.0181,
+       "hi": 1.4948
+      },
+      "ars": {
+       "value": 4.39727,
+       "lo": 4.24054,
+       "hi": 4.54195
+      },
+      "t14_h": {
+       "value": 1.12636,
+       "lo": 1.09594,
+       "hi": 1.16056
+      },
+      "depth_ppm": {
+       "value": 274377,
+       "lo": 84113.3,
+       "hi": 494726
+      },
+      "per": {
+       "value": 0.76689417053,
+       "lo": 0.76689312227,
+       "hi": 0.76689516957
+      },
+      "t0": {
+       "value": 2461005.909,
+       "lo": 2461005.90865,
+       "hi": 2461005.90937
+      },
+      "warnings": [
+       "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
+      ]
+     },
+     "shallow": {
+      "mode": "folded",
+      "fold_snr": 39.3,
+      "fold_depth_ppm": 23200,
+      "transits": 211,
+      "ephemeris": {
+       "t0": 2461005.909055,
+       "per": 0.7668936,
+       "t0_err": 0.000682,
+       "per_err": 0.00000267
+      }
+     },
+     "fold_rms_ppm": 1251.1
+    }
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 9,
+    "sets": [
+     {
+      "name": "HARPS15 EGGS · DRS 3.3.6",
+      "n": 9,
+      "rms": 19000,
+      "jitter": 24700
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 4799,
+     "lo": 1370,
+     "hi": 12120,
+     "upper95": 19380
+    },
+    "mplanet": {
+     "value": 18.04,
+     "lo": 4.977,
+     "hi": 46.56,
+     "upper95": 76.08
+    },
+    "mplanet_earth": {
+     "value": 5732,
+     "lo": 1582,
+     "hi": 14800,
+     "upper95": 24180
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.53403,
+     "lo": 0.20565,
+     "hi": 0.72928
+    },
+    "inc": {
+     "value": 72.41,
+     "lo": 69.57,
+     "hi": 77.92
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 594.9,
+     "mass_mjup": 2.162,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "31 of 155 windows fitted (one in 5), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 76.1 M Jup at 95%.",
+     "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
+    ]
+   }
+  }
+ ],
+ "residual": [
+  {
+   "mission": "TESS",
+   "points": 81206,
+   "span_days": 679.066,
+   "white_ppm": 27570,
+   "floor_snr": 5.77,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 61581,
+   "subtracted": [
+    "NGTS-10 b"
+   ],
+   "strongest": [
+    {
+     "per": 47.38027,
+     "depth_ppm": 13810,
+     "dur_h": 7.77,
+     "snr": 8.998,
+     "transits": 2,
+     "flag": "candidate",
+     "note": "single event: one transit carries 56% of the SNR²"
+    },
+    {
+     "per": 68.03582,
+     "depth_ppm": 34640,
+     "dur_h": 1.69,
+     "snr": 8.149,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 72% of the SNR²"
+    },
+    {
+     "per": 54.42866,
+     "depth_ppm": 34640,
+     "dur_h": 1.69,
+     "snr": 8.149,
+     "transits": 2,
+     "flag": "alias",
+     "note": "single event: one transit carries 72% of the SNR²"
+    },
+    {
+     "per": 14.29661,
+     "depth_ppm": 13210,
+     "dur_h": 1.16,
+     "snr": 6.867,
+     "transits": 8,
+     "flag": "alias",
+     "note": "single event: one transit carries 61% of the SNR²; one transit deviates (epoch 25, 5.4σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 28.72778,
+     "depth_ppm": 14410,
+     "dur_h": 5.65,
+     "snr": 6.055,
+     "transits": 1,
+     "flag": null,
+     "note": "1 transit with data"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.002976939399149626,
+     "depth_flag": 0.0016771489572673952
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0034427487047338132,
+     "depth_flag": 0.0019395767350613034
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0040538792509341535,
+     "depth_flag": 0.002283875634329101
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.004673721514053982,
+     "depth_flag": 0.002633082543129004
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.005405329135813986,
+     "depth_flag": 0.0030452558511628093
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.006312803775011577,
+     "depth_flag": 0.0035565091690206068
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0064756305052290205,
+     "depth_flag": 0.003648242538157195
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.006480988264112129,
+     "depth_flag": 0.003651260993865988
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.007673395082516879,
+     "depth_flag": 0.004323039483108101
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.008974215001608317,
+     "depth_flag": 0.005055895775553982
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.008442929625074749,
+     "depth_flag": 0.004756580070464648
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.01051068144735298,
+     "depth_flag": 0.00592151067456506
+    }
+   ]
+  }
+ ],
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+}

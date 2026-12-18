@@ -1,6 +1,6 @@
 # Kepler-8
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,13 +14,11 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 56 | 52 | 6.1 | 0.09350 +0.00117 −0.00104 | 83.72 +0.42 −0.42 | 0.731 +0.024 −0.027 | 6.68 +0.22 −0.23 | 3.309 +0.048 −0.051 | 8742 +221 −193 | ok, 52 windows |
-| Kepler | 344 | 344 | 0.506 | 0.09495 +0.00025 −0.00023 | 83.83 +0.05 −0.06 | 0.728 +0.003 −0.004 | 6.78 +0.02 −0.02 | 3.274 +0.004 −0.003 | 9015 +47 −44 | ok, not converged, 172 windows |
+| Kepler | 344 | 344 | 0.506 | 0.09493 +0.00027 −0.00022 | 83.83 +0.05 −0.05 | 0.728 +0.003 −0.004 | 6.78 +0.03 −0.03 | 3.274 +0.004 −0.004 | 9012 +52 −42 | ok, 172 windows |
 
 Kepler fit: Short cadence binned to 300 s in 263 windows (the model integrates over the longer exposure).
 
 Kepler fit: 172 of 344 windows fitted (one in 2), to keep the fit under 60000 points.
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **All missions on one line:** 396 times over 15.3 yr; T0 2455655.096623 ± 0.000020, P 3.52249834 ± 1.6e-7 d; χ²ᵣ 1.105, scatter 2.397 min (median error 0.513 min). No flag.
 
@@ -30,9 +28,11 @@ Period change (not significant): -1.966 ± 7.56 ms/yr (ΔBIC 5.907).
 
 ![O − C of Kepler-8 b](figures/Kepler-8_b_oc.svg)
 
-**Transits and velocities in one fit** (15 velocities: HIRES · Jenkins 2010, 15; left out as too coarse for this planet: Gaia RVS): K 68.83 +17.42 −16.09 m/s, mass 0.5937 +0.1537 −0.1445 M Jup (188.7 M⊕), e 0.021 +0.019 −0.015 (consistent with zero: under 0.0519 at 95%). The catalogue: K 68.4 m/s, 0.59 M Jup, e 0.
+**Kepler and TESS in one fit** (Kepler 115 transits, TESS 52 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.09456 +0.00025 −0.00027, i 83.93 +0.06 −0.06°, P 3.5224980294 d (+2.2e-7 −2.4e-7), converged. Each mission alone: Kepler 0.0949337 ± 0.000248, TESS 0.0934973 ± 0.0011 (1.27σ apart).
 
-**Long baseline:** 396 times over 15.27 yr (Kepler 344, TESS 52): dP/dt -1.966 ± 7.57 ms/yr (ΔBIC 5.914). No flag; Q′★ above 3.3e+3 (95%) if the planet raises the tide.
+**Transits and velocities in one fit** (15 velocities: HIRES · Jenkins 2010, 15; left out as too coarse for this planet: Gaia RVS): K 68.67 +16.74 −15.72 m/s, mass 0.5819 +0.1514 −0.1355 M Jup (184.9 M⊕), e 0.019 +0.017 −0.014 (consistent with zero: under 0.05 at 95%). The catalogue: K 68.4 m/s, 0.59 M Jup, e 0.
+
+**Long baseline:** 396 times over 15.27 yr (Kepler 344, TESS 52): dP/dt -1.966 ± 7.57 ms/yr (ΔBIC 5.914). No flag; Q′★ above 3.2e+3 (95%) if the planet raises the tide.
 
 ![All published times of Kepler-8 b](figures/Kepler-8_b_baseline.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-1298
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,18 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 44 | not recovered (fold SNR 2.84) | — | — | — | — | — | — | — | not run |
-| Kepler | 151 | folded (SNR 17.7) | — | 0.00701 +0.00028 −0.00032 | 85.70 +0.76 −0.60 | 0.610 +0.057 −0.086 | 8.13 +0.36 −0.38 | 5.372 +0.299 −0.180 | 49 +4 −4 | ok, 75 windows |
+| TESS | 44 | not recovered (fold SNR 2.86) | — | — | — | — | — | — | — | not run |
+| Kepler | 151 | folded (SNR 17.7) | — | 0.00702 +0.00026 −0.00030 | 85.72 +0.66 −0.58 | 0.606 +0.059 −0.075 | 8.11 +0.38 −0.34 | 5.434 +0.244 −0.226 | 49 +4 −4 | ok, 75 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.84; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.86; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 163 transits folded at one period: T0 2455689.82287 ± 0.00475, P 7.1281752 ± 0.0000798 d, 40 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 163 transits folded at one period: T0 2455689.82287 ± 0.00475, P 7.1281752 ± 0.0000798 d, 40.2 ppm in the fold.
 
 Kepler fit: 75 of 150 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (45 velocities: Gaia RVS, 45): the sets are too coarse for this planet: K < 835.1 m/s, mass < 10.12 M Jup (95%), e held.
 
 ![Kepler-1298 b folded, Kepler](figures/Kepler-1298_b_kepler_fold.svg)
 

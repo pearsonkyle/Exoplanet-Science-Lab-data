@@ -1,6 +1,6 @@
 # Kepler-1280
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,13 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 22 | folded (SNR 12.2) | — | 0.01202 +0.00048 −0.00048 | 88.97 +0.14 −0.15 | 0.676 +0.054 −0.063 | 37.73 +2.25 −2.03 | 10.168 +0.316 −0.394 | 144 +12 −11 | ok, 22 windows |
+| Kepler | 22 | folded (SNR 12.2) | — | 0.01203 +0.00047 −0.00047 | 88.97 +0.13 −0.15 | 0.677 +0.055 −0.053 | 37.84 +2.22 −2.30 | 10.100 +0.325 −0.360 | 145 +12 −11 | ok, 22 windows |
 
 Kepler: too shallow to time transit by transit; all 22 transits folded at one period: T0 2455679.90219 ± 0.00903, P 66.5585419 ± 0.00143 d, 115 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (9 velocities: Gaia RVS, 9): the sets are too coarse for this planet: K < 25670 m/s, mass < 781.9 M Jup (95%), e held.
 
 ![Kepler-1280 b folded, Kepler](figures/Kepler-1280_b_kepler_fold.svg)
 

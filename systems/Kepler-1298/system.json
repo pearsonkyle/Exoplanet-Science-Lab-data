@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "Kepler-1298",
  "tic": 267667467,
  "star": {
@@ -103,8 +103,8 @@
     "parts": 11,
     "points": 131837,
     "bytes": 1022180,
-    "from": 2458683.3877526913,
-    "to": 2460559.2470459025
+    "from": 2458683.387753,
+    "to": 2460559.247046
    }
   },
   {
@@ -245,11 +245,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 22,
+    "parts": 15,
     "points": 465296,
     "bytes": 3416938,
-    "from": 2454953.539274397,
-    "to": 2456424.011663249
+    "from": 2454953.539274,
+    "to": 2456424.011663
    }
   }
  ],
@@ -274,8 +274,8 @@
      "fit": null,
      "shallow": {
       "mode": "none",
-      "fold_snr": 2.84,
-      "fold_depth_ppm": 69.4,
+      "fold_snr": 2.86,
+      "fold_depth_ppm": 69.3,
       "transits": 0,
       "ephemeris": null
      }
@@ -308,44 +308,44 @@
       "converged": true,
       "windows": 75,
       "rprs": {
-       "value": 0.007009934,
-       "lo": 0.006686996,
-       "hi": 0.007288986
+       "value": 0.007021607,
+       "lo": 0.006725174,
+       "hi": 0.007280224
       },
       "inc": {
-       "value": 85.6952,
-       "lo": 85.0965,
-       "hi": 86.4565
+       "value": 85.7201,
+       "lo": 85.1422,
+       "hi": 86.382
       },
       "b": {
-       "value": 0.61042,
-       "lo": 0.52431,
-       "hi": 0.66734
+       "value": 0.60572,
+       "lo": 0.53056,
+       "hi": 0.66425
       },
       "ars": {
-       "value": 8.13204,
-       "lo": 7.75692,
-       "hi": 8.49592
+       "value": 8.10614,
+       "lo": 7.7626,
+       "hi": 8.48374
       },
       "t14_h": {
-       "value": 5.37207,
-       "lo": 5.19163,
-       "hi": 5.67085
+       "value": 5.43392,
+       "lo": 5.20814,
+       "hi": 5.67787
       },
       "depth_ppm": {
-       "value": 49.1392,
-       "lo": 44.7159,
-       "hi": 53.1293
+       "value": 49.303,
+       "lo": 45.228,
+       "hi": 53.0017
       },
       "per": {
-       "value": 7.1280762557,
-       "lo": 7.128022048,
-       "hi": 7.1281344199
+       "value": 7.1280779048,
+       "lo": 7.1280127088,
+       "hi": 7.1281448899
       },
       "t0": {
-       "value": 2455682.69455,
-       "lo": 2455682.6912,
-       "hi": 2455682.69903
+       "value": 2455682.69472,
+       "lo": 2455682.69082,
+       "hi": 2455682.69877
       },
       "warnings": [
        "75 of 150 windows fitted (one in 2), to keep the fit under 60000 points."
@@ -354,7 +354,7 @@
      "shallow": {
       "mode": "folded",
       "fold_snr": 17.7,
-      "fold_depth_ppm": 40,
+      "fold_depth_ppm": 40.2,
       "transits": 163,
       "ephemeris": {
        "t0": 2455689.822872,
@@ -363,13 +363,65 @@
        "per_err": 0.0000798
       }
      },
-     "fold_rms_ppm": 8.1
+     "fold_rms_ppm": 8
     }
    ],
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 45,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 45,
+      "rms": 1800,
+      "jitter": 584
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 282.7,
+     "lo": 81.59,
+     "hi": 574.1,
+     "upper95": 835.1
+    },
+    "mplanet": {
+     "value": 3.381,
+     "lo": 0.9692,
+     "hi": 7.096,
+     "upper95": 10.12
+    },
+    "mplanet_earth": {
+     "value": 1075,
+     "lo": 308,
+     "hi": 2255,
+     "upper95": 3217
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.0065275,
+     "lo": 0.0058272,
+     "hi": 0.0072165
+    },
+    "inc": {
+     "value": 86.81,
+     "lo": 85.47,
+     "hi": 88.5
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.00714,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "10 of 150 windows fitted (one in 15), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 10.1 M Jup at 95%."
     ]
    }
   }
