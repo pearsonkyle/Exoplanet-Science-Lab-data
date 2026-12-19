@@ -10,6 +10,8 @@ Each host of a known transiting planet through the ESL survey on its TESS, Keple
 | `times.csv` | every mid-transit time of every planet and mission (BJD_TDB), with its flags |
 | `timing/<planet>.json` | the times of all missions on one line: ephemeris, O − C, period search |
 | `<mission>/fit/`, `<mission>/timing/` | the global fit and the ephemeris from that mission alone |
+| `rotation.json` | the star's rotation: each TESS sector and ZTF field season (periodogram, autocorrelation, detection), the period and where it came from (`tools/survey/rotation.mjs`) |
+| `ztf_nights.csv.gz` | ZTF photometry binned per night, the planets' transits masked, the nights the ZTF periods were measured on (ZTF: Samuel Oschin 48-inch Telescope, Palomar Observatory; NSF and the ZTF partners; data from IRSA, NASA/IPAC). IRSA's own tables are not copied |
 
 The large files of a host are one archive among this repository's release assets: the timing products with the
 windows' flux (`<mission>/products/<planet>.json.gz`), the light curve as used (`<mission>/lightcurve.csv.gz`) and

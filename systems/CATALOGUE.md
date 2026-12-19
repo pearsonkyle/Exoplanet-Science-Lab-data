@@ -45,6 +45,11 @@ Built 2026-12-19 by `tools/survey/catalogue.mjs`: 3986 planets and candidates of
 | `star_radius_lo` | R_Sun | 16th percentile |
 | `star_radius_hi` | R_Sun | 84th percentile |
 | `star_scatter` | mag | Median scatter of the fitted magnitudes about the SED model (the fits use the radius only under 0.05) |
+| `star_prot` | d | Rotation period of the host: a reliable TESS period (two sectors agreeing, no caution), else a reliable ZTF one (two seasons); empty when neither |
+| `star_prot_source` |  | Where star_prot comes from: TESS, ZTF g or ZTF r |
+| `star_prot_tess` | d | Period from the TESS sectors (PDCSAP, transits masked), reliable or not |
+| `star_prot_tess_sectors` |  | Sectors that found it, of those used ("2/3") |
+| `star_prot_tess_caution` |  | Why a TESS period may be off (over 10 d on a star fainter than V 12; over 13 d) |
 | `rv_status` |  | ok: transits and archive velocities fitted together; otherwise why not |
 | `rv_points` |  | Velocities in that fit |
 | `rv_detected` |  | 1: the velocity amplitude is measured at 3σ or more |
