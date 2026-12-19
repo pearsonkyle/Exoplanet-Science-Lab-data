@@ -1,6 +1,6 @@
 # Kepler-103
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,18 +9,22 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 121865656 | 9 | 30 min, 2 min | 146,844 | 2458683 to 2460533 |
 | Kepler | kplr004914423 | 38 | 29 min, 59 s | 1,393,808 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 2.959 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-103 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 14 | not recovered (fold SNR 3.44) | — | — | — | — | — | — | — | not run |
-| Kepler | 74 | 74 | 3.94 | 0.02215 +0.00019 −0.00012 | 87.80 +0.07 −0.04 | 0.801 +0.005 −0.011 | 18.82 +0.34 −0.23 | 4.642 +0.013 −0.015 | 491 +8 −5 | ok, not converged, 74 windows |
+| Kepler | 74 | 74 | 3.94 | 0.02217 +0.00020 −0.00020 | 87.78 +0.12 −0.10 | 0.803 +0.013 −0.017 | 18.68 +0.68 −0.51 | 4.647 +0.023 −0.025 | 491 +9 −9 | ok, 74 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.44; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 60 windows (the model integrates over the longer exposure).
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
 
 **All missions on one line:** 74 times over 4.0 yr; T0 2455677.653198 ± 0.000318, P 15.96532591 ± 1.4e-5 d; χ²ᵣ 1.127, scatter 4.529 min (median error 3.94 min). No flag.
 
@@ -30,14 +34,18 @@ Period change (not significant): -2405 ± 2310 ms/yr (ΔBIC 3.079).
 
 ![O − C of Kepler-103 b](figures/Kepler-103_b_oc.svg)
 
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.505 +0.054 −0.044 g/cm³, every a/R★ from it): Rp/R★ 0.02133 +0.00025 −0.00024, i 87.79 +0.15 −0.13°, b 0.731 +0.021 −0.023, a/R★ 18.95 +0.66 −0.56.
+
+**Transits and velocities in one fit** (87 velocities: HIRES · Weiss 2024, 27; HARPN HARPN · DRS 3.3.12, 60; left out as too coarse for this planet: Gaia RVS): K 2.74 +0.85 −0.80 m/s, mass 0.0381 +0.0119 −0.0111 M Jup (12.1 M⊕), e 0.118 +0.123 −0.084 (consistent with zero: under 0.308 at 95%). The catalogue: K 2.75 m/s, 0.03671793 M Jup, e 0.171. Also fitted as velocity signals: Kepler-103 c (K 4.9 m/s).
+
 ![Kepler-103 b folded, Kepler](figures/Kepler-103_b_kepler_fold.svg)
 
 ## Kepler-103 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 4 | 2 | 36.3 | 0.03277 +0.00236 −0.00272 | 89.64 +0.06 −0.05 | 0.621 +0.077 −0.105 | 95.74 +1.60 −1.70 | 12.079 +1.034 −0.863 | 1074 +160 −171 | ok, 2 windows |
-| Kepler | 7 | 7 | 2.68 | 0.03326 +0.00018 −0.00017 | 89.71 +0.02 −0.02 | 0.492 +0.024 −0.027 | 95.57 +1.62 −1.46 | 13.345 +0.038 −0.038 | 1106 +12 −11 | ok, 7 windows |
+| TESS | 4 | 2 | 36.3 | 0.03296 +0.00247 −0.00265 | 89.62 +0.08 −0.05 | 0.639 +0.073 −0.122 | 95.39 +3.51 −3.62 | 11.960 +1.092 −0.837 | 1086 +169 −168 | ok, 2 windows |
+| Kepler | 7 | 7 | 2.68 | 0.03335 +0.00024 −0.00025 | 89.70 +0.04 −0.04 | 0.509 +0.042 −0.048 | 94.62 +2.84 −2.92 | 13.356 +0.050 −0.046 | 1112 +16 −16 | ok, 7 windows |
 
 Kepler fit: Short cadence binned to 300 s in 5 windows (the model integrates over the longer exposure).
 
@@ -46,6 +54,16 @@ Kepler fit: Short cadence binned to 300 s in 5 windows (the model integrates ove
 Period change (not significant): -78640 ± 77500 ms/yr (ΔBIC -42.64).
 
 ![O − C of Kepler-103 c](figures/Kepler-103_c_oc.svg)
+
+**Kepler and TESS in one fit** (Kepler 7 transits, TESS 2 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.03331 +0.00026 −0.00025, i 89.70 +0.04 −0.04°, P 179.60852018 d (+2.4e-4 −2.6e-4), converged. Each mission alone: Kepler 0.033351 ± 0.000243, TESS 0.0329557 ± 0.00256 (0.15σ apart).
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.505 +0.054 −0.044 g/cm³, every a/R★ from it): Rp/R★ 0.03311 +0.00024 −0.00030, i 89.72 +0.05 −0.04°, b 0.462 +0.045 −0.069, a/R★ 95.12 +3.30 −2.83.
+
+**Transits and velocities in one fit** (87 velocities: HIRES · Weiss 2024, 28; HARPN HARPN · DRS 3.3.12, 59; left out as too coarse for this planet: Gaia RVS): K 5.10 +0.93 −0.97 m/s, mass 0.1611 +0.0288 −0.0305 M Jup (51.2 M⊕), e 0.052 +0.049 −0.039 (consistent with zero: under 0.136 at 95%). The catalogue: K 5.9 m/s, 0.18396719 M Jup, e 0.103. Also fitted as velocity signals: Kepler-103 b (K 2.6 m/s).
+
+**Long baseline:** 9 times over 14.26 yr (Kepler 7, TESS 2): dP/dt -78640 ± 77300 ms/yr (ΔBIC 1.162). No flag.
+
+![All published times of Kepler-103 c](figures/Kepler-103_c_baseline.svg)
 
 ![Kepler-103 c folded, TESS](figures/Kepler-103_c_tess_fold.svg)
 
@@ -78,4 +96,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 41.44665 d | 63.35 | 3.35 | 9.361 | 27 | alias (single event: one transit carries 93% of the SNR²; inconsistent depths: χ²/dof 35.3; odd/even depths differ by 5.3σ; odd/even depths differ by 5.2σ (101 and 30 ppm): an eclipsing binary at 82.8933 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-103 b, Kepler-103 c subtracted; 1,536,294 points over 5579.6 d, white noise 363.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.68. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 99.26655 d | 159.6 | 1.9 | 12.35 | 15 | alias (single event: one transit carries 95% of the SNR²; inconsistent depths: χ²/dof 88.1; odd/even depths differ by 9.8σ; odd/even depths differ by 9.9σ (33 and 290 ppm): an eclipsing binary at 198.5331 d?) |
+| 82.87031 d | 118.3 | 3.27 | 12.22 | 17 | alias (single event: one transit carries 91% of the SNR²; inconsistent depths: χ²/dof 59.2; odd/even depths differ by 5.3σ; odd/even depths differ by 5.3σ (71 and 173 ppm): an eclipsing binary at 165.7406 d?) |
+| 76.0861 d | 118.2 | 2.69 | 11.14 | 17 | candidate (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 13, 30.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 11.0σ; odd/even depths differ by 10.5σ (273 and 42 ppm): an eclipsing binary at 152.1722 d?) |
+| 86.89237 d | 117 | 2.39 | 10.84 | 19 | alias (single event: one transit carries 96% of the SNR²; inconsistent depths: χ²/dof 66.8; odd/even depths differ by 5.5σ; odd/even depths differ by 4.6σ (72 and 173 ppm): an eclipsing binary at 173.7847 d?) |
+| 34.5288 d | 70.89 | 3 | 10.62 | 37 | candidate (single event: one transit carries 83% of the SNR²; inconsistent depths: χ²/dof 32.3) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

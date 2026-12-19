@@ -1,6 +1,6 @@
 # Kepler-462
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 269263577 | 9 | 2 min | 162,883 | 2458683 to 2460559 |
 | Kepler | kplr008056665 | 33 | 29 min, 59 s | 1,139,153 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 2.301 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-462 b
 
@@ -28,7 +34,9 @@ Period change (not significant): -97410 ± 45700 ms/yr (ΔBIC -5.798).
 
 ![O − C of Kepler-462 b](figures/Kepler-462_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.540 +0.053 −0.047 g/cm³, every a/R★ from it): Rp/R★ 0.01751 +0.00018 −0.00016, i 89.55 +0.07 −0.06°, b 0.464 +0.047 −0.062, a/R★ 58.96 +1.88 −1.75.
+
+**Transits and velocities in one fit** (32 velocities: Gaia RVS, 32): the sets are too coarse for this planet: K < 8290 m/s, mass < 265.6 M Jup (95%), e held.
 
 ![Kepler-462 b folded, Kepler](figures/Kepler-462_b_kepler_fold.svg)
 
@@ -45,7 +53,9 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 ![O − C of Kepler-462 c](figures/Kepler-462_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.540 +0.053 −0.047 g/cm³, every a/R★ from it): Rp/R★ 0.02296 +0.00034 −0.00034, i 89.52 +0.02 −0.02°, b 0.899 +0.006 −0.007, a/R★ 107.18 +3.42 −3.19.
+
+**Transits and velocities in one fit** (32 velocities: Gaia RVS, 32): the sets are too coarse for this planet: K < 4709 m/s, mass < 203.4 M Jup (95%), e held.
 
 ![Kepler-462 c folded, Kepler](figures/Kepler-462_c_kepler_fold.svg)
 
@@ -76,4 +86,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 65.84728 d | 91.36 | 1.03 | 7.664 | 12 | alias (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 22, 22.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.2σ; odd/even depths differ by 5.5σ (11 and 144 ppm): an eclipsing binary at 131.6946 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-462 b, Kepler-462 c subtracted; 1,298,748 points over 5605.67 d, white noise 300.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 15.4. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 100.0033 d | 115.4 | 0.96 | 6.588 | 11 | candidate (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 14, 19.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.1σ; odd/even depths differ by 3.6σ (43 and 173 ppm): an eclipsing binary at 200.0066 d?) |
+| 12.50462 d | 27.06 | 1.42 | 5.918 | 102 | alias |
+| 7.209522 d | 17.57 | 1.86 | 5.573 | 178 | alias |
+| 10.29078 d | 16.62 | 2.88 | 5.384 | 132 | alias (single event: one transit carries 78% of the SNR²; one transit deviates (epoch 142, 21.2σ; another planet's transit or a gap's edge?)) |
+| 7.885104 d | 22.08 | 1 | 5.234 | 124 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

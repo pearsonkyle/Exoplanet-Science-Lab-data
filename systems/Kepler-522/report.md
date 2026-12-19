@@ -1,6 +1,6 @@
 # Kepler-522
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,22 +9,28 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 158657354 | 10 | 30 min, 2 min | 159,202 | 2458683 to 2460559 |
 | Kepler | kplr008156120 | 40 | 29 min, 59 s | 1,414,682 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 3.268 ppt. ZTF g: no period in 16 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 62.62 mmag (an upper bound).
+
 ## Kepler-522 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 5 | folded (SNR 8.05) | — | 0.03096 +0.00205 −0.00203 | 89.65 +0.25 −0.32 | 0.194 +0.171 −0.134 | 31.62 +1.27 −1.25 | 9.346 +0.408 −0.531 | 958 +131 −122 | ok, 6 windows |
-| Kepler | 32 | folded (SNR 29) | — | 0.02903 +0.00079 −0.00085 | 89.79 +0.16 −0.21 | 0.112 +0.111 −0.083 | 30.14 +0.71 −0.69 | 9.958 +0.203 −0.204 | 843 +46 −49 | ok, 16 windows |
+| TESS | 5 | folded (SNR 8.37) | — | 0.03095 +0.00183 −0.00197 | 89.68 +0.22 −0.32 | 0.178 +0.171 −0.124 | 31.57 +1.34 −1.21 | 9.394 +0.380 −0.497 | 958 +117 −118 | ok, 6 windows |
+| Kepler | 32 | folded (SNR 28.9) | — | 0.02931 +0.00063 −0.00059 | 89.79 +0.15 −0.20 | 0.110 +0.101 −0.078 | 29.87 +0.51 −0.57 | 10.065 +0.154 −0.148 | 859 +37 −34 | ok, 32 windows |
 
-TESS: too shallow to time transit by transit; all 11 transits folded at one period: T0 2459637.97627 ± 0.0131, P 38.5842935 ± 0.000931 d, 948 ppm in the fold.
+TESS: too shallow to time transit by transit; all 11 transits folded at one period: T0 2459637.97627 ± 0.0126, P 38.5842935 ± 0.000895 d, 948 ppm in the fold.
 
-Kepler: too shallow to time transit by transit; all 37 transits folded at one period: T0 2455702.35066 ± 0.00878, P 38.5846095 ± 0.000798 d, 921 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 37 transits folded at one period: T0 2455702.35066 ± 0.00878, P 38.5846095 ± 0.000798 d, 920 ppm in the fold.
 
-Kepler fit: 16 of 32 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: Short cadence binned to 300 s in 24 windows (the model integrates over the longer exposure).
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (46 velocities: Gaia RVS, 46): the sets are too coarse for this planet: K < 1619 m/s, mass < 34.28 M Jup (95%), e held.
 
 ![Kepler-522 b folded, TESS](figures/Kepler-522_b_tess_fold.svg)
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 63.54903 d | 175 | 22.5 | 6.353 | 20 | candidate (one transit deviates (epoch 7, 4.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-522 b subtracted; 1,569,185 points over 5605.67 d, white noise 346.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.85. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 77.69585 d | 234.5 | 17.7 | 6.992 | 16 | alias |
+| 19.35562 d | 115.6 | 14.2 | 6.947 | 83 | alias (inconsistent depths: χ²/dof 2.6) |
+| 2.558505 d | 53.82 | 4.87 | 6.38 | 588 | alias (one transit deviates (epoch 172, 6.4σ; another planet's transit or a gap's edge?)) |
+| 24.54744 d | 112.8 | 15.4 | 6.373 | 66 | candidate (one transit deviates (epoch 32, 4.0σ; another planet's transit or a gap's edge?)) |
+| 4.839216 d | 67.22 | 8.98 | 6.369 | 322 | alias (inconsistent depths: χ²/dof 1.3) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

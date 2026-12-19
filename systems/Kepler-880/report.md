@@ -1,6 +1,6 @@
 # Kepler-880
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,22 +9,28 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 351803495 | 9 | 30 min, 2 min | 119,539 | 2458683 to 2460533 |
 | Kepler | kplr007869917 | 34 | 29 min, 59 s | 1,077,370 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 2.702 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 28.61 mmag (an upper bound).
+
 ## Kepler-880 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 28 | not recovered (fold SNR 4.43) | — | — | — | — | — | — | — | not run |
-| Kepler | 173 | folded (SNR 17.7) | — | 0.01433 +0.00080 −0.00082 | 88.04 +1.06 −0.75 | 0.421 +0.139 −0.222 | 12.29 +0.65 −0.64 | 4.403 +0.265 −0.242 | 205 +23 −23 | ok, 57 windows |
+| TESS | 28 | not recovered (fold SNR 4.46) | — | — | — | — | — | — | — | not run |
+| Kepler | 173 | folded (SNR 17.7) | — | 0.01440 +0.00074 −0.00084 | 87.99 +1.04 −0.77 | 0.431 +0.140 −0.217 | 12.26 +0.69 −0.64 | 4.397 +0.238 −0.259 | 207 +22 −23 | ok, 57 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.43; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.46; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 179 transits folded at one period: T0 2455691.73648 ± 0.00373, P 7.7146598 ± 0.0000678 d, 201 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 180 transits folded at one period: T0 2455691.73648 ± 0.00369, P 7.7146598 ± 0.0000671 d, 202 ppm in the fold.
 
 Kepler fit: 57 of 170 windows fitted (one in 3), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Transits and velocities in one fit** (48 velocities: Gaia RVS, 48): the amplitude is not measured: K < 1799 m/s, mass < 24.66 M Jup (95%), e held.
+**Transits and velocities in one fit** (48 velocities: Gaia RVS, 48): the sets are too coarse for this planet: K < 1848 m/s, mass < 23.69 M Jup (95%), e held.
 
 ![Kepler-880 b folded, Kepler](figures/Kepler-880_b_kepler_fold.svg)
 
@@ -32,12 +38,12 @@ Kepler fit: 57 of 170 windows fitted (one in 3), to keep the fit under 60000 poi
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 18 | not recovered (fold SNR 2.63) | — | — | — | — | — | — | — | not run |
-| Kepler | 109 | not recovered (fold SNR 5.88) | — | — | — | — | — | — | — | not run |
+| TESS | 18 | not recovered (fold SNR 2.23) | — | — | — | — | — | — | — | not run |
+| Kepler | 109 | not recovered (fold SNR 5.86) | — | — | — | — | — | — | — | not run |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.63; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.23; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.88; 7.1 and above the same search at other phases are needed).
+Kepler: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.86; 7.1 and above the same search at other phases are needed).
 
 **Timing:** no transit could be timed one by one.
 
@@ -70,4 +76,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.776565 d | 23.31 | 8.3 | 5.448 | 734 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-880 b, Kepler-880 c subtracted; 1,185,642 points over 5579.6 d, white noise 349.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.31. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 1.799565 d | 28.81 | 5.82 | 6.477 | 845 | alias (inconsistent depths: χ²/dof 1.3) |
+| 3.599105 d | 36.73 | 7.29 | 6.253 | 424 | alias |
+| 0.8838638 d | 20.82 | 4.67 | 6.181 | 1702 | alias (inconsistent depths: χ²/dof 1.1) |
+| 1.741159 d | 26.52 | 5.76 | 6.014 | 873 | alias (inconsistent depths: χ²/dof 1.2) |
+| 1.776465 d | 25.72 | 5.8 | 5.791 | 850 | variability |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

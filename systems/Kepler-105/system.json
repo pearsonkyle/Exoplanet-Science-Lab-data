@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-19",
  "host": "Kepler-105",
  "tic": 158625964,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6292,
+   "lo": 6048,
+   "hi": 6499
+  },
+  "rstar": {
+   "value": 1.033,
+   "lo": 1.017,
+   "hi": 1.051
+  },
+  "lum": {
+   "value": 1.485,
+   "lo": 1.31,
+   "hi": 1.643
+  },
+  "scatter_mag": 0.0045,
+  "notes": [
+   "Distance 465 pc: some dust is likely; extinction up to 0.45 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/158625964.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -393,43 +416,43 @@
       "converged": false,
       "windows": 107,
       "rprs": {
-       "value": 0.02323753,
-       "lo": 0.02295354,
-       "hi": 0.02323753
+       "value": 0.02316129,
+       "lo": 0.02293908,
+       "hi": 0.02337617
       },
       "inc": {
-       "value": 87.3903,
-       "lo": 87.3903,
-       "hi": 87.7587
+       "value": 87.4725,
+       "lo": 87.2243,
+       "hi": 87.7622
       },
       "b": {
-       "value": 0.56695,
-       "lo": 0.50947,
-       "hi": 0.56695
+       "value": 0.55572,
+       "lo": 0.5093,
+       "hi": 0.59287
       },
       "ars": {
-       "value": 12.2804,
-       "lo": 12.2804,
-       "hi": 12.8481
+       "value": 12.4239,
+       "lo": 12.0536,
+       "hi": 12.8383
       },
       "t14_h": {
-       "value": 2.91385,
-       "lo": 2.8992,
-       "hi": 2.91385
+       "value": 2.90605,
+       "lo": 2.89201,
+       "hi": 2.91913
       },
       "depth_ppm": {
-       "value": 539.983,
-       "lo": 526.865,
-       "hi": 539.983
+       "value": 536.445,
+       "lo": 526.201,
+       "hi": 546.445
       },
       "per": {
-       "value": 5.412210193,
-       "lo": 5.4122100975,
-       "hi": 5.4122127794
+       "value": 5.4122101324,
+       "lo": 5.4122077184,
+       "hi": 5.4122124254
       },
       "t0": {
-       "value": 2455685.96646,
-       "lo": 2455685.96635,
+       "value": 2455685.9663,
+       "lo": 2455685.96612,
        "hi": 2455685.9665
       },
       "warnings": [
@@ -438,7 +461,7 @@
        "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
       ]
      },
-     "fold_rms_ppm": 20.8
+     "fold_rms_ppm": 20.9
     }
    ],
    "timing": {
@@ -468,6 +491,139 @@
      "d_bic": 3.185
     },
     "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 2,
+    "converged": true,
+    "windows": 22,
+    "rprs": {
+     "value": 0.0229921,
+     "lo": 0.02266831,
+     "hi": 0.0233051
+    },
+    "inc": {
+     "value": 87.6838,
+     "lo": 87.3396,
+     "hi": 88.0473
+    },
+    "b": {
+     "value": 0.51119,
+     "lo": 0.44839,
+     "hi": 0.56365
+    },
+    "ars": {
+     "value": 12.6411,
+     "lo": 12.1645,
+     "hi": 13.1176
+    },
+    "t14_h": {
+     "value": 2.90141,
+     "lo": 2.8781,
+     "hi": 2.92623
+    },
+    "depth_ppm": {
+     "value": 528.637,
+     "lo": 513.852,
+     "hi": 543.128
+    },
+    "per": {
+     "value": 5.4122083151,
+     "lo": 5.412204191,
+     "hi": 5.412212875
+    },
+    "t0": {
+     "value": 2455680.55409,
+     "lo": 2455680.55373,
+     "hi": 2455680.55448
+    },
+    "rho_star": {
+     "value": 1.305,
+     "lo": 1.162,
+     "hi": 1.458
+    },
+    "warnings": []
+   },
+   "baseline": {
+    "n": 214,
+    "span_years": 4.016,
+    "groups": {
+     "Kepler": 214
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 5.412208905504491,
+    "per_err": 0.00000227,
+    "t0": 2455680.554007775,
+    "t0_err": 0.000178,
+    "quadratic": {
+     "dPdt_ms_yr": 525.8,
+     "err_ms_yr": 423,
+     "d_bic": 3.82,
+     "sigma_min": null
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 37,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 37,
+      "rms": 6350,
+      "jitter": 2400
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 829.9,
+     "lo": 261.2,
+     "hi": 1601,
+     "upper95": 2128
+    },
+    "mplanet": {
+     "value": 7.131,
+     "lo": 2.244,
+     "hi": 13.78,
+     "upper95": 18.67
+    },
+    "mplanet_earth": {
+     "value": 2266,
+     "lo": 713.1,
+     "hi": 4379,
+     "upper95": 5933
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.023164,
+     "lo": 0.022844,
+     "hi": 0.023526
+    },
+    "inc": {
+     "value": 87.53,
+     "lo": 87.23,
+     "hi": 87.84
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0339806,
+     "ecc": 0.02,
+     "omega": 225
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 171 windows (the model integrates over the longer exposure).",
+     "12 of 214 windows fitted (one in 18), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.2σ): the mass is an upper limit, 18.7 M Jup at 95%."
+    ]
    }
   },
   {
@@ -515,44 +671,44 @@
       "converged": true,
       "windows": 56,
       "rprs": {
-       "value": 0.01344603,
-       "lo": 0.01317156,
-       "hi": 0.01371132
+       "value": 0.01350794,
+       "lo": 0.01323438,
+       "hi": 0.01377321
       },
       "inc": {
-       "value": 87.6259,
-       "lo": 87.4545,
-       "hi": 87.7992
+       "value": 87.5506,
+       "lo": 87.3251,
+       "hi": 87.796
       },
       "b": {
-       "value": 0.62784,
-       "lo": 0.59649,
-       "hi": 0.65725
+       "value": 0.64325,
+       "lo": 0.59859,
+       "hi": 0.68021
       },
       "ars": {
-       "value": 15.1608,
-       "lo": 14.7572,
-       "hi": 15.5791
+       "value": 15.056,
+       "lo": 14.5249,
+       "hi": 15.6585
       },
       "t14_h": {
-       "value": 2.85468,
-       "lo": 2.81823,
-       "hi": 2.90002
+       "value": 2.83565,
+       "lo": 2.77486,
+       "hi": 2.88781
       },
       "depth_ppm": {
-       "value": 180.796,
-       "lo": 173.49,
-       "hi": 188
+       "value": 182.464,
+       "lo": 175.149,
+       "hi": 189.701
       },
       "per": {
-       "value": 7.1259234733,
-       "lo": 7.125912272,
-       "hi": 7.1259382496
+       "value": 7.1259331618,
+       "lo": 7.125917573,
+       "hi": 7.1259523612
       },
       "t0": {
-       "value": 2455684.59903,
-       "lo": 2455684.5982,
-       "hi": 2455684.59969
+       "value": 2455684.599,
+       "lo": 2455684.59818,
+       "hi": 2455684.5997
       },
       "warnings": [
        "56 of 166 windows fitted (one in 3), to keep the fit under 60000 points."
@@ -570,9 +726,119 @@
        "per_err": 0.0000437
       }
      },
-     "fold_rms_ppm": 17.8
+     "fold_rms_ppm": 17.3
     }
-   ]
+   ],
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 2,
+    "converged": true,
+    "windows": 13,
+    "rprs": {
+     "value": 0.0140801,
+     "lo": 0.01353675,
+     "hi": 0.01461787
+    },
+    "inc": {
+     "value": 87.6925,
+     "lo": 87.4123,
+     "hi": 87.9764
+    },
+    "b": {
+     "value": 0.61323,
+     "lo": 0.55072,
+     "hi": 0.66217
+    },
+    "ars": {
+     "value": 15.1856,
+     "lo": 14.613,
+     "hi": 15.7579
+    },
+    "t14_h": {
+     "value": 2.89936,
+     "lo": 2.80368,
+     "hi": 3.00829
+    },
+    "depth_ppm": {
+     "value": 198.249,
+     "lo": 183.244,
+     "hi": 213.682
+    },
+    "per": {
+     "value": 7.1259326727,
+     "lo": 7.1259009593,
+     "hi": 7.1259698418
+    },
+    "t0": {
+     "value": 2455656.09404,
+     "lo": 2455656.09218,
+     "hi": 2455656.09602
+    },
+    "rho_star": {
+     "value": 1.305,
+     "lo": 1.162,
+     "hi": 1.458
+    },
+    "warnings": []
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 37,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 37,
+      "rms": 6360,
+      "jitter": 2260
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 955.7,
+     "lo": 288,
+     "hi": 2034,
+     "upper95": 2846
+    },
+    "mplanet": {
+     "value": 9.162,
+     "lo": 2.716,
+     "hi": 19.14,
+     "upper95": 27.39
+    },
+    "mplanet_earth": {
+     "value": 2912,
+     "lo": 863.1,
+     "hi": 6083,
+     "upper95": 8705
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.013345,
+     "lo": 0.012609,
+     "hi": 0.014173
+    },
+    "inc": {
+     "value": 87.71,
+     "lo": 87.42,
+     "hi": 88.06
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.01761957,
+     "ecc": 0.02,
+     "omega": 298.9
+    },
+    "warnings": [
+     "7 of 166 windows fitted (one in 24), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 27.4 M Jup at 95%."
+    ]
+   }
   }
  ],
  "residual": [
@@ -821,6 +1087,195 @@
      "per": 20,
      "depth_7_1": 0.000029839862208725603,
      "depth_flag": 0.00001681118997674682
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 1537789,
+   "span_days": 5605.67,
+   "white_ppm": 497.3,
+   "floor_snr": 12.2,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 940778,
+   "subtracted": [
+    "Kepler-105 b",
+    "Kepler-105 c"
+   ],
+   "strongest": [
+    {
+     "per": 91.98556,
+     "depth_ppm": 1273,
+     "dur_h": 1.95,
+     "snr": 69.06,
+     "transits": 11,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 14, 175.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 76.4σ; odd/even depths differ by 76.8σ (40 and 2898 ppm): an eclipsing binary at 183.9711 d?"
+    },
+    {
+     "per": 99.64087,
+     "depth_ppm": 1058,
+     "dur_h": 2,
+     "snr": 60.13,
+     "transits": 12,
+     "flag": "alias",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 13, 155.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 69.9σ; odd/even depths differ by 69.9σ (2574 and 58 ppm): an eclipsing binary at 199.2817 d?"
+    },
+    {
+     "per": 68.96068,
+     "depth_ppm": 862.4,
+     "dur_h": 1.92,
+     "snr": 57.09,
+     "transits": 18,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 18, 184.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 55.2σ; odd/even depths differ by 54.7σ (53 and 1711 ppm): an eclipsing binary at 137.9214 d?"
+    },
+    {
+     "per": 60.28547,
+     "depth_ppm": 786.2,
+     "dur_h": 1.83,
+     "snr": 54.17,
+     "transits": 22,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 21, 185.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 44.7σ; odd/even depths differ by 44.8σ (1341 and 23 ppm): an eclipsing binary at 120.5709 d?"
+    },
+    {
+     "per": 61.32274,
+     "depth_ppm": 784.9,
+     "dur_h": 1.84,
+     "snr": 53.5,
+     "transits": 20,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 21, 185.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 52.5σ; odd/even depths differ by 52.9σ (1555 and 18 ppm): an eclipsing binary at 122.6455 d?"
+    }
+   ],
+   "listed": [
+    {
+     "per": 91.98556,
+     "depth_ppm": 1273,
+     "dur_h": 1.95,
+     "snr": 69.06,
+     "transits": 11,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 14, 175.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 76.4σ; odd/even depths differ by 76.8σ (40 and 2898 ppm): an eclipsing binary at 183.9711 d?"
+    },
+    {
+     "per": 68.96068,
+     "depth_ppm": 862.4,
+     "dur_h": 1.92,
+     "snr": 57.09,
+     "transits": 18,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 18, 184.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 55.2σ; odd/even depths differ by 54.7σ (53 and 1711 ppm): an eclipsing binary at 137.9214 d?"
+    },
+    {
+     "per": 60.28547,
+     "depth_ppm": 786.2,
+     "dur_h": 1.83,
+     "snr": 54.17,
+     "transits": 22,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 21, 185.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 44.7σ; odd/even depths differ by 44.8σ (1341 and 23 ppm): an eclipsing binary at 120.5709 d?"
+    },
+    {
+     "per": 71.6228,
+     "depth_ppm": 754.3,
+     "dur_h": 1.95,
+     "snr": 53.37,
+     "transits": 20,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 18, 185.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 47.0σ; odd/even depths differ by 46.9σ (30 and 1361 ppm): an eclipsing binary at 143.2456 d?"
+    },
+    {
+     "per": 63.40611,
+     "depth_ppm": 737.4,
+     "dur_h": 1.72,
+     "snr": 51.8,
+     "transits": 21,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 20, 186.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 43.2σ; odd/even depths differ by 43.0σ (58 and 1293 ppm): an eclipsing binary at 126.8122 d?"
+    },
+    {
+     "per": 58.90559,
+     "depth_ppm": 700.3,
+     "dur_h": 1.97,
+     "snr": 51.38,
+     "transits": 23,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 22, 185.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 48.8σ; odd/even depths differ by 48.5σ (18 and 1341 ppm): an eclipsing binary at 117.8112 d?"
+    },
+    {
+     "per": 45.2986,
+     "depth_ppm": 559.7,
+     "dur_h": 1.81,
+     "snr": 45.74,
+     "transits": 28,
+     "flag": "threshold",
+     "note": "single event: one transit carries 100% of the SNR²; one transit deviates (epoch 28, 189.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 42.9σ; odd/even depths differ by 43.2σ (29 and 1089 ppm): an eclipsing binary at 90.5972 d?"
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000010373144329441592,
+     "depth_flag": 0.000005844024974333292
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.000011770162247274581,
+     "depth_flag": 0.000006631077322408215
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000013389543687504775,
+     "depth_flag": 0.000007543404894368888
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.000014748500011163274,
+     "depth_flag": 0.00000830901409079621
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.000016712578876647577,
+     "depth_flag": 0.00000941553739529441
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.000018250954555095425,
+     "depth_flag": 0.00001028222791836362
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000019444770726520422,
+     "depth_flag": 0.00001095480040930728
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.000020351325577844668,
+     "depth_flag": 0.000011465535536813898
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000021411868128094716,
+     "depth_flag": 0.00001206302429751815
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.000024055394539437622,
+     "depth_flag": 0.000013552334951795844
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00002725635943595197,
+     "depth_flag": 0.00001535569545687435
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.000029293425420427173,
+     "depth_flag": 0.000016503338265029395
     }
    ]
   }

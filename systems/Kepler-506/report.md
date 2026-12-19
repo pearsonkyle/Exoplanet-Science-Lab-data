@@ -1,6 +1,6 @@
 # Kepler-506
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 120317234 | 9 | 30 min, 2 min | 125,229 | 2458683 to 2460533 |
 | Kepler | kplr005514383 | 31 | 29 min, 59 s | 1,148,862 | 2454954 to 2456391 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 1.519 ppt. ZTF: none (south of its sky, or too bright).
+
 ## Kepler-506 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 32 | folded (SNR 14.5) | — | 0.02381 +0.00111 −0.00121 | 86.40 +0.19 −0.19 | 0.838 +0.020 −0.022 | 13.31 +0.48 −0.44 | 2.328 +0.102 −0.082 | 567 +54 −56 | ok, 23 windows |
+| TESS | 32 | folded (SNR 14.6) | — | 0.02454 +0.00106 −0.00100 | 86.36 +0.19 −0.20 | 0.844 +0.018 −0.020 | 13.30 +0.48 −0.47 | 2.300 +0.079 −0.073 | 602 +53 −48 | ok, 31 windows |
 | Kepler | 142 | 140 | 1.48 | 0.02363 +0.00021 −0.00021 | 86.29 +0.13 −0.14 | 0.863 +0.008 −0.009 | 13.34 +0.35 −0.37 | 2.175 +0.014 −0.011 | 558 +10 −10 | ok, 70 windows |
 
-TESS: too shallow to time transit by transit; all 40 transits folded at one period: T0 2459610.65949 ± 0.00192, P 6.8834086 ± 0.0000248 d, 504 ppm in the fold.
+TESS: too shallow to time transit by transit; all 40 transits folded at one period: T0 2459610.65949 ± 0.00192, P 6.8834086 ± 0.0000248 d, 503 ppm in the fold.
 
 Kepler fit: 70 of 140 windows fitted (one in 2), to keep the fit under 60000 points.
 
@@ -28,7 +34,7 @@ Period change (not significant): 217.6 ± 298 ms/yr (ΔBIC 4.282).
 
 ![O − C of Kepler-506 b](figures/Kepler-506_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 666 m/s, mass < 7.054 M Jup (95%), e held.
 
 ![Kepler-506 b folded, TESS](figures/Kepler-506_b_tess_fold.svg)
 
@@ -61,4 +67,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 99.77458 d | 57.68 | 9.87 | 4.628 | 10 | alias (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 6, 5.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-506 b subtracted; 1,269,379 points over 5579.6 d, white noise 191.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.35. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 37.86287 d | 48.63 | 11.6 | 8.542 | 33 | threshold (inconsistent depths: χ²/dof 3.7; odd/even depths differ by 3.1σ; odd/even depths differ by 3.0σ (65 and 30 ppm): an eclipsing binary at 75.7257 d?) |
+| 67.43892 d | 58.53 | 11.8 | 7.197 | 18 | alias (single event: one transit carries 53% of the SNR²; one transit deviates (epoch 12, 5.6σ; another planet's transit or a gap's edge?)) |
+| 3.950404 d | 15.51 | 5.49 | 6.184 | 312 | alias |
+| 65.27803 d | 54.22 | 9.33 | 6.166 | 22 | candidate (single event: one transit carries 58% of the SNR²; one transit deviates (epoch 9, 5.8σ; another planet's transit or a gap's edge?)) |
+| 88.59598 d | 64.13 | 6.77 | 5.454 | 13 | alias (single event: one transit carries 61% of the SNR²; inconsistent depths: χ²/dof 7.7; odd/even depths differ by 3.2σ; odd/even depths differ by 3.2σ (27 and 102 ppm): an eclipsing binary at 177.1920 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

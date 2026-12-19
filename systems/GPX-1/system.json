@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-19",
  "host": "GPX-1",
  "tic": 245392284,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 7140,
+   "lo": 6747,
+   "hi": 7420
+  },
+  "rstar": {
+   "value": 1.645,
+   "lo": 1.609,
+   "hi": 1.68
+  },
+  "lum": {
+   "value": 6.189,
+   "lo": 5.137,
+   "hi": 6.985
+  },
+  "scatter_mag": 0.0052,
+  "notes": [
+   "Distance 677 pc: some dust is likely; extinction up to 0.65 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/245392284.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -65,46 +88,46 @@
      "fit": {
       "status": "ok",
       "converged": true,
-      "windows": 27,
+      "windows": 38,
       "rprs": {
-       "value": 0.08532353,
-       "lo": 0.08258497,
-       "hi": 0.08867836
+       "value": 0.08573423,
+       "lo": 0.08291886,
+       "hi": 0.08879614
       },
       "inc": {
-       "value": 79.7877,
-       "lo": 78.7884,
-       "hi": 80.8783
+       "value": 79.1988,
+       "lo": 78.5132,
+       "hi": 79.8624
       },
       "b": {
-       "value": 0.81154,
-       "lo": 0.77344,
-       "hi": 0.84158
+       "value": 0.82559,
+       "lo": 0.80026,
+       "hi": 0.84798
       },
       "ars": {
-       "value": 4.57078,
-       "lo": 4.3045,
-       "hi": 4.90628
+       "value": 4.40384,
+       "lo": 4.22544,
+       "hi": 4.56713
       },
       "t14_h": {
-       "value": 2.13986,
-       "lo": 2.05798,
-       "hi": 2.2304
+       "value": 2.18568,
+       "lo": 2.11833,
+       "hi": 2.26199
       },
       "depth_ppm": {
-       "value": 7280.1,
-       "lo": 6820.28,
-       "hi": 7863.85
+       "value": 7350.36,
+       "lo": 6875.54,
+       "hi": 7884.75
       },
       "per": {
-       "value": 1.7445714254,
-       "lo": 1.7445612279,
-       "hi": 1.7445806424
+       "value": 1.7445697084,
+       "lo": 1.7445613461,
+       "hi": 1.7445770638
       },
       "t0": {
-       "value": 2459717.54291,
-       "lo": 2459717.5411,
-       "hi": 2459717.54502
+       "value": 2459714.05421,
+       "lo": 2459714.05247,
+       "hi": 2459714.05596
       },
       "warnings": []
      },
@@ -120,9 +143,76 @@
        "per_err": 0.00000449
       }
      },
-     "fold_rms_ppm": 566.8
+     "fold_rms_ppm": 584.7
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 27,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 27,
+      "rms": 12400,
+      "jitter": 3010
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 1829,
+     "lo": 380.3,
+     "hi": 4633,
+     "upper95": 7014
+    },
+    "mplanet": {
+     "value": 16.66,
+     "lo": 4.668,
+     "hi": 35.94,
+     "upper95": 48.82
+    },
+    "mplanet_earth": {
+     "value": 5296,
+     "lo": 1484,
+     "hi": 11420,
+     "upper95": 15510
+    },
+    "ecc": {
+     "value": 0.459,
+     "lo": 0.18,
+     "hi": 0.69,
+     "upper95": 0.745
+    },
+    "omega": {
+     "value": 82.6,
+     "lo": -28.99,
+     "hi": 162.6
+    },
+    "rprs": {
+     "value": 0.080956,
+     "lo": 0.076015,
+     "hi": 0.087106
+    },
+    "inc": {
+     "value": 78.71,
+     "lo": 76.25,
+     "hi": 81.93
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 2310,
+     "mass_mjup": 19.7,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "19 of 38 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 48.8 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.745 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [
@@ -158,20 +248,20 @@
      "note": "single event: one transit carries 71% of the SNR²"
     },
     {
-     "per": 2.229673,
-     "depth_ppm": 1244,
-     "dur_h": 5.64,
-     "snr": 5.811,
+     "per": 2.229672,
+     "depth_ppm": 1345,
+     "dur_h": 4.91,
+     "snr": 5.795,
      "transits": 31,
      "flag": "unstable",
      "note": null
     },
     {
-     "per": 0.7455803,
-     "depth_ppm": 779.6,
-     "dur_h": 4.49,
-     "snr": 5.646,
-     "transits": 91,
+     "per": 0.7455927,
+     "depth_ppm": 838.4,
+     "dur_h": 3.77,
+     "snr": 5.618,
+     "transits": 90,
      "flag": "alias",
      "note": null
     },

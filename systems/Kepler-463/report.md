@@ -1,6 +1,6 @@
 # Kepler-463
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 268481319 | 9 | 30 min, 10 min, 2 min | 85,110 | 2458683 to 2460559 |
 | Kepler | kplr008711794 | 41 | 29 min, 59 s | 1,519,491 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 4.42 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: 6.344 d in 1 of 11 seasons (not reliable), rms beyond its errors 1.597 mmag (an upper bound).
+
 ## Kepler-463 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 24 | folded (SNR 7.46) | — | 0.06493 +0.02123 −0.01906 | 86.46 +0.18 −0.19 | 0.992 +0.028 −0.034 | 16.04 +0.64 −0.61 | 1.673 +0.155 −0.120 | 4216 +3208 −2112 | ok, 19 windows |
+| TESS | 24 | folded (SNR 7.64) | — | 0.04631 +0.02653 −0.01008 | 86.57 +0.23 −0.23 | 0.960 +0.044 −0.050 | 16.05 +0.57 −0.65 | 1.790 +0.360 −0.185 | 2144 +3161 −832 | ok, 24 windows |
 | Kepler | 145 | 145 | 1.49 | 0.03411 +0.00028 −0.00037 | 87.19 +0.06 −0.05 | 0.889 +0.004 −0.004 | 18.15 +0.29 −0.23 | 2.001 +0.010 −0.011 | 1163 +19 −25 | ok, not converged, 73 windows |
 
-TESS: too shallow to time transit by transit; all 31 transits folded at one period: T0 2459621.81439 ± 0.00255, P 8.9810373 ± 0.0000422 d, 1210 ppm in the fold.
+TESS: too shallow to time transit by transit; all 31 transits folded at one period: T0 2459621.81439 ± 0.00249, P 8.9810373 ± 0.0000413 d, 1210 ppm in the fold.
 
 TESS fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
@@ -32,7 +38,7 @@ Period change (not significant): -62.35 ± 425 ms/yr (ΔBIC 4.951).
 
 ![O − C of Kepler-463 b](figures/Kepler-463_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (43 velocities: Gaia RVS, 43): the sets are too coarse for this planet: K < 1862 m/s, mass < 18.11 M Jup (95%), e held.
 
 ![Kepler-463 b folded, TESS](figures/Kepler-463_b_tess_fold.svg)
 
@@ -65,4 +71,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 3.33751 d | 27.95 | 0.819 | 5.709 | 309 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-463 b subtracted; 1,600,770 points over 5605.67 d, white noise 558.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.84. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 56.10315 d | 75.7 | 2.58 | 7.001 | 27 | alias (single event: one transit carries 59% of the SNR²; one transit deviates (epoch 17, 7.7σ; another planet's transit or a gap's edge?)) |
+| 63.06092 d | 101.6 | 1.7 | 6.821 | 23 | candidate (single event: one transit carries 69% of the SNR²; one transit deviates (epoch 15, 8.8σ; another planet's transit or a gap's edge?)) |
+| 80.42283 d | 92.34 | 2.2 | 6.491 | 19 | candidate (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 12, 8.7σ; another planet's transit or a gap's edge?)) |
+| 72.65843 d | 69.11 | 3.05 | 5.982 | 20 | candidate (single event: one transit carries 77% of the SNR²; one transit deviates (epoch 13, 9.2σ; another planet's transit or a gap's edge?)) |
+| 73.50712 d | 79.24 | 1.97 | 5.54 | 19 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

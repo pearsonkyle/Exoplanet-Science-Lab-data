@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-19",
  "host": "Kepler-1377",
  "tic": 158986227,
  "star": {
@@ -50,8 +50,8 @@
     "parts": 2,
     "points": 30500,
     "bytes": 288416,
-    "from": 2460479.8904849375,
-    "to": 2460559.247434199
+    "from": 2460479.890485,
+    "to": 2460559.247434
    }
   },
   {
@@ -156,11 +156,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 16,
+    "parts": 15,
     "points": 63167,
     "bytes": 532729,
-    "from": 2455002.7651848514,
-    "to": 2456424.0014891443
+    "from": 2455002.765185,
+    "to": 2456424.001489
    }
   }
  ],
@@ -185,8 +185,8 @@
      "fit": null,
      "shallow": {
       "mode": "none",
-      "fold_snr": 3.47,
-      "fold_depth_ppm": 3990,
+      "fold_snr": 3.44,
+      "fold_depth_ppm": 4000,
       "transits": 0,
       "ephemeris": null
      }
@@ -206,8 +206,9 @@
      },
      "ephemeris": null,
      "fit": {
-      "status": "no windows",
+      "status": "no posterior",
       "converged": false,
+      "windows": 1721,
       "rprs": null,
       "inc": null,
       "b": null,
@@ -216,7 +217,9 @@
       "depth_ppm": null,
       "per": null,
       "t0": null,
-      "warnings": []
+      "warnings": [
+       "The sampler stopped (time limit reached) with 1.3 effective samples: no uncertainties can be given. Run it for longer."
+      ]
      },
      "shallow": {
       "mode": "folded",
@@ -231,7 +234,11 @@
       }
      }
     }
-   ]
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
   }
  ],
  "residual": [
@@ -482,37 +489,5 @@
    ]
   }
  ],
- "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
- "rotation": {
-  "tess": {
-   "period": null,
-   "detected": 0,
-   "sectors": 2,
-   "agree": 0,
-   "reliable": false,
-   "range_ppt": 41.27,
-   "caution": null
-  },
-  "ztf": {
-   "g": {
-    "period": null,
-    "detected": 0,
-    "seasons": 9,
-    "agree": 0,
-    "reliable": false,
-    "rms_mmag": 5.332,
-    "null_rate": 0.04444
-   },
-   "r": {
-    "period": null,
-    "detected": 0,
-    "seasons": 11,
-    "agree": 0,
-    "reliable": false,
-    "rms_mmag": 6.471,
-    "null_rate": 0.04545
-   }
-  },
-  "best": null
- }
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection."
 }

@@ -1,6 +1,6 @@
 # Kepler-79
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 239306681 | 9 | 2 min, 10 min | 117,070 | 2458683 to 2460559 |
 | Kepler | kplr008394721 | 45 | 29 min, 59 s | 1,787,018 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 6 sectors; 5-95 % range 11.87 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-79 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 17 | not recovered (fold SNR 2.82) | — | — | — | — | — | — | — | not run |
+| TESS | 17 | not recovered (fold SNR 2.78) | — | — | — | — | — | — | — | not run |
 | Kepler | 92 | 85 | 9.23 | 0.02405 +0.00034 −0.00036 | 88.88 +0.49 −0.34 | 0.378 +0.090 −0.156 | 19.30 +0.98 −0.89 | 5.091 +0.051 −0.055 | 578 +17 −17 | ok, not converged, 43 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.82; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.78; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 82 windows (the model integrates over the longer exposure).
 
@@ -30,7 +36,9 @@ Strongest period in the O − C: 829.63 d, half-amplitude 8.72 ± 1.23 min (a si
 
 ![O − C of Kepler-79 b](figures/Kepler-79_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.748 +0.033 −0.062 g/cm³, every a/R★ from it): Rp/R★ 0.02541 +0.00062 −0.00064, i 89.14 +0.35 −0.28°, b 0.290 +0.088 −0.118, a/R★ 19.30 +0.28 −0.55.
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 28660 m/s, mass < 484.3 M Jup (95%), e held.
 
 ![Kepler-79 b folded, Kepler](figures/Kepler-79_b_kepler_fold.svg)
 
@@ -38,10 +46,10 @@ Strongest period in the O − C: 829.63 d, half-amplitude 8.72 ± 1.23 min (a si
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 8 | not recovered (fold SNR 4.78) | — | — | — | — | — | — | — | not run |
+| TESS | 8 | not recovered (fold SNR 4.79) | — | — | — | — | — | — | — | not run |
 | Kepler | 49 | 47 | 7.79 | 0.02572 +0.00031 −0.00027 | 89.49 +0.28 −0.24 | 0.280 +0.114 −0.154 | 31.03 +0.98 −1.31 | 6.833 +0.039 −0.036 | 662 +16 −14 | ok, not converged, 47 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.78; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.79; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 45 windows (the model integrates over the longer exposure).
 
@@ -53,7 +61,9 @@ Strongest period in the O − C: 898.42 d, half-amplitude 14.59 ± 1.63 min (a s
 
 ![O − C of Kepler-79 c](figures/Kepler-79_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.748 +0.033 −0.062 g/cm³, every a/R★ from it): Rp/R★ 0.02562 +0.00050 −0.00048, i 89.68 +0.21 −0.25°, b 0.171 +0.128 −0.114, a/R★ 30.96 +0.45 −0.88.
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 24990 m/s, mass < 540.2 M Jup (95%), e held.
 
 ![Kepler-79 c folded, Kepler](figures/Kepler-79_c_kepler_fold.svg)
 
@@ -78,7 +88,9 @@ Period change (not significant): -22080 ± 27100 ms/yr (ΔBIC -6.43).
 
 ![O − C of Kepler-79 d](figures/Kepler-79_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.748 +0.033 −0.062 g/cm³, every a/R★ from it): Rp/R★ 0.05025 +0.00042 −0.00040, i 89.77 +0.13 −0.15°, b 0.190 +0.115 −0.107, a/R★ 47.51 +0.69 −1.34.
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 9519 m/s, mass < 227.5 M Jup (95%), e held.
 
 ![Kepler-79 d folded, Kepler](figures/Kepler-79_d_kepler_fold.svg)
 
@@ -86,16 +98,18 @@ Period change (not significant): -22080 ± 27100 ms/yr (ΔBIC -6.43).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 3 | not recovered (fold SNR 3.55) | — | — | — | — | — | — | — | not run |
-| Kepler | 17 | folded (SNR 15) | — | 0.02477 +0.00190 −0.00169 | 89.13 +0.04 −0.04 | 0.957 +0.006 −0.007 | 63.34 +2.62 −2.32 | 3.570 +0.188 −0.160 | 613 +98 −81 | ok, 17 windows |
+| TESS | 3 | not recovered (fold SNR 3.5) | — | — | — | — | — | — | — | not run |
+| Kepler | 17 | folded (SNR 15.1) | — | 0.02464 +0.00188 −0.00160 | 89.14 +0.04 −0.04 | 0.957 +0.006 −0.007 | 63.37 +2.80 −2.36 | 3.565 +0.182 −0.157 | 607 +96 −76 | ok, 17 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.55; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.5; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 18 transits folded at one period: T0 2455702.11592 ± 0.00242, P 81.0642762 ± 0.000466 d, 371 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 18 transits folded at one period: T0 2455702.11592 ± 0.00242, P 81.0642762 ± 0.000466 d, 372 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.748 +0.033 −0.062 g/cm³, every a/R★ from it): Rp/R★ 0.02354 +0.00103 −0.00104, i 89.14 +0.01 −0.03°, b 0.958 +0.005 −0.005, a/R★ 63.80 +0.93 −1.80.
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 122700 m/s, mass < 18540 M Jup (95%), e held.
 
 ![Kepler-79 e folded, Kepler](figures/Kepler-79_e_kepler_fold.svg)
 
@@ -126,4 +140,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 9.650737 d | 67.15 | 1.29 | 5.189 | 129 | alias (one transit deviates (epoch 99, 6.7σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-79 b, Kepler-79 c, Kepler-79 d, Kepler-79 e subtracted; 1,899,891 points over 5594.7 d, white noise 1087 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.99. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 99.86031 d | 173.5 | 3.3 | 6.429 | 14 | alias (single event: one transit carries 77% of the SNR²; one transit deviates (epoch 9, 8.2σ; another planet's transit or a gap's edge?)) |
+| 62.99214 d | 111 | 4.8 | 6.427 | 22 | alias (single event: one transit carries 68% of the SNR²; one transit deviates (epoch 14, 8.2σ; another planet's transit or a gap's edge?)) |
+| 88.47168 d | 115.4 | 5.93 | 6.416 | 18 | candidate (inconsistent depths: χ²/dof 4.3) |
+| 93.42083 d | 99.25 | 6.72 | 6.166 | 16 | alias |
+| 68.51273 d | 72.98 | 8.49 | 6.047 | 24 | candidate (single event: one transit carries 53% of the SNR²; one transit deviates (epoch 14, 7.0σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

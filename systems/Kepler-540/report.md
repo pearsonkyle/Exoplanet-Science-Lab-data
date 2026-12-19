@@ -1,6 +1,6 @@
 # Kepler-540
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 159452015 | 9 | 30 min, 2 min | 123,618 | 2458683 to 2460533 |
 | Kepler | kplr008686097 | 38 | 29 min, 59 s | 1,290,273 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 8 sectors; 5-95 % range 2.544 ppt. ZTF g: no period in 1 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-540 b
 
@@ -22,7 +28,7 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 ![O − C of Kepler-540 b](figures/Kepler-540_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 1549 m/s, mass < 45.62 M Jup (95%), e held.
 
 ![Kepler-540 b folded, Kepler](figures/Kepler-540_b_kepler_fold.svg)
 
@@ -53,4 +59,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 78.76901 d | 96.09 | 1.59 | 7.232 | 14 | alias (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 18, 17.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.4σ) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-540 b subtracted; 1,409,293 points over 5579.6 d, white noise 373.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.87. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 61.83712 d | 109.2 | 0.974 | 7.76 | 17 | alias (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 23, 26.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.4σ; odd/even depths differ by 3.8σ (168 and 60 ppm): an eclipsing binary at 123.6742 d?) |
+| 98.69008 d | 110.2 | 1.34 | 7.532 | 13 | alias (single event: one transit carries 87% of the SNR²; inconsistent depths: χ²/dof 32.1; odd/even depths differ by 4.0σ; odd/even depths differ by 4.5σ (42 and 174 ppm): an eclipsing binary at 197.3802 d?) |
+| 72.72009 d | 48.9 | 3.79 | 7.22 | 21 | alias (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 20, 11.0σ; another planet's transit or a gap's edge?)) |
+| 57.65296 d | 55.44 | 2.87 | 7.031 | 23 | alias (single event: one transit carries 85% of the SNR²; one transit deviates (epoch 25, 13.7σ; another planet's transit or a gap's edge?)) |
+| 45.18165 d | 125.4 | 0.423 | 6.931 | 24 | alias (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 32, 25.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.2σ; odd/even depths differ by 3.7σ (52 and 186 ppm): an eclipsing binary at 90.3633 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

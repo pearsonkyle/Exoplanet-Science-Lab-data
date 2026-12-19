@@ -1,6 +1,6 @@
 # Kepler-5
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 268823307 | 9 | 30 min, 2 min | 130,315 | 2458683 to 2460559 |
 | Kepler | kplr008191672 | 39 | 29 min, 59 s | 1,392,690 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 7 sectors; 5-95 % range 5.449 ppt. ZTF g: no period in 24 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 24 seasons, rms beyond its errors 5.825 mmag (an upper bound).
 
 ## Kepler-5 b
 
@@ -32,7 +38,7 @@ Period change (not significant): 1.576 ± 6.32 ms/yr (ΔBIC 6.001).
 
 **Kepler and TESS in one fit** (Kepler 94 transits, TESS 28 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.07905 +0.00017 −0.00017, i 88.21 +0.42 −0.33°, P 3.5484656903 d (+2.5e-7 −2.4e-7), converged. Each mission alone: Kepler 0.0789241 ± 0.000119, TESS 0.0799125 ± 0.000894 (1.1σ apart).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (46 velocities: Gaia RVS, 46): the sets are too coarse for this planet: K < 1940 m/s, mass < 18.58 M Jup (95%), e held. The catalogue: K 227.5 m/s, 2.111 M Jup, e 0.
 
 **Long baseline:** 430 times over 15.34 yr (Kepler 374, TESS 56): dP/dt 1.576 ± 6.32 ms/yr (ΔBIC 6.002). No flag; Q′★ above 2.3e+4 (95%) if the planet raises the tide.
 
@@ -69,4 +75,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 21.29064 d | 62.13 | 7.48 | 12.54 | 65 | alias (inconsistent depths: χ²/dof 3.2; secondary eclipse at phase 0.500, 71% of the transit's depth (SNR 8.6): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-5 b subtracted; 1,519,565 points over 5605.67 d, white noise 672.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.8. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.548505 d | 45.42 | 7.47 | 22.37 | 441 | residue (inconsistent depths: χ²/dof 3.9) |
+| 1.774218 d | 31.56 | 6.1 | 19.45 | 880 | residue (inconsistent depths: χ²/dof 2.6; odd/even depths differ by 10.1σ; odd/even depths differ by 10.2σ (48 and 15 ppm): an eclipsing binary at 3.5484 d?) |
+| 7.096894 d | 48.56 | 7.51 | 17.09 | 225 | residue (inconsistent depths: χ²/dof 3.6; secondary eclipse at phase 0.507, 79% of the transit's depth (SNR 13.2): a companion that bright is a star (eclipsing binary)) |
+| 10.64536 d | 56.58 | 7.01 | 15.56 | 146 | residue (inconsistent depths: χ²/dof 3.3; secondary eclipse at phase 0.334, 71% of the transit's depth (SNR 11.0): a companion that bright is a star (eclipsing binary)) |
+| 5.322816 d | 33 | 7.43 | 13.14 | 292 | residue (inconsistent depths: χ²/dof 2.7; odd/even depths differ by 8.8σ; odd/even depths differ by 8.8σ (11 and 55 ppm): an eclipsing binary at 10.6456 d?; secondary eclipse at phase 0.668, 77% of the transit's depth (SNR 10.2): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

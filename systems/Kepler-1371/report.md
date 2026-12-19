@@ -1,6 +1,6 @@
 # Kepler-1371
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,18 +13,20 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 81 | not recovered (fold SNR 2.23) | — | — | — | — | — | — | — | not run |
-| Kepler | 363 | folded (SNR 13.7) | — | 0.07124 +0.05420 −0.04040 | 84.23 +0.54 −2.39 | 1.084 +0.484 −0.067 | 10.97 +0.87 −0.75 | 0.432 +0.096 −0.432 | 5075 +10660 −4124 | ok, 29 windows |
+| TESS | 81 | not recovered (fold SNR 2.18) | — | — | — | — | — | — | — | not run |
+| Kepler | 363 | folded (SNR 13.6) | — | 0.01549 +0.00029 −0.00013 | 84.40 +0.33 −0.33 | 0.947 +0.009 −0.008 | 9.70 +0.59 −0.54 | 0.999 +0.080 −0.083 | 240 +9 −4 | ok, 362 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.23; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.18; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 392 transits folded at one period: T0 2455688.93357 ± 0.00208, P 3.4462218 ± 0.0000172 d, 62.9 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 392 transits folded at one period: T0 2455688.93487 ± 0.00203, P 3.4462280 ± 0.0000167 d, 63.8 ppm in the fold.
 
-Kepler fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
+Kepler fit: rprs sits at the edge of its prior.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.536 +0.232 −0.164 g/cm³, every a/R★ from it): Rp/R★ 0.01548 +0.00026 −0.00012, i 84.50 +0.26 −0.20°, b 0.946 +0.009 −0.008, a/R★ 9.88 +0.48 −0.36 (not converged: the uncertainties are approximate). The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (24 velocities: Gaia RVS, 24): the sets are too coarse for this planet: K < 12820 m/s, mass < 92.45 M Jup (95%), e held.
 
 ![Kepler-1371 b folded, Kepler](figures/Kepler-1371_b_kepler_fold.svg)
 
@@ -32,16 +34,18 @@ Kepler fit: A grazing transit: Rp/R★ and the inclination are degenerate, and t
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 139 | not recovered (fold SNR 2.33) | — | — | — | — | — | — | — | not run |
-| Kepler | 629 | folded (SNR 11.2) | — | 0.01134 +0.00440 −0.00472 | 83.29 +1.90 −3.09 | 0.899 +0.399 −0.245 | 7.73 +0.63 −0.55 | 0.934 +0.594 −0.934 | 129 +119 −85 | ok, 11 windows |
+| TESS | 139 | not recovered (fold SNR 2.29) | — | — | — | — | — | — | — | not run |
+| Kepler | 629 | folded (SNR 11.4) | — | 0.00686 +0.00036 −0.00031 | 87.78 +1.46 −1.50 | 0.296 +0.179 −0.194 | 7.60 +0.53 −0.45 | 1.914 +0.122 −0.111 | 47 +5 −4 | ok, 626 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.33; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.29; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 670 transits folded at one period: T0 2455690.19982 ± 0.00179, P 2.0054240 ± 0.00000859 d, 44.7 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 670 transits folded at one period: T0 2455690.19982 ± 0.00181, P 2.0054208 ± 0.00000868 d, 44.5 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.536 +0.232 −0.164 g/cm³, every a/R★ from it): Rp/R★ 0.00661 +0.00043 −0.00041, i 87.71 +1.44 −1.47°, b 0.278 +0.158 −0.174, a/R★ 6.89 +0.33 −0.25 (not converged: the uncertainties are approximate). The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (24 velocities: Gaia RVS, 24): the sets are too coarse for this planet: K < 12210 m/s, mass < 73.7 M Jup (95%), e held.
 
 ![Kepler-1371 c folded, Kepler](figures/Kepler-1371_c_kepler_fold.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-31
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 270788519 | 4 | 2 min | 71,290 | 2460313 to 2460559 |
 | Kepler | kplr009347899 | 33 | 29 min, 59 s | 1,076,895 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 34.47 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-31 b
 
@@ -25,6 +31,8 @@ Kepler fit: Short cadence binned to 300 s in 36 windows (the model integrates ov
 Strongest period in the O − C: 938.97 d, half-amplitude 21.19 ± 1.23 min (a sinusoid: the real curve of a resonant pair is not one), false-alarm probability 1.11e-23.
 
 ![O − C of Kepler-31 b](figures/Kepler-31_b_oc.svg)
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.158 +0.105 −0.169 g/cm³, every a/R★ from it): Rp/R★ 0.04097 +0.00057 −0.00050, i 89.25 +0.16 −0.24°, b 0.389 +0.100 −0.075, a/R★ 29.86 +0.88 −1.53.
 
 **Velocities:** no velocities.
 
@@ -46,6 +54,8 @@ Kepler fit: Short cadence binned to 300 s in 16 windows (the model integrates ov
 Strongest period in the O − C: 1118.5 d, half-amplitude 19.08 ± 1.48 min (a sinusoid: the real curve of a resonant pair is not one), false-alarm probability 1.03e-8.
 
 ![O − C of Kepler-31 c](figures/Kepler-31_c_oc.svg)
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.158 +0.105 −0.169 g/cm³, every a/R★ from it): Rp/R★ 0.03925 +0.00055 −0.00051, i 89.43 +0.08 −0.12°, b 0.475 +0.074 −0.051, a/R★ 48.09 +1.42 −2.46.
 
 **Velocities:** no velocities.
 
@@ -69,6 +79,8 @@ No period stands out in the O − C.
 Period change (not significant): -93750 ± 120000 ms/yr (ΔBIC 1.554).
 
 ![O − C of Kepler-31 d](figures/Kepler-31_d_oc.svg)
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.158 +0.105 −0.169 g/cm³, every a/R★ from it): Rp/R★ 0.02940 +0.00056 −0.00052, i 89.84 +0.11 −0.14°, b 0.217 +0.172 −0.155, a/R★ 77.75 +2.29 −3.97.
 
 **Velocities:** no velocities.
 
@@ -101,4 +113,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 28.85162 d | 127.7 | 4.25 | 6.381 | 47 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-31 b, Kepler-31 c, Kepler-31 d subtracted; 1,145,343 points over 5594.69 d, white noise 1818 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.34. Listed: 9.617248 d (98.98 ppm, SNR 8.357, 148 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 9.617248 d | 98.98 | 4.12 | 8.357 | 148 | threshold |
+| 4.808666 d | 60.97 | 4.15 | 7.286 | 293 | alias (odd/even depths differ by 4.3σ; odd/even depths differ by 4.3σ (26 and 98 ppm): an eclipsing binary at 9.6173 d?) |
+| 85.20463 d | 301 | 2.48 | 6.735 | 17 | residue (inconsistent depths: χ²/dof 5.6) |
+| 19.2347 d | 108.7 | 4.04 | 6.425 | 73 | unstable |
+| 14.16885 d | 159.9 | 0.986 | 5.401 | 59 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

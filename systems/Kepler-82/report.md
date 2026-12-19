@@ -1,6 +1,6 @@
 # Kepler-82
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 63372898 | 8 | 2 min | 149,009 | 2459391 to 2460559 |
 | Kepler | kplr007366258 | 37 | 29 min, 59 s | 1,289,827 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 8 sectors; 5-95 % range 34.49 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 5.059 mmag (an upper bound). ZTF r: 7.579 d in 2 of 10 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-82 b
 
@@ -28,6 +34,8 @@ Strongest period in the O − C: 999.99 d, half-amplitude 19.77 ± 1.39 min (a s
 
 ![O − C of Kepler-82 b](figures/Kepler-82_b_oc.svg)
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.864 +0.073 −0.128 g/cm³, every a/R★ from it): Rp/R★ 0.04248 +0.00053 −0.00055, i 89.07 +0.03 −0.05°, b 0.668 +0.021 −0.015, a/R★ 41.00 +0.53 −0.96.
+
 **Velocities:** no velocities.
 
 ![Kepler-82 b folded, Kepler](figures/Kepler-82_b_kepler_fold.svg)
@@ -36,10 +44,10 @@ Strongest period in the O − C: 999.99 d, half-amplitude 19.77 ± 1.39 min (a s
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 5 | not recovered (fold SNR 2.32) | — | — | — | — | — | — | — | not run |
+| TESS | 5 | not recovered (fold SNR 2.33) | — | — | — | — | — | — | — | not run |
 | Kepler | 27 | 26 | 4.54 | 0.05408 +0.00052 −0.00049 | 89.86 +0.10 −0.13 | 0.158 +0.137 −0.113 | 63.30 +0.83 −1.90 | 6.463 +0.043 −0.038 | 2925 +57 −53 | ok, 26 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.32; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.33; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 18 windows (the model integrates over the longer exposure).
 
@@ -48,6 +56,8 @@ Kepler fit: Short cadence binned to 300 s in 18 windows (the model integrates ov
 Strongest period in the O − C: 1220.9 d, half-amplitude 64.45 ± 1.37 min (a sinusoid: the real curve of a resonant pair is not one), false-alarm probability 1.12e-7 (near the sampling: an alias is possible).
 
 ![O − C of Kepler-82 c](figures/Kepler-82_c_oc.svg)
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.864 +0.073 −0.128 g/cm³, every a/R★ from it): Rp/R★ 0.05511 +0.00050 −0.00048, i 89.86 +0.09 −0.11°, b 0.151 +0.114 −0.103, a/R★ 63.97 +0.83 −1.50.
 
 **Velocities:** no velocities.
 
@@ -58,15 +68,17 @@ Strongest period in the O − C: 1220.9 d, half-amplitude 64.45 ± 1.37 min (a s
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 87 | not recovered (fold SNR 2.46) | — | — | — | — | — | — | — | not run |
-| Kepler | 526 | folded (SNR 25.4) | — | 0.01446 +0.00079 −0.00081 | 87.79 +1.33 −1.21 | 0.331 +0.160 −0.197 | 8.50 +0.39 −0.37 | 2.041 +0.091 −0.104 | 209 +24 −23 | ok, 97 windows |
+| Kepler | 526 | folded (SNR 25.7) | — | 0.01490 +0.00053 −0.00058 | 88.82 +0.75 −0.96 | 0.168 +0.138 −0.108 | 8.23 +0.32 −0.28 | 2.204 +0.079 −0.096 | 222 +16 −17 | ok, 132 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.46; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 560 transits folded at one period: T0 2455694.88108 ± 0.00193, P 2.3829538 ± 0.0000109 d, 209 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 573 transits folded at one period: T0 2455694.88108 ± 0.00194, P 2.3829559 ± 0.000011 d, 212 ppm in the fold.
 
-Kepler fit: 97 of 387 windows fitted (one in 4), to keep the fit under 60000 points.
+Kepler fit: 132 of 526 windows fitted (one in 4), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.864 +0.073 −0.128 g/cm³, every a/R★ from it): Rp/R★ 0.01260 +0.00301 −0.00204, i 85.68 +2.47 −1.97°, b 0.621 +0.278 −0.358, a/R★ 8.24 +0.11 −0.19.
 
 **Velocities:** no velocities.
 
@@ -76,16 +88,18 @@ Kepler fit: 97 of 387 windows fitted (one in 4), to keep the fit under 60000 poi
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 36 | not recovered (fold SNR 2.9) | — | — | — | — | — | — | — | not run |
-| Kepler | 214 | folded (SNR 49.4) | — | 0.02366 +0.00049 −0.00048 | 89.17 +0.60 −0.54 | 0.226 +0.134 −0.159 | 15.49 +0.40 −0.60 | 2.901 +0.041 −0.042 | 560 +24 −23 | ok, 71 windows |
+| TESS | 36 | not recovered (fold SNR 2.96) | — | — | — | — | — | — | — | not run |
+| Kepler | 214 | folded (SNR 49.3) | — | 0.02357 +0.00062 −0.00052 | 89.25 +0.52 −0.51 | 0.199 +0.130 −0.138 | 15.28 +0.42 −0.48 | 2.949 +0.058 −0.059 | 556 +29 −24 | ok, 71 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.9; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.96; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 230 transits folded at one period: T0 2455695.76080 ± 0.00252, P 5.9022596 ± 0.0000352 d, 563 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 232 transits folded at one period: T0 2455695.76080 ± 0.00252, P 5.9022596 ± 0.0000352 d, 564 ppm in the fold.
 
-Kepler fit: 71 of 212 windows fitted (one in 3), to keep the fit under 60000 points.
+Kepler fit: 71 of 213 windows fitted (one in 3), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.864 +0.073 −0.128 g/cm³, every a/R★ from it): Rp/R★ 0.02513 +0.00114 −0.00107, i 88.55 +0.52 −0.42°, b 0.381 +0.105 −0.136, a/R★ 15.09 +0.19 −0.35.
 
 **Velocities:** no velocities.
 
@@ -118,4 +132,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 35.71208 d | 176.9 | 3.41 | 7.053 | 37 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-82 b, Kepler-82 c, Kepler-82 d, Kepler-82 e subtracted; 1,435,552 points over 5594.69 d, white noise 1812 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.69. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 76.07074 d | 656.5 | 0.873 | 9.228 | 15 | candidate (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 19, 12.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.4σ (900 and 409 ppm): an eclipsing binary at 152.1415 d?) |
+| 99.47376 d | 727.7 | 0.957 | 8.869 | 11 | candidate (single event: one transit carries 70% of the SNR²; inconsistent depths: χ²/dof 26.2) |
+| 32.50795 d | 375.9 | 0.867 | 7.606 | 34 | candidate (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 44, 14.2σ; another planet's transit or a gap's edge?)) |
+| 87.81131 d | 389.4 | 2.03 | 7.487 | 17 | alias (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 16, 13.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.5σ; odd/even depths differ by 3.5σ (199 and 563 ppm): an eclipsing binary at 175.6226 d?) |
+| 35.71336 d | 162.1 | 4.01 | 7.074 | 42 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

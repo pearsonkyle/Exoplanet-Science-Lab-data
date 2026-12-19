@@ -1,6 +1,6 @@
 # Kepler-11
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 169175503 | 9 | 2 min, 10 min | 119,173 | 2458683 to 2460559 |
 | Kepler | kplr006541920 | 45 | 29 min, 59 s | 1,787,009 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 6 sectors; 5-95 % range 8.483 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-11 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 21 | not recovered (fold SNR 3.02) | — | — | — | — | — | — | — | not run |
-| Kepler | 125 | folded (SNR 41.8) | — | 0.01585 +0.00037 −0.00042 | 89.05 +0.35 −0.24 | 0.308 +0.073 −0.111 | 18.55 +0.37 −0.41 | 4.107 +0.075 −0.060 | 251 +12 −13 | ok, 42 windows |
+| Kepler | 125 | folded (SNR 41.8) | — | 0.01593 +0.00038 −0.00045 | 88.84 +0.53 −0.34 | 0.366 +0.091 −0.159 | 18.15 +0.76 −0.71 | 4.106 +0.085 −0.068 | 254 +12 −14 | ok, 42 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.02; 7.1 and above the same search at other phases are needed).
 
@@ -24,6 +30,10 @@ Kepler fit: 42 of 125 windows fitted (one in 3), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
+**All 6 planets of the star in one fit** (Kepler; one stellar density, 1.147 +0.038 −0.053 g/cm³, every a/R★ from it): Rp/R★ 0.01583 +0.00119 −0.00136, i 88.81 +0.70 −0.44°, b 0.385 +0.142 −0.228, a/R★ 18.60 +0.21 −0.29 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-11 e and Kepler-11 g alone give stellar densities 3.7σ apart (1.12 and 0.766 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 13770 m/s, mass < 156.9 M Jup (95%), e held. The catalogue: K 2.21135 m/s, 0.006 M Jup, e 0.045.
+
 ![Kepler-11 b folded, Kepler](figures/Kepler-11_b_kepler_fold.svg)
 
 ## Kepler-11 c
@@ -31,7 +41,7 @@ Kepler fit: 42 of 125 windows fitted (one in 3), to keep the fit under 60000 poi
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 18 | not recovered (fold SNR 3.55) | — | — | — | — | — | — | — | not run |
-| Kepler | 94 | 90 | 4.87 | 0.02556 +0.00022 −0.00021 | 89.52 +0.30 −0.24 | 0.178 +0.084 −0.110 | 21.68 +0.27 −0.43 | 4.520 +0.019 −0.020 | 653 +11 −11 | ok, 45 windows |
+| Kepler | 94 | 90 | 4.87 | 0.02564 +0.00028 −0.00026 | 89.13 +0.43 −0.31 | 0.309 +0.095 −0.146 | 20.93 +0.77 −0.78 | 4.531 +0.024 −0.024 | 657 +15 −13 | ok, 45 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.55; 7.1 and above the same search at other phases are needed).
 
@@ -45,6 +55,10 @@ Strongest period in the O − C: 230.79 d, half-amplitude 6.955 ± 0.656 min (a 
 
 ![O − C of Kepler-11 c](figures/Kepler-11_c_oc.svg)
 
+**All 6 planets of the star in one fit** (Kepler; one stellar density, 1.147 +0.038 −0.053 g/cm³, every a/R★ from it): Rp/R★ 0.02556 +0.00051 −0.00049, i 89.61 +0.25 −0.25°, b 0.146 +0.094 −0.092, a/R★ 21.75 +0.24 −0.34 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-11 e and Kepler-11 g alone give stellar densities 3.7σ apart (1.12 and 0.766 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (14 velocities: Gaia RVS, 14): the sets are too coarse for this planet: K < 11810 m/s, mass < 146.4 M Jup (95%), e held. The catalogue: K 3.05805 m/s, 0.009 M Jup, e 0.026.
+
 ![Kepler-11 c folded, Kepler](figures/Kepler-11_c_kepler_fold.svg)
 
 ## Kepler-11 d
@@ -52,7 +66,7 @@ Strongest period in the O − C: 230.79 d, half-amplitude 6.955 ± 0.656 min (a 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 9 | not recovered (fold SNR 4.49) | — | — | — | — | — | — | — | not run |
-| Kepler | 54 | 54 | 4.64 | 0.02803 +0.00026 −0.00023 | 89.61 +0.22 −0.16 | 0.215 +0.080 −0.117 | 31.37 +0.54 −0.66 | 5.532 +0.026 −0.024 | 786 +14 −13 | ok, 54 windows |
+| Kepler | 54 | 54 | 4.64 | 0.02823 +0.00033 −0.00032 | 89.41 +0.31 −0.21 | 0.313 +0.095 −0.159 | 30.55 +1.15 −1.18 | 5.541 +0.029 −0.029 | 797 +19 −18 | ok, 54 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.49; 7.1 and above the same search at other phases are needed).
 
@@ -66,6 +80,10 @@ Period change (not significant): 3754 ± 7330 ms/yr (ΔBIC 3.254).
 
 ![O − C of Kepler-11 d](figures/Kepler-11_d_oc.svg)
 
+**All 6 planets of the star in one fit** (Kepler; one stellar density, 1.147 +0.038 −0.053 g/cm³, every a/R★ from it): Rp/R★ 0.02851 +0.00047 −0.00044, i 89.69 +0.17 −0.16°, b 0.171 +0.087 −0.093, a/R★ 31.48 +0.35 −0.49 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-11 e and Kepler-11 g alone give stellar densities 3.7σ apart (1.12 and 0.766 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 17560 m/s, mass < 282.1 M Jup (95%), e held. The catalogue: K 0.01712 m/s, 0.023 M Jup, e 0.004.
+
 ![Kepler-11 d folded, Kepler](figures/Kepler-11_d_kepler_fold.svg)
 
 ## Kepler-11 e
@@ -73,7 +91,7 @@ Period change (not significant): 3754 ± 7330 ms/yr (ΔBIC 3.254).
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 9 | not recovered (fold SNR 4.53) | — | — | — | — | — | — | — | not run |
-| Kepler | 38 | 37 | 2.99 | 0.03730 +0.00027 −0.00027 | 88.89 +0.04 −0.04 | 0.768 +0.011 −0.011 | 39.57 +0.81 −0.78 | 4.331 +0.026 −0.025 | 1391 +20 −20 | ok, 37 windows |
+| Kepler | 38 | 37 | 2.99 | 0.03731 +0.00036 −0.00034 | 88.88 +0.05 −0.05 | 0.771 +0.014 −0.016 | 39.27 +1.11 −1.09 | 4.343 +0.032 −0.029 | 1392 +27 −25 | ok, 37 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.53; 7.1 and above the same search at other phases are needed).
 
@@ -87,6 +105,10 @@ Period change (not significant): -1166 ± 11400 ms/yr (ΔBIC 3.547).
 
 ![O − C of Kepler-11 e](figures/Kepler-11_e_oc.svg)
 
+**All 6 planets of the star in one fit** (Kepler; one stellar density, 1.147 +0.038 −0.053 g/cm³, every a/R★ from it): Rp/R★ 0.03723 +0.00042 −0.00041, i 88.89 +0.02 −0.03°, b 0.770 +0.009 −0.007, a/R★ 39.59 +0.44 −0.62 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-11 e and Kepler-11 g alone give stellar densities 3.7σ apart (1.12 and 0.766 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 17730 m/s, mass < 327.9 M Jup (95%), e held. The catalogue: K 1.61636 m/s, 0.025 M Jup, e 0.012.
+
 ![Kepler-11 e folded, Kepler](figures/Kepler-11_e_kepler_fold.svg)
 
 ## Kepler-11 f
@@ -94,7 +116,7 @@ Period change (not significant): -1166 ± 11400 ms/yr (ΔBIC 3.547).
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 6 | not recovered (fold SNR 3.79) | — | — | — | — | — | — | — | not run |
-| Kepler | 28 | 27 | 8.92 | 0.02249 +0.00028 −0.00027 | 89.47 +0.05 −0.05 | 0.469 +0.034 −0.038 | 50.66 +0.97 −1.05 | 6.381 +0.050 −0.042 | 506 +12 −12 | ok, 27 windows |
+| Kepler | 28 | 27 | 8.92 | 0.02279 +0.00032 −0.00032 | 89.37 +0.09 −0.08 | 0.539 +0.048 −0.061 | 49.13 +2.10 −1.87 | 6.297 +0.065 −0.054 | 519 +15 −15 | ok, 27 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.79; 7.1 and above the same search at other phases are needed).
 
@@ -106,6 +128,10 @@ Strongest period in the O − C: 545.02 d, half-amplitude 27.49 ± 2.63 min (a s
 
 ![O − C of Kepler-11 f](figures/Kepler-11_f_oc.svg)
 
+**All 6 planets of the star in one fit** (Kepler; one stellar density, 1.147 +0.038 −0.053 g/cm³, every a/R★ from it): Rp/R★ 0.02210 +0.00065 −0.00069, i 89.48 +0.05 −0.05°, b 0.461 +0.040 −0.046, a/R★ 50.94 +0.56 −0.80 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-11 e and Kepler-11 g alone give stellar densities 3.7σ apart (1.12 and 0.766 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 24730 m/s, mass < 583.5 M Jup (95%), e held. The catalogue: K 3.30998 m/s, 0.006 M Jup, e 0.013.
+
 ![Kepler-11 f folded, Kepler](figures/Kepler-11_f_kepler_fold.svg)
 
 ## Kepler-11 g
@@ -113,7 +139,7 @@ Strongest period in the O − C: 545.02 d, half-amplitude 27.49 ± 2.63 min (a s
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 1 | not recovered (fold SNR 2.96) | — | — | — | — | — | — | — | not run |
-| Kepler | 12 | 12 | 4.02 | 0.03028 +0.00024 −0.00020 | 89.97 +0.02 −0.03 | 0.034 +0.037 −0.024 | 83.88 +0.44 −0.42 | 9.550 +0.044 −0.051 | 917 +14 −12 | ok, 12 windows |
+| Kepler | 12 | 12 | 4.02 | 0.03014 +0.00026 −0.00027 | 89.94 +0.04 −0.07 | 0.071 +0.086 −0.047 | 82.80 +0.58 −0.73 | 9.642 +0.055 −0.054 | 908 +16 −16 | ok, 12 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.96; 7.1 and above the same search at other phases are needed).
 
@@ -126,6 +152,10 @@ No period stands out in the O − C.
 Period change (not significant): 54830 ± 42700 ms/yr (ΔBIC 0.834).
 
 ![O − C of Kepler-11 g](figures/Kepler-11_g_oc.svg)
+
+**All 6 planets of the star in one fit** (Kepler; one stellar density, 1.147 +0.038 −0.053 g/cm³, every a/R★ from it): Rp/R★ 0.02990 +0.00037 −0.00036, i 89.91 +0.05 −0.06°, b 0.149 +0.090 −0.088, a/R★ 94.72 +1.05 −1.49 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-11 e and Kepler-11 g alone give stellar densities 3.7σ apart (1.12 and 0.766 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 3037 m/s, mass < 73.52 M Jup (95%), e held. The catalogue: K 0.0136 m/s, 0.079 M Jup, e 0.15.
 
 ![Kepler-11 g folded, Kepler](figures/Kepler-11_g_kepler_fold.svg)
 
@@ -156,4 +186,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 9.538849 d | 51.72 | 1.34 | 5.317 | 128 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-11 b, Kepler-11 c, Kepler-11 d, Kepler-11 e, Kepler-11 f, Kepler-11 g subtracted; 1,901,412 points over 5594.7 d, white noise 860.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.28. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 56.11519 d | 109.5 | 2.63 | 6.609 | 27 | alias (single event: one transit carries 74% of the SNR²; one transit deviates (epoch 17, 9.7σ; another planet's transit or a gap's edge?)) |
+| 6.225988 d | 33.19 | 1.16 | 3.963 | 236 |  |
+| 1.913557 d | 16.32 | 1.47 | 3.963 | 776 |  (one transit deviates (epoch 518, 10.0σ; another planet's transit or a gap's edge?)) |
+| 17.03314 d | 31.31 | 3.25 | 3.934 | 88 |  |
+| 1.435597 d | 11.02 | 2.22 | 3.848 | 1036 |  (inconsistent depths: χ²/dof 1.3) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

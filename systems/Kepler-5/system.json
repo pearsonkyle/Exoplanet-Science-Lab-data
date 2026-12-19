@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-19",
  "host": "Kepler-5",
  "tic": 268823307,
  "star": {
@@ -91,8 +91,8 @@
     "parts": 9,
     "points": 130315,
     "bytes": 1148624,
-    "from": 2458683.3632249,
-    "to": 2460559.2481255447
+    "from": 2458683.363225,
+    "to": 2460559.248126
    }
   },
   {
@@ -335,11 +335,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 39,
+    "parts": 17,
     "points": 1392690,
     "bytes": 11176763,
-    "from": 2454953.5384549177,
-    "to": 2456424.0007909136
+    "from": 2454953.538455,
+    "to": 2456424.000791
    }
   }
  ],
@@ -624,9 +624,62 @@
     "q_star_lower95": 22900
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 46,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 46,
+      "rms": 8290,
+      "jitter": 3460
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 539.6,
+     "lo": 129.7,
+     "hi": 1250,
+     "upper95": 1940
+    },
+    "mplanet": {
+     "value": 4.957,
+     "lo": 1.213,
+     "hi": 11.43,
+     "upper95": 18.58
+    },
+    "mplanet_earth": {
+     "value": 1576,
+     "lo": 385.5,
+     "hi": 3634,
+     "upper95": 5906
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.079235,
+     "lo": 0.078901,
+     "hi": 0.079526
+    },
+    "inc": {
+     "value": 87.7,
+     "lo": 87.19,
+     "hi": 88.44
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 227.5,
+     "mass_mjup": 2.111,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 269 windows (the model integrates over the longer exposure).",
+     "20 of 374 windows fitted (one in 19), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.0σ): the mass is an upper limit, 18.6 M Jup at 95%."
     ]
    }
   }
@@ -875,6 +928,130 @@
      "per": 20,
      "depth_7_1": 0.00003303869627579988,
      "depth_flag": 0.000018613350014535143
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 1519565,
+   "span_days": 5605.67,
+   "white_ppm": 672.8,
+   "floor_snr": 6.8,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 594432,
+   "subtracted": [
+    "Kepler-5 b"
+   ],
+   "strongest": [
+    {
+     "per": 3.548505,
+     "depth_ppm": 45.42,
+     "dur_h": 7.47,
+     "snr": 22.37,
+     "transits": 441,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 3.9"
+    },
+    {
+     "per": 1.774218,
+     "depth_ppm": 31.56,
+     "dur_h": 6.1,
+     "snr": 19.45,
+     "transits": 880,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 2.6; odd/even depths differ by 10.1σ; odd/even depths differ by 10.2σ (48 and 15 ppm): an eclipsing binary at 3.5484 d?"
+    },
+    {
+     "per": 7.096894,
+     "depth_ppm": 48.56,
+     "dur_h": 7.51,
+     "snr": 17.09,
+     "transits": 225,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 3.6; secondary eclipse at phase 0.507, 79% of the transit's depth (SNR 13.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 10.64536,
+     "depth_ppm": 56.58,
+     "dur_h": 7.01,
+     "snr": 15.56,
+     "transits": 146,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 3.3; secondary eclipse at phase 0.334, 71% of the transit's depth (SNR 11.0): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 5.322816,
+     "depth_ppm": 33,
+     "dur_h": 7.43,
+     "snr": 13.14,
+     "transits": 292,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 2.7; odd/even depths differ by 8.8σ; odd/even depths differ by 8.8σ (11 and 55 ppm): an eclipsing binary at 10.6456 d?; secondary eclipse at phase 0.668, 77% of the transit's depth (SNR 10.2): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000011039338272878469,
+     "depth_flag": 0.0000062193455058470254
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00001256269994508967,
+     "depth_flag": 0.000007077577433853336
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000014460429893961853,
+     "depth_flag": 0.000008146721067020762
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.000016064962678583026,
+     "depth_flag": 0.000009050683199201705
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00001843555236398016,
+     "depth_flag": 0.000010386226683932484
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.000020135186550276362,
+     "depth_flag": 0.000011343767070578232
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000021508526796233475,
+     "depth_flag": 0.000012117479885201957
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00002276761234998454,
+     "depth_flag": 0.00001282682385914622
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000023767315197646552,
+     "depth_flag": 0.000013390036731068481
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.000026787942615747782,
+     "depth_flag": 0.000015091798656759314
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00003077300533039513,
+     "depth_flag": 0.000017336904411490213
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00003238439158426741,
+     "depth_flag": 0.000018244727653108402
     }
    ]
   }

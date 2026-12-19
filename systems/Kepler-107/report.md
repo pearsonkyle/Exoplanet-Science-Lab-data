@@ -1,6 +1,6 @@
 # Kepler-107
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 27988327 | 10 | 30 min, 2 min, 3 min | 139,659 | 2458683 to 2460584 |
 | Kepler | kplr010875245 | 34 | 29 min, 59 s | 1,265,119 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 0.4891 d in 1 of 7 sectors (not reliable); 5-95 % range 4.363 ppt. ZTF g: no period in 10 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-107 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 82 | not recovered (fold SNR 1.07) | — | — | — | — | — | — | — | not run |
-| Kepler | 288 | folded (SNR 37.4) | — | 0.01033 +0.00033 −0.00029 | 89.11 +0.58 −0.74 | 0.104 +0.086 −0.068 | 6.72 +0.06 −0.07 | 3.639 +0.036 −0.040 | 107 +7 −6 | ok, 48 windows |
+| Kepler | 288 | folded (SNR 37.4) | — | 0.01034 +0.00032 −0.00031 | 88.98 +0.71 −1.05 | 0.120 +0.117 −0.083 | 6.68 +0.11 −0.14 | 3.647 +0.052 −0.046 | 107 +7 −6 | ok, 48 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.07; 7.1 and above the same search at other phases are needed).
 
@@ -24,6 +30,10 @@ Kepler fit: 48 of 286 windows fitted (one in 6), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.593 +0.034 −0.048 g/cm³, every a/R★ from it): Rp/R★ 0.01009 +0.00168 −0.00169, i 83.35 +1.97 −0.83°, b 0.787 +0.095 −0.234, a/R★ 6.82 +0.13 −0.19.
+
+**Transits and velocities in one fit** (121 velocities: HARPN HARPN · DRS 3.3.12, 121; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 4.947 m/s, mass < 0.03489 M Jup (95%), e 0.418 +0.228 −0.226 (consistent with zero: under 0.78 at 95%). The catalogue: K 1.44 m/s, 0.01195614 M Jup, e 0.1. Also fitted as velocity signals: Kepler-107 c (K 3.2 m/s), Kepler-107 e (K 2.9 m/s), Kepler-107 d (K 0.8 m/s).
+
 ![Kepler-107 b folded, Kepler](figures/Kepler-107_b_kepler_fold.svg)
 
 ## Kepler-107 c
@@ -31,7 +41,7 @@ Kepler fit: 48 of 286 windows fitted (one in 6), to keep the fit under 60000 poi
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 54 | not recovered (fold SNR 4.94) | — | — | — | — | — | — | — | not run |
-| Kepler | 185 | folded (SNR 36.1) | — | 0.01051 +0.00028 −0.00030 | 89.37 +0.42 −0.61 | 0.097 +0.096 −0.064 | 8.96 +0.10 −0.10 | 4.197 +0.053 −0.054 | 110 +6 −6 | ok, 47 windows |
+| Kepler | 185 | folded (SNR 36.1) | — | 0.01047 +0.00030 −0.00032 | 89.25 +0.51 −0.76 | 0.117 +0.113 −0.080 | 8.86 +0.18 −0.20 | 4.231 +0.091 −0.087 | 110 +6 −7 | ok, 47 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.94; 7.1 and above the same search at other phases are needed).
 
@@ -41,6 +51,10 @@ Kepler fit: 47 of 185 windows fitted (one in 4), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.593 +0.034 −0.048 g/cm³, every a/R★ from it): Rp/R★ 0.00958 +0.00089 −0.00086, i 88.08 +1.32 −1.32°, b 0.302 +0.208 −0.209, a/R★ 9.10 +0.17 −0.26.
+
+**Transits and velocities in one fit** (116 velocities: HARPN HARPN · DRS 3.3.12, 116; left out as too coarse for this planet: Gaia RVS): K 4.29 +1.10 −1.14 m/s, mass 0.0411 +0.0109 −0.0110 M Jup (13.1 M⊕), e 0.084 +0.108 −0.059 (consistent with zero: under 0.284 at 95%). The catalogue: K 3.29 m/s, 0.03146352 M Jup, e 0.08. Also fitted as velocity signals: Kepler-107 e (K 3.3 m/s), Kepler-107 d (K 1.4 m/s), Kepler-107 b (K 0.9 m/s).
+
 ![Kepler-107 c folded, Kepler](figures/Kepler-107_c_kepler_fold.svg)
 
 ## Kepler-107 d
@@ -48,7 +62,7 @@ Kepler fit: 47 of 185 windows fitted (one in 4), to keep the fit under 60000 poi
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 31 | not recovered (fold SNR 2.05) | — | — | — | — | — | — | — | not run |
-| Kepler | 117 | folded (SNR 10.9) | — | 0.00691 +0.00045 −0.00042 | 88.83 +0.77 −1.01 | 0.256 +0.217 −0.168 | 12.44 +0.18 −0.15 | 4.760 +0.138 −0.390 | 48 +6 −6 | ok, 39 windows |
+| Kepler | 117 | folded (SNR 10.9) | — | 0.00692 +0.00044 −0.00044 | 88.83 +0.78 −1.03 | 0.256 +0.218 −0.170 | 12.55 +0.40 −0.39 | 4.680 +0.211 −0.342 | 48 +6 −6 | ok, 39 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.05; 7.1 and above the same search at other phases are needed).
 
@@ -58,6 +72,10 @@ Kepler fit: 39 of 117 windows fitted (one in 3), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.593 +0.034 −0.048 g/cm³, every a/R★ from it): Rp/R★ 0.00676 +0.00140 −0.00153, i 87.83 +1.52 −1.58°, b 0.476 +0.340 −0.334, a/R★ 12.57 +0.23 −0.35.
+
+**Transits and velocities in one fit** (122 velocities: HARPN HARPN · DRS 3.3.12, 122; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 5.404 m/s, mass < 0.03975 M Jup (95%), e 0.583 +0.224 −0.317 (consistent with zero: under 0.879 at 95%). The catalogue: K 2.1 m/s, 0.02422691 M Jup, e 0.11. Also fitted as velocity signals: Kepler-107 c (K 3.5 m/s), Kepler-107 e (K 3.3 m/s), Kepler-107 b (K 1.0 m/s).
+
 ![Kepler-107 d folded, Kepler](figures/Kepler-107_d_kepler_fold.svg)
 
 ## Kepler-107 e
@@ -65,7 +83,7 @@ Kepler fit: 39 of 117 windows fitted (one in 3), to keep the fit under 60000 poi
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 18 | not recovered (fold SNR 2.93) | — | — | — | — | — | — | — | not run |
-| Kepler | 62 | 62 | 6.12 | 0.01916 +0.00014 −0.00013 | 89.58 +0.26 −0.21 | 0.137 +0.067 −0.084 | 18.80 +0.14 −0.21 | 6.053 +0.025 −0.021 | 367 +5 −5 | ok, 62 windows |
+| Kepler | 62 | 62 | 6.12 | 0.01921 +0.00014 −0.00015 | 89.51 +0.33 −0.38 | 0.161 +0.118 −0.105 | 18.73 +0.22 −0.49 | 6.055 +0.025 −0.025 | 369 +6 −6 | ok, 62 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.93; 7.1 and above the same search at other phases are needed).
 
@@ -79,6 +97,10 @@ Period change (not significant): 6943 ± 4410 ms/yr (ΔBIC -0.5936).
 
 ![O − C of Kepler-107 e](figures/Kepler-107_e_oc.svg)
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.593 +0.034 −0.048 g/cm³, every a/R★ from it): Rp/R★ 0.01865 +0.00033 −0.00032, i 89.39 +0.39 −0.36°, b 0.202 +0.112 −0.128, a/R★ 18.97 +0.35 −0.53.
+
+**Transits and velocities in one fit** (122 velocities: HARPN HARPN · DRS 3.3.12, 122; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 5.552 m/s, mass < 0.07595 M Jup (95%), e 0.062 +0.122 −0.044 (consistent with zero: under 0.289 at 95%). The catalogue: K 3.22 m/s, 0.04436356 M Jup, e 0.1. Also fitted as velocity signals: Kepler-107 c (K 3.6 m/s), Kepler-107 d (K 0.8 m/s), Kepler-107 b (K 0.8 m/s).
+
 ![Kepler-107 e folded, Kepler](figures/Kepler-107_e_kepler_fold.svg)
 
 ## Search with the known planets subtracted
@@ -89,10 +111,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 1.95629 d | 709.9 | 5.6 | 9.218 | 135 | threshold (secondary eclipse at phase 0.497, 92% of the transit's depth (SNR 8.5): a companion that bright is a star (eclipsing binary)) |
-| 0.9769445 d | 510.5 | 5.15 | 8.755 | 263 | threshold (secondary eclipse at phase 0.476, 90% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
-| 2.934414 d | 774.9 | 5.24 | 7.819 | 89 | alias |
-| 1.465412 d | 543.2 | 4.89 | 7.149 | 173 | threshold |
+| 1.956293 d | 733.2 | 5.24 | 8.98 | 134 | threshold (secondary eclipse at phase 0.502, 95% of the transit's depth (SNR 8.6): a companion that bright is a star (eclipsing binary)) |
+| 2.934414 d | 774.9 | 5.24 | 7.819 | 89 | threshold |
+| 0.9769338 d | 567.2 | 4.01 | 7.816 | 263 | variability (secondary eclipse at phase 0.541, 92% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)) |
+| 1.465393 d | 548.6 | 4.78 | 7.069 | 172 | alias |
 | 3.426441 d | 770.9 | 4.2 | 5.946 | 78 | candidate |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
@@ -108,4 +130,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 53.86144 d | 62.06 | 2.84 | 5.286 | 16 | alias (single event: one transit carries 63% of the SNR²) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-107 b, Kepler-107 c, Kepler-107 d, Kepler-107 e subtracted; 1,400,530 points over 5630.8 d, white noise 455.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.78. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 59.56312 d | 49.52 | 6.12 | 6.233 | 23 | alias (single event: one transit carries 61% of the SNR²; one transit deviates (epoch 20, 7.9σ; another planet's transit or a gap's edge?)) |
+| 65.38096 d | 33.19 | 7.14 | 4.487 | 20 | candidate (single event: one transit carries 52% of the SNR²) |
+| 0.9772183 d | 15.55 | 0.525 | 4.275 | 1088 | alias |
+| 2.445796 d | 22 | 0.63 | 4.196 | 441 | alias |
+| 4.889122 d | 17.88 | 1.63 | 3.786 | 242 |  (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 300, 15.9σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

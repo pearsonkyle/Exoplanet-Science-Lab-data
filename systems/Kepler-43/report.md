@@ -1,6 +1,6 @@
 # Kepler-43
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 164892194 | 10 | 30 min, 2 min | 150,561 | 2458683 to 2460559 |
 | Kepler | kplr009818381 | 35 | 29 min, 59 s | 1,334,236 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 7.643 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 4.989 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-43 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 77 | folded (SNR 44.2) | — | 0.08499 +0.00149 −0.00139 | 84.72 +0.61 −0.60 | 0.650 +0.042 −0.049 | 7.07 +0.33 −0.32 | 2.859 +0.050 −0.045 | 7223 +256 −235 | ok, 77 windows |
+| TESS | 77 | folded (SNR 45.2) | — | 0.08500 +0.00135 −0.00129 | 84.76 +0.59 −0.54 | 0.647 +0.041 −0.046 | 7.09 +0.31 −0.29 | 2.853 +0.049 −0.042 | 7225 +232 −218 | ok, 77 windows |
 | Kepler | 367 | 366 | 0.507 | — | — | — | — | — | — | no posterior, 183 windows |
 
-TESS: too shallow to time transit by transit; all 93 transits folded at one period: T0 2459622.51945 ± 0.00223, P 3.0240895 ± 0.0000124 d, 6900 ppm in the fold.
+TESS: too shallow to time transit by transit; all 93 transits folded at one period: T0 2459622.51945 ± 0.00228, P 3.0240895 ± 0.0000128 d, 6820 ppm in the fold.
 
 Kepler fit: Short cadence binned to 300 s in 300 windows (the model integrates over the longer exposure).
 
@@ -34,7 +40,7 @@ Period change (not significant): -51.88 ± 28.9 ms/yr (ΔBIC 1.866).
 
 **Transits and velocities in one fit** (8 velocities: SOPHIE · Bonomo 2011, 8; left out as too coarse for this planet: Gaia RVS): K 375.50 +14.40 −13.50 m/s, mass 3.2790 +0.1950 −0.1850 M Jup (1042.0 M⊕), e held. The catalogue: K 375 m/s, 3.23 M Jup, e 0.017.
 
-**Long baseline:** 414 times over 15.3 yr (Kepler 366, TESS 48): dP/dt -8.14 ± 7.12 ms/yr (ΔBIC 4.717). No flag; Q′★ above 9.0e+3 (95%) if the planet raises the tide.
+**Long baseline:** 414 times over 15.3 yr (Kepler 366, TESS 48): dP/dt -8.14 ± 7.12 ms/yr (ΔBIC 4.717). No flag; Q′★ above 8.8e+3 (95%) if the planet raises the tide.
 
 ![All published times of Kepler-43 b](figures/Kepler-43_b_baseline.svg)
 
@@ -67,4 +73,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 25.00999 d | 75.73 | 5.42 | 6.224 | 46 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-43 b subtracted; 1,481,209 points over 5594.69 d, white noise 850.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.5. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.023414 d | 126.1 | 0.666 | 12.31 | 368 | residue |
+| 6.047988 d | 118.8 | 0.986 | 10.01 | 184 | residue |
+| 12.09363 d | 183.2 | 0.652 | 8.934 | 89 | residue |
+| 1.511724 d | 63.11 | 0.68 | 8.824 | 737 | residue (odd/even depths differ by 8.4σ (4 and 124 ppm): an eclipsing binary at 3.0234 d?) |
+| 1.007838 d | 47.64 | 0.702 | 8.268 | 1110 | residue |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

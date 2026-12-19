@@ -1,6 +1,6 @@
 # Kepler-521
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 268302011 | 9 | 30 min, 10 min, 2 min | 87,579 | 2458683 to 2460559 |
 | Kepler | kplr008121310 | 37 | 29 min, 59 s | 1,375,483 | 2454965 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 4.657 ppt. ZTF g: no period in 16 seasons, rms beyond its errors 4.922 mmag (an upper bound). ZTF r: no period in 16 seasons, rms beyond its errors 2.891 mmag (an upper bound).
 
 ## Kepler-521 b
 
@@ -28,7 +34,7 @@ Period change (not significant): -2606 ± 6580 ms/yr (ΔBIC 3.675).
 
 ![O − C of Kepler-521 b](figures/Kepler-521_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (35 velocities: Gaia RVS, 35): the sets are too coarse for this planet: K < 3717 m/s, mass < 64.38 M Jup (95%), e held.
 
 ![Kepler-521 b folded, Kepler](figures/Kepler-521_b_kepler_fold.svg)
 
@@ -59,4 +65,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 15.25937 d | 35.55 | 4.32 | 5.473 | 79 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-521 b subtracted; 1,459,116 points over 5594.7 d, white noise 561.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.04. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 69.6824 d | 64.31 | 5.61 | 5.783 | 25 | candidate (one transit deviates (epoch 9, 5.4σ; another planet's transit or a gap's edge?)) |
+| 59.35098 d | 84.18 | 2.77 | 5.445 | 23 | candidate |
+| 51.87741 d | 72.35 | 2.44 | 5.115 | 30 | alias (one transit deviates (epoch 12, 5.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.7σ; odd/even depths differ by 3.8σ (18 and 125 ppm): an eclipsing binary at 103.7548 d?) |
+| 44.98434 d | 37.73 | 7.33 | 4.572 | 34 | alias |
+| 21.26675 d | 48.74 | 1.67 | 4.568 | 70 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

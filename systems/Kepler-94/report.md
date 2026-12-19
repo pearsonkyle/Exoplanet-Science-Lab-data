@@ -1,6 +1,6 @@
 # Kepler-94
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 123309556 | 12 | 30 min, 2 min | 169,234 | 2458683 to 2460559 |
 | Kepler | kplr010318874 | 37 | 29 min, 59 s | 1,270,853 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 3.782 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 7.574 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 7.163 mmag (an upper bound).
+
 ## Kepler-94 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 112 | folded (SNR 15.9) | — | 0.03754 +0.00171 −0.00164 | 84.99 +0.33 −0.30 | 0.836 +0.023 −0.027 | 9.58 +0.40 −0.37 | 1.236 +0.052 −0.051 | 1409 +131 −121 | ok, 91 windows |
+| TESS | 112 | folded (SNR 16.1) | — | 0.03743 +0.00178 −0.00162 | 84.98 +0.30 −0.31 | 0.839 +0.021 −0.026 | 9.57 +0.38 −0.37 | 1.232 +0.046 −0.051 | 1401 +137 −118 | ok, 112 windows |
 | Kepler | 510 | 508 | 1.19 | 0.04052 +0.00036 −0.00027 | 85.52 +0.12 −0.14 | 0.827 +0.008 −0.007 | 10.59 +0.19 −0.21 | 1.147 +0.007 −0.007 | 1642 +30 −22 | ok, not converged, 170 windows |
 
-TESS: too shallow to time transit by transit; all 134 transits folded at one period: T0 2459620.44414 ± 0.000953, P 2.5080651 ± 0.00000441 d, 1210 ppm in the fold.
+TESS: too shallow to time transit by transit; all 134 transits folded at one period: T0 2459620.44414 ± 0.000954, P 2.5080651 ± 0.00000442 d, 1210 ppm in the fold.
 
 Kepler fit: 170 of 508 windows fitted (one in 3), to keep the fit under 60000 points.
 
@@ -30,7 +36,7 @@ Period change (not significant): 55.77 ± 47.6 ms/yr (ΔBIC 4.687).
 
 ![O − C of Kepler-94 b](figures/Kepler-94_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (43 velocities: Gaia RVS, 43): the sets are too coarse for this planet: K < 1120 m/s, mass < 6.6 M Jup (95%), e held. The catalogue: K 6.11 m/s, 0.034 M Jup, e 0.
 
 ![Kepler-94 b folded, TESS](figures/Kepler-94_b_tess_fold.svg)
 
@@ -63,4 +69,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.8360445 d | 24.1 | 0.467 | 6.158 | 1024 | residue (inconsistent depths: χ²/dof 1.4) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-94 b subtracted; 1,436,658 points over 5605.67 d, white noise 580.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.65. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 93.41728 d | 133.6 | 1.98 | 6.737 | 14 | candidate |
+| 40.18561 d | 99.2 | 1.17 | 6.023 | 30 | alias |
+| 47.37256 d | 90.05 | 1.58 | 5.946 | 34 | candidate (one transit deviates (epoch 18, 4.4σ; another planet's transit or a gap's edge?)) |
+| 41.33251 d | 53.46 | 3.71 | 5.767 | 37 | candidate |
+| 66.39451 d | 65.59 | 3.54 | 5.515 | 22 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # GJ 806
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 213 | 208 | 1.83 | 0.03071 +0.00018 −0.00020 | 87.00 +0.30 −0.29 | 0.377 +0.031 −0.033 | 7.19 +0.10 −0.09 | 0.947 +0.004 −0.004 | 943 +11 −12 | ok, 208 windows |
+| TESS | 213 | 208 | 1.83 | 0.03112 +0.00025 −0.00026 | 85.40 +0.64 −0.58 | 0.529 +0.047 −0.057 | 6.61 +0.25 −0.22 | 0.953 +0.004 −0.005 | 969 +16 −16 | ok, 208 windows |
 
 **All missions on one line:** 208 times over 5.1 yr; T0 2460124.569594 ± 0.000082, P 0.92632418 ± 1.8e-7 d; χ²ᵣ 1.079, scatter 2.212 min (median error 1.83 min). No flag.
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): -20.68 ± 23.5 ms/yr (ΔBIC 4.504).
 
 ![O − C of GJ 806 b](figures/GJ_806_b_oc.svg)
+
+**Transits and velocities in one fit** (138 velocities: Lick dewar 13, 5; HIRES pre-2004, 16; HIRES post-2004, 63; HIRES post-2004 · CLS, 16; CARMENES VIS, 38; left out as too coarse for this planet: Lick dewar 8, Gaia RVS): the amplitude is not measured: K < 1.812 m/s, mass < 0.004713 M Jup (95%), e 0.155 +0.162 −0.104 (consistent with zero: under 0.537 at 95%). The catalogue: K 2.25 m/s, 0.00597807 M Jup. Also fitted as velocity signals: GJ 806 c (K 3.2 m/s). The sampler did not converge: the uncertainties are approximate.
 
 ![GJ 806 b folded, TESS](figures/GJ_806_b_tess_fold.svg)
 

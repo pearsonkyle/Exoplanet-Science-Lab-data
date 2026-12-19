@@ -1,6 +1,6 @@
 # Kepler-106
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 184997417 | 9 | 30 min, 10 min, 2 min | 87,001 | 2458683 to 2460559 |
 | Kepler | kplr008395660 | 46 | 29 min, 59 s | 1,787,487 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 4.746 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 2.961 mmag (an upper bound).
+
 ## Kepler-106 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 35 | not recovered (fold SNR 4.58) | — | — | — | — | — | — | — | not run |
-| Kepler | 206 | folded (SNR 12.9) | — | 0.00695 +0.00073 −0.00062 | 88.12 +1.24 −1.25 | 0.456 +0.224 −0.289 | 13.45 +1.69 −1.57 | 3.122 +0.291 −0.600 | 48 +11 −8 | ok, 52 windows |
+| Kepler | 206 | folded (SNR 12.9) | — | 0.00684 +0.00067 −0.00061 | 88.49 +0.96 −1.10 | 0.359 +0.263 −0.226 | 13.64 +0.53 −0.48 | 3.213 +0.231 −0.480 | 47 +10 −8 | ok, 52 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.58; 7.1 and above the same search at other phases are needed).
 
@@ -24,6 +30,10 @@ Kepler fit: 52 of 206 windows fitted (one in 4), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.341 +0.133 −0.154 g/cm³, every a/R★ from it): Rp/R★ 0.00692 +0.00389 −0.00261, i 84.12 +2.77 −2.16°, b 1.411 +0.519 −0.665, a/R★ 13.91 +0.45 −0.55. Kepler-106 b: a grazing transit; its Rp/R★ is a lower limit.
+
+**Transits and velocities in one fit** (51 velocities: Gaia RVS, 51): the sets are too coarse for this planet: K < 1862 m/s, mass < 16.59 M Jup (95%), e held.
+
 ![Kepler-106 b folded, Kepler](figures/Kepler-106_b_kepler_fold.svg)
 
 ## Kepler-106 c
@@ -31,7 +41,7 @@ Kepler fit: 52 of 206 windows fitted (one in 4), to keep the fit under 60000 poi
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 15 | not recovered (fold SNR 3.3) | — | — | — | — | — | — | — | not run |
-| Kepler | 96 | folded (SNR 76.3) | — | 0.02172 +0.00073 −0.00077 | 88.66 +0.59 −0.52 | 0.618 +0.119 −0.213 | 26.33 +4.25 −3.66 | 3.208 +0.046 −0.035 | 472 +32 −33 | ok, not converged, 48 windows |
+| Kepler | 96 | folded (SNR 76.3) | — | 0.02226 +0.00031 −0.00029 | 88.24 +0.14 −0.13 | 0.717 +0.026 −0.029 | 23.27 +0.96 −0.87 | 3.246 +0.026 −0.025 | 496 +14 −13 | ok, 48 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.3; 7.1 and above the same search at other phases are needed).
 
@@ -39,9 +49,11 @@ Kepler: too shallow to time transit by transit; all 103 transits folded at one p
 
 Kepler fit: 48 of 96 windows fitted (one in 2), to keep the fit under 60000 points.
 
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
-
 **Timing:** no transit could be timed one by one.
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.341 +0.133 −0.154 g/cm³, every a/R★ from it): Rp/R★ 0.02150 +0.00054 −0.00064, i 88.34 +0.12 −0.15°, b 0.684 +0.033 −0.032, a/R★ 23.54 +0.76 −0.93. Kepler-106 b: a grazing transit; its Rp/R★ is a lower limit.
+
+**Transits and velocities in one fit** (52 velocities: Gaia RVS, 52): the sets are too coarse for this planet: K < 2390 m/s, mass < 28.88 M Jup (95%), e held. The catalogue: K 2.71 m/s, 0.033 M Jup, e 0.
 
 ![Kepler-106 c folded, Kepler](figures/Kepler-106_c_kepler_fold.svg)
 
@@ -50,7 +62,7 @@ Kepler fit: The sampler stopped before it converged (time limit reached): the un
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 10 | not recovered (fold SNR 3.13) | — | — | — | — | — | — | — | not run |
-| Kepler | 55 | folded (SNR 11.2) | — | 0.00848 +0.00055 −0.00055 | 89.16 +0.53 −0.47 | 0.503 +0.172 −0.291 | 34.42 +4.10 −4.78 | 4.651 +0.172 −0.166 | 72 +10 −9 | ok, 28 windows |
+| Kepler | 55 | folded (SNR 11.2) | — | 0.00846 +0.00051 −0.00055 | 89.13 +0.19 −0.16 | 0.517 +0.074 −0.103 | 33.96 +1.41 −1.39 | 4.667 +0.188 −0.158 | 72 +9 −9 | ok, 28 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.13; 7.1 and above the same search at other phases are needed).
 
@@ -60,6 +72,10 @@ Kepler fit: 28 of 55 windows fitted (one in 2), to keep the fit under 60000 poin
 
 **Timing:** no transit could be timed one by one.
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.341 +0.133 −0.154 g/cm³, every a/R★ from it): Rp/R★ 0.00813 +0.00194 −0.00194, i 88.81 +0.58 −0.32°, b 0.711 +0.174 −0.343, a/R★ 34.41 +1.11 −1.36. Kepler-106 b: a grazing transit; its Rp/R★ is a lower limit.
+
+**Transits and velocities in one fit** (52 velocities: Gaia RVS, 52): the sets are too coarse for this planet: K < 2077 m/s, mass < 30.06 M Jup (95%), e held.
+
 ![Kepler-106 d folded, Kepler](figures/Kepler-106_d_kepler_fold.svg)
 
 ## Kepler-106 e
@@ -67,7 +83,7 @@ Kepler fit: 28 of 55 windows fitted (one in 2), to keep the fit under 60000 poin
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 5 | not recovered (fold SNR 3.27) | — | — | — | — | — | — | — | not run |
-| Kepler | 29 | 29 | 5.87 | 0.02292 +0.00076 −0.00037 | 89.61 +0.26 −0.30 | 0.336 +0.198 −0.217 | 49.58 +2.62 −5.04 | 6.533 +0.051 −0.050 | 525 +35 −17 | ok, 29 windows |
+| Kepler | 29 | 29 | 5.87 | 0.02272 +0.00036 −0.00027 | 89.73 +0.16 −0.15 | 0.243 +0.117 −0.136 | 51.03 +1.22 −1.90 | 6.515 +0.044 −0.042 | 516 +16 −12 | ok, 29 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.27; 7.1 and above the same search at other phases are needed).
 
@@ -81,6 +97,10 @@ Period change (not significant): -10750 ± 13900 ms/yr (ΔBIC 2.701).
 
 ![O − C of Kepler-106 e](figures/Kepler-106_e_oc.svg)
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.341 +0.133 −0.154 g/cm³, every a/R★ from it): Rp/R★ 0.02337 +0.00040 −0.00040, i 89.69 +0.17 −0.14°, b 0.276 +0.112 −0.149, a/R★ 51.45 +1.65 −2.04. Kepler-106 b: a grazing transit; its Rp/R★ is a lower limit.
+
+**Transits and velocities in one fit** (52 velocities: Gaia RVS, 52): the sets are too coarse for this planet: K < 2190 m/s, mass < 38.08 M Jup (95%), e held. The catalogue: K 1.95 m/s, 0.035 M Jup, e 0.
+
 ![Kepler-106 e folded, Kepler](figures/Kepler-106_e_kepler_fold.svg)
 
 ## Search with the known planets subtracted
@@ -91,10 +111,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 85.2058 d | 69880 | 0.409 | 23.87 | 0 | threshold (0 transits with data) |
-| 51.55464 d | 73650 | 0.488 | 23.86 | 0 | alias (0 transits with data) |
+| 85.2058 d | 69880 | 0.409 | 23.87 | 0 | undersampled (0 transits with data) |
+| 51.55464 d | 73650 | 0.488 | 23.86 | 0 | undersampled (0 transits with data) |
 | 69.85204 d | 69890 | 0.441 | 23.77 | 0 |  (0 transits with data) |
-| 96.76246 d | 37720 | 0.341 | 18.4 | 1 | alias (1 transit with data) |
+| 96.76246 d | 37720 | 0.341 | 18.4 | 1 | undersampled (1 transit with data) |
 | 93.4604 d | 27810 | 0.315 | 15.75 | 0 |  (0 transits with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
@@ -110,4 +130,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 78.04762 d | 74.97 | 4.76 | 7.413 | 17 | residue (single event: one transit carries 79% of the SNR²; inconsistent depths: χ²/dof 16.9) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-106 b, Kepler-106 c, Kepler-106 d, Kepler-106 e subtracted; 1,870,101 points over 5605.67 d, white noise 614.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.41. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 62.36159 d | 81.52 | 2.95 | 6.858 | 26 | alias (inconsistent depths: χ²/dof 8.8; odd/even depths differ by 3.8σ; odd/even depths differ by 4.2σ (137 and 37 ppm): an eclipsing binary at 124.7232 d?) |
+| 50.17762 d | 55.05 | 4.64 | 6.557 | 31 | alias (single event: one transit carries 73% of the SNR²; one transit deviates (epoch 26, 12.5σ; another planet's transit or a gap's edge?)) |
+| 53.53918 d | 59.04 | 3.92 | 6.298 | 29 | alias (single event: one transit carries 85% of the SNR²; one transit deviates (epoch 25, 14.1σ; another planet's transit or a gap's edge?)) |
+| 52.4775 d | 86.81 | 1.92 | 5.91 | 26 | candidate (inconsistent depths: χ²/dof 3.7) |
+| 51.17558 d | 53.62 | 3.81 | 5.616 | 30 | alias (single event: one transit carries 90% of the SNR²; one transit deviates (epoch 26, 14.2σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 
