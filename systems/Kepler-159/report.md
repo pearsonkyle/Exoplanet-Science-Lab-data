@@ -1,22 +1,30 @@
 # Kepler-159
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
 | Mission | Target | Light curves | Cadences | Points | Span (BJD) |
 |---|---|---|---|---|---|
+| TESS | TIC 169082553 | 3 | 2 min | 55,151 | 2460313 to 2460559 |
 | Kepler | kplr005640085 | 30 | 29 min, 59 s | 1,053,565 | 2454965 to 2456424 |
 
 ## Kepler-159 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 106 | folded (SNR 51.7) | — | 0.03142 +0.00049 −0.00048 | 88.66 +0.16 −0.14 | 0.585 +0.039 −0.049 | 25.03 +0.90 −0.90 | 2.632 +0.033 −0.030 | 987 +31 −30 | ok, 104 windows |
+| TESS | 9 | not recovered (fold SNR 1.57) | — | — | — | — | — | — | — | not run |
+| Kepler | 106 | folded (SNR 51.7) | — | 0.03146 +0.00048 −0.00048 | 88.68 +0.13 −0.15 | 0.576 +0.043 −0.043 | 25.07 +0.80 −0.89 | 2.643 +0.031 −0.029 | 990 +30 −30 | ok, 106 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.57; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 119 transits folded at one period: T0 2455690.80379 ± 0.00228, P 10.1396237 ± 0.0000548 d, 900 ppm in the fold.
 
+Kepler fit: Short cadence binned to 300 s in 69 windows (the model integrates over the longer exposure).
+
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.954 +0.330 −0.333 g/cm³, every a/R★ from it): Rp/R★ 0.02975 +0.00074 −0.00071, i 88.90 +0.20 −0.18°, b 0.482 +0.060 −0.075, a/R★ 25.23 +0.91 −0.98.
 
 **Velocities:** no velocities.
 
@@ -38,6 +46,8 @@ Strongest period in the O − C: 43599 d, half-amplitude 829500 ± 35200 min (a 
 
 ![O − C of Kepler-159 c](figures/Kepler-159_c_oc.svg)
 
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.954 +0.330 −0.333 g/cm³, every a/R★ from it): Rp/R★ 0.04075 +0.00087 −0.00079, i 89.71 +0.12 −0.10°, b 0.341 +0.096 −0.131, a/R★ 66.69 +2.40 −2.60.
+
 **Velocities:** no velocities.
 
 ![Kepler-159 c folded, Kepler](figures/Kepler-159_c_kepler_fold.svg)
@@ -45,6 +55,18 @@ Strongest period in the O − C: 43599 d, half-amplitude 829500 ± 35200 min (a 
 ## Search with the known planets subtracted
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** Kepler-159 b, Kepler-159 c subtracted; 54,908 points over 246.345 d, white noise 23210 ppm; periods 0.5 to 53.093 d; the periodogram's noise floor is SNR 4.28. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 8.873395 d | 9565 | 0.982 | 5.664 | 10 | candidate |
+| 1.410912 d | 5527 | 0.51 | 5.631 | 55 | candidate |
+| 4.852194 d | 8681 | 0.646 | 5.27 | 15 | candidate |
+| 2.40741 d | 3919 | 1.36 | 5.101 | 33 | alias |
+| 2.61651 d | 5853 | 0.703 | 5.082 | 29 | candidate |
+
+![Periodogram, TESS](figures/residual_tess.svg)
 
 **Kepler:** Kepler-159 b, Kepler-159 c subtracted; 1,050,483 points over 1459.46 d, white noise 1660 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.37. Nothing is listed.
 

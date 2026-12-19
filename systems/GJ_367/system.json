@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "GJ 367",
  "tic": 34068865,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3402,
+   "lo": 3375,
+   "hi": 3433
+  },
+  "rstar": {
+   "value": 0.5034,
+   "lo": 0.4925,
+   "hi": 0.5133
+  },
+  "lum": {
+   "value": 0.03043,
+   "lo": 0.02999,
+   "hi": 0.03085
+  },
+  "scatter_mag": 0.0083,
+  "notes": [
+   "Distance 9.4 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/34068865.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -87,51 +110,49 @@
      "ephemeris": null,
      "fit": {
       "status": "ok",
-      "converged": false,
+      "converged": true,
       "windows": 586,
       "rprs": {
-       "value": 0.01475204,
-       "lo": 0.01448604,
-       "hi": 0.01499063
+       "value": 0.01496993,
+       "lo": 0.01470546,
+       "hi": 0.01526727
       },
       "inc": {
-       "value": 79.8872,
-       "lo": 78.7087,
-       "hi": 81.2485
+       "value": 76.8702,
+       "lo": 75.6617,
+       "hi": 78.1709
       },
       "b": {
-       "value": 0.58534,
-       "lo": 0.52654,
-       "hi": 0.63099
+       "value": 0.68438,
+       "lo": 0.64374,
+       "hi": 0.72134
       },
       "ars": {
-       "value": 3.32785,
-       "lo": 3.21114,
-       "hi": 3.45496
+       "value": 3.01816,
+       "lo": 2.90804,
+       "hi": 3.14258
       },
       "t14_h": {
-       "value": 0.629088,
-       "lo": 0.618268,
-       "hi": 0.639594
+       "value": 0.633616,
+       "lo": 0.622411,
+       "hi": 0.644788
       },
       "depth_ppm": {
-       "value": 217.623,
-       "lo": 209.845,
-       "hi": 224.719
+       "value": 224.099,
+       "lo": 216.251,
+       "hi": 233.09
       },
       "per": {
-       "value": 0.32192254039,
-       "lo": 0.32192245768,
-       "hi": 0.32192261816
+       "value": 0.32192253684,
+       "lo": 0.32192246321,
+       "hi": 0.32192261148
       },
       "t0": {
-       "value": 2459808.64806,
-       "lo": 2459808.64789,
-       "hi": 2459808.64826
+       "value": 2459808.64807,
+       "lo": 2459808.64787,
+       "hi": 2459808.64825
       },
-      "warnings": [
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
-      ]
+      "warnings": []
      },
      "shallow": {
       "mode": "folded",
@@ -145,9 +166,108 @@
        "per_err": 2.46e-7
       }
      },
-     "fold_rms_ppm": 15.9
+     "fold_rms_ppm": 16
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 336,
+    "sets": [
+     {
+      "name": "HARPS pre-2015",
+      "n": 19,
+      "rms": 1.75,
+      "jitter": 1.86
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 261,
+      "rms": 2.89,
+      "jitter": 2.6
+     },
+     {
+      "name": "HARPS15 · DRS 3.3.6 · DACE",
+      "n": 56,
+      "rms": 4,
+      "jitter": 4
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 1.115,
+     "lo": 0.8364,
+     "hi": 1.348,
+     "upper95": 1.5
+    },
+    "mplanet": {
+     "value": 0.00219,
+     "lo": 0.001665,
+     "hi": 0.002661,
+     "upper95": 0.002952
+    },
+    "mplanet_earth": {
+     "value": 0.6961,
+     "lo": 0.5291,
+     "hi": 0.8457,
+     "upper95": 0.9381
+    },
+    "ecc": {
+     "value": 0.2,
+     "lo": 0.0867,
+     "hi": 0.31,
+     "upper95": 0.377
+    },
+    "omega": {
+     "value": 123.2,
+     "lo": -153.7,
+     "hi": 160.7
+    },
+    "rprs": {
+     "value": 0.014396,
+     "lo": 0.013541,
+     "hi": 0.015237
+    },
+    "inc": {
+     "value": 77.63,
+     "lo": 75.8,
+     "hi": 81.61
+    },
+    "others": [
+     {
+      "name": "GJ 367 d",
+      "suffix": "d",
+      "k_ms": 2.280354138997462,
+      "k_sigma": 9.36,
+      "per": 34.275555355464434,
+      "ephemeris_held": false,
+      "ecc_held": 0.14
+     },
+     {
+      "name": "GJ 367 c",
+      "suffix": "c",
+      "k_ms": 2.018189548430685,
+      "k_sigma": 8.03,
+      "per": 11.535303573168493,
+      "ephemeris_held": false,
+      "ecc_held": 0.09
+     }
+    ],
+    "catalogue": {
+     "k_ms": 0.78,
+     "mass_mjup": 0.00158261,
+     "ecc": 0,
+     "omega": 66
+    },
+    "warnings": [
+     "54 of 586 windows fitted (one in 11), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.377 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [
@@ -275,5 +395,18 @@
    ]
   }
  ],
- "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
+ "rotation": {
+  "tess": {
+   "period": null,
+   "detected": 0,
+   "sectors": 7,
+   "agree": 0,
+   "reliable": false,
+   "range_ppt": 0.804,
+   "caution": null
+  },
+  "ztf": null,
+  "best": null
+ }
 }

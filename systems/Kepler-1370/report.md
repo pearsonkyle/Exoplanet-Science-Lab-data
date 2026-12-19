@@ -1,6 +1,6 @@
 # Kepler-1370
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,16 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 9 | not recovered (fold SNR 3.48) | — | — | — | — | — | — | — | not run |
-| Kepler | 52 | folded (SNR 17.3) | — | 0.01335 +0.00045 −0.00046 | 87.91 +0.19 −0.18 | 0.799 +0.028 −0.037 | 21.85 +1.23 −1.08 | 4.411 +0.210 −0.144 | 178 +12 −12 | ok, 51 windows |
+| TESS | 9 | not recovered (fold SNR 4.02) | — | — | — | — | — | — | — | not run |
+| Kepler | 52 | folded (SNR 17.2) | — | 0.01339 +0.00044 −0.00046 | 87.93 +0.19 −0.19 | 0.795 +0.028 −0.036 | 21.94 +1.22 −1.11 | 4.431 +0.165 −0.132 | 179 +12 −12 | ok, 51 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.48; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.02; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 60 transits folded at one period: T0 2455677.52840 ± 0.00372, P 20.2641996 ± 0.000183 d, 146 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.509 +0.078 −0.073 g/cm³, every a/R★ from it): Rp/R★ 0.01332 +0.00041 −0.00045, i 87.98 +0.15 −0.18°, b 0.789 +0.028 −0.033, a/R★ 22.27 +1.08 −1.12.
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 7450 m/s, mass < 119.4 M Jup (95%), e held.
 
 ![Kepler-1370 b folded, Kepler](figures/Kepler-1370_b_kepler_fold.svg)
 
@@ -30,16 +32,18 @@ Kepler: too shallow to time transit by transit; all 60 transits folded at one pe
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 26 | not recovered (fold SNR 3.71) | — | — | — | — | — | — | — | not run |
-| Kepler | 138 | folded (SNR 11.8) | — | 0.00803 +0.00033 −0.00035 | 88.07 +0.93 −0.75 | 0.388 +0.121 −0.179 | 11.41 +0.54 −0.58 | 4.630 +0.165 −0.130 | 64 +5 −6 | ok, 138 windows |
+| TESS | 26 | not recovered (fold SNR 3.75) | — | — | — | — | — | — | — | not run |
+| Kepler | 138 | folded (SNR 11.8) | — | 0.00807 +0.00036 −0.00035 | 87.97 +0.96 −0.75 | 0.405 +0.129 −0.181 | 11.40 +0.55 −0.58 | 4.605 +0.198 −0.213 | 65 +6 −5 | ok, 138 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.71; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.75; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 153 transits folded at one period: T0 2455677.67435 ± 0.00396, P 7.4413087 ± 0.0000717 d, 59.7 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 153 transits folded at one period: T0 2455677.67435 ± 0.00397, P 7.4413087 ± 0.0000717 d, 59.7 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.509 +0.078 −0.073 g/cm³, every a/R★ from it): Rp/R★ 0.00807 +0.00038 −0.00036, i 87.99 +1.07 −0.73°, b 0.401 +0.124 −0.211, a/R★ 11.42 +0.55 −0.57.
+
+**Transits and velocities in one fit** (18 velocities: Gaia RVS, 18): the sets are too coarse for this planet: K < 12420 m/s, mass < 147.5 M Jup (95%), e held.
 
 ![Kepler-1370 c folded, Kepler](figures/Kepler-1370_c_kepler_fold.svg)
 

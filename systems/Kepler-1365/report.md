@@ -1,6 +1,6 @@
 # Kepler-1365
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,16 +13,18 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 25 | not recovered (fold SNR 2.8) | — | — | — | — | — | — | — | not run |
-| Kepler | 177 | folded (SNR 13.4) | — | 0.00796 +0.00030 −0.00031 | 86.08 +0.47 −0.38 | 0.678 +0.043 −0.056 | 9.94 +0.44 −0.39 | 4.435 +0.192 −0.183 | 63 +5 −5 | ok, 176 windows |
+| TESS | 25 | not recovered (fold SNR 2.67) | — | — | — | — | — | — | — | not run |
+| Kepler | 177 | folded (SNR 13.5) | — | 0.00803 +0.00029 −0.00030 | 86.10 +0.38 −0.38 | 0.680 +0.041 −0.049 | 9.96 +0.43 −0.38 | 4.404 +0.167 −0.154 | 64 +5 −5 | ok, 176 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.8; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.67; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 190 transits folded at one period: T0 2455691.18716 ± 0.00381, P 7.6999199 ± 0.0000691 d, 52 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 190 transits folded at one period: T0 2455691.18716 ± 0.00381, P 7.6999199 ± 0.0000691 d, 52.2 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.315 +0.042 −0.036 g/cm³, every a/R★ from it): Rp/R★ 0.00802 +0.00031 −0.00031, i 86.10 +0.41 −0.40°, b 0.679 +0.042 −0.053, a/R★ 9.95 +0.42 −0.40.
+
+**Transits and velocities in one fit** (28 velocities: Gaia RVS, 28): the sets are too coarse for this planet: K < 10290 m/s, mass < 106.8 M Jup (95%), e held.
 
 ![Kepler-1365 b folded, Kepler](figures/Kepler-1365_b_kepler_fold.svg)
 
@@ -30,16 +32,18 @@ Kepler: too shallow to time transit by transit; all 190 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 44 | not recovered (fold SNR 2.61) | — | — | — | — | — | — | — | not run |
-| Kepler | 280 | folded (SNR 12.2) | — | 0.00690 +0.00030 −0.00029 | 84.77 +0.68 −0.59 | 0.659 +0.050 −0.062 | 7.22 +0.35 −0.30 | 3.871 +0.161 −0.182 | 48 +4 −4 | ok, 277 windows |
+| TESS | 44 | not recovered (fold SNR 2.64) | — | — | — | — | — | — | — | not run |
+| Kepler | 280 | folded (SNR 12.2) | — | 0.00695 +0.00028 −0.00031 | 84.77 +0.67 −0.57 | 0.658 +0.049 −0.063 | 7.23 +0.33 −0.29 | 3.855 +0.182 −0.153 | 48 +4 −4 | ok, 277 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.61; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.64; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 305 transits folded at one period: T0 2455689.13448 ± 0.00331, P 4.7746602 ± 0.0000372 d, 40.5 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 305 transits folded at one period: T0 2455689.13448 ± 0.00331, P 4.7746602 ± 0.0000372 d, 40.4 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.315 +0.042 −0.036 g/cm³, every a/R★ from it): Rp/R★ 0.00703 +0.00049 −0.00051, i 84.67 +1.08 −0.79°, b 0.672 +0.084 −0.124, a/R★ 7.24 +0.30 −0.29.
+
+**Transits and velocities in one fit** (30 velocities: Gaia RVS, 30): the sets are too coarse for this planet: K < 11460 m/s, mass < 100 M Jup (95%), e held.
 
 ![Kepler-1365 c folded, Kepler](figures/Kepler-1365_c_kepler_fold.svg)
 

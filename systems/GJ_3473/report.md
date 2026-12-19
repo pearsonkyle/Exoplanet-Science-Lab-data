@@ -1,6 +1,6 @@
 # GJ 3473
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -17,6 +17,8 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 TESS: too shallow to time transit by transit; all 85 transits folded at one period: T0 2459603.95264 ± 0.000866, P 1.1980048 ± 0.00000161 d, 1110 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (92 velocities: CARMENES VIS, 63; HARPS post-2015, 29; left out as too coarse for this planet: Gaia RVS): K 2.23 +0.43 −0.50 m/s, mass 0.0058 +0.0011 −0.0014 M Jup (1.9 M⊕), e 0.104 +0.116 −0.075 (consistent with zero: under 0.299 at 95%). The catalogue: K 2.21 m/s, 0.00585219 M Jup, e 0. Also fitted as velocity signals: GJ 3473 c (K 3.3 m/s).
 
 ![GJ 3473 b folded, TESS](figures/GJ_3473_b_tess_fold.svg)
 

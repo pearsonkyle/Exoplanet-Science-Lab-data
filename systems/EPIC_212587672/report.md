@@ -1,11 +1,12 @@
 # EPIC 212587672
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
 | Mission | Target | Light curves | Cadences | Points | Span (BJD) |
 |---|---|---|---|---|---|
+| TESS | TIC 771548 | 1 | 2 min | 11,412 | 2460775 to 2460799 |
 | K2 | ktwo212587672 | 2 | 29 min, 59 s | 98,907 | 2457217 to 2458247 |
 
 ## EPIC 212587672 b
@@ -18,11 +19,16 @@ K2: too shallow to time transit by transit, and not recovered in the fold either
 
 **Timing:** no transit could be timed one by one.
 
+**Velocities:** not fitted: no fit of single transits to join the velocities to.
+
 ## EPIC 212587672 c
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| K2 | 6 | folded (SNR 18.8) | — | 0.74460 +0.04219 −0.11989 | 87.03 +0.20 −0.10 | 1.705 +0.043 −0.120 | 32.68 +0.69 −0.69 | 2.003 +0.071 −0.094 | 554423 +64603 −164162 | ok, 6 windows |
+| TESS | 1 | not recovered (fold SNR 1.9) | — | — | — | — | — | — | — | not run |
+| K2 | 6 | folded (SNR 18.8) | — | 0.75829 +0.03093 −0.07438 | 86.93 +0.16 −0.08 | 1.719 +0.031 −0.075 | 31.97 +0.47 −0.47 | 2.058 +0.064 −0.081 | 575001 +47864 −107269 | ok, 6 windows |
+
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.9; 7.1 and above the same search at other phases are needed).
 
 K2: too shallow to time transit by transit; all 7 transits folded at one period: T0 2457724.78290 ± 0.00261, P 23.2256416 ± 0.000204 d, 599 ppm in the fold.
 
@@ -30,11 +36,25 @@ K2 fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the r
 
 **Timing:** no transit could be timed one by one.
 
+**Transits and velocities in one fit** (25 velocities: Gaia RVS, 25): the sets are too coarse for this planet: K < 1688 m/s, mass < 24.06 M Jup (95%), e held.
+
 ![EPIC 212587672 c folded, K2](figures/EPIC_212587672_c_k2_fold.svg)
 
 ## Search with the known planets subtracted
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
+
+**TESS:** EPIC 212587672 b, EPIC 212587672 c subtracted; 11,335 points over 23.711 d, white noise 2993 ppm; periods 0.5 to 10.732 d; the periodogram's noise floor is SNR 2.97. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.069649 d | 2689 | 0.329 | 5.975 | 6 | alias |
+| 1.837354 d | 1198 | 0.731 | 4.856 | 9 | candidate |
+| 5.649857 d | 1890 | 0.646 | 4.801 | 4 | candidate (single event: one transit carries 63% of the SNR²) |
+| 2.533032 d | 1515 | 0.562 | 4.747 | 7 | candidate |
+| 0.9622267 d | 791.9 | 0.891 | 4.737 | 17 | candidate |
+
+![Periodogram, TESS](figures/residual_tess.svg)
 
 **K2:** EPIC 212587672 b, EPIC 212587672 c subtracted; 98,321 points over 1029.07 d, white noise 228.8 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 11.1. Nothing is listed.
 

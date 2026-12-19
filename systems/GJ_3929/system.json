@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "GJ 3929",
  "tic": 188589164,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3264,
+   "lo": 3220,
+   "hi": 3315
+  },
+  "rstar": {
+   "value": 0.3387,
+   "lo": 0.3283,
+   "hi": 0.3486
+  },
+  "lum": {
+   "value": 0.01169,
+   "lo": 0.01145,
+   "hi": 0.01191
+  },
+  "scatter_mag": 0.043,
+  "notes": [
+   "Distance 15.8 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/188589164.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -60,43 +83,43 @@
       "converged": true,
       "windows": 22,
       "rprs": {
-       "value": 0.0304895,
-       "lo": 0.02944603,
-       "hi": 0.03154976
+       "value": 0.0306784,
+       "lo": 0.02965194,
+       "hi": 0.0317246
       },
       "inc": {
-       "value": 89.1897,
-       "lo": 88.669,
-       "hi": 89.6752
+       "value": 88.6216,
+       "lo": 88.1802,
+       "hi": 89.2705
       },
       "b": {
-       "value": 0.24339,
-       "lo": 0.099165,
-       "hi": 0.38574
+       "value": 0.39069,
+       "lo": 0.21543,
+       "hi": 0.49596
       },
       "ars": {
-       "value": 17.0549,
-       "lo": 16.4118,
-       "hi": 17.5871
+       "value": 16.2968,
+       "lo": 15.5069,
+       "hi": 17.0915
       },
       "t14_h": {
-       "value": 1.16719,
-       "lo": 1.14072,
-       "hi": 1.1921
+       "value": 1.17256,
+       "lo": 1.14609,
+       "hi": 1.19839
       },
       "depth_ppm": {
-       "value": 929.61,
-       "lo": 867.069,
-       "hi": 995.387
+       "value": 941.164,
+       "lo": 879.237,
+       "hi": 1006.45
       },
       "per": {
-       "value": 2.6162630694,
-       "lo": 2.6162599532,
-       "hi": 2.6162657406
+       "value": 2.6162629045,
+       "lo": 2.6162596676,
+       "hi": 2.6162660597
       },
       "t0": {
-       "value": 2459704.64779,
-       "lo": 2459704.6469,
+       "value": 2459704.64781,
+       "lo": 2459704.64687,
        "hi": 2459704.6486
       },
       "warnings": []
@@ -113,9 +136,86 @@
        "per_err": 0.00000626
       }
      },
-     "fold_rms_ppm": 153.8
+     "fold_rms_ppm": 164
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 33,
+    "sets": [
+     {
+      "name": "CARMENES VIS",
+      "n": 33,
+      "rms": 3.91,
+      "jitter": 3.49
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 3.07,
+     "lo": 2.032,
+     "hi": 3.967,
+     "upper95": 4.649
+    },
+    "mplanet": {
+     "value": 0.009455,
+     "lo": 0.006315,
+     "hi": 0.01248,
+     "upper95": 0.01466
+    },
+    "mplanet_earth": {
+     "value": 3.005,
+     "lo": 2.007,
+     "hi": 3.967,
+     "upper95": 4.66
+    },
+    "ecc": {
+     "value": 0.0853,
+     "lo": 0.0237,
+     "hi": 0.176,
+     "upper95": 0.284
+    },
+    "omega": {
+     "value": 30.76,
+     "lo": -130,
+     "hi": 148.5
+    },
+    "rprs": {
+     "value": 0.03071,
+     "lo": 0.029801,
+     "hi": 0.031743
+    },
+    "inc": {
+     "value": 88.66,
+     "lo": 88.14,
+     "hi": 89.39
+    },
+    "others": [
+     {
+      "name": "GJ 3929 c",
+      "suffix": "c",
+      "k_ms": 3.8464155739994594,
+      "k_sigma": 3.67,
+      "per": 15.00692724235602,
+      "ephemeris_held": false,
+      "ecc_held": 0
+     }
+    ],
+    "catalogue": {
+     "k_ms": 1.77,
+     "mass_mjup": 0.00550612,
+     "ecc": 0,
+     "omega": 90
+    },
+    "warnings": [
+     "The eccentricity is consistent with zero (under 0.284 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [
@@ -243,5 +343,28 @@
    ]
   }
  ],
- "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
+ "rotation": {
+  "tess": {
+   "period": null,
+   "detected": 0,
+   "sectors": 3,
+   "agree": 0,
+   "reliable": false,
+   "range_ppt": 1.339,
+   "caution": null
+  },
+  "ztf": {
+   "g": {
+    "period": null,
+    "detected": 0,
+    "seasons": 9,
+    "agree": 0,
+    "reliable": false,
+    "rms_mmag": 20.06,
+    "null_rate": 0
+   }
+  },
+  "best": null
+ }
 }

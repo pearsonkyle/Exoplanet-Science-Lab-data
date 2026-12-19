@@ -1,6 +1,6 @@
 # GJ 3929
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,11 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 22 | folded (SNR 16.8) | — | 0.03049 +0.00106 −0.00104 | 89.19 +0.49 −0.52 | 0.243 +0.142 −0.144 | 17.05 +0.53 −0.64 | 1.167 +0.025 −0.026 | 930 +66 −63 | ok, 22 windows |
+| TESS | 22 | folded (SNR 16.8) | — | 0.03068 +0.00105 −0.00103 | 88.62 +0.65 −0.44 | 0.391 +0.105 −0.175 | 16.30 +0.79 −0.79 | 1.173 +0.026 −0.026 | 941 +65 −62 | ok, 22 windows |
 
 TESS: too shallow to time transit by transit; all 28 transits folded at one period: T0 2459704.64793 ± 0.00103, P 2.6162634 ± 0.00000626 d, 950 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (33 velocities: CARMENES VIS, 33; left out as too coarse for this planet: Gaia RVS): K 3.07 +0.90 −1.04 m/s, mass 0.0095 +0.0030 −0.0031 M Jup (3.0 M⊕), e 0.085 +0.091 −0.062 (consistent with zero: under 0.284 at 95%). The catalogue: K 1.77 m/s, 0.00550612 M Jup, e 0. Also fitted as velocity signals: GJ 3929 c (K 3.8 m/s).
 
 ![GJ 3929 b folded, TESS](figures/GJ_3929_b_tess_fold.svg)
 

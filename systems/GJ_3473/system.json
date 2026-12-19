@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "GJ 3473",
  "tic": 452866790,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3297,
+   "lo": 3245,
+   "hi": 3357
+  },
+  "rstar": {
+   "value": 0.3692,
+   "lo": 0.3559,
+   "hi": 0.381
+  },
+  "lum": {
+   "value": 0.01443,
+   "lo": 0.0141,
+   "hi": 0.0148
+  },
+  "scatter_mag": 0.06,
+  "notes": [
+   "Distance 27.3 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/452866790.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -121,7 +144,91 @@
      },
      "fold_rms_ppm": 162.8
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 92,
+    "sets": [
+     {
+      "name": "CARMENES VIS",
+      "n": 63,
+      "rms": 3.43,
+      "jitter": 1.22
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 29,
+      "rms": 46.8,
+      "jitter": 48.6
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 2.233,
+     "lo": 1.73,
+     "hi": 2.663,
+     "upper95": 2.895
+    },
+    "mplanet": {
+     "value": 0.005849,
+     "lo": 0.004498,
+     "hi": 0.006945,
+     "upper95": 0.007586
+    },
+    "mplanet_earth": {
+     "value": 1.859,
+     "lo": 1.43,
+     "hi": 2.207,
+     "upper95": 2.411
+    },
+    "ecc": {
+     "value": 0.104,
+     "lo": 0.0293,
+     "hi": 0.22,
+     "upper95": 0.299
+    },
+    "omega": {
+     "value": 60.87,
+     "lo": -146.4,
+     "hi": 158
+    },
+    "rprs": {
+     "value": 0.031392,
+     "lo": 0.029744,
+     "hi": 0.033041
+    },
+    "inc": {
+     "value": 88.08,
+     "lo": 87.04,
+     "hi": 89.28
+    },
+    "others": [
+     {
+      "name": "GJ 3473 c",
+      "suffix": "c",
+      "k_ms": 3.27152557336308,
+      "k_sigma": 7.2,
+      "per": 15.552429492911275,
+      "ephemeris_held": false,
+      "ecc_held": 0
+     }
+    ],
+    "catalogue": {
+     "k_ms": 2.21,
+     "mass_mjup": 0.00585219,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "26 of 76 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.299 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [
@@ -249,5 +356,37 @@
    ]
   }
  ],
- "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
+ "rotation": {
+  "tess": {
+   "period": null,
+   "detected": 0,
+   "sectors": 4,
+   "agree": 0,
+   "reliable": false,
+   "range_ppt": 1.942,
+   "caution": null
+  },
+  "ztf": {
+   "g": {
+    "period": null,
+    "detected": 0,
+    "seasons": 6,
+    "agree": 0,
+    "reliable": false,
+    "rms_mmag": 16.28,
+    "null_rate": 0.08333
+   },
+   "r": {
+    "period": null,
+    "detected": 0,
+    "seasons": 6,
+    "agree": 0,
+    "reliable": false,
+    "rms_mmag": 0,
+    "null_rate": 0.03333
+   }
+  },
+  "best": null
+ }
 }

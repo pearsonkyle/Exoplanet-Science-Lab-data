@@ -1,6 +1,6 @@
 # Kepler-1375
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -14,15 +14,15 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 72 | not recovered (fold SNR 28.2) | — | — | — | — | — | — | — | not run |
-| Kepler | 343 | folded (SNR 12.5) | — | 0.00901 +0.00040 −0.00040 | 85.70 +2.33 −1.92 | 0.388 +0.142 −0.202 | 5.14 +0.28 −0.31 | 4.581 +0.226 −0.191 | 81 +7 −7 | ok, 342 windows |
+| Kepler | 343 | folded (SNR 12.4) | — | 0.00906 +0.00045 −0.00038 | 85.69 +2.57 −2.01 | 0.386 +0.154 −0.221 | 5.12 +0.27 −0.29 | 4.585 +0.245 −0.213 | 82 +8 −7 | ok, 342 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 28.2; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 370 transits folded at one period: T0 2455712.45563 ± 0.00367, P 3.3004192 ± 0.0000296 d, 79.8 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 370 transits folded at one period: T0 2455712.45563 ± 0.00371, P 3.3004192 ± 0.0000298 d, 79.3 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (15 velocities: Gaia RVS, 15): the sets are too coarse for this planet: K < 16630 m/s, mass < 165.8 M Jup (95%), e held.
 
 ![Kepler-1375 b folded, Kepler](figures/Kepler-1375_b_kepler_fold.svg)
 

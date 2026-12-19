@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-13",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-19",
  "host": "Kepler-1375",
  "tic": 272269239,
  "star": {
@@ -91,8 +91,8 @@
     "parts": 9,
     "points": 88046,
     "bytes": 745559,
-    "from": 2458683.36338801,
-    "to": 2460559.247997527
+    "from": 2458683.363388,
+    "to": 2460559.247998
    }
   },
   {
@@ -185,11 +185,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 14,
+    "parts": 13,
     "points": 54076,
     "bytes": 430880,
-    "from": 2455002.765245333,
-    "to": 2456424.0010178187
+    "from": 2455002.765245,
+    "to": 2456424.001018
    }
   }
  ],
@@ -224,7 +224,7 @@
      "shallow": {
       "mode": "none",
       "fold_snr": 28.2,
-      "fold_depth_ppm": 6110,
+      "fold_depth_ppm": 6010,
       "transits": 0,
       "ephemeris": null
      }
@@ -248,66 +248,118 @@
       "converged": true,
       "windows": 342,
       "rprs": {
-       "value": 0.009007138,
-       "lo": 0.008606975,
-       "hi": 0.009408397
+       "value": 0.009060902,
+       "lo": 0.008682157,
+       "hi": 0.009510929
       },
       "inc": {
-       "value": 85.6979,
-       "lo": 83.773,
-       "hi": 88.026
+       "value": 85.6868,
+       "lo": 83.6814,
+       "hi": 88.2562
       },
       "b": {
-       "value": 0.38759,
-       "lo": 0.1853,
-       "hi": 0.52928
+       "value": 0.38613,
+       "lo": 0.16526,
+       "hi": 0.53989
       },
       "ars": {
-       "value": 5.13659,
-       "lo": 4.83132,
-       "hi": 5.41615
+       "value": 5.11982,
+       "lo": 4.83344,
+       "hi": 5.38866
       },
       "t14_h": {
-       "value": 4.58146,
-       "lo": 4.39025,
-       "hi": 4.80779
+       "value": 4.58538,
+       "lo": 4.37228,
+       "hi": 4.83039
       },
       "depth_ppm": {
-       "value": 81.1285,
-       "lo": 74.08,
-       "hi": 88.5179
+       "value": 82.1,
+       "lo": 75.3798,
+       "hi": 90.4578
       },
       "per": {
-       "value": 3.3004108336,
-       "lo": 3.3003815811,
-       "hi": 3.3004381542
+       "value": 3.300409456,
+       "lo": 3.3003757794,
+       "hi": 3.3004379202
       },
       "t0": {
-       "value": 2455712.45748,
-       "lo": 2455712.45326,
-       "hi": 2455712.46095
+       "value": 2455712.45699,
+       "lo": 2455712.45298,
+       "hi": 2455712.46079
       },
       "warnings": []
      },
      "shallow": {
       "mode": "folded",
-      "fold_snr": 12.5,
-      "fold_depth_ppm": 79.8,
+      "fold_snr": 12.4,
+      "fold_depth_ppm": 79.3,
       "transits": 370,
       "ephemeris": {
        "t0": 2455712.455631,
        "per": 3.3004192,
-       "t0_err": 0.00367,
-       "per_err": 0.0000296
+       "t0_err": 0.00371,
+       "per_err": 0.0000298
       }
      },
-     "fold_rms_ppm": 11.4
+     "fold_rms_ppm": 9.9
     }
    ],
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 15,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 15,
+      "rms": 19000,
+      "jitter": 20300
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 4003,
+     "lo": 1064,
+     "hi": 10110,
+     "upper95": 16630
+    },
+    "mplanet": {
+     "value": 39.33,
+     "lo": 10.53,
+     "hi": 101.1,
+     "upper95": 165.8
+    },
+    "mplanet_earth": {
+     "value": 12500,
+     "lo": 3345,
+     "hi": 32130,
+     "upper95": 52700
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.0087741,
+     "lo": 0.0079975,
+     "hi": 0.0095999
+    },
+    "inc": {
+     "value": 85.97,
+     "lo": 83.78,
+     "hi": 88.42
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0116,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "86 of 342 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 166 M Jup at 95%."
     ]
    }
   }

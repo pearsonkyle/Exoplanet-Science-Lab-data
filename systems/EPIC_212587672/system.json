@@ -1,10 +1,52 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "EPIC 212587672",
  "tic": 771548,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 6083,
+   "lo": 5935,
+   "hi": 6205
+  },
+  "rstar": {
+   "value": 1.005,
+   "lo": 0.9917,
+   "hi": 1.02
+  },
+  "lum": {
+   "value": 1.226,
+   "lo": 1.132,
+   "hi": 1.307
+  },
+  "scatter_mag": 0.0047,
+  "notes": [
+   "Distance 331 pc: some dust is likely; extinction up to 0.30 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/771548.json"
+ },
  "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 771548",
+   "files": [
+    {
+     "part": 91,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2025099153000-s0091-0000000000771548-0288-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 1,
+    "points": 11412,
+    "bytes": 93969,
+    "from": 2460775.297180689,
+    "to": 2460799.049814708
+   }
+  },
   {
    "mission": "K2",
    "target": "ktwo212587672",
@@ -58,11 +100,38 @@
       "ephemeris": null
      }
     }
-   ]
+   ],
+   "joint": {
+    "status": "not fitted: no fit of single transits to join the velocities to",
+    "sets_left": []
+   }
   },
   {
    "planet": "EPIC 212587672 c",
    "missions": [
+    {
+     "mission": "TESS",
+     "transits": 1,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 1,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.02546,
+      "ars": 91.82,
+      "inc": 89.96
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 1.9,
+      "fold_depth_ppm": 886,
+      "transits": 0,
+      "ephemeris": null
+     }
+    },
     {
      "mission": "K2",
      "transits": 6,
@@ -82,44 +151,44 @@
       "converged": true,
       "windows": 6,
       "rprs": {
-       "value": 0.7445959,
-       "lo": 0.6247091,
-       "hi": 0.7867821
+       "value": 0.7582879,
+       "lo": 0.6839095,
+       "hi": 0.7892177
       },
       "inc": {
-       "value": 87.029,
-       "lo": 86.9333,
-       "hi": 87.2295
+       "value": 86.9295,
+       "lo": 86.8509,
+       "hi": 87.0912
       },
       "b": {
-       "value": 1.7051,
-       "lo": 1.5847,
-       "hi": 1.748
+       "value": 1.7188,
+       "lo": 1.644,
+       "hi": 1.7496
       },
       "ars": {
-       "value": 32.6794,
-       "lo": 31.9912,
-       "hi": 33.373
+       "value": 31.9733,
+       "lo": 31.4999,
+       "hi": 32.4394
       },
       "t14_h": {
-       "value": 2.00268,
-       "lo": 1.90874,
-       "hi": 2.07384
+       "value": 2.05791,
+       "lo": 1.97653,
+       "hi": 2.1219
       },
       "depth_ppm": {
-       "value": 554423,
-       "lo": 390261,
-       "hi": 619026
+       "value": 575001,
+       "lo": 467732,
+       "hi": 622865
       },
       "per": {
-       "value": 23.228093696,
-       "lo": 23.227964876,
-       "hi": 23.228206549
+       "value": 23.22812991,
+       "lo": 23.228016236,
+       "hi": 23.228226432
       },
       "t0": {
-       "value": 2457724.81131,
-       "lo": 2457724.80897,
-       "hi": 2457724.81378
+       "value": 2457724.81175,
+       "lo": 2457724.8094,
+       "hi": 2457724.81396
       },
       "warnings": [
        "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
@@ -137,12 +206,184 @@
        "per_err": 0.000204
       }
      },
-     "fold_rms_ppm": 194
+     "fold_rms_ppm": 200.1
     }
-   ]
+   ],
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 25,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 25,
+      "rms": 4410,
+      "jitter": 1070
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 500.8,
+     "lo": 147,
+     "hi": 1068,
+     "upper95": 1688
+    },
+    "mplanet": {
+     "value": 7.108,
+     "lo": 2.047,
+     "hi": 14.87,
+     "upper95": 24.06
+    },
+    "mplanet_earth": {
+     "value": 2259,
+     "lo": 650.5,
+     "hi": 4726,
+     "upper95": 7647
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.66463,
+     "lo": 0.43904,
+     "hi": 0.7666
+    },
+    "inc": {
+     "value": 87.17,
+     "lo": 86.98,
+     "hi": 87.6
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0189,
+     "ecc": null,
+     "omega": null
+    },
+    "warnings": [
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 24.1 M Jup at 95%.",
+     "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
+    ]
+   }
   }
  ],
  "residual": [
+  {
+   "mission": "TESS",
+   "points": 11335,
+   "span_days": 23.711,
+   "white_ppm": 2993,
+   "floor_snr": 2.97,
+   "pmin": 0.5,
+   "pmax": 10.732,
+   "trial_periods": 12249,
+   "subtracted": [
+    "EPIC 212587672 b",
+    "EPIC 212587672 c"
+   ],
+   "strongest": [
+    {
+     "per": 3.069649,
+     "depth_ppm": 2689,
+     "dur_h": 0.329,
+     "snr": 5.975,
+     "transits": 6,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 1.837354,
+     "depth_ppm": 1198,
+     "dur_h": 0.731,
+     "snr": 4.856,
+     "transits": 9,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 5.649857,
+     "depth_ppm": 1890,
+     "dur_h": 0.646,
+     "snr": 4.801,
+     "transits": 4,
+     "flag": "candidate",
+     "note": "single event: one transit carries 63% of the SNR²"
+    },
+    {
+     "per": 2.533032,
+     "depth_ppm": 1515,
+     "dur_h": 0.562,
+     "snr": 4.747,
+     "transits": 7,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 0.9622267,
+     "depth_ppm": 791.9,
+     "dur_h": 0.891,
+     "snr": 4.737,
+     "transits": 17,
+     "flag": "candidate",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0007985671483624897,
+     "depth_flag": 0.000449896984992952
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.000920300759975838,
+     "depth_flag": 0.0005184793013948383
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0011281064314172609,
+     "depth_flag": 0.000635552919108316
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0012045874388181001,
+     "depth_flag": 0.0006786408106017466
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.001377077684125729,
+     "depth_flag": 0.00077581841359196
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.0014370321933744978,
+     "depth_flag": 0.0008095956019011256
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0016193006219624466,
+     "depth_flag": 0.0009122820405422235
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0015619259696389616,
+     "depth_flag": 0.0008799582927543445
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.0015175232128152348,
+     "depth_flag": 0.0008549426551071746
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.0015283097133319133,
+     "depth_flag": 0.0008610195568067118
+    }
+   ]
+  },
   {
    "mission": "K2",
    "points": 98321,
@@ -268,5 +509,28 @@
    ]
   }
  ],
- "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
+ "rotation": {
+  "tess": {
+   "period": null,
+   "detected": 0,
+   "sectors": 1,
+   "agree": 0,
+   "reliable": false,
+   "range_ppt": 3.329,
+   "caution": null
+  },
+  "ztf": {
+   "g": {
+    "period": 14,
+    "detected": 1,
+    "seasons": 8,
+    "agree": 1,
+    "reliable": false,
+    "rms_mmag": 0,
+    "null_rate": 0.1125
+   }
+  },
+  "best": null
+ }
 }

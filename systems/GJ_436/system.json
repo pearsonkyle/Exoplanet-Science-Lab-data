@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-10",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-18",
  "host": "GJ 436",
  "tic": 138819293,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3353,
+   "lo": 3313,
+   "hi": 3403
+  },
+  "rstar": {
+   "value": 0.4626,
+   "lo": 0.4483,
+   "hi": 0.4752
+  },
+  "lum": {
+   "value": 0.02428,
+   "lo": 0.02396,
+   "hi": 0.02461
+  },
+  "scatter_mag": 0.01,
+  "notes": [
+   "Distance 9.8 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/138819293.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -61,48 +84,48 @@
       "converged": true,
       "windows": 14,
       "rprs": {
-       "value": 0.08290869,
-       "lo": 0.082203,
-       "hi": 0.08357902
+       "value": 0.08290652,
+       "lo": 0.08226734,
+       "hi": 0.08356877
       },
       "inc": {
-       "value": 86.4063,
-       "lo": 86.3007,
-       "hi": 86.5203
+       "value": 86.4062,
+       "lo": 86.3082,
+       "hi": 86.5129
       },
       "b": {
-       "value": 0.85488,
-       "lo": 0.84508,
-       "hi": 0.86379
+       "value": 0.85494,
+       "lo": 0.84564,
+       "hi": 0.8633
       },
       "ars": {
-       "value": 13.6022,
-       "lo": 13.3464,
-       "hi": 13.8925
+       "value": 13.6117,
+       "lo": 13.3689,
+       "hi": 13.8804
       },
       "t14_h": {
-       "value": 1.00118,
-       "lo": 0.994095,
-       "hi": 1.00841
+       "value": 1.00128,
+       "lo": 0.994012,
+       "hi": 1.00854
       },
       "depth_ppm": {
-       "value": 6873.85,
-       "lo": 6757.33,
-       "hi": 6985.45
+       "value": 6873.49,
+       "lo": 6767.91,
+       "hi": 6983.74
       },
       "per": {
-       "value": 2.6438973858,
-       "lo": 2.6438969286,
-       "hi": 2.6438978316
+       "value": 2.6438973529,
+       "lo": 2.6438969298,
+       "hi": 2.6438978139
       },
       "t0": {
        "value": 2459283.03734,
-       "lo": 2459283.03727,
+       "lo": 2459283.03728,
        "hi": 2459283.03741
       },
       "warnings": []
      },
-     "fold_rms_ppm": 128.8
+     "fold_rms_ppm": 128
     }
    ],
    "timing": {
@@ -130,6 +153,135 @@
      "d_bic": -0.01944
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 14,
+    "span_years": 2.085,
+    "groups": {
+     "TESS": 14
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [
+     "a changing period is fitted from 8 times over 3 years; here 14 over 2.1"
+    ],
+    "per": 2.643897382883287,
+    "per_err": 5.07e-7,
+    "t0": 2459290.9690350536,
+    "t0_err": 0.0000709,
+    "quadratic": null,
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 690,
+    "sets": [
+     {
+      "name": "HIRES pre-2004",
+      "n": 69,
+      "rms": 4.18,
+      "jitter": 3.05
+     },
+     {
+      "name": "HIRES post-2004",
+      "n": 250,
+      "rms": 4.17,
+      "jitter": 3.13
+     },
+     {
+      "name": "HARPS pre-2015",
+      "n": 154,
+      "rms": 2.75,
+      "jitter": 2.32
+     },
+     {
+      "name": "SOPHIE · SOPHIE DRS 3.1 (HR)",
+      "n": 7,
+      "rms": 9.78,
+      "jitter": 12
+     },
+     {
+      "name": "HIRES post-2004 · CLS",
+      "n": 22,
+      "rms": 5.34,
+      "jitter": 5.44
+     },
+     {
+      "name": "CARMENES VIS",
+      "n": 94,
+      "rms": 2.78,
+      "jitter": 1.81
+     },
+     {
+      "name": "ESPRESSO18 SINGLEHR21 · DRS 3.3.10",
+      "n": 73,
+      "rms": 0.856,
+      "jitter": 0.548
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 21,
+      "rms": 2.98,
+      "jitter": 2.74
+     }
+    ],
+    "sets_left": [
+     "HARPS03 · DRS 3.3.6 · DACE",
+     "SOPHIE · SOPHIE DRS 3.1b (HR)",
+     "SOPHIE HRc · SOPHIE DRS 3.1b (HRc)",
+     "Gaia RVS"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 17.17,
+     "lo": 16.99,
+     "hi": 17.35,
+     "upper95": 17.46
+    },
+    "mplanet": {
+     "value": 0.07458,
+     "lo": 0.07149,
+     "hi": 0.07782,
+     "upper95": 0.07948
+    },
+    "mplanet_earth": {
+     "value": 23.7,
+     "lo": 22.72,
+     "hi": 24.74,
+     "upper95": 25.26
+    },
+    "ecc": {
+     "value": 0.161,
+     "lo": 0.155,
+     "hi": 0.167,
+     "upper95": 0.171
+    },
+    "omega": {
+     "value": -33.24,
+     "lo": -35.65,
+     "hi": -30.17
+    },
+    "rprs": {
+     "value": 0.082795,
+     "lo": 0.082136,
+     "hi": 0.083403
+    },
+    "inc": {
+     "value": 86.8,
+     "lo": 86.71,
+     "hi": 86.9
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 17.09,
+     "mass_mjup": 0.07,
+     "ecc": 0.13827,
+     "omega": 351
+    },
+    "warnings": []
    }
   }
  ],
@@ -258,5 +410,18 @@
    ]
   }
  ],
- "note": "A dip listed by the residual search is a candidate to look at, never a detection."
+ "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
+ "rotation": {
+  "tess": {
+   "period": null,
+   "detected": 0,
+   "sectors": 2,
+   "agree": 0,
+   "reliable": false,
+   "range_ppt": 0.5551,
+   "caution": null
+  },
+  "ztf": null,
+  "best": null
+ }
 }

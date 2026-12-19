@@ -1,6 +1,6 @@
 # GJ 357
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,7 +12,7 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 28 | 28 | 1.96 | 0.03139 +0.00045 −0.00047 | 89.05 +0.43 −0.33 | 0.367 +0.105 −0.157 | 22.18 +1.10 −1.09 | 1.305 +0.010 −0.010 | 985 +28 −29 | ok, 28 windows |
+| TESS | 28 | 28 | 1.96 | 0.03188 +0.00044 −0.00046 | 88.47 +0.27 −0.25 | 0.538 +0.059 −0.073 | 20.13 +1.02 −0.92 | 1.313 +0.011 −0.011 | 1017 +28 −29 | ok, 28 windows |
 
 **All missions on one line:** 28 times over 7.0 yr; T0 2459807.237997 ± 0.000213, P 3.93060485 ± 9.2e-7 d; χ²ᵣ 1.041, scatter 2.065 min (median error 1.96 min). No flag.
 
@@ -21,6 +21,8 @@ No period stands out in the O − C.
 Period change (not significant): 60.71 ± 83.6 ms/yr (ΔBIC 2.783).
 
 ![O − C of GJ 357 b](figures/GJ_357_b_oc.svg)
+
+**Transits and velocities in one fit** (138 velocities: HIRES pre-2004, 10; HARPS pre-2015, 53; HIRES post-2004, 25; HIRES post-2004 · CLS, 25; CARMENES VIS, 25; left out as too coarse for this planet: Gaia RVS): K 1.24 +0.31 −0.30 m/s, mass 0.0047 +0.0011 −0.0012 M Jup (1.5 M⊕), e 0.110 +0.082 −0.074 (consistent with zero: under 0.247 at 95%). The catalogue: K 1.52 m/s, 0.00575782 M Jup. Also fitted as velocity signals: GJ 357 c (K 2.1 m/s), GJ 357 d (K 2.3 m/s).
 
 ![GJ 357 b folded, TESS](figures/GJ_357_b_tess_fold.svg)
 

@@ -1,6 +1,6 @@
 # GJ 367
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,13 +12,13 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 588 | folded (SNR 32.5) | — | 0.01475 +0.00024 −0.00027 | 79.89 +1.36 −1.18 | 0.585 +0.046 −0.059 | 3.33 +0.13 −0.12 | 0.629 +0.011 −0.011 | 218 +7 −8 | ok, not converged, 586 windows |
+| TESS | 588 | folded (SNR 32.5) | — | 0.01497 +0.00030 −0.00026 | 76.87 +1.30 −1.21 | 0.684 +0.037 −0.041 | 3.02 +0.12 −0.11 | 0.634 +0.011 −0.011 | 224 +9 −8 | ok, 586 windows |
 
 TESS: too shallow to time transit by transit; all 658 transits folded at one period: T0 2459808.96988 ± 0.000559, P 0.3219226 ± 2.46e-7 d, 219 ppm in the fold.
 
-TESS fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
-
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (336 velocities: HARPS pre-2015, 19; HARPS post-2015, 261; HARPS15 · DRS 3.3.6 · DACE, 56; left out as too coarse for this planet: Gaia RVS): K 1.11 +0.23 −0.28 m/s, mass 0.0022 +0.0005 −0.0005 M Jup (0.7 M⊕), e 0.200 +0.110 −0.113 (consistent with zero: under 0.377 at 95%). The catalogue: K 0.78 m/s, 0.00158261 M Jup, e 0. Also fitted as velocity signals: GJ 367 d (K 2.3 m/s), GJ 367 c (K 2.0 m/s).
 
 ![GJ 367 b folded, TESS](figures/GJ_367_b_tess_fold.svg)
 

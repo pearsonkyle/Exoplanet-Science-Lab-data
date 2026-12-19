@@ -1,6 +1,6 @@
 # G 9-40
 
-Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -13,8 +13,8 @@ Built 2026-12-10 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 16 | 15 | 3.34 | 0.05953 +0.00144 −0.00134 | 88.87 +0.13 −0.14 | 0.590 +0.051 −0.052 | 29.81 +1.06 −1.01 | 1.296 +0.026 −0.029 | 3544 +173 −157 | ok, 15 windows |
-| K2 | 13 | 12 | 0.926 | 0.05851 +0.00076 −0.00088 | 88.92 +0.13 −0.13 | 0.565 +0.044 −0.053 | 29.93 +1.06 −1.04 | 1.313 +0.020 −0.020 | 3424 +89 −103 | ok, 12 windows |
+| TESS | 16 | 15 | 3.34 | 0.05987 +0.00151 −0.00137 | 88.77 +0.16 −0.16 | 0.623 +0.052 −0.057 | 28.91 +1.37 −1.23 | 1.301 +0.030 −0.032 | 3584 +183 −163 | ok, 15 windows |
+| K2 | 13 | 12 | 0.926 | 0.05893 +0.00076 −0.00094 | 88.82 +0.16 −0.14 | 0.601 +0.044 −0.059 | 29.09 +1.29 −1.18 | 1.318 +0.022 −0.020 | 3472 +90 −110 | ok, 12 windows |
 
 **All missions on one line:** 27 times over 8.1 yr; T0 2458302.413073 ± 0.000165, P 5.74599870 ± 1.9e-6 d; χ²ᵣ 0.8748, scatter 2.503 min (median error 1.96 min). No flag.
 
@@ -23,6 +23,14 @@ No period stands out in the O − C.
 Period change (not significant): 270.4 ± 255 ms/yr (ΔBIC 2.173).
 
 ![O − C of G 9-40 b](figures/G_9-40_b_oc.svg)
+
+**K2 and TESS in one fit** (K2 12 transits, TESS 15 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.05927 +0.00072 −0.00069, i 88.79 +0.14 −0.15°, P 5.7459984483 d (+2.1e-6 −2.2e-6), converged. Each mission alone: K2 0.0589272 ± 0.00085, TESS 0.0598703 ± 0.00144 (0.56σ apart).
+
+**Transits and velocities in one fit** (13 velocities: ESPRESSO19 SINGLEHR21 · DRS 3.3.10, 13; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 7.139 m/s, mass < 0.02763 M Jup (95%), e 0.233 +0.119 −0.108 (consistent with zero: under 0.433 at 95%). The catalogue: K 3.22 m/s, 0.01258541 M Jup, e 0.
+
+**Long baseline:** 27 times over 8.102 yr (K2 12, TESS 15): dP/dt 270.4 ± 255 ms/yr (ΔBIC 2.173). No flag.
+
+![All published times of G 9-40 b](figures/G_9-40_b_baseline.svg)
 
 ![G 9-40 b folded, TESS](figures/G_9-40_b_tess_fold.svg)
 

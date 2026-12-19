@@ -1,6 +1,6 @@
 # Kepler-1374
 
-Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -12,9 +12,9 @@ Built 2026-12-13 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 107 | folded (SNR 17.3) | — | 0.02456 +0.00096 −0.00107 | 88.67 +0.28 −0.22 | 0.581 +0.071 −0.097 | 25.04 +1.39 −1.31 | 2.748 +0.103 −0.112 | 603 +48 −52 | ok, 104 windows |
+| Kepler | 107 | folded (SNR 17.3) | — | 0.02506 +0.00089 −0.00100 | 88.67 +0.27 −0.23 | 0.589 +0.064 −0.099 | 25.23 +1.34 −1.42 | 2.725 +0.108 −0.108 | 628 +45 −49 | ok, 107 windows |
 
-Kepler: too shallow to time transit by transit; all 116 transits folded at one period: T0 2455800.00589 ± 0.00235, P 10.6527132 ± 0.0000701 d, 578 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 116 transits folded at one period: T0 2455800.00589 ± 0.00235, P 10.6527132 ± 0.0000701 d, 577 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
