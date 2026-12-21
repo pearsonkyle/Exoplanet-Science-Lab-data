@@ -1,6 +1,6 @@
 # Kepler-1721
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,24 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 164527535 | 2 | 2 min | 30,645 | 2460480 to 2460559 |
 | Kepler | kplr008934495 | 31 | 29 min, 59 s | 1,014,189 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 2 sectors; 5-95 % range 17.4 ppt. ZTF: none (south of its sky, or too bright).
+
 ## Kepler-1721 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 9 | not recovered (fold SNR 1.8) | — | — | — | — | — | — | — | not run |
-| Kepler | 232 | folded (SNR 78.7) | — | 0.02598 +0.00039 −0.00036 | 89.45 +0.38 −0.55 | 0.132 +0.128 −0.092 | 13.83 +0.26 −0.34 | 2.573 +0.038 −0.041 | 675 +20 −18 | ok, not converged, 100 windows |
+| Kepler | 232 | folded (SNR 78.8) | — | 0.02664 +0.00049 −0.00037 | 89.29 +0.47 −0.59 | 0.179 +0.138 −0.118 | 14.28 +0.35 −0.45 | 2.473 +0.040 −0.037 | 710 +26 −20 | ok, 115 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 1.8; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 249 transits folded at one period: T0 2455693.86523 ± 0.00206, P 4.5923851 ± 0.0000225 d, 798 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 254 transits folded at one period: T0 2455693.86523 ± 0.00206, P 4.5923851 ± 0.0000225 d, 798 ppm in the fold.
 
-Kepler fit: 100 of 200 windows fitted (one in 2), to keep the fit under 60000 points.
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+Kepler fit: 115 of 229 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
@@ -57,4 +61,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 78.25326 d | 286.4 | 2.06 | 6.08 | 12 | alias (single event: one transit carries 83% of the SNR²; one transit deviates (epoch 18, 9.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1721 b subtracted; 1,042,255 points over 5594.69 d, white noise 1528 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.47. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 78.25311 d | 819.2 | 0.461 | 8.097 | 9 | alias (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 18, 12.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.2σ; odd/even depths differ by 5.0σ (314 and 1317 ppm): an eclipsing binary at 156.5062 d?) |
+| 69.0127 d | 752.5 | 0.456 | 7.982 | 10 | alias (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 21, 13.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 8.1σ; odd/even depths differ by 5.1σ (1195 and 306 ppm): an eclipsing binary at 138.0254 d?) |
+| 91.51366 d | 324.1 | 1.69 | 6.673 | 14 | candidate (single event: one transit carries 71% of the SNR²; one transit deviates (epoch 15, 7.5σ; another planet's transit or a gap's edge?)) |
+| 72.58317 d | 302.7 | 1.29 | 5.553 | 12 | candidate (single event: one transit carries 70% of the SNR²; inconsistent depths: χ²/dof 9.2; odd/even depths differ by 3.5σ; odd/even depths differ by 3.2σ (134 and 490 ppm): an eclipsing binary at 145.1663 d?) |
+| 4.590254 d | 87.1 | 0.768 | 5.06 | 157 | residue |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

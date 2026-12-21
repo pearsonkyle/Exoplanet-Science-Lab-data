@@ -1,6 +1,6 @@
 # Kepler-432
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 26817004 | 9 | 30 min, 2 min | 124,581 | 2458683 to 2460559 |
 | Kepler | kplr010864656 | 31 | 29 min, 59 s | 948,448 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 7 sectors; 5-95 % range 2.466 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 3.276 mmag (an upper bound).
 
 ## Kepler-432 b
 
@@ -28,7 +34,7 @@ Period change (not significant): 1516 ± 4300 ms/yr (ΔBIC 2.886).
 
 **Kepler and TESS in one fit** (Kepler 20 transits, TESS 2 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.02780 +0.00022 −0.00021, i 88.84 +0.85 −0.88°, P 52.500853513 d (+9.1e-5 −8.8e-5), converged. Each mission alone: Kepler 0.0277054 ± 0.000218, TESS 0.0350063 ± 0.00156 (4.65σ apart). The missions' own fits give Rp/R★ 4.65σ apart (Kepler 0.02771, TESS 0.03501): one Rp/R★ for both is then doubtful (another star's light in one aperture, or spots).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (49 velocities: Gaia RVS, 49): the sets are too coarse for this planet: K < 881.6 m/s, mass < 16.96 M Jup (95%), e held. The catalogue: K 286.8 m/s, 5.41 M Jup, e 0.5134.
 
 **Long baseline:** 22 times over 14.66 yr (Kepler 20, TESS 2): dP/dt 1516 ± 4400 ms/yr (ΔBIC 2.972). No flag.
 
@@ -65,4 +71,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 15.59212 d | 39.68 | 11.2 | 5.368 | 80 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-432 b subtracted; 1,069,144 points over 5605.67 d, white noise 344.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.82. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 8.060254 d | 57.41 | 3.39 | 10.34 | 176 | candidate (inconsistent depths: χ²/dof 2.2) |
+| 16.73611 d | 74.74 | 3.97 | 9.68 | 86 | candidate (inconsistent depths: χ²/dof 2.1) |
+| 11.13142 d | 52.71 | 5.02 | 9.6 | 127 | candidate (inconsistent depths: χ²/dof 2.0) |
+| 15.59206 d | 39.41 | 11.2 | 9.415 | 91 | candidate (inconsistent depths: χ²/dof 2.7) |
+| 8.391415 d | 36.7 | 6.87 | 9.155 | 169 | alias (inconsistent depths: χ²/dof 2.5) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

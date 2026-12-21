@@ -1,6 +1,6 @@
 # Kepler-128
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 123490545 | 9 | 30 min, 2 min | 117,752 | 2458683 to 2460533 |
 | Kepler | kplr008077137 | 40 | 59 s, 29 min | 1,428,465 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 1.6 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-128 b
 
@@ -78,4 +84,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 12.07301 d | 18.65 | 3.55 | 6.075 | 105 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-128 b, Kepler-128 c subtracted; 1,541,346 points over 5579.61 d, white noise 243.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.62. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 51.7212 d | 37.09 | 6.03 | 7.842 | 27 | candidate (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 13, 9.6σ; another planet's transit or a gap's edge?)) |
+| 52.6418 d | 19.36 | 12.6 | 6.55 | 31 | candidate (one transit deviates (epoch 19, 4.2σ; another planet's transit or a gap's edge?)) |
+| 28.29592 d | 16.79 | 9.43 | 6.423 | 52 | candidate (single event: one transit carries 51% of the SNR²; inconsistent depths: χ²/dof 4.6) |
+| 30.96358 d | 18.88 | 8.94 | 6.35 | 45 | alias |
+| 46.35672 d | 27.58 | 5.12 | 5.953 | 32 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

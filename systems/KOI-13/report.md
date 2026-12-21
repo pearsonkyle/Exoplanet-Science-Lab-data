@@ -1,6 +1,6 @@
 # KOI-13
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158324245 | 12 | 2 min | 201,829 | 2458683 to 2460559 |
 | Kepler | kplr009941662 | 41 | 29 min, 59 s | 1,528,978 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 12 sectors; 5-95 % range 1.637 ppt. ZTF: none (south of its sky, or too bright).
 
 ## KOI-13 b
 
@@ -32,7 +38,7 @@ Period change (not significant): -0.2042 ± 0.446 ms/yr (ΔBIC 6.518).
 
 ![O − C of KOI-13 b](figures/KOI-13_b_oc.svg)
 
-**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the amplitude is not measured: K < 9246 m/s, mass < 83.76 M Jup (95%), e held.
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 9246 m/s, mass < 83.76 M Jup (95%), e held.
 
 **Long baseline:** 859 times over 15.34 yr (Kepler 696, TESS 163): dP/dt -0.2042 ± 0.447 ms/yr (ΔBIC 6.547). No flag; Q′★ above 5.1e+6 (95%) if the planet raises the tide.
 
@@ -67,4 +73,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 5.290755 d | 99.52 | 3.22 | 32.19 | 231 | residue (secondary eclipse at phase 0.334, 94% of the transit's depth (SNR 30.5): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** KOI-13 b subtracted; 1,724,547 points over 5605.67 d, white noise 111 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.24. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 1.763591 d | 98.03 | 3.26 | 61.18 | 862 | residue (secondary eclipse at phase 0.424, 49% of the transit's depth (SNR 29.8): a companion that bright is a star (eclipsing binary)) |
+| 0.8817811 d | 55.74 | 3.34 | 49.26 | 1725 | residue (inconsistent depths: χ²/dof 1.3; odd/even depths differ by 34.3σ; odd/even depths differ by 29.6σ (95 and 28 ppm): an eclipsing binary at 1.7636 d?) |
+| 3.527186 d | 98.3 | 3.32 | 43.53 | 432 | residue (secondary eclipse at phase 0.503, 93% of the transit's depth (SNR 40.1): a companion that bright is a star (eclipsing binary)) |
+| 0.587862 d | 37.43 | 3.2 | 40.37 | 2587 | residue |
+| 5.290756 d | 101.6 | 3.22 | 36.4 | 287 | residue (secondary eclipse at phase 0.334, 95% of the transit's depth (SNR 34.7): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

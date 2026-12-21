@@ -1,6 +1,6 @@
 # Kepler-1755
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 239225129 | 4 | 2 min | 73,187 | 2460313 to 2460559 |
 | Kepler | kplr005031857 | 31 | 29 min, 59 s | 939,413 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 56.47 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 4.643 mmag (an upper bound).
 
 ## Kepler-1755 b
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 28.54792 d | 195.1 | 1.84 | 8.528 | 45 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1755 b subtracted; 1,009,915 points over 5594.7 d, white noise 1340 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.14. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 57.09475 d | 253.2 | 1.61 | 7.179 | 24 | alias |
+| 62.33373 d | 253.2 | 1.41 | 6.549 | 20 | candidate (single event: one transit carries 78% of the SNR²; one transit deviates (epoch 16, 10.9σ; another planet's transit or a gap's edge?)) |
+| 78.51767 d | 212 | 1.95 | 5.864 | 18 | candidate (single event: one transit carries 91% of the SNR²; one transit deviates (epoch 13, 11.5σ; another planet's transit or a gap's edge?)) |
+| 98.64321 d | 222.9 | 2.28 | 5.82 | 15 | candidate (single event: one transit carries 92% of the SNR²; one transit deviates (epoch 10, 11.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.1σ) |
+| 74.7736 d | 206.9 | 2.08 | 5.73 | 17 | alias (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 14, 11.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.3σ; odd/even depths differ by 3.3σ (109 and 349 ppm): an eclipsing binary at 149.5472 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

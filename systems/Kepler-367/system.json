@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-21",
  "host": "Kepler-367",
  "tic": 28159518,
  "star": {
@@ -103,8 +103,8 @@
     "parts": 11,
     "points": 162071,
     "bytes": 1370965,
-    "from": 2458683.363532268,
-    "to": 2460584.376329786
+    "from": 2458683.363532,
+    "to": 2460584.37633
    }
   },
   {
@@ -269,11 +269,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 26,
+    "parts": 17,
     "points": 634091,
     "bytes": 5024731,
-    "from": 2454953.538430394,
-    "to": 2456424.0107906675
+    "from": 2454953.53843,
+    "to": 2456424.010791
    }
   }
  ],
@@ -332,66 +332,172 @@
       "converged": true,
       "windows": 35,
       "rprs": {
-       "value": 0.01201558,
-       "lo": 0.01161944,
-       "hi": 0.01238348
+       "value": 0.01201608,
+       "lo": 0.01160192,
+       "hi": 0.01240587
       },
       "inc": {
-       "value": 89.6328,
-       "lo": 89.5522,
-       "hi": 89.7386
+       "value": 89.6258,
+       "lo": 89.5399,
+       "hi": 89.7503
       },
       "b": {
-       "value": 0.39663,
-       "lo": 0.29123,
-       "hi": 0.47041
+       "value": 0.40341,
+       "lo": 0.27542,
+       "hi": 0.48489
       },
       "ars": {
-       "value": 61.7242,
-       "lo": 59.776,
-       "hi": 63.8987
+       "value": 61.8833,
+       "lo": 59.7713,
+       "hi": 63.9429
       },
       "t14_h": {
-       "value": 4.3595,
-       "lo": 4.26926,
-       "hi": 4.45083
+       "value": 4.33631,
+       "lo": 4.21964,
+       "hi": 4.45683
       },
       "depth_ppm": {
-       "value": 144.374,
-       "lo": 135.011,
-       "hi": 153.351
+       "value": 144.386,
+       "lo": 134.605,
+       "hi": 153.906
       },
       "per": {
-       "value": 37.815315627,
-       "lo": 37.815185143,
-       "hi": 37.815451839
+       "value": 37.815364768,
+       "lo": 37.815203167,
+       "hi": 37.815512659
       },
       "t0": {
-       "value": 2455692.59856,
-       "lo": 2455692.5968,
-       "hi": 2455692.60026
+       "value": 2455692.59811,
+       "lo": 2455692.59602,
+       "hi": 2455692.59997
       },
       "warnings": []
      },
      "shallow": {
       "mode": "folded",
       "fold_snr": 17.8,
-      "fold_depth_ppm": 140,
+      "fold_depth_ppm": 139,
       "transits": 38,
       "ephemeris": {
        "t0": 2455692.601306,
-       "per": 37.8148483,
+       "per": 37.8147707,
        "t0_err": 0.00354,
        "per_err": 0.000315
       }
      },
-     "fold_rms_ppm": 35.4
+     "fold_rms_ppm": 36.6
     }
    ],
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 2,
+    "converged": true,
+    "windows": 18,
+    "rprs": {
+     "value": 0.01352828,
+     "lo": 0.0128067,
+     "hi": 0.01406096
+    },
+    "inc": {
+     "value": 89.1878,
+     "lo": 89.1603,
+     "hi": 89.2965
+    },
+    "b": {
+     "value": 0.74859,
+     "lo": 0.64803,
+     "hi": 0.77217
+    },
+    "ars": {
+     "value": 52.7266,
+     "lo": 52.4137,
+     "hi": 53.156
+    },
+    "t14_h": {
+     "value": 3.74541,
+     "lo": 3.59692,
+     "hi": 4.25361
+    },
+    "depth_ppm": {
+     "value": 183.014,
+     "lo": 164.012,
+     "hi": 197.71
+    },
+    "per": {
+     "value": 37.814506895,
+     "lo": 37.814211135,
+     "hi": 37.81494949
+    },
+    "t0": {
+     "value": 2455692.58301,
+     "lo": 2455692.58016,
+     "hi": 2455692.59267
+    },
+    "rho_star": {
+     "value": 1.939,
+     "lo": 1.905,
+     "hi": 1.987
+    },
+    "warnings": [
+     "Kepler-367 b and Kepler-367 c alone give stellar densities 3.7σ apart (3.13 and 1.94 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 39,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 39,
+      "rms": 3300,
+      "jitter": 1900
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 1243,
+     "lo": 531.9,
+     "hi": 2093,
+     "upper95": 2628
+    },
+    "mplanet": {
+     "value": 17.47,
+     "lo": 7.387,
+     "hi": 29.69,
+     "upper95": 37.14
+    },
+    "mplanet_earth": {
+     "value": 5553,
+     "lo": 2348,
+     "hi": 9438,
+     "upper95": 11800
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.01339,
+     "lo": 0.011961,
+     "hi": 0.014332
+    },
+    "inc": {
+     "value": 89.36,
+     "lo": 89.29,
+     "hi": 89.55
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.00705,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "9 of 35 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.6σ): the mass is an upper limit, 37.1 M Jup at 95%."
     ]
    }
   },
@@ -521,6 +627,60 @@
     },
     "ambiguous": 0
    },
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 2,
+    "converged": true,
+    "windows": 17,
+    "rprs": {
+     "value": 0.01914234,
+     "lo": 0.01878808,
+     "hi": 0.01952196
+    },
+    "inc": {
+     "value": 89.9688,
+     "lo": 89.9386,
+     "hi": 89.9896
+    },
+    "b": {
+     "value": 0.036225,
+     "lo": 0.012094,
+     "hi": 0.071565
+    },
+    "ars": {
+     "value": 66.5151,
+     "lo": 66.1201,
+     "hi": 67.0564
+    },
+    "t14_h": {
+     "value": 6.26451,
+     "lo": 6.21324,
+     "hi": 6.30282
+    },
+    "depth_ppm": {
+     "value": 366.429,
+     "lo": 352.992,
+     "hi": 381.107
+    },
+    "per": {
+     "value": 53.57896337,
+     "lo": 53.578468956,
+     "hi": 53.579302193
+    },
+    "t0": {
+     "value": 2455700.69178,
+     "lo": 2455700.68823,
+     "hi": 2455700.69518
+    },
+    "rho_star": {
+     "value": 1.939,
+     "lo": 1.905,
+     "hi": 1.987
+    },
+    "warnings": [
+     "Kepler-367 b and Kepler-367 c alone give stellar densities 3.7σ apart (3.13 and 1.94 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
    "baseline": {
     "n": 17,
     "span_years": 3.814,
@@ -544,9 +704,61 @@
     "q_star_lower95": null
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 40,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 40,
+      "rms": 3360,
+      "jitter": 1900
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 477.9,
+     "lo": 143,
+     "hi": 982.3,
+     "upper95": 1453
+    },
+    "mplanet": {
+     "value": 7.407,
+     "lo": 2.233,
+     "hi": 15.46,
+     "upper95": 22.94
+    },
+    "mplanet_earth": {
+     "value": 2354,
+     "lo": 709.7,
+     "hi": 4912,
+     "upper95": 7292
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.019592,
+     "lo": 0.019007,
+     "hi": 0.02021
+    },
+    "inc": {
+     "value": 89.95,
+     "lo": 89.89,
+     "hi": 89.98
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.00588,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "6 of 17 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 22.9 M Jup at 95%."
     ]
    }
   }
@@ -819,6 +1031,141 @@
      "depth_flag": 0.000025209799252044683
     }
    ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 792612,
+   "span_days": 5630.8,
+   "white_ppm": 572.1,
+   "floor_snr": 7.45,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 1279380,
+   "subtracted": [
+    "Kepler-367 b",
+    "Kepler-367 c"
+   ],
+   "strongest": [
+    {
+     "per": 94.54151,
+     "depth_ppm": 189.5,
+     "dur_h": 8.37,
+     "snr": 21.3,
+     "transits": 16,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 26.2; odd/even depths differ by 13.5σ; odd/even depths differ by 13.5σ (291 and 47 ppm): an eclipsing binary at 189.0830 d?; secondary eclipse at phase 0.395, 58% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 83.27421,
+     "depth_ppm": 140.1,
+     "dur_h": 8.72,
+     "snr": 17.01,
+     "transits": 18,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 36.1; odd/even depths differ by 8.0σ; odd/even depths differ by 8.2σ (225 and 86 ppm): an eclipsing binary at 166.5484 d?"
+    },
+    {
+     "per": 63.02748,
+     "depth_ppm": 119.6,
+     "dur_h": 7.95,
+     "snr": 15.57,
+     "transits": 22,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 27.2; odd/even depths differ by 3.2σ; odd/even depths differ by 3.3σ (147 and 97 ppm): an eclipsing binary at 126.0550 d?; secondary eclipse at phase 0.593, 67% of the transit's depth (SNR 11.1): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 54.61939,
+     "depth_ppm": 113.8,
+     "dur_h": 6.97,
+     "snr": 15.38,
+     "transits": 25,
+     "flag": "residue",
+     "note": "inconsistent depths: χ²/dof 40.5; odd/even depths differ by 3.9σ; odd/even depths differ by 3.9σ (140 and 82 ppm): an eclipsing binary at 109.2388 d?"
+    },
+    {
+     "per": 47.27067,
+     "depth_ppm": 89.92,
+     "dur_h": 8.47,
+     "snr": 14.99,
+     "transits": 35,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 18.6; odd/even depths differ by 15.1σ; odd/even depths differ by 14.7σ (12 and 188 ppm): an eclipsing binary at 94.5413 d?; secondary eclipse at phase 0.793, 59% of the transit's depth (SNR 8.4): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [
+    {
+     "per": 94.54151,
+     "depth_ppm": 189.5,
+     "dur_h": 8.37,
+     "snr": 21.3,
+     "transits": 16,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 26.2; odd/even depths differ by 13.5σ; odd/even depths differ by 13.5σ (291 and 47 ppm): an eclipsing binary at 189.0830 d?; secondary eclipse at phase 0.395, 58% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00001462641424458616,
+     "depth_flag": 0.00000824023337723164
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00001651151647724818,
+     "depth_flag": 0.000009302262804083483
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0000189030474846991,
+     "depth_flag": 0.000010649604216731889
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00002095079670778442,
+     "depth_flag": 0.000011803265750864462
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.000024050112717247752,
+     "depth_flag": 0.000013549359277322677
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00002646798852815574,
+     "depth_flag": 0.000014911542832763799
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000028154556848317272,
+     "depth_flag": 0.00001586172216806607
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.000029570137919140545,
+     "depth_flag": 0.000016659232630501716
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000031290546178661075,
+     "depth_flag": 0.000017628476720372438
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00003504286821753822,
+     "depth_flag": 0.00001974246096762717
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.000040291020013738724,
+     "depth_flag": 0.000022699166204923228
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00004309706476545536,
+     "depth_flag": 0.000024280036487580486
+    }
+   ]
   }
  ],
  "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
@@ -832,26 +1179,7 @@
    "range_ppt": 4.282,
    "caution": null
   },
-  "ztf": {
-   "g": {
-    "period": null,
-    "detected": 0,
-    "seasons": 16,
-    "agree": 0,
-    "reliable": false,
-    "rms_mmag": 0,
-    "null_rate": 0
-   },
-   "r": {
-    "period": null,
-    "detected": 0,
-    "seasons": 18,
-    "agree": 0,
-    "reliable": false,
-    "rms_mmag": 1.281,
-    "null_rate": 0.002778
-   }
-  },
+  "ztf": null,
   "best": null
  }
 }

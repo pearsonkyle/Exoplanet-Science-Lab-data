@@ -1,6 +1,6 @@
 # Kepler-1712
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 48503881 | 11 | 30 min, 2 min | 147,188 | 2458683 to 2460559 |
 | Kepler | kplr011852982 | 23 | 29 min, 59 s | 690,073 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 10.36 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 12.3 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 5.273 mmag (an upper bound).
 
 ## Kepler-1712 b
 
@@ -26,7 +32,7 @@ Period change (not significant): -1586 ± 3450 ms/yr (ΔBIC 3.795).
 
 ![O − C of Kepler-1712 b](figures/Kepler-1712_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (21 velocities: Gaia RVS, 21): the sets are too coarse for this planet: K < 8313 m/s, mass < 69.35 M Jup (95%), e held.
 
 ![Kepler-1712 b folded, Kepler](figures/Kepler-1712_b_kepler_fold.svg)
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 61.7328 d | 161.6 | 6.6 | 7.675 | 14 | threshold (single event: one transit carries 58% of the SNR²; inconsistent depths: χ²/dof 15.0; odd/even depths differ by 5.2σ; odd/even depths differ by 5.1σ (53 and 270 ppm): an eclipsing binary at 123.4656 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1712 b subtracted; 835,256 points over 5594.69 d, white noise 1406 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.08. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 43.65247 d | 176.8 | 2.5 | 6.319 | 28 | alias (single event: one transit carries 72% of the SNR²; one transit deviates (epoch 1, 9.7σ; another planet's transit or a gap's edge?)) |
+| 57.20609 d | 284.2 | 1.21 | 5.931 | 17 | candidate (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 0, 7.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.3σ (125 and 441 ppm): an eclipsing binary at 114.4122 d?) |
+| 38.8162 d | 270 | 0.83 | 5.709 | 18 | candidate (single event: one transit carries 73% of the SNR²; one transit deviates (epoch 22, 10.6σ; another planet's transit or a gap's edge?)) |
+| 19.06828 d | 156.8 | 0.988 | 5.153 | 36 | alias |
+| 17.27945 d | 148.9 | 0.956 | 4.972 | 38 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

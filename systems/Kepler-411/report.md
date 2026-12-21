@@ -1,6 +1,6 @@
 # Kepler-411
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 399954349 | 12 | 2 min | 200,580 | 2458683 to 2460559 |
 | Kepler | kplr011551692 | 23 | 29 min, 59 s | 591,423 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 9.838 d in 7 of 12 sectors; 5-95 % range 9.082 ppt. ZTF g: 10.46 d in 1 of 1 seasons (not reliable), rms beyond its errors 7.059 mmag (an upper bound). Rotation period: **9.838 d** (TESS).
 
 ## Kepler-411 b
 
@@ -30,7 +36,9 @@ Period change (not significant): 213.9 ± 170 ms/yr (ΔBIC 4.067).
 
 ![O − C of Kepler-411 b](figures/Kepler-411_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.670 +0.113 −0.088 g/cm³, every a/R★ from it): Rp/R★ 0.02584 +0.00033 −0.00035, i 85.95 +0.21 −0.17°, b 0.654 +0.019 −0.021, a/R★ 9.27 +0.21 −0.17 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-411 b and Kepler-411 d alone give stellar densities 4.7σ apart (2.49 and 1.43 g/cm³): one of them may be eccentric, or not orbit this star. Kepler-411 c and Kepler-411 d alone give stellar densities 3.9σ apart (2.25 and 1.43 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (25 velocities: Gaia RVS, 25): the sets are too coarse for this planet: K < 784.8 m/s, mass < 4.958 M Jup (95%), e held.
 
 ![Kepler-411 b folded, TESS](figures/Kepler-411_b_tess_fold.svg)
 
@@ -57,7 +65,9 @@ Period change (a candidate, not a detection; a companion's pull along the line o
 
 ![O − C of Kepler-411 c](figures/Kepler-411_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.670 +0.113 −0.088 g/cm³, every a/R★ from it): Rp/R★ 0.04277 +0.00034 −0.00033, i 87.97 +0.12 −0.10°, b 0.622 +0.019 −0.022, a/R★ 17.56 +0.39 −0.31 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-411 b and Kepler-411 d alone give stellar densities 4.7σ apart (2.49 and 1.43 g/cm³): one of them may be eccentric, or not orbit this star. Kepler-411 c and Kepler-411 d alone give stellar densities 3.9σ apart (2.25 and 1.43 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (27 velocities: Gaia RVS, 27): the sets are too coarse for this planet: K < 1873 m/s, mass < 16.64 M Jup (95%), e held.
 
 **Long baseline:** 130 times over 15.27 yr (Kepler 119, TESS 11): dP/dt 185.1 ± 81 ms/yr (ΔBIC -0.3589). No flag.
 
@@ -88,7 +98,9 @@ Period change (not significant): 1272000 ± 1660000 ms/yr (ΔBIC -174.6).
 
 ![O − C of Kepler-411 d](figures/Kepler-411_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 1.670 +0.113 −0.088 g/cm³, every a/R★ from it): Rp/R★ 0.02926 +0.00038 −0.00037, i 89.95 +0.03 −0.05°, b 0.056 +0.052 −0.039, a/R★ 66.74 +1.48 −1.19 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate. Kepler-411 b and Kepler-411 d alone give stellar densities 4.7σ apart (2.49 and 1.43 g/cm³): one of them may be eccentric, or not orbit this star. Kepler-411 c and Kepler-411 d alone give stellar densities 3.9σ apart (2.25 and 1.43 g/cm³): one of them may be eccentric, or not orbit this star.
+
+**Transits and velocities in one fit** (27 velocities: Gaia RVS, 27): the sets are too coarse for this planet: K < 1564 m/s, mass < 27.52 M Jup (95%), e held.
 
 ![Kepler-411 d folded, Kepler](figures/Kepler-411_d_kepler_fold.svg)
 
@@ -119,4 +131,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.756091 d | 61.68 | 9.38 | 13.35 | 563 | threshold (inconsistent depths: χ²/dof 4.0; odd/even depths differ by 4.9σ; odd/even depths differ by 4.9σ (84 and 39 ppm): an eclipsing binary at 3.5122 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-411 b, Kepler-411 c, Kepler-411 d subtracted; 786,819 points over 5605.67 d, white noise 383.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.08. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 21.0363 d | 326.5 | 7.32 | 23.06 | 65 | threshold (inconsistent depths: χ²/dof 11.3; secondary eclipse at phase 0.732, 75% of the transit's depth (SNR 17.1): a companion that bright is a star (eclipsing binary)) |
+| 62.66835 d | 549.2 | 7.04 | 19.66 | 19 | unstable (single event: one transit carries 53% of the SNR²; inconsistent depths: χ²/dof 43.2; odd/even depths differ by 4.0σ; odd/even depths differ by 5.0σ (721 and 443 ppm): an eclipsing binary at 125.3367 d?; odd/even transits offset by -93.0 min (6.4σ): an eccentric eclipsing binary at 125.3367 d?) |
+| 10.5178 d | 189.6 | 5.81 | 17.79 | 122 | alias (inconsistent depths: χ²/dof 10.3; odd/even depths differ by 16.5σ; odd/even depths differ by 15.0σ (40 and 360 ppm): an eclipsing binary at 21.0356 d?; secondary eclipse at phase 0.457, 66% of the transit's depth (SNR 11.8): a companion that bright is a star (eclipsing binary)) |
+| 42.07276 d | 361 | 6.27 | 17.65 | 32 | alias (inconsistent depths: χ²/dof 17.4; secondary eclipse at phase 0.500, 94% of the transit's depth (SNR 16.3): a companion that bright is a star (eclipsing binary)) |
+| 1.756209 d | 85.33 | 3.21 | 17.63 | 716 | variability (inconsistent depths: χ²/dof 4.8; odd/even depths differ by 5.9σ; odd/even depths differ by 5.7σ (116 and 61 ppm): an eclipsing binary at 3.5124 d?; odd/even transits offset by 73.8 min (4.8σ): an eccentric eclipsing binary at 3.5124 d?; secondary eclipse at phase 0.114, 40% of the transit's depth (SNR 7.1): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

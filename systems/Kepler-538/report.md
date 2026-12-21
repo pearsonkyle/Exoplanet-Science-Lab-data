@@ -1,6 +1,6 @@
 # Kepler-538
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 28227113 | 11 | 2 min, 3 min | 184,763 | 2458683 to 2460584 |
 | Kepler | kplr011623629 | 27 | 29 min, 59 s | 814,917 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 11 sectors; 5-95 % range 1.399 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-538 b
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 45.12295 d | 24.87 | 5.85 | 7.265 | 26 | alias (single event: one transit carries 77% of the SNR²; one transit deviates (epoch 23, 11.6σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-538 b subtracted; 996,457 points over 5630.8 d, white noise 239.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 16.1. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 92.74474 d | 48.29 | 3.72 | 8.571 | 18 | candidate (single event: one transit carries 86% of the SNR²; one transit deviates (epoch 11, 12.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.1σ; odd/even depths differ by 3.1σ (71 and 35 ppm): an eclipsing binary at 185.4895 d?) |
+| 28.14031 d | 23.13 | 4.62 | 8.111 | 49 | alias (single event: one transit carries 68% of the SNR²; one transit deviates (epoch 37, 12.2σ; another planet's transit or a gap's edge?)) |
+| 57.19012 d | 51.36 | 2.3 | 8.077 | 22 | candidate |
+| 51.24386 d | 42.61 | 2.4 | 8.016 | 29 | candidate (single event: one transit carries 68% of the SNR²; one transit deviates (epoch 20, 9.1σ; another planet's transit or a gap's edge?)) |
+| 45.52187 d | 52.31 | 1.47 | 7.912 | 34 | threshold (single event: one transit carries 92% of the SNR²; one transit deviates (epoch 32, 23.6σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

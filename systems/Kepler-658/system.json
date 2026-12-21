@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-21",
  "host": "Kepler-658",
  "tic": 164456041,
  "star": {
@@ -55,8 +55,8 @@
     "parts": 3,
     "points": 47135,
     "bytes": 417111,
-    "from": 2460479.890532024,
-    "to": 2460559.2470305273
+    "from": 2460479.890532,
+    "to": 2460559.247031
    }
   },
   {
@@ -233,11 +233,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 28,
+    "parts": 16,
     "points": 773202,
     "bytes": 6278350,
-    "from": 2454964.5126190516,
-    "to": 2456424.0019131103
+    "from": 2454964.512619,
+    "to": 2456424.001913
    }
   }
  ],
@@ -262,7 +262,7 @@
      "fit": null,
      "shallow": {
       "mode": "none",
-      "fold_snr": 3.88,
+      "fold_snr": 3.89,
       "fold_depth_ppm": 2350,
       "transits": 0,
       "ephemeris": null
@@ -285,64 +285,64 @@
      "fit": {
       "status": "ok",
       "converged": true,
-      "windows": 99,
+      "windows": 243,
       "rprs": {
-       "value": 0.02265959,
-       "lo": 0.02184905,
-       "hi": 0.02345125
+       "value": 0.02523828,
+       "lo": 0.02457641,
+       "hi": 0.02582885
       },
       "inc": {
-       "value": 87.3856,
-       "lo": 86.0364,
-       "hi": 88.927
+       "value": 86.2533,
+       "lo": 85.3557,
+       "hi": 87.5614
       },
       "b": {
-       "value": 0.28811,
-       "lo": 0.11949,
-       "hi": 0.42375
+       "value": 0.41407,
+       "lo": 0.27954,
+       "hi": 0.49295
       },
       "ars": {
-       "value": 6.28007,
-       "lo": 6.07881,
-       "hi": 6.51095
+       "value": 6.32831,
+       "lo": 6.07887,
+       "hi": 6.60448
       },
       "t14_h": {
-       "value": 1.53078,
-       "lo": 1.48697,
-       "hi": 1.58179
+       "value": 1.46607,
+       "lo": 1.43855,
+       "hi": 1.49661
       },
       "depth_ppm": {
-       "value": 513.457,
-       "lo": 477.381,
-       "hi": 549.961
+       "value": 636.971,
+       "lo": 604,
+       "hi": 667.129
       },
       "per": {
-       "value": 1.2870820438,
-       "lo": 1.2870757782,
-       "hi": 1.2870880576
+       "value": 1.2870784783,
+       "lo": 1.2870764516,
+       "hi": 1.2870804852
       },
       "t0": {
-       "value": 2455736.45008,
-       "lo": 2455736.4492,
-       "hi": 2455736.45112
+       "value": 2455692.68794,
+       "lo": 2455692.68745,
+       "hi": 2455692.68844
       },
       "warnings": [
-       "99 of 396 windows fitted (one in 4), to keep the fit under 60000 points."
+       "243 of 972 windows fitted (one in 4), to keep the fit under 60000 points."
       ]
      },
      "shallow": {
       "mode": "folded",
-      "fold_snr": 58.3,
+      "fold_snr": 58.2,
       "fold_depth_ppm": 615,
-      "transits": 1044,
+      "transits": 1059,
       "ephemeris": {
-       "t0": 2455693.975579,
-       "per": 1.2870774,
+       "t0": 2455693.976561,
+       "per": 1.2870765,
        "t0_err": 0.00128,
        "per_err": 0.0000039
       }
      },
-     "fold_rms_ppm": 98.3
+     "fold_rms_ppm": 58.3
     }
    ],
    "joint": {
@@ -595,6 +595,130 @@
      "per": 20,
      "depth_7_1": 0.00018357119801113976,
      "depth_flag": 0.00010342039324571255
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 818500,
+   "span_days": 5594.69,
+   "white_ppm": 537.3,
+   "floor_snr": 4.65,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 1377601,
+   "subtracted": [
+    "Kepler-658 b"
+   ],
+   "strongest": [
+    {
+     "per": 63.68914,
+     "depth_ppm": 495.6,
+     "dur_h": 2.18,
+     "snr": 7.916,
+     "transits": 19,
+     "flag": "candidate",
+     "note": "single event: one transit carries 86% of the SNR²; one transit deviates (epoch 16, 14.2σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 92.60906,
+     "depth_ppm": 522.5,
+     "dur_h": 2.09,
+     "snr": 7.063,
+     "transits": 15,
+     "flag": "alias",
+     "note": "single event: one transit carries 87% of the SNR²; one transit deviates (epoch 11, 12.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.3σ; odd/even depths differ by 3.3σ (812 and 312 ppm): an eclipsing binary at 185.2181 d?"
+    },
+    {
+     "per": 9.766856,
+     "depth_ppm": 288,
+     "dur_h": 0.626,
+     "snr": 6.717,
+     "transits": 57,
+     "flag": "candidate",
+     "note": "one transit deviates (epoch 89, 6.5σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 39.00082,
+     "depth_ppm": 252.5,
+     "dur_h": 3.13,
+     "snr": 6.663,
+     "transits": 33,
+     "flag": "alias",
+     "note": "one transit deviates (epoch 16, 6.1σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 51.81985,
+     "depth_ppm": 274.9,
+     "dur_h": 3.43,
+     "snr": 6.565,
+     "transits": 25,
+     "flag": "candidate",
+     "note": "single event: one transit carries 68% of the SNR²; inconsistent depths: χ²/dof 9.2; odd/even depths differ by 3.9σ; odd/even depths differ by 3.9σ (125 and 455 ppm): an eclipsing binary at 103.6397 d?"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00006049575959785475,
+     "depth_flag": 0.00003408211808329845
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00006817035337924316,
+     "depth_flag": 0.00003840583288971446
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.0000785230538325434,
+     "depth_flag": 0.000044238340187348396
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00008607842523975267,
+     "depth_flag": 0.00004849488745901559
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00009880815342004241,
+     "depth_flag": 0.00005566656530706615
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00010907968290450408,
+     "depth_flag": 0.00006145334248141075
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00011748151528429536,
+     "depth_flag": 0.00006618676917425091
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0001254257932467613,
+     "depth_flag": 0.00007066241873056974
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00013135599197489748,
+     "depth_flag": 0.00007400337576050563
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00014901120618284903,
+     "depth_flag": 0.00008394997531428115
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00016544478720369833,
+     "depth_flag": 0.00009320833081898498
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00018325594335430505,
+     "depth_flag": 0.00010324278498834088
     }
    ]
   }

@@ -1,6 +1,6 @@
 # Kepler-473
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 120961632 | 8 | 30 min, 10 min, 2 min | 66,541 | 2458683 to 2460533 |
 | Kepler | kplr003835670 | 28 | 29 min, 59 s | 771,808 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 3 sectors; 5-95 % range 6.156 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-473 b
 
@@ -28,7 +34,7 @@ Period change (not significant): -1862 ± 2460 ms/yr (ΔBIC 3.789).
 
 ![O − C of Kepler-473 b](figures/Kepler-473_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (45 velocities: Gaia RVS, 45): the sets are too coarse for this planet: K < 2686 m/s, mass < 34.46 M Jup (95%), e held.
 
 ![Kepler-473 b folded, Kepler](figures/Kepler-473_b_kepler_fold.svg)
 
@@ -59,4 +65,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.278454 d | 19.91 | 1.31 | 5.918 | 765 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-473 b subtracted; 836,308 points over 5568.63 d, white noise 678.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.65. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 75.09654 d | 90.33 | 4.65 | 6.595 | 17 | candidate (single event: one transit carries 55% of the SNR²) |
+| 94.70842 d | 92.16 | 4.28 | 6.019 | 16 | alias |
+| 58.94102 d | 90.55 | 2.98 | 5.998 | 23 | alias |
+| 67.12853 d | 81.72 | 3.23 | 5.625 | 24 | alias |
+| 81.20408 d | 93.59 | 3.44 | 5.548 | 15 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-1274
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 164781116 | 12 | 30 min, 2 min | 185,962 | 2458683 to 2460559 |
 | Kepler | kplr009696358 | 26 | 29 min, 59 s | 612,204 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 12 sectors; 5-95 % range 1.929 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-1274 b
 
@@ -55,4 +61,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 6.124033 d | 16.6 | 4.08 | 6.482 | 202 | candidate (one transit deviates (epoch 233, 7.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1274 b subtracted; 794,821 points over 5605.67 d, white noise 273.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.58. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 69.83076 d | 47.87 | 6.61 | 7.69 | 21 | alias (inconsistent depths: χ²/dof 6.4) |
+| 93.06083 d | 49.35 | 7.36 | 7.546 | 15 | alias (single event: one transit carries 59% of the SNR²; one transit deviates (epoch 15, 6.0σ; another planet's transit or a gap's edge?)) |
+| 21.78197 d | 43.5 | 2.43 | 7.475 | 64 | alias (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 67, 11.1σ; another planet's transit or a gap's edge?)) |
+| 14.65269 d | 36.47 | 1.96 | 7.345 | 107 | alias (one transit deviates (epoch 73, 7.1σ; another planet's transit or a gap's edge?)) |
+| 22.47817 d | 18.65 | 8.45 | 5.982 | 69 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # KOI-94
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 273231214 | 9 | 2 min | 163,273 | 2458683 to 2460559 |
 | Kepler | kplr006462863 | 24 | 29 min, 59 s | 876,947 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 4.108 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 5.024 mmag (an upper bound).
+
 ## KOI-94 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 61 | not recovered (fold SNR 4.36) | — | — | — | — | — | — | — | not run |
-| Kepler | 171 | folded (SNR 36.5) | — | 0.01014 +0.00040 −0.00037 | 87.61 +1.59 −1.77 | 0.310 +0.184 −0.200 | 7.28 +0.40 −0.52 | 3.739 +0.140 −0.106 | 103 +8 −7 | ok, 43 windows |
+| Kepler | 171 | folded (SNR 36.5) | — | 0.01010 +0.00031 −0.00031 | 89.08 +0.65 −0.89 | 0.127 +0.116 −0.089 | 7.80 +0.16 −0.19 | 3.662 +0.080 −0.067 | 102 +6 −6 | ok, 43 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.36; 7.1 and above the same search at other phases are needed).
 
@@ -24,6 +30,10 @@ Kepler fit: 43 of 171 windows fitted (one in 4), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.662 +0.014 −0.018 g/cm³, every a/R★ from it): Rp/R★ 0.01079 +0.00089 −0.00087, i 88.21 +1.20 −1.34°, b 0.247 +0.184 −0.166, a/R★ 7.89 +0.05 −0.07 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (22 velocities: Gaia RVS, 22): the sets are too coarse for this planet: K < 1340 m/s, mass < 11.98 M Jup (95%), e held. The catalogue: K 3.3 m/s, 0.033 M Jup, e 0.25.
+
 ![KOI-94 b folded, Kepler](figures/KOI-94_b_kepler_fold.svg)
 
 ## KOI-94 c
@@ -31,7 +41,7 @@ Kepler fit: 43 of 171 windows fitted (one in 4), to keep the fit under 60000 poi
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 22 | not recovered (fold SNR 6.71) | — | — | — | — | — | — | — | not run |
-| Kepler | 60 | 60 | 2.23 | 0.02617 +0.00027 −0.00025 | 88.55 +0.58 −0.45 | 0.369 +0.093 −0.140 | 14.62 +0.68 −0.65 | 5.219 +0.016 −0.016 | 685 +14 −13 | ok, 60 windows |
+| Kepler | 60 | 60 | 2.23 | 0.02585 +0.00014 −0.00012 | 89.44 +0.37 −0.44 | 0.153 +0.113 −0.099 | 15.54 +0.16 −0.37 | 5.203 +0.011 −0.011 | 668 +7 −6 | ok, 60 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 6.71; 7.1 and above the same search at other phases are needed).
 
@@ -43,14 +53,18 @@ Strongest period in the O − C: 155.12 d, half-amplitude 6.896 ± 0.377 min (a 
 
 ![O − C of KOI-94 c](figures/KOI-94_c_oc.svg)
 
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.662 +0.014 −0.018 g/cm³, every a/R★ from it): Rp/R★ 0.02576 +0.00019 −0.00017, i 89.57 +0.26 −0.27°, b 0.118 +0.071 −0.071, a/R★ 15.61 +0.11 −0.15 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (23 velocities: Gaia RVS, 23): the sets are too coarse for this planet: K < 587.6 m/s, mass < 5.83 M Jup (95%), e held. The catalogue: K 3.5 m/s, 0.049 M Jup, e 0.43.
+
 ![KOI-94 c folded, Kepler](figures/KOI-94_c_kepler_fold.svg)
 
 ## KOI-94 d
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 9 | 9 | 5.04 | 0.07331 +0.00144 −0.00180 | 88.78 +0.62 −0.39 | 0.509 +0.108 −0.232 | 23.93 +2.53 −1.96 | 6.760 +0.114 −0.114 | 5374 +214 −261 | ok, 9 windows |
-| Kepler | 31 | 31 | 0.394 | 0.06981 +0.00014 −0.00016 | 89.29 +0.06 −0.05 | 0.322 +0.019 −0.023 | 26.03 +0.20 −0.18 | 6.694 +0.007 −0.007 | 4874 +20 −22 | ok, 31 windows |
+| TESS | 9 | 9 | 5.04 | 0.07173 +0.00117 −0.00113 | 89.42 +0.35 −0.29 | 0.268 +0.119 −0.160 | 26.56 +0.76 −1.02 | 6.669 +0.078 −0.079 | 5145 +170 −161 | ok, 9 windows |
+| Kepler | 31 | 31 | 0.394 | 0.06980 +0.00013 −0.00015 | 89.30 +0.05 −0.05 | 0.318 +0.020 −0.023 | 26.07 +0.18 −0.18 | 6.691 +0.007 −0.006 | 4873 +18 −22 | ok, 31 windows |
 
 Kepler fit: Short cadence binned to 300 s in 29 windows (the model integrates over the longer exposure).
 
@@ -62,6 +76,16 @@ Period change (not significant): 43.27 ± 207 ms/yr (ΔBIC 3.48).
 
 ![O − C of KOI-94 d](figures/KOI-94_d_oc.svg)
 
+**Kepler and TESS in one fit** (Kepler 31 transits, TESS 9 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.06984 +0.00013 −0.00014, i 89.29 +0.05 −0.05°, P 22.342973926 d (+2.6e-6 −2.4e-6), converged. Each mission alone: Kepler 0.0698033 ± 0.000141, TESS 0.0717306 ± 0.00115 (1.66σ apart).
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.662 +0.014 −0.018 g/cm³, every a/R★ from it): Rp/R★ 0.06982 +0.00017 −0.00015, i 89.27 +0.05 −0.06°, b 0.332 +0.025 −0.019, a/R★ 25.95 +0.18 −0.24 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (23 velocities: Gaia RVS, 23): the sets are too coarse for this planet: K < 2276 m/s, mass < 37.42 M Jup (95%), e held. The catalogue: K 18.3 m/s, 0.334 M Jup, e 0.022.
+
+**Long baseline:** 40 times over 15.29 yr (Kepler 31, TESS 9): dP/dt 43.27 ± 210 ms/yr (ΔBIC 3.646). No flag.
+
+![All published times of KOI-94 d](figures/KOI-94_d_baseline.svg)
+
 ![KOI-94 d folded, TESS](figures/KOI-94_d_tess_fold.svg)
 
 ![KOI-94 d folded, Kepler](figures/KOI-94_d_kepler_fold.svg)
@@ -70,8 +94,8 @@ Period change (not significant): 43.27 ± 207 ms/yr (ΔBIC 3.48).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 4 | 3 | 18.8 | 0.04826 +0.00180 −0.00191 | 89.57 +0.29 −0.27 | 0.324 +0.170 −0.210 | 43.41 +2.38 −3.15 | 9.482 +0.273 −0.262 | 2329 +177 −181 | ok, 3 windows |
-| Kepler | 12 | 12 | 1.45 | 0.04174 +0.00038 −0.00039 | 89.45 +0.12 −0.11 | 0.445 +0.066 −0.085 | 45.92 +1.89 −1.82 | 8.517 +0.033 −0.030 | 1742 +32 −32 | ok, 12 windows |
+| TESS | 4 | 3 | 18.8 | 0.04810 +0.00162 −0.00159 | 89.84 +0.11 −0.16 | 0.128 +0.130 −0.090 | 46.38 +1.15 −1.18 | 9.262 +0.209 −0.238 | 2314 +158 −151 | ok, 3 windows |
+| Kepler | 12 | 12 | 1.45 | 0.04147 +0.00027 −0.00035 | 89.53 +0.13 −0.08 | 0.385 +0.057 −0.099 | 47.28 +1.71 −1.29 | 8.498 +0.024 −0.026 | 1720 +22 −29 | ok, 12 windows |
 
 Kepler fit: Short cadence binned to 300 s in 11 windows (the model integrates over the longer exposure).
 
@@ -82,6 +106,16 @@ No period stands out in the O − C.
 Period change (not significant): -2606 ± 7190 ms/yr (ΔBIC -1.187).
 
 ![O − C of KOI-94 e](figures/KOI-94_e_oc.svg)
+
+**Kepler and TESS in one fit** (Kepler 12 transits, TESS 3 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.04143 +0.00031 −0.00038, i 89.55 +0.15 −0.10°, P 54.32000934 d (+2.8e-5 −2.9e-5), converged. Each mission alone: Kepler 0.041469 ± 0.000309, TESS 0.0481038 ± 0.00161 (4.05σ apart). The missions' own fits give Rp/R★ 4.05σ apart (Kepler 0.04147, TESS 0.04810): one Rp/R★ for both is then doubtful (another star's light in one aperture, or spots).
+
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 0.662 +0.014 −0.018 g/cm³, every a/R★ from it): Rp/R★ 0.04179 +0.00013 −0.00013, i 89.50 +0.02 −0.03°, b 0.405 +0.020 −0.016, a/R★ 46.91 +0.32 −0.44 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (23 velocities: Gaia RVS, 23): the sets are too coarse for this planet: K < 1933 m/s, mass < 42.77 M Jup (95%), e held. The catalogue: K 4.5 m/s, 0.11 M Jup, e 0.019.
+
+**Long baseline:** 15 times over 15.17 yr (Kepler 12, TESS 3): dP/dt -2606 ± 7440 ms/yr (ΔBIC 2.585). No flag.
+
+![All published times of KOI-94 e](figures/KOI-94_e_baseline.svg)
 
 ![KOI-94 e folded, TESS](figures/KOI-94_e_tess_fold.svg)
 
@@ -114,4 +148,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 59.13876 d | 63.69 | 6.94 | 7.481 | 10 | residue (single event: one transit carries 58% of the SNR²; inconsistent depths: χ²/dof 17.2) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** KOI-94 b, KOI-94 c, KOI-94 d, KOI-94 e subtracted; 1,036,404 points over 5594.7 d, white noise 383.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.87. Listed: 94.11919 d (126.8 ppm, SNR 10.57, 9 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 94.11919 d | 126.8 | 4.76 | 10.57 | 9 | candidate (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 14.2) |
+| 90.2717 d | 154 | 3.1 | 10.4 | 11 | residue (inconsistent depths: χ²/dof 14.0) |
+| 60.63111 d | 224.3 | 0.857 | 10.33 | 14 | residue (single event: one transit carries 75% of the SNR²; inconsistent depths: χ²/dof 68.7; odd/even depths differ by 6.8σ; odd/even depths differ by 5.7σ (31 and 306 ppm): an eclipsing binary at 121.2622 d?) |
+| 96.83431 d | 156.7 | 3.13 | 9.834 | 9 | residue (single event: one transit carries 53% of the SNR²; inconsistent depths: χ²/dof 18.4) |
+| 97.87504 d | 109.5 | 5.67 | 9.804 | 9 | alias (single event: one transit carries 59% of the SNR²; inconsistent depths: χ²/dof 25.0) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

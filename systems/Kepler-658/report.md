@@ -1,6 +1,6 @@
 # Kepler-658
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,18 +9,24 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 164456041 | 3 | 2 min | 47,135 | 2460480 to 2460559 |
 | Kepler | kplr010386984 | 28 | 29 min, 59 s | 773,202 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 3 sectors; 5-95 % range 21.56 ppt. ZTF r: 6.022 d in 1 of 1 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-658 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 51 | not recovered (fold SNR 3.88) | — | — | — | — | — | — | — | not run |
-| Kepler | 973 | folded (SNR 58.3) | — | 0.02266 +0.00079 −0.00081 | 87.39 +1.54 −1.35 | 0.288 +0.136 −0.169 | 6.28 +0.23 −0.20 | 1.531 +0.051 −0.044 | 513 +37 −36 | ok, 99 windows |
+| TESS | 51 | not recovered (fold SNR 3.89) | — | — | — | — | — | — | — | not run |
+| Kepler | 973 | folded (SNR 58.2) | — | 0.02524 +0.00059 −0.00066 | 86.25 +1.31 −0.90 | 0.414 +0.079 −0.135 | 6.33 +0.28 −0.25 | 1.466 +0.031 −0.028 | 637 +30 −33 | ok, 243 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.88; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.89; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 1044 transits folded at one period: T0 2455693.97558 ± 0.00128, P 1.2870774 ± 0.0000039 d, 615 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 1059 transits folded at one period: T0 2455693.97656 ± 0.00128, P 1.2870765 ± 0.0000039 d, 615 ppm in the fold.
 
-Kepler fit: 99 of 396 windows fitted (one in 4), to keep the fit under 60000 points.
+Kepler fit: 243 of 972 windows fitted (one in 4), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
@@ -55,4 +61,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 51.8141 d | 322.9 | 2.64 | 6.634 | 24 | alias (single event: one transit carries 77% of the SNR²; inconsistent depths: χ²/dof 11.1; odd/even depths differ by 5.0σ; odd/even depths differ by 5.0σ (104 and 591 ppm): an eclipsing binary at 103.6282 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-658 b subtracted; 818,500 points over 5594.69 d, white noise 537.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.65. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 63.68914 d | 495.6 | 2.18 | 7.916 | 19 | candidate (single event: one transit carries 86% of the SNR²; one transit deviates (epoch 16, 14.2σ; another planet's transit or a gap's edge?)) |
+| 92.60906 d | 522.5 | 2.09 | 7.063 | 15 | alias (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 11, 12.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.3σ; odd/even depths differ by 3.3σ (812 and 312 ppm): an eclipsing binary at 185.2181 d?) |
+| 9.766856 d | 288 | 0.626 | 6.717 | 57 | candidate (one transit deviates (epoch 89, 6.5σ; another planet's transit or a gap's edge?)) |
+| 39.00082 d | 252.5 | 3.13 | 6.663 | 33 | alias (one transit deviates (epoch 16, 6.1σ; another planet's transit or a gap's edge?)) |
+| 51.81985 d | 274.9 | 3.43 | 6.565 | 25 | candidate (single event: one transit carries 68% of the SNR²; inconsistent depths: χ²/dof 9.2; odd/even depths differ by 3.9σ; odd/even depths differ by 3.9σ (125 and 455 ppm): an eclipsing binary at 103.6397 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

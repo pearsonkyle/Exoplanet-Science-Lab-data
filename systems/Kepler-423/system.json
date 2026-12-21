@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-21",
  "host": "Kepler-423",
  "tic": 63452790,
  "star": {
@@ -79,8 +79,8 @@
     "parts": 7,
     "points": 125153,
     "bytes": 1070022,
-    "from": 2459390.6554169375,
-    "to": 2460533.1785503603
+    "from": 2459390.655417,
+    "to": 2460533.17855
    }
   },
   {
@@ -251,11 +251,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 27,
+    "parts": 16,
     "points": 771226,
     "bytes": 5860618,
-    "from": 2454964.5121130715,
-    "to": 2456424.0012569414
+    "from": 2454964.512113,
+    "to": 2456424.001257
    }
   }
  ],
@@ -686,6 +686,130 @@
      "depth_flag": 0.000045435340257867666
     }
    ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 894123,
+   "span_days": 5568.63,
+   "white_ppm": 1055,
+   "floor_snr": 9.48,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 958466,
+   "subtracted": [
+    "Kepler-423 b"
+   ],
+   "strongest": [
+    {
+     "per": 2.684327,
+     "depth_ppm": 827.2,
+     "dur_h": 0.311,
+     "snr": 46.28,
+     "transits": 255,
+     "flag": "residue",
+     "note": null
+    },
+    {
+     "per": 1.342164,
+     "depth_ppm": 437.6,
+     "dur_h": 0.299,
+     "snr": 34.03,
+     "transits": 501,
+     "flag": "residue",
+     "note": "odd/even depths differ by 31.7σ (848 and 38 ppm): an eclipsing binary at 2.6843 d?"
+    },
+    {
+     "per": 5.368657,
+     "depth_ppm": 850.7,
+     "dur_h": 0.297,
+     "snr": 33.32,
+     "transits": 130,
+     "flag": "residue",
+     "note": "odd/even depths differ by 4.5σ (964 and 735 ppm): an eclipsing binary at 10.7373 d?"
+    },
+    {
+     "per": 8.052996,
+     "depth_ppm": 947.5,
+     "dur_h": 0.262,
+     "snr": 28.67,
+     "transits": 84,
+     "flag": "residue",
+     "note": null
+    },
+    {
+     "per": 0.8947756,
+     "depth_ppm": 323.1,
+     "dur_h": 0.263,
+     "snr": 28.64,
+     "transits": 760,
+     "flag": "residue",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000027708225931654895,
+     "depth_flag": 0.0000156102681305098
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00003110818584577374,
+     "depth_flag": 0.000017525738504661266
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000035932902836647187,
+     "depth_flag": 0.000020243888922054755
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00003968899332365329,
+     "depth_flag": 0.00002235999623867791
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00004598692758740924,
+     "depth_flag": 0.000025908128218258727
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00005085165236926559,
+     "depth_flag": 0.000028648818236205964
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00005543483462294514,
+     "depth_flag": 0.00003123089274532121
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00005943482597414722,
+     "depth_flag": 0.00003348440899951956
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00006236014510734336,
+     "depth_flag": 0.00003513247611681316
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00007223387617696091,
+     "depth_flag": 0.00004069514150814699
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00007920734961528593,
+     "depth_flag": 0.00004462385893818926
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0000867872571128257,
+     "depth_flag": 0.00004889422935933842
+    }
+   ]
   }
  ],
  "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
@@ -700,15 +824,6 @@
    "caution": null
   },
   "ztf": {
-   "g": {
-    "period": 6.369,
-    "detected": 1,
-    "seasons": 9,
-    "agree": 1,
-    "reliable": false,
-    "rms_mmag": 5.31,
-    "null_rate": 0.01667
-   },
    "r": {
     "period": 6.192,
     "detected": 1,
@@ -716,7 +831,7 @@
     "agree": 1,
     "reliable": false,
     "rms_mmag": 0,
-    "null_rate": 0.05
+    "null_rate": 0.045
    }
   },
   "best": null

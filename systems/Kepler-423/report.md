@@ -1,6 +1,6 @@
 # Kepler-423
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 63452790 | 7 | 2 min | 125,153 | 2459391 to 2460533 |
 | Kepler | kplr009651668 | 27 | 29 min, 59 s | 771,226 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 7 sectors; 5-95 % range 23.38 ppt. ZTF r: 6.192 d in 1 of 10 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-423 b
 
@@ -65,4 +71,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.8947769 d | 283.1 | 0.311 | 29.74 | 564 | residue |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-423 b subtracted; 894,123 points over 5568.63 d, white noise 1055 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.48. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 2.684327 d | 827.2 | 0.311 | 46.28 | 255 | residue |
+| 1.342164 d | 437.6 | 0.299 | 34.03 | 501 | residue (odd/even depths differ by 31.7σ (848 and 38 ppm): an eclipsing binary at 2.6843 d?) |
+| 5.368657 d | 850.7 | 0.297 | 33.32 | 130 | residue (odd/even depths differ by 4.5σ (964 and 735 ppm): an eclipsing binary at 10.7373 d?) |
+| 8.052996 d | 947.5 | 0.262 | 28.67 | 84 | residue |
+| 0.8947756 d | 323.1 | 0.263 | 28.64 | 760 | residue |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

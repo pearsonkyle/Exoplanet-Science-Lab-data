@@ -1,6 +1,6 @@
 # KOI-217
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 271354351 | 7 | 2 min | 127,478 | 2459391 to 2460559 |
 | Kepler | kplr009595827 | 24 | 29 min, 59 s | 701,933 | 2454965 to 2456391 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 7 sectors; 5-95 % range 37.2 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: 7.725 d in 1 of 10 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
+
 ## KOI-217 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 48 | folded (SNR 27.9) | — | 0.14218 +0.00271 −0.00331 | 89.41 +0.40 −0.56 | 0.121 +0.113 −0.084 | 11.74 +0.23 −0.25 | 2.880 +0.054 −0.049 | 20216 +777 −930 | ok, 48 windows |
-| Kepler | 281 | 280 | 0.504 | 0.13328 +0.00039 −0.00041 | 88.82 +0.15 −0.13 | 0.239 +0.024 −0.028 | 11.59 +0.06 −0.06 | 2.857 +0.004 −0.004 | 17765 +104 −108 | ok, 280 windows |
+| TESS | 48 | folded (SNR 27.9) | — | 0.14172 +0.00309 −0.00311 | 89.34 +0.43 −0.70 | 0.134 +0.136 −0.086 | 11.63 +0.29 −0.30 | 2.899 +0.056 −0.056 | 20086 +886 −871 | ok, 48 windows |
+| Kepler | 281 | 280 | 0.504 | 0.13333 +0.00041 −0.00040 | 88.80 +0.13 −0.13 | 0.242 +0.024 −0.025 | 11.58 +0.06 −0.06 | 2.857 +0.004 −0.004 | 17777 +110 −107 | ok, 280 windows |
 
 TESS: too shallow to time transit by transit; all 52 transits folded at one period: T0 2459976.63736 ± 0.00218, P 3.9050695 ± 0.0000252 d, 20500 ppm in the fold.
 
@@ -25,6 +31,8 @@ Kepler fit: Short cadence binned to 300 s in 117 windows (the model integrates o
 Strongest period in the O − C: 1186.4 d, half-amplitude 0.3102 ± 0.044 min (a sinusoid: the real curve of a resonant pair is not one), false-alarm probability 0.0000419 (near the sampling: an alias is possible).
 
 ![O − C of KOI-217 b](figures/KOI-217_b_oc.svg)
+
+**Velocities:** no velocities.
 
 ![KOI-217 b folded, TESS](figures/KOI-217_b_tess_fold.svg)
 
@@ -57,4 +65,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 35.14564 d | 1522 | 0.261 | 17.9 | 13 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** KOI-217 b subtracted; 827,269 points over 5594.69 d, white noise 1631 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.28. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.904608 d | 859.7 | 0.681 | 38.48 | 162 | residue (inconsistent depths: χ²/dof 1.6; odd/even transits offset by 2.8 min (5.4σ): an eccentric eclipsing binary at 7.8092 d?) |
+| 7.809157 d | 834 | 0.787 | 28.42 | 83 | residue |
+| 1.952412 d | 472.2 | 0.612 | 28.4 | 324 | residue (inconsistent depths: χ²/dof 1.3; odd/even depths differ by 24.8σ (68 and 891 ppm): an eclipsing binary at 3.9048 d?) |
+| 11.71345 d | 904.9 | 0.902 | 27.08 | 55 | residue (odd/even depths differ by 3.1σ (813 and 1020 ppm): an eclipsing binary at 23.4269 d?) |
+| 19.52349 d | 1192 | 0.69 | 24.4 | 33 | threshold (odd/even depths differ by 4.3σ (1048 and 1470 ppm): an eclipsing binary at 39.0470 d?; odd/even transits offset by -10.6 min (7.4σ): an eccentric eclipsing binary at 39.0470 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

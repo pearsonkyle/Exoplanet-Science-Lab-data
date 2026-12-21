@@ -1,6 +1,6 @@
 # Kepler-464
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 27239696 | 11 | 30 min, 10 min, 3 min, 2 min | 95,116 | 2458683 to 2460559 |
 | Kepler | kplr011250587 | 29 | 29 min, 59 s | 772,269 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 3.385 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 16.58 mmag (an upper bound).
 
 ## Kepler-464 b
 
@@ -28,7 +34,7 @@ Period change (not significant): 540.9 ± 1220 ms/yr (ΔBIC 4.817).
 
 ![O − C of Kepler-464 b](figures/Kepler-464_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (32 velocities: Gaia RVS, 32): the sets are too coarse for this planet: K < 3181 m/s, mass < 35.11 M Jup (95%), e held.
 
 ![Kepler-464 b folded, Kepler](figures/Kepler-464_b_kepler_fold.svg)
 
@@ -59,4 +65,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.091024 d | 8.686 | 2.83 | 6.008 | 1166 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-464 b subtracted; 865,195 points over 5605.67 d, white noise 457.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.86. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 84.75036 d | 39.95 | 9.36 | 6.08 | 19 | alias |
+| 46.54085 d | 64.01 | 2.07 | 6.048 | 33 | candidate |
+| 72.9023 d | 72.23 | 2.61 | 6.025 | 21 | candidate |
+| 44.73973 d | 38.17 | 6.16 | 6.001 | 34 | alias |
+| 45.94357 d | 54.76 | 2.43 | 5.589 | 33 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-6
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 27916356 | 9 | 30 min, 2 min, 3 min | 122,437 | 2458683 to 2460395 |
 | Kepler | kplr010874614 | 29 | 29 min, 59 s | 1,031,844 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 6 sectors; 5-95 % range 5.248 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-6 b
 
@@ -67,4 +73,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 32.34748 d | 92.85 | 5.04 | 11.99 | 32 | threshold (inconsistent depths: χ²/dof 8.7; secondary eclipse at phase 0.700, 88% of the transit's depth (SNR 10.6): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-6 b subtracted; 1,151,473 points over 5441.2 d, white noise 619.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.17. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.234697 d | 43.05 | 5.98 | 19.45 | 382 | residue (inconsistent depths: χ²/dof 6.1) |
+| 6.46928 d | 40.04 | 6.95 | 14.1 | 195 | residue (inconsistent depths: χ²/dof 5.6; odd/even depths differ by 3.4σ; odd/even depths differ by 3.4σ (31 and 50 ppm): an eclipsing binary at 12.9386 d?; secondary eclipse at phase 0.500, 97% of the transit's depth (SNR 13.5): a companion that bright is a star (eclipsing binary)) |
+| 12.93868 d | 49.21 | 7.13 | 12.42 | 99 | residue (inconsistent depths: χ²/dof 6.8; secondary eclipse at phase 0.249, 81% of the transit's depth (SNR 9.8): a companion that bright is a star (eclipsing binary)) |
+| 32.34715 d | 93.68 | 5.04 | 12.22 | 38 | threshold (inconsistent depths: χ²/dof 8.7; secondary eclipse at phase 0.701, 85% of the transit's depth (SNR 10.5): a companion that bright is a star (eclipsing binary)) |
+| 42.05077 d | 78.88 | 7.04 | 11.24 | 32 | alias (inconsistent depths: χ²/dof 5.8; secondary eclipse at phase 0.769, 68% of the transit's depth (SNR 7.3): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

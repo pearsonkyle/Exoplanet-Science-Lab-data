@@ -1,6 +1,6 @@
 # Kepler-505
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158631520 | 9 | 10 min, 2 min | 113,184 | 2459391 to 2460559 |
 | Kepler | kplr007021681 | 37 | 29 min, 59 s | 1,375,470 | 2454965 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 1.094 d in 3 of 6 sectors; 5-95 % range 27.3 ppt. ZTF r: no period in 1 seasons, rms beyond its errors 9.767 mmag (an upper bound). Rotation period: **1.094 d** (TESS).
 
 ## Kepler-505 b
 
@@ -63,4 +69,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 13.60321 d | 121.6 | 2.8 | 7.299 | 90 | threshold |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-505 b subtracted; 1,485,265 points over 5594.69 d, white noise 1760 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.36. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 0.5490055 d | 33.51 | 1.65 | 7.182 | 2611 | variability (inconsistent depths: χ²/dof 1.2) |
+| 2.196229 d | 44.69 | 2.6 | 6.074 | 648 | candidate (one transit deviates (epoch 476, 10.0σ; another planet's transit or a gap's edge?)) |
+| 21.42084 d | 230.9 | 0.816 | 5.44 | 53 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 40, 17.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.2σ) |
+| 3.290791 d | 58.91 | 1.49 | 4.947 | 444 | alias (one transit deviates (epoch 266, 15.8σ; another planet's transit or a gap's edge?)) |
+| 1.096258 d | 28.94 | 2.07 | 4.921 | 1322 | alias (inconsistent depths: χ²/dof 1.3) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

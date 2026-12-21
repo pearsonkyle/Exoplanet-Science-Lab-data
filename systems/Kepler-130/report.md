@@ -1,6 +1,6 @@
 # Kepler-130
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 121603794 | 9 | 30 min, 2 min | 146,976 | 2458683 to 2460533 |
 | Kepler | kplr005088536 | 29 | 29 min, 59 s | 844,981 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 5.65 d in 1 of 8 sectors (not reliable); 5-95 % range 2.707 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-130 b
 
@@ -101,4 +107,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 73.44739 d | 70.23 | 2.59 | 8.616 | 18 | threshold (single event: one transit carries 87% of the SNR²; inconsistent depths: χ²/dof 30.6; odd/even depths differ by 4.4σ; odd/even depths differ by 4.4σ (35 and 106 ppm): an eclipsing binary at 146.8948 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-130 b, Kepler-130 c, Kepler-130 d subtracted; 988,345 points over 5579.6 d, white noise 298.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.23. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 89.15672 d | 41.97 | 7.37 | 8.342 | 17 | residue (single event: one transit carries 58% of the SNR²; inconsistent depths: χ²/dof 13.5; odd/even depths differ by 5.4σ; odd/even depths differ by 5.2σ (75 and 21 ppm): an eclipsing binary at 178.3134 d?) |
+| 75.58177 d | 38.92 | 5.92 | 7.424 | 19 | alias (inconsistent depths: χ²/dof 6.4) |
+| 55.00541 d | 21.78 | 10.6 | 7.172 | 27 | residue |
+| 44.51263 d | 25.55 | 7.29 | 7.145 | 32 | candidate (inconsistent depths: χ²/dof 3.3) |
+| 99.58107 d | 36.41 | 7.07 | 6.805 | 16 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

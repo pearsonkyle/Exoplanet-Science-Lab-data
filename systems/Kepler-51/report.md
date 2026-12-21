@@ -1,6 +1,6 @@
 # Kepler-51
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 27846348 | 9 | 2 min | 154,288 | 2458683 to 2460584 |
 | Kepler | kplr011773022 | 27 | 29 min, 59 s | 680,364 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 23.16 ppt. ZTF: none (south of its sky, or too bright).
+
 ## Kepler-51 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 4 | not recovered (fold SNR 5.65) | — | — | — | — | — | — | — | not run |
+| TESS | 4 | not recovered (fold SNR 5.73) | — | — | — | — | — | — | — | not run |
 | Kepler | 28 | 28 | 2.37 | 0.07252 +0.00044 −0.00040 | 89.88 +0.09 −0.11 | 0.124 +0.111 −0.090 | 61.60 +0.52 −1.19 | 5.774 +0.026 −0.025 | 5260 +63 −58 | ok, 28 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.65; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 5.73; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 10 windows (the model integrates over the longer exposure).
 
@@ -26,6 +32,8 @@ Strongest period in the O − C: 808.19 d, half-amplitude 7.029 ± 0.637 min (a 
 
 ![O − C of Kepler-51 b](figures/Kepler-51_b_oc.svg)
 
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 2.407 +0.034 −0.061 g/cm³, every a/R★ from it): Rp/R★ 0.07244 +0.00032 −0.00028, i 89.91 +0.05 −0.06°, b 0.101 +0.070 −0.059, a/R★ 63.78 +0.30 −0.54. Kepler-51 c: a grazing transit; its Rp/R★ is a lower limit.
+
 **Velocities:** no velocities.
 
 ![Kepler-51 b folded, Kepler](figures/Kepler-51_b_kepler_fold.svg)
@@ -34,16 +42,18 @@ Strongest period in the O − C: 808.19 d, half-amplitude 7.029 ± 0.637 min (a 
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 2 | not recovered (fold SNR 3.69) | — | — | — | — | — | — | — | not run |
-| Kepler | 13 | folded (SNR 22) | — | 0.05268 +0.01106 −0.00514 | 89.42 +0.03 −0.04 | 0.962 +0.020 −0.012 | 96.06 +4.22 −5.01 | 2.888 +0.109 −0.101 | 2775 +1287 −515 | ok, 12 windows |
+| TESS | 2 | not recovered (fold SNR 3.68) | — | — | — | — | — | — | — | not run |
+| Kepler | 13 | folded (SNR 22) | — | 0.05541 +0.01578 −0.00740 | 89.42 +0.04 −0.04 | 0.967 +0.026 −0.014 | 96.33 +5.11 −4.98 | 2.839 +0.124 −0.110 | 3070 +1998 −765 | ok, 13 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.69; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.68; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 17 transits folded at one period: T0 2455725.53177 ± 0.00158, P 85.3165415 ± 0.000319 d, 1430 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 17 transits folded at one period: T0 2455725.53177 ± 0.00158, P 85.3165415 ± 0.000319 d, 1420 ppm in the fold.
 
 Kepler fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 2.407 +0.034 −0.061 g/cm³, every a/R★ from it): Rp/R★ 0.05128 +0.00584 −0.00372, i 89.43 +0.01 −0.01°, b 0.962 +0.011 −0.008, a/R★ 97.47 +0.46 −0.83. Kepler-51 c: a grazing transit; its Rp/R★ is a lower limit.
 
 **Velocities:** no velocities.
 
@@ -67,6 +77,8 @@ Period change (not significant): -74730 ± 42100 ms/yr (ΔBIC -144.4).
 ![O − C of Kepler-51 d](figures/Kepler-51_d_oc.svg)
 
 **Kepler and TESS in one fit** (Kepler 10 transits, TESS 2 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.09914 +0.00073 −0.00062, i 89.93 +0.05 −0.05°, P 130.17745428 d (+1.2e-4 −1.2e-4), converged. Each mission alone: Kepler 0.0990942 ± 0.000637, TESS 0.104028 ± 0.00514 (0.95σ apart).
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 2.407 +0.034 −0.061 g/cm³, every a/R★ from it): Rp/R★ 0.09876 +0.00042 −0.00038, i 89.97 +0.02 −0.04°, b 0.076 +0.081 −0.052, a/R★ 129.18 +0.61 −1.10. Kepler-51 c: a grazing transit; its Rp/R★ is a lower limit.
 
 **Velocities:** no velocities.
 
@@ -105,4 +117,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 98.17587 d | 286.4 | 7.3 | 7.618 | 14 | alias (inconsistent depths: χ²/dof 7.6) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-51 b, Kepler-51 c, Kepler-51 d subtracted; 832,272 points over 5619.82 d, white noise 1573 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.2. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 86.98988 d | 445.6 | 3.08 | 9.016 | 16 | residue (single event: one transit carries 53% of the SNR²; inconsistent depths: χ²/dof 17.9) |
+| 93.01168 d | 414.1 | 3.83 | 8.983 | 15 | residue (inconsistent depths: χ²/dof 13.9) |
+| 97.40526 d | 506 | 1.94 | 7.99 | 13 | alias (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 13, 12.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.5σ; odd/even depths differ by 5.5σ (895 and 204 ppm): an eclipsing binary at 194.8105 d?) |
+| 65.8589 d | 311.7 | 3.32 | 7.81 | 23 | threshold (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 20, 9.4σ; another planet's transit or a gap's edge?)) |
+| 49.08151 d | 220.2 | 5.31 | 7.525 | 32 | alias (inconsistent depths: χ²/dof 5.0) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-1104
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 27186509 | 12 | 30 min, 2 min, 3 min | 172,935 | 2458683 to 2460584 |
 | Kepler | kplr011460462 | 28 | 29 min, 59 s | 772,668 | 2454954 to 2456391 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 8.544 d in 2 of 9 sectors (not reliable); 5-95 % range 4.558 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 12.62 mmag (an upper bound).
+
 ## Kepler-1104 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 57 | not recovered (fold SNR 2.85) | — | — | — | — | — | — | — | not run |
-| Kepler | 248 | folded (SNR 21.3) | — | 0.00961 +0.00045 −0.00047 | 84.71 +0.66 −0.58 | 0.886 +0.022 −0.028 | 9.61 +1.03 −0.77 | 1.930 +0.092 −0.055 | 92 +9 −9 | ok, not converged, 101 windows |
+| Kepler | 248 | folded (SNR 21.3) | — | 0.00944 +0.00044 −0.00048 | 84.44 +0.26 −0.29 | 0.896 +0.012 −0.015 | 9.24 +0.34 −0.36 | 1.948 +0.086 −0.075 | 89 +9 −9 | ok, 124 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.85; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 264 transits folded at one period: T0 2455672.32916 ± 0.00164, P 5.0372885 ± 0.0000199 d, 72 ppm in the fold.
 
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+Kepler fit: 124 of 247 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (33 velocities: Gaia RVS, 33): the sets are too coarse for this planet: K < 4503 m/s, mass < 46.42 M Jup (95%), e held.
 
 ![Kepler-1104 b folded, Kepler](figures/Kepler-1104_b_kepler_fold.svg)
 
@@ -46,11 +54,23 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 1.439057 d | 5.375 | 13.3 | 6.208 | 869 | candidate |
-| 32.56083 d | 39.21 | 4.42 | 5.995 | 37 | candidate |
-| 1.411024 d | 5.691 | 10.6 | 5.904 | 886 | alias |
-| 4.468072 d | 12.59 | 5.94 | 5.697 | 273 | alias |
-| 2.878851 d | 11.63 | 3.63 | 5.595 | 428 | candidate |
+| 32.56083 d | 39.29 | 4.42 | 5.927 | 37 | candidate |
+| 1.439477 d | 7.937 | 4.55 | 5.845 | 862 | alias |
+| 4.468092 d | 12.46 | 6.07 | 5.681 | 273 | alias |
+| 1.080307 d | 6.811 | 4.15 | 5.595 | 1142 | alias |
+| 2.878851 d | 11.63 | 3.63 | 5.595 | 428 | variability |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1104 b subtracted; 941,869 points over 5630.8 d, white noise 349.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.84. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 97.14759 d | 103.5 | 1.75 | 6.899 | 15 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 10, 8.3σ; another planet's transit or a gap's edge?)) |
+| 46.07854 d | 71.59 | 1.02 | 5.635 | 18 | alias (single event: one transit carries 74% of the SNR²; one transit deviates (epoch 21, 9.8σ; another planet's transit or a gap's edge?)) |
+| 29.55454 d | 50.08 | 1.38 | 5.44 | 43 | alias |
+| 56.72337 d | 52.4 | 1.89 | 4.634 | 26 | alias |
+| 35.86545 d | 35.81 | 2.1 | 4.531 | 47 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

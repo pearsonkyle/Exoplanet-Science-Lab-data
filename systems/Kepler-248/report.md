@@ -1,6 +1,6 @@
 # Kepler-248
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 275493574 | 2 | 2 min | 36,398 | 2460507 to 2460559 |
 | Kepler | kplr007825899 | 29 | 29 min, 59 s | 862,297 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 2 sectors; 5-95 % range 27.64 ppt. ZTF g: no period in 1 seasons, rms beyond its errors 1.195 mmag (an upper bound). ZTF r: no period in 2 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-248 b
 
@@ -27,6 +33,8 @@ No period stands out in the O − C.
 Period change (not significant): 660.3 ± 1400 ms/yr (ΔBIC 4.767).
 
 ![O − C of Kepler-248 b](figures/Kepler-248_b_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.351 +0.085 −0.130 g/cm³, every a/R★ from it): Rp/R★ 0.03324 +0.00076 −0.00076, i 89.51 +0.35 −0.38°, b 0.147 +0.110 −0.103, a/R★ 17.04 +0.20 −0.32.
 
 **Velocities:** no velocities.
 
@@ -50,6 +58,8 @@ No period stands out in the O − C.
 Period change (not significant): -2082 ± 2520 ms/yr (ΔBIC 3.474).
 
 ![O − C of Kepler-248 c](figures/Kepler-248_c_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.351 +0.085 −0.130 g/cm³, every a/R★ from it): Rp/R★ 0.04524 +0.00051 −0.00052, i 89.76 +0.16 −0.20°, b 0.132 +0.108 −0.090, a/R★ 32.00 +0.38 −0.60.
 
 **Velocities:** no velocities.
 
@@ -82,4 +92,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.200586 d | 54.98 | 1.34 | 5.824 | 877 | alias (one transit deviates (epoch 459, -6.0σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-248 b, Kepler-248 c subtracted; 896,767 points over 5594.69 d, white noise 446 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.09. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 28.86697 d | 218.4 | 4.2 | 8.531 | 44 | threshold |
+| 77.38334 d | 489.7 | 1.85 | 7.005 | 14 | candidate (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 12, 9.6σ; another planet's transit or a gap's edge?)) |
+| 60.76195 d | 460.1 | 1.79 | 6.901 | 17 | candidate (single event: one transit carries 82% of the SNR²; one transit deviates (epoch 15, 9.9σ; another planet's transit or a gap's edge?)) |
+| 45.36851 d | 312.4 | 2.07 | 6.765 | 29 | candidate |
+| 34.15398 d | 315 | 1.41 | 6.668 | 38 | alias (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 28, 10.1σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

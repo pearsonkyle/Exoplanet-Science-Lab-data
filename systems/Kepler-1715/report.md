@@ -1,6 +1,6 @@
 # Kepler-1715
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 138431008 | 10 | 30 min, 2 min, 10 min | 103,911 | 2458683 to 2460559 |
 | Kepler | kplr006291837 | 40 | 29 min, 59 s | 1,414,694 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 3.167 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 3.882 mmag (an upper bound).
 
 ## Kepler-1715 b
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 3.922728 d | 13.56 | 12 | 5.876 | 326 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1715 b subtracted; 1,513,719 points over 5605.67 d, white noise 375 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.16. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 1.976959 d | 13.13 | 4.59 | 6.071 | 774 | alias |
+| 59.27284 d | 79.48 | 3.18 | 6.029 | 26 | candidate |
+| 6.048599 d | 31.73 | 1.3 | 5.961 | 234 | candidate |
+| 26.60369 d | 58.04 | 1.88 | 5.805 | 57 | alias (single event: one transit carries 59% of the SNR²; one transit deviates (epoch 30, 9.4σ; another planet's transit or a gap's edge?)) |
+| 11.8616 d | 25.42 | 8.3 | 5.775 | 131 | residue (one transit deviates (epoch 58, -3.1σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

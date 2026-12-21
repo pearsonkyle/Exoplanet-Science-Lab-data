@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-15",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-21",
  "host": "Kepler-279",
  "tic": 158428960,
  "star": {
@@ -91,8 +91,8 @@
     "parts": 9,
     "points": 97405,
     "bytes": 859762,
-    "from": 2458683.3639138807,
-    "to": 2460559.2475389536
+    "from": 2458683.363914,
+    "to": 2460559.247539
    }
   },
   {
@@ -257,11 +257,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 26,
+    "parts": 16,
     "points": 744986,
     "bytes": 6038572,
-    "from": 2454964.512671476,
-    "to": 2456424.01158719
+    "from": 2454964.512671,
+    "to": 2456424.011587
    }
   }
  ],
@@ -394,6 +394,65 @@
     },
     "ambiguous": 0
    },
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 4,
+    "converged": false,
+    "windows": 14,
+    "rprs": {
+     "value": 0.01922804,
+     "lo": 0.01871234,
+     "hi": 0.01961204
+    },
+    "inc": {
+     "value": 88.9191,
+     "lo": 88.411,
+     "hi": 89.3626
+    },
+    "b": {
+     "value": 0.26627,
+     "lo": 0.16073,
+     "hi": 0.38502
+    },
+    "ars": {
+     "value": 14.1476,
+     "lo": 13.8924,
+     "hi": 14.418
+    },
+    "t14_h": {
+     "value": 6.506,
+     "lo": 6.37723,
+     "hi": 6.6497
+    },
+    "depth_ppm": {
+     "value": 369.718,
+     "lo": 350.152,
+     "hi": 384.632
+    },
+    "per": {
+     "value": 12.309698647,
+     "lo": 12.309589869,
+     "hi": 12.309745776
+    },
+    "t0": {
+     "value": 2455672.33811,
+     "lo": 2455672.33577,
+     "hi": 2455672.34074
+    },
+    "rho_star": {
+     "value": 0.3535,
+     "lo": 0.3347,
+     "hi": 0.3742
+    },
+    "warnings": [
+     "Kepler-279 e: a grazing transit; its Rp/R★ is a lower limit.",
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "Kepler-279 b and Kepler-279 c alone give stellar densities 3.4σ apart (0.356 and 0.516 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 b and Kepler-279 e alone give stellar densities 3.4σ apart (0.356 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 c and Kepler-279 e alone give stellar densities 5.4σ apart (0.516 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 d and Kepler-279 e alone give stellar densities 3.4σ apart (0.560 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
    "baseline": {
     "n": 55,
     "span_years": 3.943,
@@ -417,9 +476,62 @@
     "q_star_lower95": null
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 18,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 18,
+      "rms": 12600,
+      "jitter": 4020
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 2860,
+     "lo": 916.9,
+     "hi": 5987,
+     "upper95": 8263
+    },
+    "mplanet": {
+     "value": 35.64,
+     "lo": 11.32,
+     "hi": 76.34,
+     "upper95": 106.1
+    },
+    "mplanet_earth": {
+     "value": 11330,
+     "lo": 3598,
+     "hi": 24260,
+     "upper95": 33740
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.019842,
+     "lo": 0.019396,
+     "hi": 0.020365
+    },
+    "inc": {
+     "value": 89.56,
+     "lo": 89.09,
+     "hi": 89.85
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 13.15467689,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 25 windows (the model integrates over the longer exposure).",
+     "14 of 55 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 106 M Jup at 95%."
     ]
    }
   },
@@ -551,6 +663,65 @@
     },
     "ambiguous": 0
    },
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 4,
+    "converged": false,
+    "windows": 9,
+    "rprs": {
+     "value": 0.02524753,
+     "lo": 0.02482644,
+     "hi": 0.02561791
+    },
+    "inc": {
+     "value": 89.1236,
+     "lo": 89.0223,
+     "hi": 89.2274
+    },
+    "b": {
+     "value": 0.43767,
+     "lo": 0.38989,
+     "hi": 0.49157
+    },
+    "ars": {
+     "value": 28.7905,
+     "lo": 28.271,
+     "hi": 29.3409
+    },
+    "t14_h": {
+     "value": 8.72472,
+     "lo": 8.54643,
+     "hi": 8.98571
+    },
+    "depth_ppm": {
+     "value": 637.438,
+     "lo": 616.352,
+     "hi": 656.277
+    },
+    "per": {
+     "value": 35.734916302,
+     "lo": 35.734709279,
+     "hi": 35.735104102
+    },
+    "t0": {
+     "value": 2455663.08266,
+     "lo": 2455663.07911,
+     "hi": 2455663.08506
+    },
+    "rho_star": {
+     "value": 0.3535,
+     "lo": 0.3347,
+     "hi": 0.3742
+    },
+    "warnings": [
+     "Kepler-279 e: a grazing transit; its Rp/R★ is a lower limit.",
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "Kepler-279 b and Kepler-279 c alone give stellar densities 3.4σ apart (0.356 and 0.516 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 b and Kepler-279 e alone give stellar densities 3.4σ apart (0.356 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 c and Kepler-279 e alone give stellar densities 5.4σ apart (0.516 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 d and Kepler-279 e alone give stellar densities 3.4σ apart (0.560 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
    "baseline": {
     "n": 27,
     "span_years": 3.914,
@@ -574,9 +745,62 @@
     "q_star_lower95": null
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 19,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 19,
+      "rms": 12200,
+      "jitter": 4330
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 1983,
+     "lo": 575.5,
+     "hi": 4290,
+     "upper95": 7129
+    },
+    "mplanet": {
+     "value": 36.56,
+     "lo": 10.58,
+     "hi": 81.15,
+     "upper95": 133.9
+    },
+    "mplanet_earth": {
+     "value": 11620,
+     "lo": 3362,
+     "hi": 25790,
+     "upper95": 42570
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.02482,
+     "lo": 0.024287,
+     "hi": 0.02538
+    },
+    "inc": {
+     "value": 89.72,
+     "lo": 89.5,
+     "hi": 89.9
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.155,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 13 windows (the model integrates over the longer exposure).",
+     "9 of 27 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 134 M Jup at 95%."
     ]
    }
   },
@@ -708,6 +932,65 @@
     },
     "ambiguous": 0
    },
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 4,
+    "converged": false,
+    "windows": 8,
+    "rprs": {
+     "value": 0.02648537,
+     "lo": 0.02600166,
+     "hi": 0.0269358
+    },
+    "inc": {
+     "value": 88.9544,
+     "lo": 88.8972,
+     "hi": 88.9988
+    },
+    "b": {
+     "value": 0.70177,
+     "lo": 0.6786,
+     "hi": 0.71978
+    },
+    "ars": {
+     "value": 38.1068,
+     "lo": 37.4194,
+     "hi": 38.8355
+    },
+    "t14_h": {
+     "value": 8.14401,
+     "lo": 8.0288,
+     "hi": 8.30715
+    },
+    "depth_ppm": {
+     "value": 701.475,
+     "lo": 676.086,
+     "hi": 725.537
+    },
+    "per": {
+     "value": 54.415748748,
+     "lo": 54.41542058,
+     "hi": 54.416070559
+    },
+    "t0": {
+     "value": 2455689.21277,
+     "lo": 2455689.20796,
+     "hi": 2455689.21573
+    },
+    "rho_star": {
+     "value": 0.3535,
+     "lo": 0.3347,
+     "hi": 0.3742
+    },
+    "warnings": [
+     "Kepler-279 e: a grazing transit; its Rp/R★ is a lower limit.",
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "Kepler-279 b and Kepler-279 c alone give stellar densities 3.4σ apart (0.356 and 0.516 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 b and Kepler-279 e alone give stellar densities 3.4σ apart (0.356 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 c and Kepler-279 e alone give stellar densities 5.4σ apart (0.516 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 d and Kepler-279 e alone give stellar densities 3.4σ apart (0.560 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
    "baseline": {
     "n": 16,
     "span_years": 3.873,
@@ -731,9 +1014,62 @@
     "q_star_lower95": null
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 18,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 18,
+      "rms": 11800,
+      "jitter": 3770
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 3665,
+     "lo": 1184,
+     "hi": 7978,
+     "upper95": 11080
+    },
+    "mplanet": {
+     "value": 82.31,
+     "lo": 25.79,
+     "hi": 191.1,
+     "upper95": 269.2
+    },
+    "mplanet_earth": {
+     "value": 26160,
+     "lo": 8198,
+     "hi": 60740,
+     "upper95": 85560
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.025533,
+     "lo": 0.024941,
+     "hi": 0.026179
+    },
+    "inc": {
+     "value": 89.27,
+     "lo": 89.17,
+     "hi": 89.38
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.118,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 7 windows (the model integrates over the longer exposure).",
+     "8 of 16 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 269 M Jup at 95%."
     ]
    }
   },
@@ -861,6 +1197,65 @@
     },
     "ambiguous": 0
    },
+   "system_fit": {
+    "mission": "Kepler",
+    "planets": 4,
+    "converged": false,
+    "windows": 4,
+    "rprs": {
+     "value": 0.06113148,
+     "lo": 0.0598602,
+     "hi": 0.0633205
+    },
+    "inc": {
+     "value": 89.0039,
+     "lo": 88.9913,
+     "hi": 89.0217
+    },
+    "b": {
+     "value": 0.98313,
+     "lo": 0.97802,
+     "hi": 0.98815
+    },
+    "ars": {
+     "value": 56.6054,
+     "lo": 55.5857,
+     "hi": 57.6893
+    },
+    "t14_h": {
+     "value": 5.28319,
+     "lo": 5.16047,
+     "hi": 5.51057
+    },
+    "depth_ppm": {
+     "value": 3737.06,
+     "lo": 3583.24,
+     "hi": 4009.49
+    },
+    "per": {
+     "value": 98.520092529,
+     "lo": 98.518291664,
+     "hi": 98.521282587
+    },
+    "t0": {
+     "value": 2455641.11668,
+     "lo": 2455641.10776,
+     "hi": 2455641.12883
+    },
+    "rho_star": {
+     "value": 0.3535,
+     "lo": 0.3347,
+     "hi": 0.3742
+    },
+    "warnings": [
+     "Kepler-279 e: a grazing transit; its Rp/R★ is a lower limit.",
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate.",
+     "Kepler-279 b and Kepler-279 c alone give stellar densities 3.4σ apart (0.356 and 0.516 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 b and Kepler-279 e alone give stellar densities 3.4σ apart (0.356 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 c and Kepler-279 e alone give stellar densities 5.4σ apart (0.516 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star.",
+     "Kepler-279 d and Kepler-279 e alone give stellar densities 3.4σ apart (0.560 and 0.259 g/cm³): one of them may be eccentric, or not orbit this star."
+    ]
+   },
    "baseline": {
     "n": 8,
     "span_years": 3.231,
@@ -884,9 +1279,63 @@
     "q_star_lower95": null
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 19,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 19,
+      "rms": 12100,
+      "jitter": 3340
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 1031,
+     "lo": 291.6,
+     "hi": 2509,
+     "upper95": 3473
+    },
+    "mplanet": {
+     "value": 23.06,
+     "lo": 6.32,
+     "hi": 57.3,
+     "upper95": 82.4
+    },
+    "mplanet_earth": {
+     "value": 7329,
+     "lo": 2009,
+     "hi": 18210,
+     "upper95": 26190
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.061336,
+     "lo": 0.060047,
+     "hi": 0.063818
+    },
+    "inc": {
+     "value": 88.99,
+     "lo": 88.95,
+     "hi": 89.02
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.1761957,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 4 windows (the model integrates over the longer exposure).",
+     "4 of 8 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.9σ): the mass is an upper limit, 82.4 M Jup at 95%.",
+     "A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit."
     ]
    }
   }
@@ -1141,6 +1590,133 @@
      "per": 20,
      "depth_7_1": 0.00013306935374526304,
      "depth_flag": 0.0000749686499973313
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 821883,
+   "span_days": 5591.77,
+   "white_ppm": 715.8,
+   "floor_snr": 4.09,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 578762,
+   "subtracted": [
+    "Kepler-279 b",
+    "Kepler-279 c",
+    "Kepler-279 d",
+    "Kepler-279 e"
+   ],
+   "strongest": [
+    {
+     "per": 74.76248,
+     "depth_ppm": 256.6,
+     "dur_h": 6.28,
+     "snr": 6.682,
+     "transits": 17,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 25.05582,
+     "depth_ppm": 101.2,
+     "dur_h": 12.6,
+     "snr": 6.47,
+     "transits": 52,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 1.992455,
+     "depth_ppm": 36.37,
+     "dur_h": 6.45,
+     "snr": 6.154,
+     "transits": 665,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 1.2"
+    },
+    {
+     "per": 5.976774,
+     "depth_ppm": 50.85,
+     "dur_h": 9.23,
+     "snr": 5.86,
+     "transits": 224,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 1.4"
+    },
+    {
+     "per": 2.942252,
+     "depth_ppm": 41.84,
+     "dur_h": 6.44,
+     "snr": 5.815,
+     "transits": 450,
+     "flag": "alias",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00003225415548835247,
+     "depth_flag": 0.00001817135520470562
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0000377855217088118,
+     "depth_flag": 0.000021287617864119322
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000045661517673009537,
+     "depth_flag": 0.00002572479868901946
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00005155479729996176,
+     "depth_flag": 0.000029044956225330568
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.000060555377513604,
+     "depth_flag": 0.000034115705641467046
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00006711606444013374,
+     "depth_flag": 0.000037811867290216194
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00007377501341161942,
+     "depth_flag": 0.00004156338783753207
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.0000792612014590212,
+     "depth_flag": 0.00004465419800508237
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00008330403691889245,
+     "depth_flag": 0.000046931851785291526
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00009505670043776132,
+     "depth_flag": 0.00005355307066916131
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00010857346978516111,
+     "depth_flag": 0.00006116815199164007
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.0001229815266672093,
+     "depth_flag": 0.00006928536713645596
     }
    ]
   }

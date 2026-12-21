@@ -1,6 +1,6 @@
 # KOI-12
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 169461816 | 7 | 2 min | 119,422 | 2458683 to 2460559 |
 | Kepler | kplr005812701 | 48 | 59 s | 1,923,066 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 7 sectors; 5-95 % range 2.535 ppt. ZTF: none (south of its sky, or too bright).
 
 ## KOI-12 b
 
@@ -28,7 +34,7 @@ Strongest period in the O − C: 1375.3 d, half-amplitude 1.022 ± 0.0859 min (a
 
 **Kepler and TESS in one fit** (Kepler 37 transits, TESS 9 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.09015 +0.00013 −0.00015, i 89.24 +0.03 −0.03°, P 17.855227627 d (+1.4e-6 −1.4e-6), converged. Each mission alone: Kepler 0.0902032 ± 0.000114, TESS 0.0910732 ± 0.000591 (1.45σ apart).
 
-**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the amplitude is not measured: K < 3906 m/s, mass < 66.28 M Jup (95%), e held. The catalogue: K 800 m/s, 1.1 M Jup, e 0.34.
+**Transits and velocities in one fit** (34 velocities: Gaia RVS, 34): the sets are too coarse for this planet: K < 3906 m/s, mass < 66.28 M Jup (95%), e held. The catalogue: K 800 m/s, 1.1 M Jup, e 0.34.
 
 **Long baseline:** 154 times over 15.3 yr (Kepler 74, literature 71, TESS 9): dP/dt 98.2 ± 91.1 ms/yr (ΔBIC 3.874). No flag.
 
@@ -65,4 +71,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.285304 d | 27.37 | 7.28 | 5.529 | 1040 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** KOI-12 b subtracted; 2,035,972 points over 5605.68 d, white noise 244.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.63. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 1.152426 d | 37.81 | 4.01 | 7.014 | 1298 | alias |
+| 18.4373 d | 106.4 | 8.51 | 6.522 | 82 | residue |
+| 1.317353 d | 35.98 | 4.18 | 6.331 | 1132 | alias |
+| 9.218402 d | 73.46 | 7.92 | 6.168 | 164 | alias (odd/even depths differ by 3.0σ; odd/even depths differ by 3.0σ (38 and 110 ppm): an eclipsing binary at 18.4368 d?) |
+| 1.285263 d | 33.27 | 4.15 | 5.92 | 1167 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

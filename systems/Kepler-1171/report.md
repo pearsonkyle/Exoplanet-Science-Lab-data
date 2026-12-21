@@ -1,6 +1,6 @@
 # Kepler-1171
 
-Built 2026-12-12 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,22 +9,30 @@ Built 2026-12-12 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 138888759 | 9 | 30 min, 2 min | 142,049 | 2458683 to 2460559 |
 | Kepler | kplr003458028 | 26 | 29 min, 59 s | 712,447 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 2.256 ppt. ZTF: none (south of its sky, or too bright).
+
 ## Kepler-1171 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 149 | part by part | — | 0.02447 +0.00125 −0.00128 | 84.54 +3.76 −4.88 | 0.176 +0.145 −0.121 | 1.78 +0.13 −0.08 | 6.644 +0.301 −0.483 | 599 +63 −61 | ok, 76 windows |
-| Kepler | 713 | folded (SNR 20.7) | — | 0.01228 +0.00092 −0.00086 | 81.80 +5.36 −6.08 | 0.466 +0.222 −0.287 | 3.18 +0.40 −0.45 | 3.109 +0.278 −0.212 | 151 +23 −20 | ok, 119 windows |
+| TESS | 149 | part by part | — | 0.01723 +0.00144 −0.00128 | 79.36 +2.00 −1.82 | 0.609 +0.073 −0.095 | 3.29 +0.17 −0.15 | 2.826 +0.123 −0.166 | 297 +52 −43 | ok, 76 windows |
+| Kepler | 713 | folded (SNR 20.7) | — | 0.01143 +0.00090 −0.00089 | 82.59 +4.44 −3.27 | 0.429 +0.158 −0.253 | 3.29 +0.15 −0.16 | 3.117 +0.223 −0.226 | 131 +21 −19 | ok, 119 windows |
 
 TESS: too shallow to time transit by transit; each part searched for its local period and phase: T0 2459433.50596 ± null, P 1.4424303 ± 0.000085 d, 186 ppm in the fold.
 
 Kepler: too shallow to time transit by transit; all 753 transits folded at one period: T0 2455688.36808 ± 0.00262, P 1.4425905 ± 0.00000889 d, 151 ppm in the fold.
 
-TESS fit: 76 of 151 windows fitted (one in 2), to keep the fit under 60000 points.
+TESS fit: 76 of 152 windows fitted (one in 2), to keep the fit under 60000 points.
 
-Kepler fit: 119 of 709 windows fitted (one in 6), to keep the fit under 60000 points.
+Kepler fit: 119 of 712 windows fitted (one in 6), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 2594 m/s, mass < 19.93 M Jup (95%), e held.
 
 ![Kepler-1171 b folded, TESS](figures/Kepler-1171_b_tess_fold.svg)
 
@@ -50,11 +58,23 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 2.269475 d | 201.1 | 12.7 | 41.21 | 463 | threshold (secondary eclipse at phase 0.349, 38% of the transit's depth (SNR 15.6): a companion that bright is a star (eclipsing binary)) |
-| 0.7565259 d | 128.3 | 8.29 | 36.89 | 1372 | threshold |
-| 4.538923 d | 201 | 12.8 | 29.5 | 233 | alias (secondary eclipse at phase 0.490, 95% of the transit's depth (SNR 27.7): a companion that bright is a star (eclipsing binary)) |
-| 1.513063 d | 130.3 | 8.27 | 26.56 | 691 | alias (secondary eclipse at phase 0.493, 97% of the transit's depth (SNR 25.5): a companion that bright is a star (eclipsing binary)) |
-| 6.808551 d | 198.7 | 13.5 | 24.34 | 153 | residue (secondary eclipse at phase 0.673, 95% of the transit's depth (SNR 23.0): a companion that bright is a star (eclipsing binary)) |
+| 2.269635 d | 237.1 | 6.85 | 36.11 | 460 | variability (secondary eclipse at phase 0.357, 65% of the transit's depth (SNR 23.5): a companion that bright is a star (eclipsing binary)) |
+| 0.7565259 d | 150.9 | 4.91 | 34.56 | 1366 | variability |
+| 4.539194 d | 227.9 | 8.59 | 27.41 | 232 | alias (secondary eclipse at phase 0.512, 94% of the transit's depth (SNR 25.4): a companion that bright is a star (eclipsing binary)) |
+| 1.513063 d | 146 | 6.03 | 25.92 | 689 | alias (secondary eclipse at phase 0.470, 93% of the transit's depth (SNR 24.0): a companion that bright is a star (eclipsing binary)) |
+| 6.808788 d | 221.6 | 9.82 | 23.24 | 153 | alias (secondary eclipse at phase 0.330, 98% of the transit's depth (SNR 22.6): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1171 b subtracted; 851,111 points over 5605.61 d, white noise 289.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.77. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 2.269637 d | 234.5 | 6.85 | 42.67 | 555 | variability (secondary eclipse at phase 0.357, 65% of the transit's depth (SNR 27.6): a companion that bright is a star (eclipsing binary)) |
+| 0.7565308 d | 151.2 | 4.91 | 41.06 | 1649 | variability |
+| 4.539155 d | 227.8 | 8.59 | 32.86 | 282 | alias (secondary eclipse at phase 0.512, 92% of the transit's depth (SNR 29.7): a companion that bright is a star (eclipsing binary)) |
+| 1.513052 d | 146.7 | 6.03 | 31.03 | 834 | alias (secondary eclipse at phase 0.470, 91% of the transit's depth (SNR 28.1): a companion that bright is a star (eclipsing binary)) |
+| 6.808661 d | 218 | 9.82 | 27.15 | 186 | alias (secondary eclipse at phase 0.671, 98% of the transit's depth (SNR 27.0): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 
