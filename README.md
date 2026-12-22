@@ -29,6 +29,16 @@ matrices, the JWST files of a test, and others. Each release's notes list every 
 cite; `SOURCES.json` lists every file with its SHA-256. In the app repository, `node tools/data/sources.mjs fetch`
 downloads them into place. A source unchanged since an earlier release keeps its assets there.
 
+## Required attribution
+
+Work that uses the results made by this project (`survey/`, `systems/`, `tess/`, `nbody/`) must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee
+
+The archive copies in the other folders are not ours: credit them as below.
+
 ## Credit
 
 For the release assets, see each release's notes. For the archive copies: the data belong to the observers and the teams that reduced them; these are copies kept so the community has them
@@ -53,4 +63,4 @@ in the NASA tables) and give each archive's acknowledgement:
   California Institute of Technology, under contract with the National Aeronautics and Space Administration under
   the Exoplanet Exploration Program."
 
-The licences are each archive's own; nothing here is relicensed.
+The archive copies keep each archive's own licence; none of them is relicensed.
