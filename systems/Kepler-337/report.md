@@ -1,6 +1,6 @@
 # Kepler-337
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,22 +9,30 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 159226052 | 10 | 30 min, 10 min, 2 min | 95,474 | 2458711 to 2460559 |
 | Kepler | kplr010136549 | 26 | 29 min, 59 s | 578,340 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 3.963 ppt. ZTF r: no period in 3 seasons, rms beyond its errors 10.54 mmag (an upper bound).
+
 ## Kepler-337 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 73 | not recovered (fold SNR 2.9) | — | — | — | — | — | — | — | not run |
-| Kepler | 388 | folded (SNR 30.9) | — | 0.00807 +0.00026 −0.00024 | 87.50 +1.61 −1.71 | 0.226 +0.144 −0.145 | 5.14 +0.16 −0.16 | 4.810 +0.149 −0.153 | 65 +4 −4 | ok, 129 windows |
+| TESS | 73 | not recovered (fold SNR 2.96) | — | — | — | — | — | — | — | not run |
+| Kepler | 388 | folded (SNR 31.4) | — | 0.00818 +0.00029 −0.00027 | 87.35 +1.76 −1.83 | 0.240 +0.159 −0.160 | 5.15 +0.16 −0.17 | 4.779 +0.147 −0.184 | 67 +5 −4 | ok, 129 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.9; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.96; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 412 transits folded at one period: T0 2455690.41370 ± 0.00414, P 3.2927662 ± 0.0000321 d, 66.6 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 416 transits folded at one period: T0 2455690.41370 ± 0.00414, P 3.2927662 ± 0.0000321 d, 67.7 ppm in the fold.
 
 Kepler fit: 129 of 387 windows fitted (one in 3), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.235 +0.028 −0.024 g/cm³, every a/R★ from it): Rp/R★ 0.00730 +0.00066 −0.00065, i 87.20 +1.88 −2.26°, b 0.249 +0.209 −0.166, a/R★ 5.12 +0.19 −0.18.
+
+**Transits and velocities in one fit** (36 velocities: Gaia RVS, 36): the sets are too coarse for this planet: K < 2207 m/s, mass < 17.2 M Jup (95%), e held.
 
 ![Kepler-337 b folded, Kepler](figures/Kepler-337_b_kepler_fold.svg)
 
@@ -32,10 +40,10 @@ Kepler fit: 129 of 387 windows fitted (one in 3), to keep the fit under 60000 po
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 28 | not recovered (fold SNR 2.44) | — | — | — | — | — | — | — | not run |
-| Kepler | 133 | folded (SNR 35.6) | — | 0.01147 +0.00027 −0.00024 | 86.67 +0.37 −0.33 | 0.615 +0.040 −0.049 | 10.60 +0.39 −0.38 | 5.608 +0.136 −0.083 | 132 +6 −5 | ok, 67 windows |
+| TESS | 28 | not recovered (fold SNR 2.37) | — | — | — | — | — | — | — | not run |
+| Kepler | 133 | folded (SNR 35.6) | — | 0.01148 +0.00026 −0.00026 | 86.68 +0.36 −0.35 | 0.614 +0.039 −0.050 | 10.58 +0.41 −0.38 | 5.642 +0.120 −0.103 | 132 +6 −6 | ok, 67 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.44; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.37; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 145 transits folded at one period: T0 2455692.79946 ± 0.005, P 9.6931421 ± 0.000114 d, 118 ppm in the fold.
 
@@ -43,7 +51,9 @@ Kepler fit: 67 of 133 windows fitted (one in 2), to keep the fit under 60000 poi
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.235 +0.028 −0.024 g/cm³, every a/R★ from it): Rp/R★ 0.01172 +0.00042 −0.00044, i 86.68 +0.41 −0.38°, b 0.608 +0.049 −0.057, a/R★ 10.52 +0.40 −0.37.
+
+**Transits and velocities in one fit** (36 velocities: Gaia RVS, 36): the sets are too coarse for this planet: K < 1903 m/s, mass < 21.3 M Jup (95%), e held.
 
 ![Kepler-337 c folded, Kepler](figures/Kepler-337_c_kepler_fold.svg)
 
@@ -74,4 +84,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 12.1488 d | 21.1 | 7.79 | 6.86 | 105 | alias (one transit deviates (epoch 105, 4.2σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-337 b, Kepler-337 c subtracted; 671,271 points over 5605.67 d, white noise 277.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 17.4. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 40.82366 d | 36.55 | 7.17 | 6.406 | 40 | alias |
+| 38.15994 d | 92.86 | 0.914 | 5.673 | 12 | alias |
+| 35.95383 d | 49.15 | 2.91 | 5.384 | 40 | candidate |
+| 20.85777 d | 46.56 | 1.39 | 5.043 | 65 | candidate |
+| 34.81133 d | 45.55 | 2.76 | 4.913 | 41 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

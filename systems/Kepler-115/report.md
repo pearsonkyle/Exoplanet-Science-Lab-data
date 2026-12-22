@@ -1,6 +1,6 @@
 # Kepler-115
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,30 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 273383120 | 9 | 30 min, 10 min, 2 min | 84,829 | 2458683 to 2460559 |
 | Kepler | kplr008972058 | 25 | 29 min, 59 s | 600,877 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 6.346 ppt. ZTF g: no period in 17 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-115 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 95 | not recovered (fold SNR 2.49) | — | — | — | — | — | — | — | not run |
-| Kepler | 497 | folded (SNR 17.2) | — | 0.00650 +0.00100 −0.00093 | 85.58 +2.90 −3.35 | 0.475 +0.336 −0.302 | 6.01 +1.29 −0.71 | 2.580 +0.550 −0.933 | 42 +14 −11 | ok, 79 windows |
+| Kepler | 497 | folded (SNR 17.2) | — | 0.00914 +0.00062 −0.00054 | 82.64 +0.44 −0.39 | 0.877 +0.022 −0.026 | 6.83 +0.28 −0.24 | 1.355 +0.100 −0.099 | 84 +12 −10 | ok, 253 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.49; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 553 transits folded at one period: T0 2455688.82347 ± 0.00128, P 2.4036419 ± 0.00000725 d, 70 ppm in the fold.
 
-Kepler fit: 79 of 157 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 253 of 506 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.069 +0.080 −0.100 g/cm³, every a/R★ from it): Rp/R★ 0.00900 +0.00112 −0.00114, i 82.78 +0.59 −0.48°, b 0.867 +0.043 −0.069, a/R★ 6.88 +0.17 −0.22.
+
+**Transits and velocities in one fit** (35 velocities: Gaia RVS, 35): the sets are too coarse for this planet: K < 6422 m/s, mass < 44.56 M Jup (95%), e held.
 
 ![Kepler-115 b folded, Kepler](figures/Kepler-115_b_kepler_fold.svg)
 
@@ -30,8 +40,8 @@ Kepler fit: 79 of 157 windows fitted (one in 2), to keep the fit under 60000 poi
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 25 | part by part | — | 0.04522 +0.00225 −0.00227 | 88.45 +1.01 −1.05 | 0.449 +0.195 −0.276 | 16.43 +1.54 −2.27 | 4.112 +0.134 −0.161 | 2045 +209 −200 | ok, 26 windows |
-| Kepler | 133 | 123 | 9.49 | 0.01992 +0.00071 −0.00045 | 88.43 +1.04 −1.14 | 0.420 +0.205 −0.265 | 15.31 +1.32 −2.13 | 4.174 +0.063 −0.049 | 397 +29 −18 | ok, 62 windows |
+| TESS | 25 | part by part | — | 0.04444 +0.00206 −0.00190 | 88.80 +0.60 −0.45 | 0.355 +0.118 −0.170 | 17.00 +0.58 −0.60 | 4.115 +0.124 −0.141 | 1975 +187 −166 | ok, 26 windows |
+| Kepler | 133 | 123 | 9.49 | 0.01958 +0.00027 −0.00029 | 89.29 +0.46 −0.45 | 0.203 +0.121 −0.129 | 16.49 +0.36 −0.51 | 4.151 +0.055 −0.039 | 383 +11 −11 | ok, 62 windows |
 
 TESS: too shallow to time transit by transit; each part searched for its local period and phase: T0 2458727.61585 ± null, P 9.3151006 ± 0.00222 d, 1250 ppm in the fold.
 
@@ -44,6 +54,10 @@ No period stands out in the O − C.
 Period change (not significant): -597.5 ± 2210 ms/yr (ΔBIC 4.739).
 
 ![O − C of Kepler-115 c](figures/Kepler-115_c_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.069 +0.080 −0.100 g/cm³, every a/R★ from it): Rp/R★ 0.01967 +0.00041 −0.00048, i 89.24 +0.49 −0.46°, b 0.221 +0.123 −0.141, a/R★ 16.59 +0.41 −0.53.
+
+**Transits and velocities in one fit** (35 velocities: Gaia RVS, 35): the sets are too coarse for this planet: K < 7269 m/s, mass < 80.63 M Jup (95%), e held.
 
 ![Kepler-115 c folded, TESS](figures/Kepler-115_c_tess_fold.svg)
 
@@ -76,4 +90,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.587078 d | 24.54 | 0.777 | 5.391 | 240 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-115 b, Kepler-115 c subtracted; 602,231 points over 5599.93 d, white noise 161 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 11.3. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 62.91931 d | 82.07 | 5.5 | 7.677 | 23 | alias (single event: one transit carries 53% of the SNR²; one transit deviates (epoch 16, 6.9σ; another planet's transit or a gap's edge?)) |
+| 58.21817 d | 87.96 | 2.93 | 5.935 | 23 | alias (single event: one transit carries 52% of the SNR²; one transit deviates (epoch 4, 5.9σ; another planet's transit or a gap's edge?)) |
+| 58.81074 d | 86.65 | 2.71 | 5.094 | 20 | alias |
+| 47.94663 d | 84.05 | 2.13 | 5.092 | 27 | alias |
+| 60.08225 d | 97.38 | 1.66 | 4.931 | 22 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

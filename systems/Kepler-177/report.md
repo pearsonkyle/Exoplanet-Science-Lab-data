@@ -1,6 +1,6 @@
 # Kepler-177
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158172348 | 5 | 2 min | 81,338 | 2460313 to 2460559 |
 | Kepler | kplr008806123 | 26 | 29 min, 59 s | 703,987 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 19.56 ppt. ZTF r: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-177 b
 
@@ -27,6 +33,8 @@ No period stands out in the O − C.
 Period change (not significant): 72760 ± 41600 ms/yr (ΔBIC 0.1561).
 
 ![O − C of Kepler-177 b](figures/Kepler-177_b_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.584 +0.049 −0.042 g/cm³, every a/R★ from it): Rp/R★ 0.02489 +0.00062 −0.00061, i 89.30 +0.15 −0.13°, b 0.424 +0.066 −0.085, a/R★ 34.73 +0.94 −0.86.
 
 **Velocities:** no velocities.
 
@@ -48,6 +56,8 @@ No period stands out in the O − C.
 Period change (a candidate, not a detection; a companion's pull along the line of sight gives the same curve): -109600 ± 29300 ms/yr (ΔBIC -111.2).
 
 ![O − C of Kepler-177 c](figures/Kepler-177_c_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.584 +0.049 −0.042 g/cm³, every a/R★ from it): Rp/R★ 0.06076 +0.00074 −0.00079, i 88.80 +0.04 −0.04°, b 0.886 +0.008 −0.009, a/R★ 42.23 +1.14 −1.05.
 
 **Velocities:** no velocities.
 
@@ -80,4 +90,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 33.12968 d | 226.2 | 1.64 | 6.966 | 33 | alias (single event: one transit carries 82% of the SNR²; one transit deviates (epoch 26, 12.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.7σ; odd/even depths differ by 3.4σ (120 and 339 ppm): an eclipsing binary at 66.2594 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-177 b, Kepler-177 c subtracted; 783,281 points over 5594.69 d, white noise 956.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.39. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 36.14006 d | 270.1 | 1.32 | 7.208 | 31 | residue (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 24, 14.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.1σ; odd/even depths differ by 3.1σ (149 and 385 ppm): an eclipsing binary at 72.2801 d?) |
+| 14.92151 d | 158.5 | 1.19 | 6.258 | 61 | alias (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 58, 13.9σ; another planet's transit or a gap's edge?)) |
+| 34.03286 d | 192.8 | 1.85 | 6.034 | 35 | alias (single event: one transit carries 76% of the SNR²; one transit deviates (epoch 25, 11.9σ; another planet's transit or a gap's edge?)) |
+| 44.00912 d | 248.3 | 1.41 | 5.978 | 24 | alias (single event: one transit carries 67% of the SNR²; one transit deviates (epoch 20, 7.2σ; another planet's transit or a gap's edge?)) |
+| 28.99572 d | 151.1 | 1.9 | 5.34 | 44 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

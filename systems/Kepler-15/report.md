@@ -1,6 +1,6 @@
 # Kepler-15
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 27774415 | 13 | 30 min, 2 min | 197,642 | 2458683 to 2460584 |
 | Kepler | kplr011359879 | 24 | 29 min, 59 s | 594,248 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 11 sectors; 5-95 % range 7.667 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: 18.29 d in 1 of 9 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-15 b
 
@@ -65,4 +71,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 14.82848 d | 360.1 | 0.377 | 14.67 | 25 | residue |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-15 b subtracted; 789,758 points over 5619.82 d, white noise 497 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.76. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 4.942691 d | 273 | 0.492 | 22.38 | 132 | residue |
+| 2.471356 d | 148.7 | 0.515 | 17.76 | 263 | residue (odd/even depths differ by 14.2σ (271 and 33 ppm): an eclipsing binary at 4.9427 d?) |
+| 59.31255 d | 289 | 0.855 | 8.79 | 10 | alias |
+| 44.48388 d | 252.7 | 0.782 | 8.678 | 14 | alias |
+| 93.27279 d | 111.9 | 5.88 | 7.334 | 15 | alias (single event: one transit carries 76% of the SNR²; one transit deviates (epoch 7, 9.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.7σ (176 and 62 ppm): an eclipsing binary at 186.5456 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

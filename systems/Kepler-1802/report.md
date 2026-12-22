@@ -1,6 +1,6 @@
 # Kepler-1802
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,15 +8,23 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | Kepler | kplr008261920 | 26 | 29 min, 59 s | 678,741 | 2455003 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no light curve. ZTF g: no period in 24 seasons, rms beyond its errors 19.4 mmag (an upper bound). ZTF r: no period in 24 seasons, rms beyond its errors 24.31 mmag (an upper bound).
+
 ## Kepler-1802 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 161 | folded (SNR 9.38) | — | 0.01775 +0.00182 −0.00209 | 88.13 +0.31 −0.23 | 0.733 +0.068 −0.104 | 22.41 +1.06 −1.02 | 1.861 +0.201 −0.191 | 315 +68 −70 | ok, 76 windows |
+| Kepler | 161 | folded (SNR 9.15) | — | 0.01939 +0.00122 −0.00122 | 88.14 +0.22 −0.21 | 0.730 +0.052 −0.062 | 22.44 +1.18 −1.08 | 1.880 +0.113 −0.134 | 376 +49 −46 | ok, 160 windows |
 
-Kepler: too shallow to time transit by transit; all 171 transits folded at one period: T0 2455712.78675 ± 0.00216, P 7.7250206 ± 0.0000407 d, 299 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 172 transits folded at one period: T0 2455712.79074 ± 0.00174, P 7.7251073 ± 0.0000327 d, 332 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 3.655 +0.559 −0.529 g/cm³, every a/R★ from it): Rp/R★ 0.01711 +0.00293 −0.00226, i 88.80 +0.80 −0.68°, b 0.475 +0.262 −0.316, a/R★ 22.59 +1.10 −1.15.
 
 **Velocities:** no velocities.
 
@@ -26,11 +34,13 @@ Kepler: too shallow to time transit by transit; all 171 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 35 | folded (SNR 12.4) | — | 0.02525 +0.00111 −0.00127 | 89.55 +0.17 −0.12 | 0.471 +0.094 −0.158 | 59.59 +3.28 −3.00 | 3.870 +0.124 −0.122 | 638 +57 −63 | ok, 35 windows |
+| Kepler | 35 | folded (SNR 12.4) | — | 0.02504 +0.00110 −0.00123 | 89.56 +0.18 −0.12 | 0.456 +0.098 −0.170 | 59.77 +3.03 −3.08 | 3.884 +0.166 −0.146 | 627 +56 −60 | ok, 35 windows |
 
-Kepler: too shallow to time transit by transit; all 40 transits folded at one period: T0 2455698.37293 ± 0.00332, P 33.1366146 ± 0.000268 d, 591 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 40 transits folded at one period: T0 2455698.37293 ± 0.00338, P 33.1365515 ± 0.000273 d, 586 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 3.655 +0.559 −0.529 g/cm³, every a/R★ from it): Rp/R★ 0.02510 +0.00119 −0.00115, i 89.55 +0.17 −0.12°, b 0.467 +0.100 −0.160, a/R★ 59.64 +2.90 −3.02.
 
 **Velocities:** no velocities.
 

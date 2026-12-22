@@ -1,6 +1,6 @@
 # Kepler-29
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,18 +9,28 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 273875635 | 5 | 2 min | 86,612 | 2460313 to 2460559 |
 | Kepler | kplr010358759 | 23 | 29 min, 59 s | 652,395 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 31.21 ppt. ZTF g: no period in 1 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: 9.511 d in 2 of 5 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-29 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 13 | not recovered (fold SNR 2.87) | — | — | — | — | — | — | — | not run |
-| Kepler | 92 | folded (SNR 35) | — | 0.02856 +0.00085 −0.00080 | 88.83 +0.32 −0.25 | 0.475 +0.078 −0.115 | 23.20 +1.10 −0.98 | 3.114 +0.093 −0.107 | 815 +49 −45 | ok, 92 windows |
+| TESS | 13 | not recovered (fold SNR 2.88) | — | — | — | — | — | — | — | not run |
+| Kepler | 92 | folded (SNR 34.5) | — | 0.02841 +0.00070 −0.00071 | 88.89 +0.28 −0.25 | 0.450 +0.078 −0.101 | 23.23 +1.01 −1.04 | 3.144 +0.068 −0.058 | 807 +40 −40 | ok, 92 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.87; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.88; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 95 transits folded at one period: T0 2455696.12343 ± 0.00243, P 10.3393647 ± 0.0000597 d, 858 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 96 transits folded at one period: T0 2455696.12343 ± 0.00243, P 10.3393647 ± 0.0000596 d, 847 ppm in the fold.
+
+Kepler fit: Short cadence binned to 300 s in 45 windows (the model integrates over the longer exposure).
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.009 +0.285 −0.203 g/cm³, every a/R★ from it): Rp/R★ 0.02768 +0.00099 −0.00113, i 88.79 +0.40 −0.25°, b 0.472 +0.091 −0.150, a/R★ 22.47 +1.02 −0.78.
 
 **Velocities:** no velocities.
 
@@ -30,14 +40,18 @@ Kepler: too shallow to time transit by transit; all 95 transits folded at one pe
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 10 | not recovered (fold SNR 4.04) | — | — | — | — | — | — | — | not run |
-| Kepler | 69 | folded (SNR 24) | — | 0.02369 +0.00063 −0.00060 | 89.69 +0.22 −0.33 | 0.141 +0.151 −0.098 | 26.48 +0.89 −0.98 | 3.840 +0.167 −0.111 | 561 +30 −28 | ok, 69 windows |
+| TESS | 10 | not recovered (fold SNR 4.05) | — | — | — | — | — | — | — | not run |
+| Kepler | 69 | folded (SNR 24.1) | — | 0.02400 +0.00068 −0.00065 | 89.62 +0.26 −0.37 | 0.181 +0.169 −0.125 | 27.00 +0.98 −1.15 | 3.748 +0.141 −0.133 | 576 +33 −31 | ok, 69 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.04; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.05; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 76 transits folded at one period: T0 2455696.03835 ± 0.00271, P 13.2866147 ± 0.0000854 d, 648 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 76 transits folded at one period: T0 2455696.03835 ± 0.00271, P 13.2866147 ± 0.0000854 d, 650 ppm in the fold.
+
+Kepler fit: Short cadence binned to 300 s in 33 windows (the model integrates over the longer exposure).
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.009 +0.285 −0.203 g/cm³, every a/R★ from it): Rp/R★ 0.02332 +0.00086 −0.00078, i 89.64 +0.25 −0.33°, b 0.167 +0.152 −0.114, a/R★ 26.57 +1.20 −0.93.
 
 **Velocities:** no velocities.
 
@@ -70,4 +84,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 20.66961 d | 208.3 | 2.17 | 5.236 | 45 | residue (one transit deviates (epoch 0, 3.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-29 b, Kepler-29 c subtracted; 737,171 points over 5594.7 d, white noise 2370 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.92. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 13.29087 d | 211.7 | 2.71 | 7.32 | 79 | residue (inconsistent depths: χ²/dof 2.0) |
+| 26.58076 d | 385.6 | 1.18 | 6.164 | 31 | residue |
+| 20.66951 d | 204.1 | 2.17 | 5.129 | 52 | residue (inconsistent depths: χ²/dof 2.0) |
+| 14.09524 d | 197.6 | 1.45 | 4.859 | 70 | unstable |
+| 54.12362 d | 408.4 | 1.27 | 4.634 | 15 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

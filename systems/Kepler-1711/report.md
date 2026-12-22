@@ -1,6 +1,6 @@
 # Kepler-1711
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 273778951 | 9 | 30 min, 10 min, 2 min | 88,048 | 2458683 to 2460559 |
 | Kepler | kplr006803202 | 25 | 29 min, 59 s | 602,213 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 5.781 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-1711 b
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.8350286 d | 18.09 | 0.56 | 5.398 | 457 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1711 b subtracted; 688,645 points over 5605.67 d, white noise 137.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.52. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 99.96764 d | 100.8 | 2.85 | 6.237 | 14 | candidate (single event: one transit carries 57% of the SNR²; one transit deviates (epoch 2, 5.7σ; another planet's transit or a gap's edge?)) |
+| 50.24414 d | 64.01 | 3.5 | 6.087 | 30 | alias (single event: one transit carries 69% of the SNR²; one transit deviates (epoch 5, 7.8σ; another planet's transit or a gap's edge?)) |
+| 38.29729 d | 74.06 | 1.49 | 5.358 | 37 | candidate |
+| 42.36389 d | 53.53 | 2.14 | 4.045 | 32 | alias |
+| 36.16294 d | 59.94 | 1.36 | 3.992 | 30 |  |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

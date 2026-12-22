@@ -1,6 +1,6 @@
 # Kepler-786
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 138366498 | 4 | 2 min | 73,889 | 2459420 to 2460340 |
 | Kepler | kplr003859079 | 23 | 29 min, 59 s | 639,026 | 2454965 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 19.77 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 3.427 mmag (an upper bound).
 
 ## Kepler-786 b
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 10.67161 d | 148.5 | 1.72 | 6.053 | 92 | alias (one transit deviates (epoch 90, 4.3σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-786 b subtracted; 711,272 points over 5375.01 d, white noise 1828 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.22. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 17.62326 d | 185.5 | 1.88 | 6.694 | 68 | alias |
+| 69.31317 d | 301 | 2.53 | 6.494 | 18 | alias |
+| 85.41565 d | 344.8 | 2.12 | 6.027 | 15 | alias |
+| 50.71413 d | 317.2 | 1.62 | 6.009 | 21 | unstable |
+| 90.39501 d | 359.9 | 2.16 | 5.789 | 12 | candidate (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 11, 5.3σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

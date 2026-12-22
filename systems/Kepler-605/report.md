@@ -1,6 +1,6 @@
 # Kepler-605
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 158423850 | 5 | 2 min | 84,973 | 2460313 to 2460559 |
 | Kepler | kplr007595157 | 26 | 29 min, 59 s | 669,778 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 21.44 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 6.408 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 0.4285 mmag (an upper bound).
+
 ## Kepler-605 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 36 | not recovered (fold SNR 3.51) | — | — | — | — | — | — | — | not run |
-| Kepler | 365 | folded (SNR 33.1) | — | 0.01618 +0.00050 −0.00046 | 85.59 +0.24 −0.27 | 0.822 +0.017 −0.019 | 10.70 +0.40 −0.41 | 1.448 +0.031 −0.030 | 262 +16 −15 | ok, 127 windows |
+| TESS | 36 | not recovered (fold SNR 3.53) | — | — | — | — | — | — | — | not run |
+| Kepler | 365 | folded (SNR 33.6) | — | 0.01632 +0.00037 −0.00034 | 85.58 +0.23 −0.26 | 0.826 +0.016 −0.018 | 10.71 +0.39 −0.40 | 1.435 +0.030 −0.027 | 266 +12 −11 | ok, 364 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.51; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.53; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 402 transits folded at one period: T0 2455692.88068 ± 0.00128, P 3.3835440 ± 0.0000103 d, 212 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 406 transits folded at one period: T0 2455692.88068 ± 0.00125, P 3.3835440 ± 0.00001 d, 217 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.014 +0.246 −0.211 g/cm³, every a/R★ from it): Rp/R★ 0.01500 +0.00073 −0.00079, i 85.61 +0.30 −0.30°, b 0.820 +0.028 −0.040, a/R★ 10.68 +0.42 −0.39.
+
+**Transits and velocities in one fit** (10 velocities: Gaia RVS, 10): the sets are too coarse for this planet: K < 27870 m/s, mass < 222.2 M Jup (95%), e held.
 
 ![Kepler-605 b folded, Kepler](figures/Kepler-605_b_kepler_fold.svg)
 
@@ -30,18 +38,20 @@ Kepler: too shallow to time transit by transit; all 402 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 51 | not recovered (fold SNR 3.08) | — | — | — | — | — | — | — | not run |
-| Kepler | 533 | folded (SNR 15.3) | — | 0.00768 +0.00073 −0.00066 | 88.25 +1.21 −1.56 | 0.256 +0.222 −0.178 | 8.34 +0.29 −0.30 | 2.086 +0.119 −0.178 | 59 +12 −10 | ok, 91 windows |
+| TESS | 51 | not recovered (fold SNR 3.09) | — | — | — | — | — | — | — | not run |
+| Kepler | 533 | folded (SNR 15.2) | — | 0.00841 +0.00052 −0.00049 | 87.05 +1.44 −0.94 | 0.440 +0.122 −0.207 | 8.45 +0.35 −0.31 | 1.943 +0.109 −0.130 | 71 +9 −8 | ok, 267 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.08; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.09; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 574 transits folded at one period: T0 2455694.60721 ± 0.00145, P 2.3589601 ± 0.00000814 d, 75.6 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 580 transits folded at one period: T0 2455694.60721 ± 0.00145, P 2.3589601 ± 0.00000814 d, 75.1 ppm in the fold.
 
-Kepler fit: 91 of 182 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 267 of 533 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.014 +0.246 −0.211 g/cm³, every a/R★ from it): Rp/R★ 0.00843 +0.00101 −0.00108, i 86.88 +1.97 −1.49°, b 0.461 +0.208 −0.292, a/R★ 8.40 +0.33 −0.30.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 17670 m/s, mass < 121.3 M Jup (95%), e held.
 
 ![Kepler-605 c folded, Kepler](figures/Kepler-605_c_kepler_fold.svg)
 
@@ -72,4 +82,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.462315 d | 38 | 0.501 | 5.253 | 295 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-605 b, Kepler-605 c subtracted; 752,935 points over 5594.69 d, white noise 198.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.45. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 85.24163 d | 158.7 | 2.14 | 6.436 | 18 | alias (single event: one transit carries 63% of the SNR²; one transit deviates (epoch 10, 6.4σ; another planet's transit or a gap's edge?)) |
+| 68.81275 d | 113.5 | 3.67 | 6.152 | 19 | alias (single event: one transit carries 53% of the SNR²; one transit deviates (epoch 12, 4.9σ; another planet's transit or a gap's edge?)) |
+| 88.31739 d | 95.8 | 4.9 | 5.446 | 16 | alias |
+| 42.19248 d | 88.58 | 2.26 | 4.95 | 33 | alias (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 21, 7.0σ; another planet's transit or a gap's edge?)) |
+| 89.49313 d | 82.96 | 4.93 | 4.871 | 15 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

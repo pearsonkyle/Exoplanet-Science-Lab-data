@@ -1,6 +1,6 @@
 # Kepler-116
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 271260980 | 10 | 30 min, 10 min, 2 min | 91,778 | 2458683 to 2460559 |
 | Kepler | kplr007831264 | 24 | 29 min, 59 s | 601,740 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 7.966 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 10 seasons, rms beyond its errors 3.53 mmag (an upper bound).
+
 ## Kepler-116 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 42 | not recovered (fold SNR 2.78) | — | — | — | — | — | — | — | not run |
-| Kepler | 201 | 188 | 8.7 | 0.02197 +0.00080 −0.00048 | 87.31 +1.45 −1.61 | 0.517 +0.179 −0.249 | 11.01 +1.42 −1.73 | 3.652 +0.055 −0.041 | 482 +36 −21 | ok, 94 windows |
+| Kepler | 201 | 188 | 8.7 | 0.02201 +0.00025 −0.00025 | 87.14 +0.42 −0.40 | 0.541 +0.050 −0.062 | 10.84 +0.46 −0.42 | 3.651 +0.031 −0.026 | 485 +11 −11 | ok, 94 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.78; 7.1 and above the same search at other phases are needed).
 
@@ -28,6 +34,10 @@ Period change (not significant): -2786 ± 1190 ms/yr (ΔBIC -1.958).
 
 ![O − C of Kepler-116 b](figures/Kepler-116_b_oc.svg)
 
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.686 +0.093 −0.077 g/cm³, every a/R★ from it): Rp/R★ 0.02129 +0.00046 −0.00052, i 87.54 +0.58 −0.47°, b 0.469 +0.070 −0.096, a/R★ 10.89 +0.47 −0.42.
+
+**Transits and velocities in one fit** (20 velocities: Gaia RVS, 20): the sets are too coarse for this planet: K < 16810 m/s, mass < 185.4 M Jup (95%), e held.
+
 ![Kepler-116 b folded, Kepler](figures/Kepler-116_b_kepler_fold.svg)
 
 ## Kepler-116 c
@@ -35,15 +45,17 @@ Period change (not significant): -2786 ± 1190 ms/yr (ΔBIC -1.958).
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 20 | not recovered (fold SNR 2.77) | — | — | — | — | — | — | — | not run |
-| Kepler | 91 | folded (SNR 28.4) | — | 0.01624 +0.00087 −0.00088 | 87.25 +0.88 −0.75 | 0.848 +0.050 −0.111 | 17.61 +4.84 −2.94 | 3.174 +0.112 −0.109 | 264 +29 −28 | ok, not converged, 95 windows |
+| Kepler | 91 | folded (SNR 28.4) | — | 0.01619 +0.00040 −0.00038 | 87.36 +0.16 −0.15 | 0.840 +0.014 −0.018 | 18.21 +0.77 −0.68 | 3.142 +0.056 −0.055 | 262 +13 −12 | ok, 95 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.77; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 105 transits folded at one period: T0 2455696.37147 ± 0.00269, P 13.0715011 ± 0.0000835 d, 207 ppm in the fold.
 
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
-
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.686 +0.093 −0.077 g/cm³, every a/R★ from it): Rp/R★ 0.01489 +0.00070 −0.00070, i 87.49 +0.18 −0.17°, b 0.806 +0.028 −0.034, a/R★ 18.37 +0.79 −0.71.
+
+**Transits and velocities in one fit** (19 velocities: Gaia RVS, 19): the sets are too coarse for this planet: K < 8698 m/s, mass < 121.9 M Jup (95%), e held.
 
 ![Kepler-116 c folded, Kepler](figures/Kepler-116_c_kepler_fold.svg)
 
@@ -74,4 +86,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.151533 d | 23.47 | 0.809 | 5.565 | 330 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-116 b, Kepler-116 c subtracted; 691,672 points over 5594.69 d, white noise 171.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.18. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 90.14675 d | 84.78 | 5.57 | 5.783 | 15 | candidate |
+| 65.22209 d | 62.52 | 5 | 5.211 | 26 | candidate |
+| 50.02109 d | 41.78 | 8.44 | 4.964 | 30 | candidate |
+| 41.51329 d | 48.21 | 4.68 | 4.658 | 36 | candidate |
+| 45.31893 d | 75.83 | 2.05 | 4.634 | 35 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-426
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 299220166 | 10 | 2 min | 162,279 | 2459391 to 2460559 |
 | Kepler | kplr011502867 | 23 | 29 min, 59 s | 593,671 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 17.7 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 6.233 mmag (an upper bound).
 
 ## Kepler-426 b
 
@@ -65,4 +71,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 9.652563 d | 735.4 | 0.29 | 16.58 | 40 | residue (one transit deviates (epoch 26, -7.0σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-426 b subtracted; 754,022 points over 5594.69 d, white noise 1577 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.05. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.21752 d | 683.3 | 0.288 | 26.59 | 187 | residue (one transit deviates (epoch 95, -7.2σ; another planet's transit or a gap's edge?); odd/even transits offset by -1.7 min (5.3σ): an eccentric eclipsing binary at 6.4350 d?) |
+| 1.608762 d | 367.5 | 0.301 | 21.18 | 381 | residue (one transit deviates (epoch 191, 3.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 17.9σ (688 and 66 ppm): an eclipsing binary at 3.2175 d?) |
+| 6.435041 d | 663.8 | 0.334 | 20.17 | 95 | residue (inconsistent depths: χ²/dof 2.1) |
+| 1.072508 d | 249.3 | 0.338 | 18.59 | 567 | residue |
+| 9.652556 d | 822.2 | 0.224 | 16.74 | 63 | residue |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

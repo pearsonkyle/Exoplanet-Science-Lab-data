@@ -1,6 +1,6 @@
 # Kepler-61
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 271537530 | 2 | 2 min | 36,548 | 2460507 to 2460559 |
 | Kepler | kplr006960913 | 25 | 29 min, 59 s | 641,608 | 2454965 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 2 sectors; 5-95 % range 21.51 ppt. ZTF g: no period in 1 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 1 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-61 b
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 32.14633 d | 169 | 2.3 | 6.42 | 39 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-61 b subtracted; 676,379 points over 5594.69 d, white noise 337.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.62. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 9.667157 d | 189.2 | 0.697 | 6.861 | 47 | candidate |
+| 51.93797 d | 204.2 | 2.66 | 6.776 | 27 | candidate |
+| 39.77886 d | 236.2 | 1.62 | 6.672 | 32 | alias (one transit deviates (epoch 26, 6.8σ; another planet's transit or a gap's edge?)) |
+| 33.37654 d | 227.1 | 1.41 | 6.568 | 34 | alias |
+| 22.77074 d | 225.1 | 1.01 | 6.511 | 22 | alias (one transit deviates (epoch 45, 5.3σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-477
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158633329 | 6 | 30 min, 2 min | 86,718 | 2458683 to 2460559 |
 | Kepler | kplr006851425 | 24 | 29 min, 59 s | 601,740 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 33.14 ppt. ZTF g: no period in 7 seasons, rms beyond its errors 26.22 mmag (an upper bound). ZTF r: 2.908 d in 1 of 8 seasons (not reliable), rms beyond its errors 48.4 mmag (an upper bound).
 
 ## Kepler-477 b
 
@@ -59,4 +65,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 10.23785 d | 56.78 | 1.05 | 5.863 | 46 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-477 b subtracted; 686,783 points over 5594.69 d, white noise 152.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.53. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 72.45956 d | 110.9 | 1.85 | 5.484 | 20 | candidate |
+| 28.48335 d | 61.4 | 2.14 | 5.412 | 48 | alias |
+| 42.00073 d | 79.86 | 1.72 | 5.02 | 32 | alias |
+| 39.58318 d | 121.9 | 0.627 | 4.938 | 13 | candidate |
+| 32.57994 d | 82.52 | 1.2 | 4.852 | 27 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

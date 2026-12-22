@@ -1,6 +1,6 @@
 # Kepler-484
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 164721759 | 12 | 30 min, 2 min | 170,206 | 2458683 to 2460559 |
 | Kepler | kplr009573539 | 25 | 29 min, 59 s | 600,873 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 6.193 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-484 b
 
@@ -26,7 +32,7 @@ Period change (not significant): -1092 ± 2650 ms/yr (ΔBIC 4.185).
 
 ![O − C of Kepler-484 b](figures/Kepler-484_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (41 velocities: Gaia RVS, 41): the sets are too coarse for this planet: K < 1545 m/s, mass < 16.19 M Jup (95%), e held.
 
 ![Kepler-484 b folded, Kepler](figures/Kepler-484_b_kepler_fold.svg)
 
@@ -57,4 +63,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 80.19771 d | 207.7 | 2.42 | 10.48 | 17 | threshold (single event: one transit carries 57% of the SNR²; inconsistent depths: χ²/dof 21.7; odd/even depths differ by 6.7σ; odd/even depths differ by 6.3σ (355 and 104 ppm): an eclipsing binary at 160.3954 d?; secondary eclipse at phase 0.629, 80% of the transit's depth (SNR 8.4): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-484 b subtracted; 769,124 points over 5605.67 d, white noise 114.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.98. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 70.238 d | 152.6 | 7.8 | 14.7 | 20 | residue (inconsistent depths: χ²/dof 25.8; odd/even depths differ by 4.5σ; odd/even depths differ by 4.5σ (202 and 109 ppm): an eclipsing binary at 140.4760 d?; secondary eclipse at phase 0.426, 54% of the transit's depth (SNR 7.8): a companion that bright is a star (eclipsing binary)) |
+| 36.83577 d | 97.77 | 9.06 | 14.28 | 45 | residue (inconsistent depths: χ²/dof 16.7) |
+| 55.25523 d | 97.58 | 10.4 | 12.68 | 30 | residue (inconsistent depths: χ²/dof 21.0; odd/even depths differ by 11.2σ; odd/even depths differ by 10.8σ (19 and 186 ppm): an eclipsing binary at 110.5105 d?; secondary eclipse at phase 0.916, 79% of the transit's depth (SNR 9.4): a companion that bright is a star (eclipsing binary)) |
+| 95.3618 d | 228.6 | 2.88 | 11.56 | 15 | residue (single event: one transit carries 62% of the SNR²; inconsistent depths: χ²/dof 22.5; odd/even depths differ by 11.8σ; odd/even depths differ by 11.8σ (512 and 37 ppm): an eclipsing binary at 190.7236 d?) |
+| 85.32837 d | 135.1 | 7.67 | 11.53 | 18 | residue (inconsistent depths: χ²/dof 18.5; odd/even depths differ by 7.6σ; odd/even depths differ by 7.5σ (34 and 211 ppm): an eclipsing binary at 170.6567 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

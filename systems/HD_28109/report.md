@@ -1,6 +1,6 @@
 # HD 28109
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,15 +8,25 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 29781292 | 44 | 2 min | 735,988 | 2458325 to 2461046 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 44 sectors; 5-95 % range 0.5675 ppt. ZTF: none (south of its sky, or too bright).
+
 ## HD 28109 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 44 | folded (SNR 18.2) | — | 0.01777 +0.00092 −0.00091 | 87.91 +0.08 −0.09 | 0.928 +0.008 −0.008 | 25.43 +0.89 −0.82 | 2.878 +0.107 −0.103 | 316 +33 −31 | ok, 42 windows |
+| TESS | 44 | folded (SNR 18.2) | — | 0.01769 +0.00089 −0.00081 | 87.94 +0.08 −0.09 | 0.926 +0.008 −0.009 | 25.74 +0.93 −0.88 | 2.872 +0.100 −0.102 | 313 +32 −28 | ok, 42 windows |
 
 TESS: too shallow to time transit by transit; all 59 transits folded at one period: T0 2459695.38277 ± 0.00231, P 22.8910192 ± 0.0000674 d, 222 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (TESS; one stellar density, 0.636 +0.052 −0.049 g/cm³, every a/R★ from it): Rp/R★ 0.01703 +0.00100 −0.00101, i 87.94 +0.07 −0.07°, b 0.938 +0.008 −0.014, a/R★ 26.02 +0.69 −0.69.
+
+**Transits and velocities in one fit** (81 velocities: HARPS post-2015, 37; ESPRESSO19 SINGLEHR11 · DRS 3.3.10, 44; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 8.82 m/s, mass < 0.05392 M Jup (95%), e 0.712 +0.140 −0.260, ω 113.1 +39.9 −40.6°. The catalogue: K 1.22 m/s, 0.01950738 M Jup, e 0.0071. Also fitted as velocity signals: HD 28109 c (K 1.0 m/s), HD 28109 d (K 0.9 m/s).
 
 ![HD 28109 b folded, TESS](figures/HD_28109_b_tess_fold.svg)
 
@@ -24,9 +34,7 @@ TESS: too shallow to time transit by transit; all 59 transits folded at one peri
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 22 | 20 | 5.75 | 0.02652 +0.00029 −0.00032 | 89.60 +0.19 −0.15 | 0.320 +0.102 −0.148 | 46.21 +1.69 −1.93 | 9.010 +0.057 −0.062 | 703 +15 −17 | ok, not converged, 20 windows |
-
-TESS fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+| TESS | 22 | 20 | 5.75 | 0.02657 +0.00030 −0.00033 | 89.62 +0.20 −0.14 | 0.307 +0.097 −0.157 | 46.61 +1.61 −1.72 | 8.965 +0.079 −0.076 | 706 +16 −17 | ok, 20 windows |
 
 **All missions on one line:** 20 times over 7.4 yr; T0 2459457.223649 ± 0.018000, P 55.99569647 ± 1.1e-3 d; χ²ᵣ 394.9, scatter 114.2 min (median error 5.75 min). Flags: excess scatter, period change candidate.
 
@@ -36,17 +44,25 @@ Period change (a candidate, not a detection; a companion's pull along the line o
 
 ![O − C of HD 28109 c](figures/HD_28109_c_oc.svg)
 
+**All 3 planets of the star in one fit** (TESS; one stellar density, 0.636 +0.052 −0.049 g/cm³, every a/R★ from it): Rp/R★ 0.02648 +0.00041 −0.00042, i 89.59 +0.11 −0.09°, b 0.335 +0.068 −0.084, a/R★ 47.25 +1.25 −1.25.
+
+**Transits and velocities in one fit** (82 velocities: HARPS post-2015, 38; ESPRESSO19 SINGLEHR11 · DRS 3.3.10, 44; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 2.251 m/s, mass < 0.04698 M Jup (95%), e 0.137 +0.174 −0.102 (consistent with zero: under 0.446 at 95%). The catalogue: K 1.35 m/s, 0.02894644 M Jup, e 0.0039. Also fitted as velocity signals: HD 28109 d (K 1.0 m/s), HD 28109 b (K 1.6 m/s).
+
 ![HD 28109 c folded, TESS](figures/HD_28109_c_tess_fold.svg)
 
 ## HD 28109 d
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 10 | 7 | 13.4 | 0.02012 +0.00044 −0.00043 | 89.74 +0.15 −0.11 | 0.281 +0.108 −0.163 | 61.29 +1.86 −1.99 | 10.323 +0.220 −0.192 | 405 +18 −17 | ok, 7 windows |
+| TESS | 10 | 7 | 13.4 | 0.02011 +0.00046 −0.00046 | 89.78 +0.14 −0.12 | 0.245 +0.118 −0.150 | 61.92 +1.60 −1.83 | 10.321 +0.197 −0.200 | 404 +19 −18 | ok, 7 windows |
 
 **All missions on one line:** 7 times over 6.5 yr; T0 2458777.004432 ± 0.056100, P 84.28183279 ± 8.5e-3 d; χ²ᵣ 263.9, scatter 253.8 min (median error 13.4 min). Flags: excess scatter.
 
 ![O − C of HD 28109 d](figures/HD_28109_d_oc.svg)
+
+**All 3 planets of the star in one fit** (TESS; one stellar density, 0.636 +0.052 −0.049 g/cm³, every a/R★ from it): Rp/R★ 0.02081 +0.00050 −0.00050, i 89.84 +0.10 −0.12°, b 0.170 +0.125 −0.111, a/R★ 62.05 +1.65 −1.64.
+
+**Transits and velocities in one fit** (82 velocities: HARPS post-2015, 38; ESPRESSO19 SINGLEHR11 · DRS 3.3.10, 44; left out as too coarse for this planet: Gaia RVS): the amplitude is not measured: K < 2.02 m/s, mass < 0.04699 M Jup (95%), e 0.177 +0.267 −0.132 (consistent with zero: under 0.637 at 95%). The catalogue: K 1.24 m/s, 0.01824884 M Jup, e 0.0054. Also fitted as velocity signals: HD 28109 c (K 0.9 m/s), HD 28109 b (K 1.6 m/s).
 
 ![HD 28109 d folded, TESS](figures/HD_28109_d_tess_fold.svg)
 

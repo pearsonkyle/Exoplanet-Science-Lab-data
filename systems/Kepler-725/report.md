@@ -1,6 +1,6 @@
 # Kepler-725
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 164652841 | 1 | 2 min | 18,136 | 2460533 to 2460559 |
 | Kepler | kplr008672910 | 26 | 29 min, 59 s | 729,584 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 1 sector; 5-95 % range 17.71 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 6.568 mmag (an upper bound). ZTF r: 17.62 d in 1 of 9 seasons (not reliable), rms beyond its errors 4.703 mmag (an upper bound).
 
 ## Kepler-725 b
 
@@ -63,4 +69,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 69.40163 d | 352 | 2.41 | 7.732 | 15 | candidate (single event: one transit carries 57% of the SNR²; inconsistent depths: χ²/dof 9.7) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-725 b subtracted; 745,864 points over 5594.69 d, white noise 350.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.64. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 93.35472 d | 409.9 | 4.35 | 10.55 | 9 | threshold (single event: one transit carries 71% of the SNR²; inconsistent depths: χ²/dof 19.7) |
+| 40.00647 d | 272.3 | 3.28 | 9.383 | 25 | residue (single event: one transit carries 60% of the SNR²; inconsistent depths: χ²/dof 9.4) |
+| 46.67711 d | 210.7 | 4.6 | 8.335 | 22 | alias (single event: one transit carries 70% of the SNR²; inconsistent depths: χ²/dof 10.6; odd/even depths differ by 6.8σ; odd/even depths differ by 6.7σ (59 and 401 ppm): an eclipsing binary at 93.3542 d?) |
+| 72.68603 d | 318 | 3.68 | 8.134 | 13 | alias (single event: one transit carries 65% of the SNR²; inconsistent depths: χ²/dof 9.9; odd/even depths differ by 4.7σ; odd/even depths differ by 4.8σ (553 and 174 ppm): an eclipsing binary at 145.3721 d?) |
+| 66.08117 d | 398.4 | 1.53 | 7.523 | 19 | candidate (inconsistent depths: χ²/dof 5.6; odd/even depths differ by 5.2σ; odd/even depths differ by 5.2σ (701 and 151 ppm): an eclipsing binary at 132.1623 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

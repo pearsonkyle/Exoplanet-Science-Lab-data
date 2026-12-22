@@ -1,6 +1,6 @@
 # Kepler-485
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 27318774 | 10 | 2 min | 174,099 | 2459420 to 2460584 |
 | Kepler | kplr012019440 | 23 | 29 min, 59 s | 593,667 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 20.43 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 6.928 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 4.513 mmag (an upper bound).
 
 ## Kepler-485 b
 
@@ -67,4 +73,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.081085 d | 332.2 | 0.225 | 17.72 | 351 | residue |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-485 b subtracted; 765,670 points over 5619.82 d, white noise 459.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.71. Listed: 0.5405428 d (180 ppm, SNR 13.83, 1144 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 3.243259 d | 465.1 | 0.66 | 24.04 | 191 | residue |
+| 6.486511 d | 903.1 | 0.259 | 20.89 | 97 | residue |
+| 1.621629 d | 440.4 | 0.258 | 20.19 | 385 | residue (odd/even depths differ by 18.7σ (853 and 36 ppm): an eclipsing binary at 3.2433 d?) |
+| 1.081087 d | 342.2 | 0.225 | 18.18 | 568 | residue |
+| 12.97304 d | 973.4 | 0.277 | 16.88 | 47 | residue (odd/even transits offset by 2.6 min (5.6σ): an eccentric eclipsing binary at 25.9461 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

@@ -1,6 +1,6 @@
 # Kepler-762
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 159725995 | 8 | 2 min | 136,726 | 2459391 to 2460559 |
 | Kepler | kplr010272640 | 22 | 29 min, 59 s | 568,051 | 2455185 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 8 sectors; 5-95 % range 38.36 ppt. ZTF g: 4.04 d in 1 of 8 seasons (not reliable), rms beyond its errors 8.183 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 3.26 mmag (an upper bound).
 
 ## Kepler-762 b
 
@@ -52,7 +58,7 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-762 b subtracted; 566,646 points over 1238.55 d, white noise 530.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.56. Listed: 2.020984 d (273.8 ppm, SNR 16.07, 541 transits).
+**Kepler:** Kepler-762 b subtracted; 566,646 points over 1238.55 d, white noise 530.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.56. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
@@ -63,4 +69,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 28.28045 d | 530.6 | 24.5 | 9.458 | 38 | threshold (one transit deviates (epoch 43, 3.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.7σ (758 and 339 ppm): an eclipsing binary at 56.5609 d?; secondary eclipse at phase 0.862, 82% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-762 b subtracted; 703,053 points over 5373.79 d, white noise 2272 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.04. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 2.02068 d | 353.4 | 4.15 | 15.06 | 626 | variability (inconsistent depths: χ²/dof 1.5; odd/even depths differ by 5.5σ; odd/even depths differ by 5.5σ (484 and 226 ppm): an eclipsing binary at 4.0414 d?; secondary eclipse at phase 0.870, 73% of the transit's depth (SNR 10.9): a companion that bright is a star (eclipsing binary)) |
+| 4.041381 d | 477.7 | 5.22 | 14.82 | 311 | residue (one transit deviates (epoch 51, -5.2σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.906, 53% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
+| 8.082196 d | 525.2 | 6.57 | 12.02 | 158 | variability (one transit deviates (epoch 116, 5.2σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.502, 78% of the transit's depth (SNR 9.4): a companion that bright is a star (eclipsing binary)) |
+| 2.043782 d | 236.2 | 4.17 | 10.01 | 617 | variability (inconsistent depths: χ²/dof 1.9; secondary eclipse at phase 0.127, 73% of the transit's depth (SNR 7.3): a companion that bright is a star (eclipsing binary)) |
+| 28.28163 d | 710.1 | 9.96 | 9.984 | 42 | threshold (one transit deviates (epoch 43, 5.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.3σ; odd/even depths differ by 4.0σ (1006 and 433 ppm): an eclipsing binary at 56.5633 d?; secondary eclipse at phase 0.135, 86% of the transit's depth (SNR 8.7): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 

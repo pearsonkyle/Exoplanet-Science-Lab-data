@@ -1,6 +1,6 @@
 # Kepler-1656
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-22 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 120255950 | 9 | 30 min, 2 min | 126,335 | 2458683 to 2460533 |
 | Kepler | kplr004815520 | 20 | 29 min, 59 s | 559,552 | 2454954 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 1.338 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-1656 b
 
@@ -26,7 +32,7 @@ Period change (not significant): 94.96 ± 180 ms/yr (ΔBIC 2.784).
 
 **Kepler and TESS in one fit** (Kepler 18 transits, TESS 8 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.04150 +0.00016 −0.00013, i 89.29 +0.50 −0.64°, P 31.578653325 d (+3.8e-6 −4.1e-6), converged. Each mission alone: Kepler 0.0414786 ± 0.000153, TESS 0.0436355 ± 0.00097 (2.2σ apart).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (45 velocities: Gaia RVS, 45): the sets are too coarse for this planet: K < 628.9 m/s, mass < 5.274 M Jup (95%), e held. The catalogue: K 17.1 m/s, 0.15 M Jup, e 0.838.
 
 **Long baseline:** 26 times over 15.13 yr (Kepler 18, TESS 8): dP/dt 94.96 ± 183 ms/yr (ΔBIC 2.99). No flag.
 
@@ -63,4 +69,16 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 85.67437 d | 54.34 | 4.36 | 6.144 | 12 | candidate (single event: one transit carries 62% of the SNR²; inconsistent depths: χ²/dof 11.4) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1656 b subtracted; 683,874 points over 5579.6 d, white noise 219.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.71. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 79.06368 d | 56.03 | 7.27 | 11.11 | 14 | threshold (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 19.9) |
+| 84.18679 d | 48.06 | 8 | 9.626 | 10 | threshold (single event: one transit carries 62% of the SNR²; inconsistent depths: χ²/dof 28.1; odd/even transits offset by 99.8 min (3.0σ): an eccentric eclipsing binary at 168.3736 d?) |
+| 25.64388 d | 35.39 | 4.57 | 9.511 | 45 | candidate (inconsistent depths: χ²/dof 5.7) |
+| 20.53341 d | 26.03 | 4.99 | 8.262 | 56 | candidate (inconsistent depths: χ²/dof 6.9) |
+| 26.40087 d | 28.12 | 5.03 | 8.005 | 44 | alias (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 6.2; odd/even depths differ by 3.1σ; odd/even depths differ by 3.1σ (19 and 40 ppm): an eclipsing binary at 52.8017 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
 
