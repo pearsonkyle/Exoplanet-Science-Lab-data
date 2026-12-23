@@ -1,6 +1,6 @@
 # ESL survey catalogue
 
-Built 2026-12-22 by `tools/survey/catalogue.mjs`: 4030 planets and candidates of 2984 hosts, one row each in `catalogue.csv` (`catalogue.json`: the same rows with these columns). Every number is copied from the host's own record, `<host>/system.json`, where the fit's warnings and the full results are. Intervals are the 16th and 84th percentiles. A flag is a candidate to look at, never a detection; a row with `candidate` 1 is a TESS Object of Interest, not a confirmed planet. Hosts built by different versions of the tools: esl-survey 0.3 843, esl-survey 0.1 875, esl-survey 0.2 1266.
+Built 2026-12-23 by `tools/survey/catalogue.mjs`: 4057 planets and candidates of 3003 hosts, one row each in `catalogue.csv` (`catalogue.json`: the same rows with these columns). Every number is copied from the host's own record, `<host>/system.json`, where the fit's warnings and the full results are. Intervals are the 16th and 84th percentiles. A flag is a candidate to look at, never a detection; a row with `candidate` 1 is a TESS Object of Interest, not a confirmed planet. Hosts built by different versions of the tools: esl-survey 0.3 936, esl-survey 0.1 866, esl-survey 0.2 1201.
 
 | Column | Unit | Meaning |
 |---|---|---|
@@ -75,6 +75,7 @@ Built 2026-12-22 by `tools/survey/catalogue.mjs`: 4030 planets and candidates of
 | `residual_listed` |  | Dips the search with the known planets subtracted lists for this star (candidates to look at, never detections) |
 | `version` |  | Version of the survey's tools |
 | `built` |  | Date the host's record was built |
+
 
 ## Required attribution
 

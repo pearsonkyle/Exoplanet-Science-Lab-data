@@ -1,6 +1,6 @@
 # Kepler-858
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 299089652 | 17 | 30 min, 2 min, 3 min | 219,562 | 2458683 to 2460584 |
 | Kepler | kplr012403119 | 20 | 29 min, 59 s | 328,717 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 10.44 d in 1 of 13 sectors (not reliable); over 10 d on a star of V 12.6: PDC may have taken part of it out; 5-95 % range 4.461 ppt. ZTF g: 9.635 d in 1 of 9 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 8.696 mmag (an upper bound).
 
 ## Kepler-858 b
 
@@ -24,7 +30,7 @@ Strongest period in the O − C: 1050.9 d, half-amplitude 11.78 ± 0.462 min (a 
 
 **Kepler and TESS in one fit** (Kepler 14 transits, TESS 3 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.04931 +0.00020 −0.00017, i 89.92 +0.06 −0.07°, P 76.136192274 d (+3.3e-5 −3.2e-5), converged. Each mission alone: Kepler 0.0492977 ± 0.000179, TESS 0.051538 ± 0.00165 (1.35σ apart).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (28 velocities: Gaia RVS, 28): the sets are too coarse for this planet: K < 1393 m/s, mass < 28.07 M Jup (95%), e held.
 
 **Long baseline:** 17 times over 15.01 yr (Kepler 14, TESS 3): dP/dt 610.4 ± 8360 ms/yr (ΔBIC 2.828). No flag.
 
@@ -61,4 +67,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 68.71738 d | 78.17 | 2.48 | 6.801 | 19 | alias (single event: one transit carries 71% of the SNR²; one transit deviates (epoch 15, 8.9σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-858 b subtracted; 545,557 points over 5619.82 d, white noise 474.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.83. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 68.71502 d | 105.3 | 1.7 | 7.675 | 24 | alias (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 15, 9.4σ; another planet's transit or a gap's edge?)) |
+| 51.03017 d | 86.07 | 1.55 | 6.93 | 31 | alias |
+| 90.99554 d | 95.68 | 3.2 | 6.897 | 15 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 11, 8.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.0σ; odd/even depths differ by 3.6σ (138 and 36 ppm): an eclipsing binary at 181.9911 d?) |
+| 65.31703 d | 66.01 | 3.67 | 6.781 | 25 | alias (single event: one transit carries 79% of the SNR²; one transit deviates (epoch 16, 10.5σ; another planet's transit or a gap's edge?)) |
+| 57.09373 d | 64.47 | 3.01 | 6.338 | 26 | residue (single event: one transit carries 79% of the SNR²; one transit deviates (epoch 18, 10.9σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

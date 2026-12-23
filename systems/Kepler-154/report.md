@@ -1,6 +1,6 @@
 # Kepler-154
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 416282268 | 6 | 2 min | 95,546 | 2459744 to 2460559 |
 | Kepler | kplr011709124 | 25 | 29 min, 59 s | 577,871 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 6 sectors; 5-95 % range 14.91 ppt. ZTF g: no period in 1 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 1 seasons, rms beyond its errors 2.327 mmag (an upper bound).
+
 ## Kepler-154 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 4 | not recovered (fold SNR 2.39) | — | — | — | — | — | — | — | not run |
-| Kepler | 38 | folded (SNR 22.9) | — | 0.02378 +0.00156 −0.00142 | 88.95 +0.32 −0.33 | 0.800 +0.073 −0.121 | 43.61 +9.28 −7.60 | 3.688 +0.100 −0.087 | 565 +77 −66 | ok, 38 windows |
+| Kepler | 38 | folded (SNR 23) | — | 0.02392 +0.00183 −0.00178 | 88.96 +0.39 −0.39 | 0.805 +0.078 −0.171 | 44.33 +12.08 −8.87 | 3.629 +0.144 −0.151 | 572 +91 −82 | ok, 38 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.39; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 42 transits folded at one period: T0 2455688.07358 ± 0.00313, P 33.0408282 ± 0.000246 d, 445 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 42 transits folded at one period: T0 2455688.07576 ± 0.00298, P 33.0406304 ± 0.000234 d, 456 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 5 planets of the star in one fit** (Kepler; one stellar density, 1.068 +0.088 −0.166 g/cm³, every a/R★ from it): Rp/R★ 0.02651 +0.00089 −0.00087, i 88.78 +0.05 −0.10°, b 0.842 +0.019 −0.015, a/R★ 39.50 +1.06 −2.17 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (3 velocities: Gaia RVS, 3): the sets are too coarse for this planet: K < 62850 m/s, mass < 1961 M Jup (95%), e held.
 
 ![Kepler-154 b folded, Kepler](figures/Kepler-154_b_kepler_fold.svg)
 
@@ -43,7 +51,9 @@ Period change (not significant): -89150 ± 77600 ms/yr (ΔBIC 1.505).
 
 ![O − C of Kepler-154 c](figures/Kepler-154_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 5 planets of the star in one fit** (Kepler; one stellar density, 1.068 +0.088 −0.166 g/cm³, every a/R★ from it): Rp/R★ 0.02786 +0.00069 −0.00065, i 89.64 +0.09 −0.13°, b 0.382 +0.106 −0.094, a/R★ 60.29 +1.62 −3.31 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (3 velocities: Gaia RVS, 3): the sets are too coarse for this planet: K < 38660 m/s, mass < 1233 M Jup (95%), e held.
 
 ![Kepler-154 c folded, Kepler](figures/Kepler-154_c_kepler_fold.svg)
 
@@ -51,10 +61,10 @@ Period change (not significant): -89150 ± 77600 ms/yr (ΔBIC 1.505).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 4 | not recovered (fold SNR 4.55) | — | — | — | — | — | — | — | not run |
+| TESS | 4 | not recovered (fold SNR 4.35) | — | — | — | — | — | — | — | not run |
 | Kepler | 64 | 64 | 5.4 | 0.03628 +0.00054 −0.00034 | 89.59 +0.29 −0.42 | 0.210 +0.188 −0.146 | 29.42 +0.61 −1.77 | 5.418 +0.036 −0.034 | 1316 +39 −25 | ok, 64 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.55; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.35; 7.1 and above the same search at other phases are needed).
 
 Kepler fit: Short cadence binned to 300 s in 20 windows (the model integrates over the longer exposure).
 
@@ -66,7 +76,9 @@ Period change (not significant): 4809 ± 4830 ms/yr (ΔBIC 2.402).
 
 ![O − C of Kepler-154 d](figures/Kepler-154_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 5 planets of the star in one fit** (Kepler; one stellar density, 1.068 +0.088 −0.166 g/cm³, every a/R★ from it): Rp/R★ 0.03563 +0.00066 −0.00057, i 89.59 +0.28 −0.39°, b 0.206 +0.175 −0.139, a/R★ 28.78 +0.77 −1.58 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (3 velocities: Gaia RVS, 3): the sets are too coarse for this planet: K < 49870 m/s, mass < 1041 M Jup (95%), e held.
 
 ![Kepler-154 d folded, Kepler](figures/Kepler-154_d_kepler_fold.svg)
 
@@ -74,18 +86,20 @@ Period change (not significant): 4809 ± 4830 ms/yr (ΔBIC 2.402).
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 36 | not recovered (fold SNR 3.51) | — | — | — | — | — | — | — | not run |
-| Kepler | 324 | folded (SNR 26.4) | — | 0.01359 +0.00049 −0.00047 | 88.18 +1.24 −1.55 | 0.302 +0.201 −0.200 | 9.41 +0.52 −0.86 | 3.076 +0.079 −0.093 | 185 +14 −13 | ok, 161 windows |
+| TESS | 36 | not recovered (fold SNR 3.52) | — | — | — | — | — | — | — | not run |
+| Kepler | 324 | folded (SNR 26.8) | — | 0.01407 +0.00053 −0.00050 | 88.13 +1.25 −1.82 | 0.328 +0.237 −0.215 | 9.82 +0.64 −1.10 | 2.913 +0.091 −0.085 | 198 +15 −14 | ok, 161 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.51; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.52; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 346 transits folded at one period: T0 2455695.20950 ± 0.00266, P 3.9327560 ± 0.0000248 d, 190 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 348 transits folded at one period: T0 2455695.20950 ± 0.00259, P 3.9327612 ± 0.0000242 d, 195 ppm in the fold.
 
-Kepler fit: 161 of 321 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 161 of 322 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 5 planets of the star in one fit** (Kepler; one stellar density, 1.068 +0.088 −0.166 g/cm³, every a/R★ from it): Rp/R★ 0.01186 +0.00122 −0.00134, i 88.15 +1.23 −1.26°, b 0.305 +0.205 −0.202, a/R★ 9.56 +0.26 −0.52 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (3 velocities: Gaia RVS, 3): the sets are too coarse for this planet: K < 65960 m/s, mass < 709.8 M Jup (95%), e held.
 
 ![Kepler-154 e folded, Kepler](figures/Kepler-154_e_kepler_fold.svg)
 
@@ -93,16 +107,18 @@ Kepler fit: 161 of 321 windows fitted (one in 2), to keep the fit under 60000 po
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 15 | not recovered (fold SNR 2.55) | — | — | — | — | — | — | — | not run |
-| Kepler | 128 | folded (SNR 14.7) | — | 0.01229 +0.00051 −0.00052 | 89.01 +0.67 −0.95 | 0.301 +0.227 −0.203 | 17.30 +1.01 −1.70 | 4.171 +0.168 −0.083 | 151 +13 −12 | ok, 126 windows |
+| TESS | 15 | not recovered (fold SNR 2.58) | — | — | — | — | — | — | — | not run |
+| Kepler | 128 | folded (SNR 14.7) | — | 0.01222 +0.00049 −0.00052 | 89.02 +0.68 −0.84 | 0.293 +0.203 −0.201 | 16.87 +0.92 −1.56 | 4.321 +0.162 −0.149 | 149 +12 −12 | ok, 126 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.55; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.58; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 140 transits folded at one period: T0 2455693.98813 ± 0.00368, P 9.9193957 ± 0.0000867 d, 143 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 140 transits folded at one period: T0 2455693.98537 ± 0.00377, P 9.9193769 ± 0.0000888 d, 140 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 5 planets of the star in one fit** (Kepler; one stellar density, 1.068 +0.088 −0.166 g/cm³, every a/R★ from it): Rp/R★ 0.01469 +0.00117 −0.00120, i 88.86 +0.64 −0.58°, b 0.351 +0.166 −0.198, a/R★ 17.71 +0.47 −0.97 (not converged: the uncertainties are approximate). The sampler stopped before it converged (max calls reached): the uncertainties are approximate.
+
+**Transits and velocities in one fit** (3 velocities: Gaia RVS, 3): the sets are too coarse for this planet: K < 63610 m/s, mass < 1040 M Jup (95%), e held.
 
 ![Kepler-154 f folded, Kepler](figures/Kepler-154_f_kepler_fold.svg)
 
@@ -133,4 +149,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 2.174588 d | 63.99 | 0.743 | 5.773 | 165 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-154 b, Kepler-154 c, Kepler-154 d, Kepler-154 e, Kepler-154 f subtracted; 671,669 points over 5594.69 d, white noise 326.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.18. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 48.96597 d | 123.5 | 4.39 | 5.909 | 29 | alias |
+| 29.95026 d | 114.8 | 2.89 | 5.609 | 44 | alias |
+| 25.64413 d | 120.1 | 2.16 | 5.258 | 53 | alias |
+| 38.99716 d | 88.73 | 4.96 | 4.999 | 35 | alias |
+| 13.51382 d | 75.14 | 2.41 | 4.957 | 103 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

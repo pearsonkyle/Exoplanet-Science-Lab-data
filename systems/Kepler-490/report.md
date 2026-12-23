@@ -1,6 +1,6 @@
 # Kepler-490
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 271424111 | 8 | 2 min | 144,037 | 2459391 to 2460559 |
 | Kepler | kplr010019708 | 22 | 29 min, 59 s | 479,399 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 8 sectors; 5-95 % range 39.63 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: 57.6 d in 1 of 10 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-490 b
 
@@ -40,7 +46,7 @@ Period change (not significant): -60.83 ± 39.1 ms/yr (ΔBIC 3.443).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-490 b subtracted; 143,473 points over 1168.55 d, white noise 28280 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.68. Listed: 4.392301 d (31180 ppm, SNR 65.45, 49 transits).
+**TESS:** Kepler-490 b subtracted; 143,473 points over 1168.55 d, white noise 28280 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.68. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
@@ -63,4 +69,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 6.537403 d | 657.3 | 0.245 | 19.11 | 45 | residue |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-490 b subtracted; 622,037 points over 5594.69 d, white noise 302.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 13.9. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 4.392297 d | 128.6 | 5.53 | 21.96 | 334 | unstable (inconsistent depths: χ²/dof 24.9; odd/even depths differ by 8.1σ; odd/even depths differ by 8.3σ (82 and 178 ppm): an eclipsing binary at 8.7846 d?) |
+| 8.784628 d | 173.2 | 5.93 | 21.66 | 163 | alias (inconsistent depths: χ²/dof 43.8; secondary eclipse at phase 0.501, 43% of the transit's depth (SNR 9.5): a companion that bright is a star (eclipsing binary)) |
+| 2.196162 d | 81.01 | 4.4 | 17.17 | 664 | alias (inconsistent depths: χ²/dof 11.6; odd/even depths differ by 11.2σ; odd/even depths differ by 10.9σ (134 and 32 ppm): an eclipsing binary at 4.3923 d?) |
+| 17.56927 d | 189.6 | 5.15 | 15.7 | 83 | alias (inconsistent depths: χ²/dof 31.0; secondary eclipse at phase 0.499, 94% of the transit's depth (SNR 14.2): a companion that bright is a star (eclipsing binary)) |
+| 2.928165 d | 75.49 | 4.83 | 14.76 | 500 | alias (inconsistent depths: χ²/dof 12.3; odd/even transits offset by 67.0 min (3.6σ): an eccentric eclipsing binary at 5.8563 d?; secondary eclipse at phase 0.493, 51% of the transit's depth (SNR 7.5): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

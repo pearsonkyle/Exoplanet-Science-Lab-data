@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-23",
  "host": "HIP 97166",
  "tic": 237222864,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5195,
+   "lo": 5171,
+   "hi": 5218
+  },
+  "rstar": {
+   "value": 0.8331,
+   "lo": 0.8245,
+   "hi": 0.8413
+  },
+  "lum": {
+   "value": 0.4518,
+   "lo": 0.4479,
+   "hi": 0.4559
+  },
+  "scatter_mag": 0.005,
+  "notes": [
+   "Distance 66.0 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/237222864.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -280,53 +303,51 @@
      },
      "fit": {
       "status": "ok",
-      "converged": false,
+      "converged": true,
       "windows": 81,
       "rprs": {
-       "value": 0.02994806,
-       "lo": 0.02962697,
-       "hi": 0.03029639
+       "value": 0.02982881,
+       "lo": 0.02946157,
+       "hi": 0.03020763
       },
       "inc": {
-       "value": 87.1813,
-       "lo": 87.1158,
-       "hi": 87.2396
+       "value": 87.2552,
+       "lo": 87.1232,
+       "hi": 87.3903
       },
       "b": {
-       "value": 0.81082,
-       "lo": 0.80316,
-       "hi": 0.81913
+       "value": 0.80354,
+       "lo": 0.78812,
+       "hi": 0.81783
       },
       "ars": {
-       "value": 23.1724,
-       "lo": 22.8248,
-       "hi": 23.4997
+       "value": 23.5711,
+       "lo": 22.8812,
+       "hi": 24.3295
       },
       "t14_h": {
-       "value": 1.60221,
-       "lo": 1.58977,
-       "hi": 1.61632
+       "value": 1.59746,
+       "lo": 1.58344,
+       "hi": 1.61217
       },
       "depth_ppm": {
-       "value": 896.886,
-       "lo": 877.757,
-       "hi": 917.871
+       "value": 889.758,
+       "lo": 867.984,
+       "hi": 912.501
       },
       "per": {
-       "value": 10.288897154,
-       "lo": 10.288893455,
-       "hi": 10.288900255
+       "value": 10.288896607,
+       "lo": 10.28889318,
+       "hi": 10.288900072
       },
       "t0": {
-       "value": 2459669.09907,
-       "lo": 2459669.09887,
-       "hi": 2459669.09931
+       "value": 2459669.09908,
+       "lo": 2459669.09889,
+       "hi": 2459669.09928
       },
-      "warnings": [
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
-      ]
+      "warnings": []
      },
-     "fold_rms_ppm": 54.7
+     "fold_rms_ppm": 59.5
     }
    ],
    "timing": {
@@ -354,6 +375,86 @@
      "d_bic": 0.2653
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 81,
+    "span_years": 5.352,
+    "groups": {
+     "TESS": 81
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 10.288896562881588,
+    "per_err": 0.00000382,
+    "t0": 2459627.9436031454,
+    "t0_err": 0.00023,
+    "quadratic": {
+     "dPdt_ms_yr": 903.8,
+     "err_ms_yr": 445,
+     "d_bic": 0.2653,
+     "sigma_min": 0.414
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 27,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 27,
+      "rms": 395,
+      "jitter": 116
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 62.34,
+     "lo": 16.78,
+     "hi": 139.3,
+     "upper95": 218.7
+    },
+    "mplanet": {
+     "value": 0.6135,
+     "lo": 0.1654,
+     "hi": 1.365,
+     "upper95": 2.142
+    },
+    "mplanet_earth": {
+     "value": 195,
+     "lo": 52.57,
+     "hi": 434,
+     "upper95": 680.8
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.030695,
+     "lo": 0.030061,
+     "hi": 0.031325
+    },
+    "inc": {
+     "value": 87.24,
+     "lo": 87.1,
+     "hi": 87.39
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 6.18,
+     "mass_mjup": 0.06009532,
+     "ecc": 0.29,
+     "omega": 98
+    },
+    "warnings": [
+     "17 of 81 windows fitted (one in 5), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.0σ): the mass is an upper limit, 2.14 M Jup at 95%."
+    ]
    }
   }
  ],

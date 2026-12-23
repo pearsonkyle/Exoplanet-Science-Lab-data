@@ -1,6 +1,6 @@
 # Kepler-1869
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 63368895 | 9 | 2 min | 162,864 | 2458711 to 2460559 |
 | Kepler | kplr007202957 | 21 | 29 min, 59 s | 454,826 | 2454954 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 7.825 d in 5 of 9 sectors; 5-95 % range 2.596 ppt. ZTF: none (south of its sky, or too bright). Rotation period: **7.825 d** (TESS).
 
 ## Kepler-1869 b
 
@@ -76,4 +82,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 76.22835 d | 159.1 | 6.38 | 14.82 | 14 | threshold (single event: one transit carries 62% of the SNR²; inconsistent depths: χ²/dof 24.3; odd/even depths differ by 6.6σ; odd/even depths differ by 6.6σ (238 and 96 ppm): an eclipsing binary at 152.4567 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1869 b, Kepler-1869 c subtracted; 615,531 points over 5605.67 d, white noise 34.69 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.39. Listed: 98.98024 d (286.9 ppm, SNR 19.55, 13 transits); 89.84886 d (168.9 ppm, SNR 17.52, 18 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 98.98024 d | 286.9 | 2.9 | 19.55 | 13 | threshold (single event: one transit carries 58% of the SNR²; inconsistent depths: χ²/dof 82.0; odd/even depths differ by 12.4σ; odd/even depths differ by 12.6σ (417 and 33 ppm): an eclipsing binary at 197.9605 d?) |
+| 65.99156 d | 193.7 | 2.96 | 17.68 | 23 | threshold (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 46.4; odd/even transits offset by 40.6 min (5.8σ): an eccentric eclipsing binary at 131.9831 d?) |
+| 89.84886 d | 168.9 | 8.11 | 17.52 | 18 | threshold (inconsistent depths: χ²/dof 25.3; odd/even depths differ by 7.5σ; odd/even depths differ by 7.5σ (100 and 244 ppm): an eclipsing binary at 179.6977 d?; secondary eclipse at phase 0.152, 45% of the transit's depth (SNR 7.6): a companion that bright is a star (eclipsing binary)) |
+| 92.65659 d | 217.9 | 3.65 | 16.9 | 13 | threshold (single event: one transit carries 53% of the SNR²; inconsistent depths: χ²/dof 90.2; odd/even depths differ by 6.0σ; odd/even depths differ by 6.0σ (143 and 297 ppm): an eclipsing binary at 185.3132 d?) |
+| 54.75118 d | 156.5 | 3.33 | 15.33 | 26 | threshold (single event: one transit carries 53% of the SNR²; inconsistent depths: χ²/dof 49.4; odd/even depths differ by 9.1σ; odd/even depths differ by 8.8σ (61 and 241 ppm): an eclipsing binary at 109.5024 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

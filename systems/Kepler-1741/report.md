@@ -1,6 +1,6 @@
 # Kepler-1741
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,14 +9,20 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 137689252 | 7 | 2 min, 3 min | 108,165 | 2459391 to 2460559 |
 | Kepler | kplr004061149 | 22 | 29 min, 59 s | 456,863 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 38.86 ppt. ZTF g: 10.75 d in 1 of 9 seasons (not reliable), rms beyond its errors 13.57 mmag (an upper bound). ZTF r: no period in 10 seasons, rms beyond its errors 9.347 mmag (an upper bound).
+
 ## Kepler-1741 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 66 | not recovered (fold SNR 3.16) | — | — | — | — | — | — | — | not run |
-| Kepler | 464 | folded (SNR 18.9) | — | 0.02218 +0.00148 −0.00155 | 87.47 +0.83 −0.75 | 0.683 +0.093 −0.158 | 15.43 +2.34 −1.86 | 1.039 +0.059 −0.057 | 492 +68 −66 | ok, 105 windows |
+| TESS | 66 | not recovered (fold SNR 3.06) | — | — | — | — | — | — | — | not run |
+| Kepler | 464 | folded (SNR 18.9) | — | 0.02264 +0.00096 −0.00098 | 87.49 +0.87 −0.68 | 0.678 +0.089 −0.171 | 15.56 +2.39 −1.84 | 1.043 +0.045 −0.049 | 513 +44 −44 | ok, 454 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.16; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.06; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 497 transits folded at one period: T0 2455694.05213 ± 0.00088, P 2.7575837 ± 0.00000576 d, 452 ppm in the fold.
 
@@ -53,4 +59,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.733747 d | 182.4 | 0.327 | 5.419 | 159 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1741 b subtracted; 563,909 points over 5594.69 d, white noise 761.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.19. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 8.405425 d | 295.7 | 0.679 | 5.884 | 54 | candidate |
+| 2.903507 d | 164.2 | 0.422 | 4.313 | 162 | alias |
+| 0.9686142 d | 96.09 | 0.388 | 4.201 | 475 | alias |
+| 2.262246 d | 126.1 | 0.518 | 4.16 | 203 | alias (one transit deviates (epoch 340, -4.0σ; another planet's transit or a gap's edge?)) |
+| 1.940974 d | 52.82 | 1.96 | 3.66 | 750 |  |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

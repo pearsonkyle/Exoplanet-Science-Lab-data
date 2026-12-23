@@ -1,6 +1,6 @@
 # Kepler-418
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 377871791 | 4 | 2 min | 73,596 | 2460313 to 2460559 |
 | Kepler | kplr003247268 | 18 | 29 min, 59 s | 516,658 | 2454965 to 2456415 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: 3.076 d in 1 of 4 sectors (not reliable); 5-95 % range 33.37 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 5.444 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 2.802 mmag (an upper bound).
 
 ## Kepler-418 b
 
@@ -27,6 +33,8 @@ Period change (not significant): -70.54 ± 6070 ms/yr (ΔBIC 2.565).
 ![O − C of Kepler-418 b](figures/Kepler-418_b_oc.svg)
 
 **Kepler and TESS in one fit** (Kepler 12 transits, TESS 1 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.08238 +0.00040 −0.00032, i 89.87 +0.05 −0.05°, P 86.678561032 d (+6.2e-5 −5.6e-5), converged. Each mission alone: Kepler 0.082495 ± 0.000565, TESS 0.116596 ± 0.00806 (4.22σ apart). The missions' own fits give Rp/R★ 4.22σ apart (Kepler 0.08249, TESS 0.1166): one Rp/R★ for both is then doubtful (another star's light in one aperture, or spots).
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.871 +0.024 −0.030 g/cm³, every a/R★ from it): Rp/R★ 0.08241 +0.00038 −0.00039, i 89.87 +0.07 −0.05°, b 0.161 +0.063 −0.081, a/R★ 70.21 +0.63 −0.80.
 
 **Velocities:** no velocities.
 
@@ -56,6 +64,8 @@ No period stands out in the O − C.
 Period change (not significant): 770.5 ± 2330 ms/yr (ΔBIC 4.007).
 
 ![O − C of Kepler-418 c](figures/Kepler-418_c_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.871 +0.024 −0.030 g/cm³, every a/R★ from it): Rp/R★ 0.04628 +0.00033 −0.00043, i 87.37 +0.03 −0.04°, b 0.872 +0.004 −0.004, a/R★ 19.02 +0.17 −0.22.
 
 **Velocities:** no velocities.
 
@@ -88,4 +98,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 2.992308 d | 122.4 | 0.683 | 6.073 | 113 | alias (one transit deviates (epoch 293, 13.6σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-418 b, Kepler-418 c subtracted; 588,840 points over 5594.69 d, white noise 410.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.16. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 34.06271 d | 535.4 | 0.62 | 7.124 | 10 | candidate (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 25, 13.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 8.3σ; odd/even depths differ by 4.7σ (965 and 243 ppm): an eclipsing binary at 68.1254 d?) |
+| 76.63436 d | 459.8 | 1.63 | 6.884 | 13 | alias (single event: one transit carries 88% of the SNR²; one transit deviates (epoch 11, 10.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.4σ; odd/even depths differ by 3.1σ (727 and 306 ppm): an eclipsing binary at 153.2687 d?) |
+| 16.51895 d | 223.2 | 1.27 | 6.223 | 43 | candidate (single event: one transit carries 74% of the SNR²; one transit deviates (epoch 53, 12.7σ; another planet's transit or a gap's edge?)) |
+| 99.49482 d | 341.8 | 2.72 | 6.02 | 10 | alias (single event: one transit carries 58% of the SNR²; one transit deviates (epoch 8, 4.9σ; another planet's transit or a gap's edge?)) |
+| 5.984672 d | 135.8 | 1.07 | 5.936 | 91 | alias (single event: one transit carries 60% of the SNR²; one transit deviates (epoch 146, 14.0σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

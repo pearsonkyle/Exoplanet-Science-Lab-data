@@ -1,6 +1,6 @@
 # Kepler-310
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 158840828 | 5 | 2 min | 78,855 | 2460313 to 2460559 |
 | Kepler | kplr010004738 | 21 | 29 min, 59 s | 472,086 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 14.55 ppt. ZTF r: no period in 10 seasons, rms beyond its errors 2.719 mmag (an upper bound).
+
 ## Kepler-310 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 10 | not recovered (fold SNR 3.36) | — | — | — | — | — | — | — | not run |
-| Kepler | 77 | folded (SNR 12.8) | — | 0.01231 +0.00087 −0.00091 | 88.41 +0.12 −0.12 | 0.777 +0.032 −0.034 | 27.96 +1.19 −1.02 | 2.467 +0.124 −0.114 | 152 +22 −22 | ok, 36 windows |
+| TESS | 10 | not recovered (fold SNR 3.41) | — | — | — | — | — | — | — | not run |
+| Kepler | 77 | folded (SNR 12.8) | — | 0.01366 +0.00065 −0.00056 | 88.37 +0.13 −0.11 | 0.796 +0.027 −0.033 | 27.95 +1.22 −1.10 | 2.398 +0.087 −0.106 | 187 +18 −15 | ok, 77 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.36; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.41; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 91 transits folded at one period: T0 2455691.82690 ± 0.00213, P 13.9306989 ± 0.0000706 d, 150 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 92 transits folded at one period: T0 2455691.82690 ± 0.00213, P 13.9306989 ± 0.0000706 d, 150 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 2.312 +0.270 −0.303 g/cm³, every a/R★ from it): Rp/R★ 0.01504 +0.00104 −0.00104, i 88.46 +0.12 −0.14°, b 0.775 +0.040 −0.044, a/R★ 28.73 +1.08 −1.32.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 22710 m/s, mass < 294.5 M Jup (95%), e held.
 
 ![Kepler-310 b folded, Kepler](figures/Kepler-310_b_kepler_fold.svg)
 
@@ -43,7 +51,9 @@ Period change (not significant): 46200 ± 24800 ms/yr (ΔBIC -2.731).
 
 ![O − C of Kepler-310 c](figures/Kepler-310_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 2.312 +0.270 −0.303 g/cm³, every a/R★ from it): Rp/R★ 0.03003 +0.00052 −0.00050, i 89.68 +0.08 −0.08°, b 0.402 +0.085 −0.090, a/R★ 73.05 +2.74 −3.35.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 19530 m/s, mass < 431.5 M Jup (95%), e held.
 
 ![Kepler-310 c folded, Kepler](figures/Kepler-310_c_kepler_fold.svg)
 
@@ -64,7 +74,9 @@ Period change (not significant): -129100 ± 82800 ms/yr (ΔBIC 0.1042).
 
 ![O − C of Kepler-310 d](figures/Kepler-310_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 2.312 +0.270 −0.303 g/cm³, every a/R★ from it): Rp/R★ 0.02251 +0.00050 −0.00057, i 89.81 +0.09 −0.08°, b 0.332 +0.116 −0.164, a/R★ 101.78 +3.81 −4.66.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 16410 m/s, mass < 422 M Jup (95%), e held.
 
 ![Kepler-310 d folded, Kepler](figures/Kepler-310_d_kepler_fold.svg)
 
@@ -95,4 +107,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 22.03036 d | 72.74 | 2.77 | 5.541 | 53 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-310 b, Kepler-310 c, Kepler-310 d subtracted; 549,185 points over 5594.69 d, white noise 211.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.9. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 57.43624 d | 116.9 | 2.98 | 5.596 | 20 | residue |
+| 54.80296 d | 92.71 | 2.97 | 4.713 | 24 | residue |
+| 14.62683 d | 50.86 | 2.63 | 4.541 | 87 | alias |
+| 33.42791 d | 77.61 | 2.52 | 4.355 | 37 | candidate |
+| 29.06123 d | 93.76 | 1.52 | 4.247 | 35 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

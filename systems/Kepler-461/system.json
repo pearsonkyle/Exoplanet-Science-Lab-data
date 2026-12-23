@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-23",
  "host": "Kepler-461",
  "tic": 63206513,
  "star": {
@@ -91,8 +91,8 @@
     "parts": 9,
     "points": 69307,
     "bytes": 589918,
-    "from": 2458683.3637017105,
-    "to": 2460533.1785497884
+    "from": 2458683.363702,
+    "to": 2460533.17855
    }
   },
   {
@@ -233,11 +233,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 23,
+    "parts": 16,
     "points": 479403,
     "bytes": 3895588,
-    "from": 2454964.512162632,
-    "to": 2456424.0013028113
+    "from": 2454964.512163,
+    "to": 2456424.001303
    }
   }
  ],
@@ -391,9 +391,61 @@
     "q_star_lower95": null
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 30,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 30,
+      "rms": 24100,
+      "jitter": 24600
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 5133,
+     "lo": 1654,
+     "hi": 9767,
+     "upper95": 13640
+    },
+    "mplanet": {
+     "value": 52.07,
+     "lo": 16.51,
+     "hi": 103.1,
+     "upper95": 145.7
+    },
+    "mplanet_earth": {
+     "value": 16550,
+     "lo": 5246,
+     "hi": 32760,
+     "upper95": 46320
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.028599,
+     "lo": 0.027841,
+     "hi": 0.029325
+    },
+    "inc": {
+     "value": 86.8,
+     "lo": 86.56,
+     "hi": 87.06
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0226,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "16 of 127 windows fitted (one in 8), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.3σ): the mass is an upper limit, 146 M Jup at 95%."
     ]
    }
   }
@@ -654,6 +706,130 @@
      "depth_flag": 0.000056852470504989574
     }
    ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 547285,
+   "span_days": 5568.63,
+   "white_ppm": 144,
+   "floor_snr": 11.1,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 1050257,
+   "subtracted": [
+    "Kepler-461 b"
+   ],
+   "strongest": [
+    {
+     "per": 91.44964,
+     "depth_ppm": 689.7,
+     "dur_h": 2.4,
+     "snr": 20.13,
+     "transits": 15,
+     "flag": "residue",
+     "note": "single event: one transit carries 76% of the SNR²; inconsistent depths: χ²/dof 71.4; odd/even depths differ by 10.8σ; odd/even depths differ by 11.0σ (1120 and 358 ppm): an eclipsing binary at 182.8993 d?; secondary eclipse at phase 0.818, 64% of the transit's depth (SNR 12.7): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 95.64714,
+     "depth_ppm": 458.6,
+     "dur_h": 4.4,
+     "snr": 17.14,
+     "transits": 15,
+     "flag": "alias",
+     "note": "single event: one transit carries 57% of the SNR²; inconsistent depths: χ²/dof 51.2; odd/even depths differ by 4.5σ; odd/even depths differ by 4.4σ (592 and 354 ppm): an eclipsing binary at 191.2943 d?"
+    },
+    {
+     "per": 99.81504,
+     "depth_ppm": 414,
+     "dur_h": 6.25,
+     "snr": 16.95,
+     "transits": 18,
+     "flag": "residue",
+     "note": "single event: one transit carries 77% of the SNR²; inconsistent depths: χ²/dof 54.3; odd/even depths differ by 3.0σ; odd/even transits offset by 204.8 min (15.1σ): an eccentric eclipsing binary at 199.6301 d?; secondary eclipse at phase 0.252, 61% of the transit's depth (SNR 9.9): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 93.52187,
+     "depth_ppm": 468.6,
+     "dur_h": 3.7,
+     "snr": 16.62,
+     "transits": 17,
+     "flag": "residue",
+     "note": "single event: one transit carries 65% of the SNR²; inconsistent depths: χ²/dof 75.1; odd/even depths differ by 17.0σ; odd/even depths differ by 15.7σ (900 and 3 ppm): an eclipsing binary at 187.0437 d?"
+    },
+    {
+     "per": 77.60218,
+     "depth_ppm": 382.5,
+     "dur_h": 4.49,
+     "snr": 14.82,
+     "transits": 17,
+     "flag": "residue",
+     "note": "single event: one transit carries 71% of the SNR²; inconsistent depths: χ²/dof 78.0; odd/even depths differ by 3.2σ; odd/even depths differ by 3.2σ (463 and 299 ppm): an eclipsing binary at 155.2044 d?"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00002344722279174393,
+     "depth_flag": 0.000013209702981264187
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.000026904195443853208,
+     "depth_flag": 0.000015157293207804625
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00003158074951630841,
+     "depth_flag": 0.000017791971558483614
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.000035222414454159044,
+     "depth_flag": 0.00001984361377699101
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.000041182334964991006,
+     "depth_flag": 0.000023201315473234372
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00004612907300465627,
+     "depth_flag": 0.00002598821014346832
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000050445422411886064,
+     "depth_flag": 0.000028419956288386518
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.000054214014557771275,
+     "depth_flag": 0.00003054310679311058
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000057274740255074626,
+     "depth_flag": 0.00003226745929863359
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00006664039061397825,
+     "depth_flag": 0.00003754388203604409
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00007683209107198555,
+     "depth_flag": 0.00004328568511097778
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00008703185892911039,
+     "depth_flag": 0.00004903203319949881
+    }
+   ]
   }
  ],
  "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
@@ -687,6 +863,10 @@
     "null_rate": 0.03
    }
   },
-  "best": null
+  "best": null,
+  "ztf_missed": [
+   "g",
+   "r"
+  ]
  }
 }

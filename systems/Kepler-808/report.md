@@ -1,6 +1,6 @@
 # Kepler-808
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,24 +9,28 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 26417717 | 4 | 2 min | 66,967 | 2460313 to 2460559 |
 | Kepler | kplr010975146 | 22 | 29 min, 59 s | 456,848 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 11.07 ppt. ZTF r: no period in 9 seasons, rms beyond its errors 2.469 mmag (an upper bound).
+
 ## Kepler-808 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 149 | not recovered (fold SNR 2.6) | — | — | — | — | — | — | — | not run |
-| Kepler | 2009 | folded (SNR 83.3) | — | 0.01761 +0.00057 −0.00059 | 84.09 +2.18 −1.67 | 0.417 +0.095 −0.144 | 4.03 +0.17 −0.17 | 1.127 +0.031 −0.027 | 310 +21 −20 | ok, not converged, 148 windows |
+| TESS | 149 | not recovered (fold SNR 2.56) | — | — | — | — | — | — | — | not run |
+| Kepler | 2009 | folded (SNR 83.6) | — | 0.01859 +0.00046 −0.00048 | 84.85 +2.33 −1.91 | 0.362 +0.112 −0.158 | 4.03 +0.16 −0.18 | 1.153 +0.023 −0.020 | 346 +17 −18 | ok, 662 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.6; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.56; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 2150 transits folded at one period: T0 2455694.23819 ± 0.000937, P 0.6313310 ± 0.0000014 d, 379 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 2152 transits folded at one period: T0 2455694.23819 ± 0.000937, P 0.6313310 ± 0.0000014 d, 379 ppm in the fold.
 
-Kepler fit: 148 of 443 windows fitted (one in 3), to keep the fit under 60000 points.
-
-Kepler fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
+Kepler fit: 662 of 1984 windows fitted (one in 3), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (5 velocities: Gaia RVS, 5): the sets are too coarse for this planet: K < 26940 m/s, mass < 104.9 M Jup (95%), e held.
 
 ![Kepler-808 b folded, Kepler](figures/Kepler-808_b_kepler_fold.svg)
 
@@ -57,4 +61,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 3.73351 d | 62.71 | 5.11 | 12.7 | 344 | alias (secondary eclipse at phase 0.257, 97% of the transit's depth (SNR 12.3): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-808 b subtracted; 522,652 points over 5594.69 d, white noise 213.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.49. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 95.21816 d | 287.3 | 2.66 | 7.798 | 14 | alias (single event: one transit carries 65% of the SNR²; one transit deviates (epoch 8, 8.3σ; another planet's transit or a gap's edge?)) |
+| 27.06989 d | 75.77 | 7.07 | 7.45 | 50 | residue |
+| 57.86658 d | 102 | 7.91 | 7.229 | 23 | residue |
+| 83.95683 d | 162.8 | 4.51 | 6.647 | 16 | residue |
+| 55.06602 d | 138.6 | 3.89 | 6.365 | 24 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

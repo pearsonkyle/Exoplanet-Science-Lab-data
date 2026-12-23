@@ -1,6 +1,6 @@
 # Kepler-1298
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 267667467 | 11 | 30 min, 2 min, 3 min | 131,837 | 2458683 to 2460559 |
 | Kepler | kplr011337566 | 22 | 29 min, 59 s | 465,296 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 11 sectors; 5-95 % range 1.67 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-1298 b
 
@@ -55,4 +61,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 91.50272 d | 341.3 | 0.868 | 19.4 | 4 | residue (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 16, 37.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 13.1σ; odd/even depths differ by 10.2σ (93 and 458 ppm): an eclipsing binary at 183.0054 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1298 b subtracted; 594,570 points over 5605.67 d, white noise 253.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.94. Listed: 89.07962 d (397.5 ppm, SNR 22.69, 6 transits); 78.0355 d (374.5 ppm, SNR 22.51, 7 transits); 75.5747 d (343.3 ppm, SNR 20.24, 6 transits); 79.19066 d (322.8 ppm, SNR 19.23, 6 transits); 40.94053 d (174.5 ppm, SNR 16.19, 16 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 89.07962 d | 397.5 | 0.874 | 22.69 | 6 | threshold (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 16, 35.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 20.8σ; odd/even depths differ by 13.5σ (123 and 621 ppm): an eclipsing binary at 178.1592 d?) |
+| 78.0355 d | 374.5 | 0.836 | 22.51 | 7 | threshold (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 18, 40.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 19.3σ; odd/even depths differ by 15.0σ (100 and 606 ppm): an eclipsing binary at 156.0710 d?) |
+| 75.5747 d | 343.3 | 0.681 | 20.24 | 6 | threshold (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 19, 45.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 20.1σ; odd/even depths differ by 18.9σ (693 and 54 ppm): an eclipsing binary at 151.1494 d?) |
+| 79.19066 d | 322.8 | 0.763 | 19.23 | 6 | threshold (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 18, 43.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 20.6σ; odd/even depths differ by 17.4σ (44 and 610 ppm): an eclipsing binary at 158.3813 d?) |
+| 99.99775 d | 405 | 0.824 | 19.12 | 7 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 14, 29.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.8σ (77 and 509 ppm): an eclipsing binary at 199.9955 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

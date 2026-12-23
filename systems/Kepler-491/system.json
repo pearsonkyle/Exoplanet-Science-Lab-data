@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-23",
  "host": "Kepler-491",
  "tic": 158388163,
  "star": {
@@ -91,8 +91,8 @@
     "parts": 9,
     "points": 141762,
     "bytes": 1234754,
-    "from": 2458683.363933648,
-    "to": 2460533.178666673
+    "from": 2458683.363934,
+    "to": 2460533.178667
    }
   },
   {
@@ -233,11 +233,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 23,
+    "parts": 16,
     "points": 480732,
     "bytes": 3964295,
-    "from": 2454964.5126791922,
-    "to": 2456424.001727076
+    "from": 2454964.512679,
+    "to": 2456424.001727
    }
   }
  ],
@@ -271,60 +271,60 @@
       "converged": true,
       "windows": 51,
       "rprs": {
-       "value": 0.0831065,
-       "lo": 0.0813418,
-       "hi": 0.08483465
+       "value": 0.0832991,
+       "lo": 0.08146449,
+       "hi": 0.08503631
       },
       "inc": {
-       "value": 87.8703,
-       "lo": 87.3995,
-       "hi": 88.5231
+       "value": 87.8998,
+       "lo": 87.3725,
+       "hi": 88.4564
       },
       "b": {
-       "value": 0.41997,
-       "lo": 0.30245,
-       "hi": 0.49645
+       "value": 0.41692,
+       "lo": 0.31519,
+       "hi": 0.50187
       },
       "ars": {
-       "value": 11.2953,
+       "value": 11.3198,
        "lo": 10.8766,
-       "hi": 11.7448
+       "hi": 11.7404
       },
       "t14_h": {
-       "value": 2.86192,
-       "lo": 2.8203,
-       "hi": 2.90585
+       "value": 2.85516,
+       "lo": 2.81022,
+       "hi": 2.90343
       },
       "depth_ppm": {
-       "value": 6906.69,
-       "lo": 6616.49,
-       "hi": 7196.92
+       "value": 6938.74,
+       "lo": 6636.46,
+       "hi": 7231.17
       },
       "per": {
-       "value": 4.2253881215,
-       "lo": 4.2253815047,
-       "hi": 4.2253946449
+       "value": 4.2253880478,
+       "lo": 4.2253811228,
+       "hi": 4.2253939911
       },
       "t0": {
-       "value": 2459610.03148,
-       "lo": 2459610.03062,
-       "hi": 2459610.0323
+       "value": 2459610.03149,
+       "lo": 2459610.03058,
+       "hi": 2459610.03242
       },
       "warnings": []
      },
      "shallow": {
       "mode": "folded",
-      "fold_snr": 35.5,
-      "fold_depth_ppm": 6610,
+      "fold_snr": 35.3,
+      "fold_depth_ppm": 6690,
       "transits": 63,
       "ephemeris": {
        "t0": 2459610.032544,
-       "per": 4.2253799,
-       "t0_err": 0.00238,
-       "per_err": 0.0000189
+       "per": 4.2253841,
+       "t0_err": 0.00232,
+       "per_err": 0.0000184
       }
      },
-     "fold_rms_ppm": 526.4
+     "fold_rms_ppm": 485.4
     },
     {
      "mission": "Kepler",
@@ -446,12 +446,65 @@
      "sigma_min": 0
     },
     "q_star": null,
-    "q_star_lower95": 55.9
+    "q_star_lower95": 55.3
    },
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 18,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 18,
+      "rms": 5040,
+      "jitter": 1990
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 5007,
+     "lo": 2617,
+     "hi": 7528,
+     "upper95": 9209
+    },
+    "mplanet": {
+     "value": 41.89,
+     "lo": 21.86,
+     "hi": 64.08,
+     "upper95": 78.93
+    },
+    "mplanet_earth": {
+     "value": 13310,
+     "lo": 6946,
+     "hi": 20370,
+     "upper95": 25090
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.0798,
+     "lo": 0.079316,
+     "hi": 0.080399
+    },
+    "inc": {
+     "value": 87.95,
+     "lo": 87.67,
+     "hi": 88.19
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.186,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "Short cadence binned to 300 s in 70 windows (the model integrates over the longer exposure).",
+     "47 of 282 windows fitted (one in 6), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (2.0σ): the mass is an upper limit, 78.9 M Jup at 95%."
     ]
    }
   }
@@ -746,6 +799,167 @@
      "per": 20,
      "depth_7_1": 0.00005413624670001468,
      "depth_flag": 0.00003049929391550123
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 621039,
+   "span_days": 5568.63,
+   "white_ppm": 184.7,
+   "floor_snr": 7.53,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 945355,
+   "subtracted": [
+    "Kepler-491 b"
+   ],
+   "strongest": [
+    {
+     "per": 4.225394,
+     "depth_ppm": 513,
+     "dur_h": 0.197,
+     "snr": 29.25,
+     "transits": 115,
+     "flag": "residue",
+     "note": null
+    },
+    {
+     "per": 8.450718,
+     "depth_ppm": 526.6,
+     "dur_h": 0.208,
+     "snr": 21.57,
+     "transits": 56,
+     "flag": "residue",
+     "note": null
+    },
+    {
+     "per": 2.112688,
+     "depth_ppm": 244.4,
+     "dur_h": 0.221,
+     "snr": 20.6,
+     "transits": 231,
+     "flag": "residue",
+     "note": "odd/even depths differ by 19.3σ (25 and 488 ppm): an eclipsing binary at 4.2254 d?"
+    },
+    {
+     "per": 12.6762,
+     "depth_ppm": 487.5,
+     "dur_h": 0.285,
+     "snr": 18.8,
+     "transits": 38,
+     "flag": "residue",
+     "note": null
+    },
+    {
+     "per": 1.408464,
+     "depth_ppm": 182.8,
+     "dur_h": 0.2,
+     "snr": 18.2,
+     "transits": 350,
+     "flag": "residue",
+     "note": null
+    }
+   ],
+   "listed": [
+    {
+     "per": 21.1271,
+     "depth_ppm": 544.2,
+     "dur_h": 0.256,
+     "snr": 16.95,
+     "transits": 23,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 0.8450822,
+     "depth_ppm": 99.65,
+     "dur_h": 0.262,
+     "snr": 14.41,
+     "transits": 578,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 25.3522,
+     "depth_ppm": 430.9,
+     "dur_h": 0.363,
+     "snr": 13.57,
+     "transits": 19,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 0.6036297,
+     "depth_ppm": 65.57,
+     "dur_h": 0.328,
+     "snr": 12.64,
+     "transits": 813,
+     "flag": "threshold",
+     "note": null
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000017495374544652604,
+     "depth_flag": 0.000009856549039240904
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.000019684673611130816,
+     "depth_flag": 0.000011089956964017362
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000022658000012281763,
+     "depth_flag": 0.000012765070429454516
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00002488062662004803,
+     "depth_flag": 0.000014017254433829877
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00002847058171391519,
+     "depth_flag": 0.000016039764345867713
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00003134550681843992,
+     "depth_flag": 0.000017659440461092914
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00003393793191126166,
+     "depth_flag": 0.000019119961640147413
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00003610931135720402,
+     "depth_flag": 0.000020343274004058603
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000037761785044461065,
+     "depth_flag": 0.00002127424509547102
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00004330826544327741,
+     "depth_flag": 0.00002439902278494502
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00004885933291909723,
+     "depth_flag": 0.000027526384743153373
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00005416141895948477,
+     "depth_flag": 0.000030513475470132268
     }
    ]
   }

@@ -1,6 +1,6 @@
 # Kepler-92
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 121943724 | 10 | 30 min, 2 min | 164,884 | 2458683 to 2460559 |
 | Kepler | kplr006196457 | 23 | 29 min, 59 s | 433,421 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 2.167 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-92 b
 
@@ -30,7 +36,9 @@ Period change (not significant): 3053 ± 2230 ms/yr (ΔBIC 2.306).
 
 ![O − C of Kepler-92 b](figures/Kepler-92_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.312 +0.026 −0.029 g/cm³, every a/R★ from it): Rp/R★ 0.01943 +0.00021 −0.00020, i 87.72 +0.19 −0.22°, b 0.582 +0.035 −0.036, a/R★ 14.61 +0.40 −0.47.
+
+**Transits and velocities in one fit** (42 velocities: Gaia RVS, 42): the sets are too coarse for this planet: K < 901.8 m/s, mass < 12.14 M Jup (95%), e held. The catalogue: K 4.35588 m/s, 0.202 M Jup, e 0.17.
 
 ![Kepler-92 b folded, Kepler](figures/Kepler-92_b_kepler_fold.svg)
 
@@ -53,7 +61,9 @@ Period change (not significant): 6094 ± 19600 ms/yr (ΔBIC 3.582).
 
 ![O − C of Kepler-92 c](figures/Kepler-92_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.312 +0.026 −0.029 g/cm³, every a/R★ from it): Rp/R★ 0.01280 +0.00026 −0.00025, i 89.12 +0.25 −0.23°, b 0.348 +0.077 −0.093, a/R★ 22.75 +0.62 −0.73.
+
+**Transits and velocities in one fit** (42 velocities: Gaia RVS, 42): the sets are too coarse for this planet: K < 818.6 m/s, mass < 13.87 M Jup (95%), e held. The catalogue: K 2.29242 m/s, 0.019 M Jup, e 0.04.
 
 ![Kepler-92 c folded, Kepler](figures/Kepler-92_c_kepler_fold.svg)
 
@@ -76,7 +86,9 @@ Period change (not significant): -84480 ± 99900 ms/yr (ΔBIC 1.014).
 
 ![O − C of Kepler-92 d](figures/Kepler-92_d_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 0.312 +0.026 −0.029 g/cm³, every a/R★ from it): Rp/R★ 0.01156 +0.00026 −0.00027, i 89.68 +0.22 −0.24°, b 0.191 +0.137 −0.129, a/R★ 34.25 +0.94 −1.09.
+
+**Transits and velocities in one fit** (41 velocities: Gaia RVS, 41): the sets are too coarse for this planet: K < 985.5 m/s, mass < 19.54 M Jup (95%), e held. The catalogue: K 1.74572 m/s, 0.0373364 M Jup, e 0.07.
 
 ![Kepler-92 d folded, Kepler](figures/Kepler-92_d_kepler_fold.svg)
 
@@ -107,4 +119,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 36.43928 d | 267.1 | 0.531 | 19.32 | 8 | residue (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 40, 67.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 19.9σ; odd/even depths differ by 15.1σ (49 and 477 ppm): an eclipsing binary at 72.8786 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-92 b, Kepler-92 c, Kepler-92 d subtracted; 596,435 points over 5605.67 d, white noise 69.65 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.91. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 98.4815 d | 597.2 | 0.74 | 28.59 | 5 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 14, 49.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 28.2σ; odd/even depths differ by 17.9σ (25 and 826 ppm): an eclipsing binary at 196.9630 d?) |
+| 86.64161 d | 510.1 | 0.919 | 28.3 | 6 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 16, 50.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 28.5σ; odd/even depths differ by 24.6σ (38 and 917 ppm): an eclipsing binary at 173.2832 d?) |
+| 88.74869 d | 508.5 | 0.715 | 27.2 | 6 | residue (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 16, 54.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 33.1σ; odd/even depths differ by 18.5σ (149 and 841 ppm): an eclipsing binary at 177.4974 d?; odd/even transits offset by -13.4 min (3.0σ): an eccentric eclipsing binary at 177.4974 d?) |
+| 62.04596 d | 440.9 | 0.823 | 27.1 | 7 | residue (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 23, 47.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 32.2σ; odd/even depths differ by 20.8σ (750 and 85 ppm): an eclipsing binary at 124.0919 d?) |
+| 93.23935 d | 506.5 | 0.727 | 26.96 | 8 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 15, 54.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 34.9σ; odd/even depths differ by 28.7σ (1173 and 71 ppm): an eclipsing binary at 186.4787 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

@@ -1,6 +1,6 @@
 # Kepler-331
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,15 +8,25 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | Kepler | kplr004263293 | 25 | 29 min, 59 s | 641,616 | 2454965 to 2456391 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no light curve. ZTF g: 8.665 d in 3 of 8 seasons, rms beyond its errors 19.55 mmag (an upper bound). ZTF r: 8.67 d in 3 of 9 seasons, rms beyond its errors 12.51 mmag (an upper bound). Rotation period: **8.665 d** (ZTF g).
+
 ## Kepler-331 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 148 | folded (SNR 33.7) | — | 0.03301 +0.00083 −0.00079 | 88.83 +0.19 −0.21 | 0.499 +0.065 −0.071 | 24.45 +0.92 −1.05 | 2.391 +0.040 −0.038 | 1090 +56 −52 | ok, 113 windows |
+| Kepler | 148 | folded (SNR 34.2) | — | 0.03291 +0.00069 −0.00080 | 88.88 +0.23 −0.19 | 0.477 +0.065 −0.082 | 24.48 +1.04 −0.94 | 2.417 +0.041 −0.039 | 1083 +46 −52 | ok, 148 windows |
 
-Kepler: too shallow to time transit by transit; all 157 transits folded at one period: T0 2455677.29921 ± 0.00205, P 8.4574824 ± 0.0000421 d, 1010 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 157 transits folded at one period: T0 2455677.29921 ± 0.002, P 8.4574735 ± 0.0000411 d, 1030 ppm in the fold.
+
+Kepler fit: Short cadence binned to 300 s in 50 windows (the model integrates over the longer exposure).
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 3.871 +0.473 −0.410 g/cm³, every a/R★ from it): Rp/R★ 0.03078 +0.00113 −0.00108, i 88.86 +0.25 −0.20°, b 0.489 +0.068 −0.098, a/R★ 24.46 +0.96 −0.90.
 
 **Velocities:** no velocities.
 
@@ -26,11 +36,15 @@ Kepler: too shallow to time transit by transit; all 157 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 74 | folded (SNR 25.7) | — | 0.03492 +0.00080 −0.00081 | 89.09 +0.10 −0.09 | 0.624 +0.036 −0.052 | 39.27 +1.61 −1.40 | 2.775 +0.055 −0.047 | 1220 +57 −56 | ok, 72 windows |
+| Kepler | 74 | folded (SNR 25.6) | — | 0.03538 +0.00083 −0.00089 | 89.08 +0.10 −0.10 | 0.629 +0.043 −0.052 | 39.12 +1.49 −1.48 | 2.772 +0.079 −0.061 | 1252 +60 −62 | ok, 74 windows |
 
-Kepler: too shallow to time transit by transit; all 78 transits folded at one period: T0 2455677.53486 ± 0.00235, P 17.2811259 ± 0.0000985 d, 1010 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 78 transits folded at one period: T0 2455677.53305 ± 0.00235, P 17.2811040 ± 0.0000985 d, 1010 ppm in the fold.
+
+Kepler fit: Short cadence binned to 300 s in 24 windows (the model integrates over the longer exposure).
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 3.871 +0.473 −0.410 g/cm³, every a/R★ from it): Rp/R★ 0.03426 +0.00116 −0.00130, i 89.06 +0.11 −0.09°, b 0.648 +0.045 −0.058, a/R★ 39.39 +1.54 −1.44.
 
 **Velocities:** no velocities.
 
@@ -40,11 +54,13 @@ Kepler: too shallow to time transit by transit; all 78 transits folded at one pe
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 40 | folded (SNR 15.7) | — | 0.03346 +0.00125 −0.00131 | 89.22 +0.05 −0.05 | 0.805 +0.025 −0.028 | 58.94 +2.25 −2.07 | 2.693 +0.110 −0.089 | 1119 +86 −86 | ok, 40 windows |
+| Kepler | 40 | folded (SNR 15.7) | — | 0.03364 +0.00137 −0.00133 | 89.21 +0.06 −0.05 | 0.810 +0.024 −0.031 | 59.02 +2.41 −2.04 | 2.669 +0.115 −0.116 | 1132 +94 −88 | ok, 40 windows |
 
-Kepler: too shallow to time transit by transit; all 43 transits folded at one period: T0 2455682.22167 ± 0.0022, P 32.1339201 ± 0.000172 d, 862 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 43 transits folded at one period: T0 2455682.22167 ± 0.0022, P 32.1339201 ± 0.000172 d, 866 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 3 planets of the star in one fit** (Kepler; one stellar density, 3.871 +0.473 −0.410 g/cm³, every a/R★ from it): Rp/R★ 0.03363 +0.00135 −0.00132, i 89.23 +0.05 −0.05°, b 0.805 +0.025 −0.030, a/R★ 59.56 +2.33 −2.18.
 
 **Velocities:** no velocities.
 
@@ -65,4 +81,12 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 86.42114 d | 509.9 | 6.6 | 9.361 | 14 | alias (inconsistent depths: χ²/dof 8.5) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

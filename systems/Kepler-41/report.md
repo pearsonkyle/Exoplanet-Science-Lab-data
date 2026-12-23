@@ -1,6 +1,6 @@
 # Kepler-41
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 271042217 | 6 | 2 min | 109,389 | 2459391 to 2460559 |
 | Kepler | kplr009410930 | 22 | 29 min, 59 s | 479,399 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 6 sectors; 5-95 % range 14.6 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 4.554 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-41 b
 
@@ -65,4 +71,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.6185186 d | 192.1 | 0.316 | 25.22 | 478 | residue |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-41 b subtracted; 587,499 points over 5594.69 d, white noise 258.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.77. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 1.855571 d | 568.3 | 0.378 | 47.69 | 241 | residue (odd/even transits offset by -1.2 min (5.1σ): an eccentric eclipsing binary at 3.7111 d?) |
+| 0.9277825 d | 308.9 | 0.363 | 35.82 | 483 | residue (odd/even depths differ by 33.1σ (31 and 602 ppm): an eclipsing binary at 1.8556 d?) |
+| 3.71114 d | 580.4 | 0.356 | 33.48 | 120 | residue |
+| 5.566682 d | 715.9 | 0.319 | 32.07 | 80 | residue |
+| 0.6185198 d | 214.7 | 0.326 | 28.94 | 725 | residue (odd/even transits offset by -1.2 min (3.5σ): an eccentric eclipsing binary at 1.2370 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

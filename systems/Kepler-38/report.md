@@ -1,6 +1,6 @@
 # Kepler-38
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158316612 | 9 | 2 min | 158,557 | 2458683 to 2460533 |
 | Kepler | kplr006762829 | 22 | 29 min, 59 s | 446,261 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 10.84 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-38 b
 
@@ -51,4 +57,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 75.17147 d | 12000 | 8.44 | 699 | 18 | alias (inconsistent depths: χ²/dof 37985.3; odd/even depths differ by 44.6σ; odd/even depths differ by 42.6σ (11175 and 12655 ppm): an eclipsing binary at 150.3429 d?; secondary eclipse at phase 0.750, 91% of the transit's depth (SNR 588.4): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-38 b subtracted; 602,175 points over 5568.63 d, white noise 192.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 90.6. Listed: 18.79453 d (9902 ppm, SNR 1179, 79 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 18.79453 d | 9902 | 9.39 | 1179 | 79 | threshold (inconsistent depths: χ²/dof 30817.1; odd/even depths differ by 15.0σ; odd/even depths differ by 14.7σ (9783 and 10030 ppm): an eclipsing binary at 37.5891 d?; secondary eclipse at phase 0.496, 671 ppm (SNR 85.5): the planet's dayside, or an eclipsing binary) |
+| 9.398096 d | 5029 | 9.14 | 868.5 | 151 | alias (inconsistent depths: χ²/dof 20374.8; odd/even depths differ by 794.9σ; odd/even depths differ by 794.9σ (692 and 9912 ppm): an eclipsing binary at 18.7962 d?) |
+| 37.59601 d | 10770 | 8.55 | 855.8 | 41 | alias (inconsistent depths: χ²/dof 28014.6; odd/even depths differ by 85.6σ; odd/even depths differ by 86.0σ (9576 and 11749 ppm): an eclipsing binary at 75.1920 d?; secondary eclipse at phase 0.501, 93% of the transit's depth (SNR 803.3): a companion that bright is a star (eclipsing binary)) |
+| 56.3877 d | 11200 | 9.79 | 799.1 | 26 | alias (inconsistent depths: χ²/dof 34099.0; odd/even depths differ by 40.6σ; odd/even depths differ by 40.3σ (10651 and 11783 ppm): an eclipsing binary at 112.7754 d?; secondary eclipse at phase 0.667, 83% of the transit's depth (SNR 623.6): a companion that bright is a star (eclipsing binary)) |
+| 93.98683 d | 13020 | 8.71 | 689.3 | 16 | unstable (inconsistent depths: χ²/dof 33103.6; odd/even depths differ by 43.3σ; odd/even depths differ by 43.8σ (13840 and 12186 ppm): an eclipsing binary at 187.9737 d?; secondary eclipse at phase 0.200, 78% of the transit's depth (SNR 504.1): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

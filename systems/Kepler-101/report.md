@@ -1,6 +1,6 @@
 # Kepler-101
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 48304653 | 12 | 30 min, 10 min, 3 min, 2 min | 90,575 | 2458683 to 2460559 |
 | Kepler | kplr010905239 | 22 | 29 min, 59 s | 473,242 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 3 sectors; 5-95 % range 5.222 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-101 b
 
@@ -34,7 +40,7 @@ Period change (not significant): -194.9 ± 206 ms/yr (ΔBIC 4.812).
 
 **All 2 planets of the star in one fit** (Kepler; one stellar density, 0.376 +0.047 −0.045 g/cm³, every a/R★ from it): Rp/R★ 0.03369 +0.00038 −0.00035, i 85.22 +0.73 −0.73°, b 0.519 +0.055 −0.063, a/R★ 6.23 +0.25 −0.26.
 
-**Transits and velocities in one fit** (36 velocities: Gaia RVS, 36): the amplitude is not measured: K < 4150 m/s, mass < 35.62 M Jup (95%), e held. The catalogue: K 19.4 m/s, 0.16 M Jup, e 0.086.
+**Transits and velocities in one fit** (36 velocities: Gaia RVS, 36): the sets are too coarse for this planet: K < 4150 m/s, mass < 35.62 M Jup (95%), e held. The catalogue: K 19.4 m/s, 0.16 M Jup, e 0.086.
 
 ![Kepler-101 b folded, TESS](figures/Kepler-101_b_tess_fold.svg)
 
@@ -57,7 +63,7 @@ Kepler fit: 99 of 197 windows fitted (one in 2), to keep the fit under 60000 poi
 
 **All 2 planets of the star in one fit** (Kepler; one stellar density, 0.376 +0.047 −0.045 g/cm³, every a/R★ from it): Rp/R★ 0.00670 +0.00184 −0.00172, i 85.09 +2.95 −0.94°, b 0.768 +0.137 −0.453, a/R★ 8.98 +0.36 −0.37.
 
-**Transits and velocities in one fit** (37 velocities: Gaia RVS, 37): the amplitude is not measured: K < 4797 m/s, mass < 48.62 M Jup (95%), e held. The catalogue: K 1.17 m/s, 0.01 M Jup, e 0.
+**Transits and velocities in one fit** (37 velocities: Gaia RVS, 37): the sets are too coarse for this planet: K < 4797 m/s, mass < 48.62 M Jup (95%), e held. The catalogue: K 1.17 m/s, 0.01 M Jup, e 0.
 
 ![Kepler-101 c folded, Kepler](figures/Kepler-101_c_kepler_fold.svg)
 
@@ -77,7 +83,7 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-101 b, Kepler-101 c subtracted; 472,081 points over 1459.45 d, white noise 174.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.08. Listed: 0.7953615 d (9.95 ppm, SNR 10.51, 1534 transits); 0.7050674 d (16.68 ppm, SNR 8.932, 1696 transits); 30.14885 d (58.8 ppm, SNR 7.278, 39 transits).
+**Kepler:** Kepler-101 b, Kepler-101 c subtracted; 472,081 points over 1459.45 d, white noise 174.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.08. Listed: 0.7050674 d (16.68 ppm, SNR 8.932, 1696 transits); 30.14885 d (58.8 ppm, SNR 7.278, 39 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
@@ -88,4 +94,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.5812717 d | 9.176 | 11.2 | 10.84 | 2093 | alias (inconsistent depths: χ²/dof 1.2; odd/even depths differ by 6.1σ; odd/even depths differ by 5.8σ (14 and 5 ppm): an eclipsing binary at 1.1625 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-101 b, Kepler-101 c subtracted; 562,322 points over 5594.69 d, white noise 184.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 12.4. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 41.85435 d | 78.03 | 6.76 | 8.612 | 36 | candidate (inconsistent depths: χ²/dof 3.1; odd/even depths differ by 3.0σ) |
+| 55.80488 d | 88.4 | 6.31 | 8.442 | 30 | alias (inconsistent depths: χ²/dof 2.6) |
+| 83.70807 d | 104.9 | 6.94 | 8.288 | 18 | alias |
+| 69.76639 d | 83.11 | 7.09 | 7.324 | 23 | alias (one transit deviates (epoch 11, 2.8σ; another planet's transit or a gap's edge?)) |
+| 60.63776 d | 99.28 | 3.52 | 6.23 | 24 | alias (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 88, 21.6σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 
