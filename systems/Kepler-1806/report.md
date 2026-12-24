@@ -42,14 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1806 b subtracted; 51,331 points over 1459.45 d, white noise 672.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.28. Listed: 86.34144 d (707.3 ppm, SNR 10.29, 12 transits).
+**Kepler:** Kepler-1806 b subtracted; 51,331 points over 1459.45 d, white noise 672.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.28. Listed: 86.34144 d (709.2 ppm, SNR 10.32, 12 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 86.34144 d | 707.3 | 5.18 | 10.29 | 12 | threshold (single event: one transit carries 59% of the SNR²; inconsistent depths: χ²/dof 22.5; odd/even depths differ by 6.4σ; odd/even depths differ by 6.1σ (234 and 1075 ppm): an eclipsing binary at 172.6829 d?) |
-| 63.24085 d | 757.3 | 2.34 | 9.589 | 19 | residue (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 1, 11.3σ; another planet's transit or a gap's edge?)) |
-| 3.052905 d | 176.3 | 2.02 | 8.808 | 350 | threshold |
-| 57.5805 d | 860.8 | 1.77 | 8.789 | 17 | threshold (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 15.0) |
-| 78.67069 d | 816.3 | 2.32 | 8.59 | 14 | threshold (single event: one transit carries 86% of the SNR²; one transit deviates (epoch 3, 12.8σ; another planet's transit or a gap's edge?)) |
+| 86.34144 d | 709.2 | 5.18 | 10.32 | 12 | threshold (single event: one transit carries 60% of the SNR²; inconsistent depths: χ²/dof 22.7; odd/even depths differ by 6.4σ; odd/even depths differ by 6.1σ (234 and 1078 ppm): an eclipsing binary at 172.6829 d?) |
+| 63.24085 d | 757.5 | 2.34 | 9.59 | 19 | residue (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 1, 11.3σ; another planet's transit or a gap's edge?)) |
+| 3.052905 d | 176.7 | 2.02 | 8.827 | 350 | threshold |
+| 57.5805 d | 862.2 | 1.77 | 8.804 | 17 | threshold (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 15.1) |
+| 78.67069 d | 816.9 | 2.32 | 8.6 | 14 | threshold (single event: one transit carries 86% of the SNR²; one transit deviates (epoch 3, 12.8σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)

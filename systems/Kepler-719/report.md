@@ -48,15 +48,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-719 b subtracted; 64,608 points over 1459.45 d, white noise 559.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.39. Listed: 91.83954 d (626.7 ppm, SNR 11.42, 14 transits).
+**Kepler:** Kepler-719 b subtracted; 64,609 points over 1459.45 d, white noise 559.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.39. Listed: 91.83954 d (626.3 ppm, SNR 11.41, 14 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 99.46384 d | 2440 | 0.556 | 14.49 | 0 | threshold (0 transits with data) |
-| 91.83954 d | 626.7 | 4.75 | 11.42 | 14 | threshold (inconsistent depths: χ²/dof 53.1; odd/even depths differ by 10.8σ; odd/even depths differ by 10.7σ (35 and 1214 ppm): an eclipsing binary at 183.6791 d?) |
-| 52.47927 d | 478.8 | 2.84 | 9.578 | 26 | threshold (inconsistent depths: χ²/dof 26.2) |
-| 73.46967 d | 448 | 4.41 | 9.517 | 20 | threshold (inconsistent depths: χ²/dof 39.6) |
-| 40.81931 d | 356.3 | 3.6 | 8.974 | 34 | threshold (inconsistent depths: χ²/dof 19.2) |
+| 99.46384 d | 2439 | 0.556 | 14.48 | 0 | threshold (0 transits with data) |
+| 91.83954 d | 626.3 | 4.75 | 11.41 | 14 | threshold (inconsistent depths: χ²/dof 53.1; odd/even depths differ by 10.8σ; odd/even depths differ by 10.8σ (34 and 1214 ppm): an eclipsing binary at 183.6791 d?) |
+| 52.47927 d | 478.9 | 2.84 | 9.58 | 26 | threshold (inconsistent depths: χ²/dof 26.2) |
+| 73.46967 d | 448.4 | 4.41 | 9.525 | 20 | threshold (inconsistent depths: χ²/dof 39.6) |
+| 40.81931 d | 356.5 | 3.6 | 8.977 | 34 | threshold (inconsistent depths: χ²/dof 19.2) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

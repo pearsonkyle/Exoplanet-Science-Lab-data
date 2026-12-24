@@ -59,14 +59,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-274 b, Kepler-274 c subtracted; 64,609 points over 1459.45 d, white noise 450.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.21. Listed: 3.982169 d (325.6 ppm, SNR 26.09, 338 transits).
+**Kepler:** Kepler-274 b, Kepler-274 c subtracted; 64,610 points over 1459.45 d, white noise 451.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.21. Listed: 3.982169 d (325.8 ppm, SNR 26.11, 338 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 3.982169 d | 325.6 | 2.19 | 26.09 | 338 | threshold (inconsistent depths: χ²/dof 4.2; odd/even depths differ by 3.0σ; odd/even transits offset by 51.7 min (16.2σ): an eccentric eclipsing binary at 7.9643 d?) |
-| 7.964357 d | 430.8 | 1.76 | 21.69 | 166 | alias (inconsistent depths: χ²/dof 5.5; secondary eclipse at phase 0.505, 77% of the transit's depth (SNR 16.9): a companion that bright is a star (eclipsing binary)) |
-| 1.991104 d | 169.8 | 1.89 | 17.79 | 668 | alias (inconsistent depths: χ²/dof 3.0; odd/even depths differ by 18.2σ; odd/even depths differ by 18.0σ (341 and -4 ppm): an eclipsing binary at 3.9822 d?) |
-| 15.92882 d | 478.7 | 1.74 | 16.7 | 82 | alias (inconsistent depths: χ²/dof 6.1; secondary eclipse at phase 0.500, 82% of the transit's depth (SNR 14.0): a companion that bright is a star (eclipsing binary)) |
-| 11.94649 d | 347.4 | 2.01 | 15.59 | 115 | alias (inconsistent depths: χ²/dof 4.7; odd/even transits offset by 50.5 min (9.4σ): an eccentric eclipsing binary at 23.8930 d?; secondary eclipse at phase 0.333, 95% of the transit's depth (SNR 14.5): a companion that bright is a star (eclipsing binary)) |
+| 3.982169 d | 325.8 | 2.19 | 26.11 | 338 | threshold (inconsistent depths: χ²/dof 4.2; odd/even depths differ by 3.0σ; odd/even transits offset by 51.7 min (16.2σ): an eccentric eclipsing binary at 7.9643 d?) |
+| 7.964357 d | 431.1 | 1.76 | 21.71 | 166 | alias (inconsistent depths: χ²/dof 5.5; secondary eclipse at phase 0.505, 77% of the transit's depth (SNR 16.9): a companion that bright is a star (eclipsing binary)) |
+| 1.991104 d | 170 | 1.89 | 17.81 | 668 | alias (inconsistent depths: χ²/dof 3.0; odd/even depths differ by 18.2σ; odd/even depths differ by 18.0σ (341 and -3 ppm): an eclipsing binary at 3.9822 d?) |
+| 15.92882 d | 479 | 1.74 | 16.72 | 82 | alias (inconsistent depths: χ²/dof 6.1; secondary eclipse at phase 0.500, 82% of the transit's depth (SNR 14.0): a companion that bright is a star (eclipsing binary)) |
+| 11.94649 d | 347.6 | 2.01 | 15.6 | 115 | alias (inconsistent depths: χ²/dof 4.7; odd/even transits offset by 50.5 min (9.4σ): an eccentric eclipsing binary at 23.8930 d?; secondary eclipse at phase 0.333, 95% of the transit's depth (SNR 14.5): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)

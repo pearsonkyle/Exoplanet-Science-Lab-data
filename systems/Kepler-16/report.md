@@ -46,15 +46,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-16 b subtracted; 931,144 points over 1470.43 d, white noise 324.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 343. Listed: 41.07824 d (116200 ppm, SNR 10770, 16 transits).
+**Kepler:** Kepler-16 b subtracted; 931,543 points over 1470.43 d, white noise 324.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 343. Listed: 41.07824 d (116200 ppm, SNR 10830, 16 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 41.07824 d | 116200 | 4.24 | 10770 | 16 | threshold (inconsistent depths: χ²/dof 991.3; odd/even depths differ by 45.6σ; odd/even depths differ by 96.5σ (115551 and 117638 ppm): an eclipsing binary at 82.1565 d?; secondary eclipse at phase 0.488, 13853 ppm (SNR 1553.0): the planet's dayside, or an eclipsing binary) |
-| 82.15369 d | 114600 | 4.35 | 7803 | 8 | alias (inconsistent depths: χ²/dof 480.1; odd/even depths differ by 25.7σ; odd/even depths differ by 165.5σ (117373 and 112334 ppm): an eclipsing binary at 164.3074 d?; secondary eclipse at phase 0.500, 100% of the transit's depth (SNR 7502.7): a companion that bright is a star (eclipsing binary)) |
-| 20.53892 d | 47760 | 4.14 | 6818 | 45 | alias (inconsistent depths: χ²/dof 1694899.5; odd/even depths differ by 8635.3σ; odd/even depths differ by 8226.6σ (-3 and 117381 ppm): an eclipsing binary at 41.0778 d?; secondary eclipse at phase 0.978, 6550 ppm (SNR 1025.6): the planet's dayside, or an eclipsing binary) |
-| 13.69244 d | 30830 | 4.17 | 5496 | 70 | alias (inconsistent depths: χ²/dof 1336841.6; odd/even depths differ by 135.5σ; odd/even depths differ by 134.5σ (30185 and 31697 ppm): an eclipsing binary at 27.3849 d?; secondary eclipse at phase 0.467, 4013 ppm (SNR 787.7): the planet's dayside, or an eclipsing binary) |
-| 61.61672 d | 54830 | 4.48 | 5184 | 16 | alias (inconsistent depths: χ²/dof 2105495.4; odd/even depths differ by 5619.2σ; odd/even depths differ by 5303.7σ (112217 and -44 ppm): an eclipsing binary at 123.2334 d?; secondary eclipse at phase 0.334, 79% of the transit's depth (SNR 3791.1): a companion that bright is a star (eclipsing binary)) |
+| 41.07824 d | 116200 | 4.24 | 10830 | 16 | threshold (inconsistent depths: χ²/dof 1002.8; odd/even depths differ by 45.5σ; odd/even depths differ by 98.9σ (115538 and 117668 ppm): an eclipsing binary at 82.1565 d?; secondary eclipse at phase 0.488, 13854 ppm (SNR 1561.4): the planet's dayside, or an eclipsing binary) |
+| 82.15369 d | 114600 | 4.35 | 7835 | 8 | alias (inconsistent depths: χ²/dof 485.2; odd/even depths differ by 25.9σ; odd/even depths differ by 165.6σ (117361 and 112341 ppm): an eclipsing binary at 164.3074 d?; secondary eclipse at phase 0.500, 100% of the transit's depth (SNR 7536.1): a companion that bright is a star (eclipsing binary)) |
+| 20.53892 d | 47740 | 4.14 | 6855 | 45 | alias (inconsistent depths: χ²/dof 1713938.7; odd/even depths differ by 8683.7σ; odd/even depths differ by 8273.3σ (-2 and 117387 ppm): an eclipsing binary at 41.0778 d?; secondary eclipse at phase 0.978, 6554 ppm (SNR 1032.1): the planet's dayside, or an eclipsing binary) |
+| 13.69244 d | 30830 | 4.17 | 5525 | 70 | alias (inconsistent depths: χ²/dof 1351212.2; odd/even depths differ by 136.6σ; odd/even depths differ by 136.1σ (30176 and 31697 ppm): an eclipsing binary at 27.3849 d?; secondary eclipse at phase 0.467, 4016 ppm (SNR 792.3): the planet's dayside, or an eclipsing binary) |
+| 61.61672 d | 54840 | 4.48 | 5204 | 16 | alias (inconsistent depths: χ²/dof 2121007.4; odd/even depths differ by 5639.9σ; odd/even depths differ by 5324.0σ (112225 and -45 ppm): an eclipsing binary at 123.2334 d?; secondary eclipse at phase 0.334, 79% of the transit's depth (SNR 3810.2): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

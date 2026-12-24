@@ -102,15 +102,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-81 b, Kepler-81 c, Kepler-81 d subtracted; 909,357 points over 1459.46 d, white noise 1621 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.78. Listed: 71.16695 d (322.9 ppm, SNR 6.682, 15 transits).
+**Kepler:** Kepler-81 b, Kepler-81 c, Kepler-81 d subtracted; 909,773 points over 1459.46 d, white noise 1621 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.78. Listed: 71.16695 d (321.6 ppm, SNR 6.679, 15 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 53.60529 d | 201.4 | 6.25 | 8.834 | 20 | residue (inconsistent depths: χ²/dof 2.8) |
-| 24.03581 d | 273.4 | 1.42 | 8.066 | 42 | alias |
-| 71.16695 d | 322.9 | 2.2 | 6.682 | 15 | candidate (one transit deviates (epoch 1, 4.1σ; another planet's transit or a gap's edge?)) |
-| 69.79793 d | 277.8 | 2.79 | 6.322 | 13 | alias |
-| 21.28788 d | 162.6 | 2.12 | 6.062 | 48 | unstable |
+| 53.60529 d | 203.1 | 6.25 | 8.94 | 20 | residue (inconsistent depths: χ²/dof 2.9) |
+| 24.03581 d | 273.1 | 1.42 | 8.059 | 42 | alias |
+| 71.16695 d | 321.6 | 2.2 | 6.679 | 15 | candidate (one transit deviates (epoch 1, 4.2σ; another planet's transit or a gap's edge?)) |
+| 69.79793 d | 278.3 | 2.79 | 6.37 | 13 | alias |
+| 21.28788 d | 162.4 | 2.12 | 6.077 | 48 | unstable |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 
@@ -125,4 +125,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 21.28814 d | 153.5 | 2.3 | 6.081 | 54 | alias |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-
