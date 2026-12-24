@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "HD 135694",
  "tic": 232540264,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5729,
+   "lo": 5695,
+   "hi": 5764
+  },
+  "rstar": {
+   "value": 1.071,
+   "lo": 1.059,
+   "hi": 1.082
+  },
+  "lum": {
+   "value": 1.099,
+   "lo": 1.083,
+   "hi": 1.113
+  },
+  "scatter_mag": 0.0036,
+  "notes": [
+   "Distance 73.4 pc: some dust is likely; extinction up to 0.05 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/232540264.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -157,48 +180,48 @@
       "converged": true,
       "windows": 26,
       "rprs": {
-       "value": 0.02250701,
-       "lo": 0.02213671,
-       "hi": 0.02283409
+       "value": 0.02249753,
+       "lo": 0.02214471,
+       "hi": 0.02281051
       },
       "inc": {
-       "value": 88.9085,
-       "lo": 88.644,
-       "hi": 89.2612
+       "value": 88.9292,
+       "lo": 88.6865,
+       "hi": 89.1948
       },
       "b": {
-       "value": 0.4788,
-       "lo": 0.34656,
-       "hi": 0.56208
+       "value": 0.47271,
+       "lo": 0.37368,
+       "hi": 0.54913
       },
       "ars": {
-       "value": 25.1102,
-       "lo": 23.69,
-       "hi": 26.7787
+       "value": 25.2394,
+       "lo": 23.9705,
+       "hi": 26.518
       },
       "t14_h": {
-       "value": 4.3756,
-       "lo": 4.34537,
-       "hi": 4.40808
+       "value": 4.37321,
+       "lo": 4.34358,
+       "hi": 4.40408
       },
       "depth_ppm": {
-       "value": 506.565,
-       "lo": 490.034,
-       "hi": 521.396
+       "value": 506.139,
+       "lo": 490.388,
+       "hi": 520.319
       },
       "per": {
-       "value": 15.923431105,
-       "lo": 15.923417648,
-       "hi": 15.923445439
+       "value": 15.923430927,
+       "lo": 15.923417153,
+       "hi": 15.923444815
       },
       "t0": {
        "value": 2459643.05635,
-       "lo": 2459643.05578,
-       "hi": 2459643.05691
+       "lo": 2459643.05581,
+       "hi": 2459643.05689
       },
       "warnings": []
      },
-     "fold_rms_ppm": 40.6
+     "fold_rms_ppm": 41.3
     }
    ],
    "timing": {
@@ -226,6 +249,86 @@
      "d_bic": 1.261
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 26,
+    "span_years": 5.188,
+    "groups": {
+     "TESS": 26
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 15.923439001077421,
+    "per_err": 0.0000204,
+    "t0": 2459515.6687450246,
+    "t0_err": 0.000854,
+    "quadratic": {
+     "dPdt_ms_yr": -2904,
+     "err_ms_yr": 2560,
+     "d_bic": 1.973,
+     "sigma_min": 0
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 21,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 21,
+      "rms": 394,
+      "jitter": 143
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 61.47,
+     "lo": 16.26,
+     "hi": 142.4,
+     "upper95": 198.4
+    },
+    "mplanet": {
+     "value": 0.7729,
+     "lo": 0.1941,
+     "hi": 1.8,
+     "upper95": 2.591
+    },
+    "mplanet_earth": {
+     "value": 245.6,
+     "lo": 61.71,
+     "hi": 572,
+     "upper95": 823.5
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.022424,
+     "lo": 0.021848,
+     "hi": 0.02297
+    },
+    "inc": {
+     "value": 88.91,
+     "lo": 88.65,
+     "hi": 89.17
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 1.66,
+     "mass_mjup": 0.01919275,
+     "ecc": 0,
+     "omega": 82.5
+    },
+    "warnings": [
+     "7 of 26 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.0σ): the mass is an upper limit, 2.59 M Jup at 95%."
+    ]
    }
   }
  ],

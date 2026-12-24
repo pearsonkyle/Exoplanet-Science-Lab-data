@@ -1,6 +1,6 @@
 # Kepler-153
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 48188777 | 4 | 2 min | 62,660 | 2460340 to 2460559 |
 | Kepler | kplr010843590 | 18 | 29 min, 59 s | 197,676 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 9.972 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-153 b
 
@@ -26,7 +32,9 @@ Period change (not significant): -2695 ± 4690 ms/yr (ΔBIC 3.58).
 
 ![O − C of Kepler-153 b](figures/Kepler-153_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.654 +0.283 −0.238 g/cm³, every a/R★ from it): Rp/R★ 0.03253 +0.00036 −0.00041, i 88.98 +0.08 −0.08°, b 0.653 +0.029 −0.035, a/R★ 36.83 +1.27 −1.13.
+
+**Transits and velocities in one fit** (7 velocities: Gaia RVS, 7): the sets are too coarse for this planet: K < 50360 m/s, mass < 907.4 M Jup (95%), e held.
 
 ![Kepler-153 b folded, Kepler](figures/Kepler-153_b_kepler_fold.svg)
 
@@ -47,7 +55,9 @@ Period change (not significant): 4773 ± 23300 ms/yr (ΔBIC 3.325).
 
 ![O − C of Kepler-153 c](figures/Kepler-153_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.654 +0.283 −0.238 g/cm³, every a/R★ from it): Rp/R★ 0.02863 +0.00051 −0.00048, i 89.40 +0.04 −0.04°, b 0.708 +0.029 −0.028, a/R★ 67.58 +2.32 −2.08.
+
+**Transits and velocities in one fit** (7 velocities: Gaia RVS, 7): the sets are too coarse for this planet: K < 46100 m/s, mass < 1299 M Jup (95%), e held.
 
 ![Kepler-153 c folded, Kepler](figures/Kepler-153_c_kepler_fold.svg)
 
@@ -78,4 +88,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 4.271939 d | 50.04 | 2.27 | 6.139 | 292 | alias (one transit deviates (epoch 232, 8.6σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-153 b, Kepler-153 c subtracted; 259,554 points over 5594.69 d, white noise 248.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.4. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 53.77677 d | 138.8 | 3.8 | 6.459 | 24 | alias |
+| 60.5142 d | 144.3 | 3.79 | 6.422 | 24 | alias (single event: one transit carries 71% of the SNR²; one transit deviates (epoch 16, 9.3σ; another planet's transit or a gap's edge?)) |
+| 52.5575 d | 122.4 | 4.44 | 6.182 | 23 | alias (one transit deviates (epoch 20, 6.5σ; another planet's transit or a gap's edge?)) |
+| 54.41318 d | 108.6 | 5.31 | 5.85 | 24 | alias (single event: one transit carries 72% of the SNR²; one transit deviates (epoch 18, 9.5σ; another planet's transit or a gap's edge?)) |
+| 50.61608 d | 131.6 | 3.29 | 5.752 | 26 | alias (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 19, 9.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.4σ; odd/even depths differ by 3.1σ (197 and 53 ppm): an eclipsing binary at 101.2322 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

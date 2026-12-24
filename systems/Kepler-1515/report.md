@@ -1,6 +1,6 @@
 # Kepler-1515
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 417660218 | 11 | 30 min, 2 min | 153,016 | 2458683 to 2460559 |
 | Kepler | kplr010795103 | 17 | 29 min, 59 s | 106,546 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 11 sectors; 5-95 % range 2.526 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-1515 b
 
@@ -24,7 +30,7 @@ Period change (not significant): -14760 ± 17400 ms/yr (ΔBIC -19.47).
 
 **Kepler and TESS in one fit** (Kepler 6 transits, TESS 2 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.06230 +0.00023 −0.00019, i 89.91 +0.06 −0.05°, P 214.31168853 d (+1.3e-4 −1.3e-4), converged. Each mission alone: Kepler 0.062313 ± 0.000218, TESS 0.0620447 ± 0.00114 (0.23σ apart).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (41 velocities: Gaia RVS, 41): the sets are too coarse for this planet: K < 748.9 m/s, mass < 26.98 M Jup (95%), e held.
 
 **Long baseline:** 8 times over 15.26 yr (Kepler 6, TESS 2): dP/dt -14760 ± 17900 ms/yr (ΔBIC 1.397). No flag.
 
@@ -61,3 +67,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 58.39287 d | 36.14 | 5.37 | 5.888 | 22 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1515 b subtracted; 258,557 points over 5605.67 d, white noise 68.41 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.12. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 71.43756 d | 348.3 | 3.24 | 38.56 | 19 | residue (inconsistent depths: χ²/dof 265.5; odd/even depths differ by 13.6σ; odd/even depths differ by 12.9σ (220 and 454 ppm): an eclipsing binary at 142.8751 d?; odd/even transits offset by -66.4 min (22.9σ): an eccentric eclipsing binary at 142.8751 d?; secondary eclipse at phase 0.996, 34% of the transit's depth (SNR 13.9): a companion that bright is a star (eclipsing binary)) |
+| 53.57785 d | 214.1 | 3.48 | 31.01 | 30 | residue (inconsistent depths: χ²/dof 181.3; odd/even depths differ by 32.9σ; odd/even depths differ by 33.0σ (-1 and 455 ppm): an eclipsing binary at 107.1557 d?; secondary eclipse at phase 0.994, 42% of the transit's depth (SNR 12.7): a companion that bright is a star (eclipsing binary)) |
+| 85.72706 d | 268.4 | 2.81 | 28.45 | 18 | residue (inconsistent depths: χ²/dof 222.5; odd/even depths differ by 3.7σ; odd/even depths differ by 3.9σ (300 and 226 ppm): an eclipsing binary at 171.4541 d?) |
+| 42.86333 d | 186.9 | 2.98 | 28.35 | 37 | residue (inconsistent depths: χ²/dof 144.7; odd/even depths differ by 11.6σ; odd/even depths differ by 11.4σ (111 and 262 ppm): an eclipsing binary at 85.7267 d?; secondary eclipse at phase 0.993, 36% of the transit's depth (SNR 10.4): a companion that bright is a star (eclipsing binary)) |
+| 35.7189 d | 161.3 | 3.04 | 26.06 | 40 | residue (inconsistent depths: χ²/dof 143.0; odd/even depths differ by 28.3σ; odd/even depths differ by 28.1σ (6 and 356 ppm): an eclipsing binary at 71.4378 d?; secondary eclipse at phase 0.992, 39% of the transit's depth (SNR 10.1): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
+

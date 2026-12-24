@@ -1,6 +1,6 @@
 # Kepler-402
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 158725491 | 9 | 30 min, 10 min, 2 min | 69,159 | 2458683 to 2460506 |
 | Kepler | kplr007673192 | 17 | 29 min, 59 s | 215,539 | 2454965 to 2456415 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 3 sectors; 5-95 % range 8.794 ppt. ZTF g: no period in 6 seasons, rms beyond its errors 5.005 mmag (an upper bound). ZTF r: no period in 7 seasons, rms beyond its errors 3.61 mmag (an upper bound).
+
 ## Kepler-402 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 57 | not recovered (fold SNR 3.24) | — | — | — | — | — | — | — | not run |
-| Kepler | 289 | folded (SNR 17.3) | — | 0.00869 +0.00026 −0.00025 | 89.27 +0.50 −0.75 | 0.125 +0.125 −0.085 | 9.71 +0.23 −0.23 | 3.158 +0.070 −0.071 | 75 +5 −4 | ok, 284 windows |
+| TESS | 57 | not recovered (fold SNR 3.51) | — | — | — | — | — | — | — | not run |
+| Kepler | 289 | folded (SNR 18.2) | — | 0.00896 +0.00023 −0.00025 | 88.95 +0.75 −0.80 | 0.182 +0.136 −0.130 | 9.89 +0.30 −0.27 | 3.068 +0.090 −0.088 | 80 +4 −5 | ok, 288 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.24; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.51; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 312 transits folded at one period: T0 2455687.91707 ± 0.00272, P 4.0287710 ± 0.0000262 d, 72.3 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 312 transits folded at one period: T0 2455687.91707 ± 0.00272, P 4.0287656 ± 0.0000262 d, 75.4 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.140 +0.110 −0.104 g/cm³, every a/R★ from it): Rp/R★ 0.01017 +0.00057 −0.00055, i 88.54 +0.99 −1.11°, b 0.251 +0.192 −0.170, a/R★ 9.93 +0.31 −0.31.
+
+**Transits and velocities in one fit** (24 velocities: Gaia RVS, 24): the sets are too coarse for this planet: K < 4809 m/s, mass < 40.59 M Jup (95%), e held.
 
 ![Kepler-402 b folded, Kepler](figures/Kepler-402_b_kepler_fold.svg)
 
@@ -30,16 +38,18 @@ Kepler: too shallow to time transit by transit; all 312 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 38 | not recovered (fold SNR 4.42) | — | — | — | — | — | — | — | not run |
-| Kepler | 192 | folded (SNR 20.1) | — | 0.01017 +0.00026 −0.00028 | 89.35 +0.46 −0.59 | 0.146 +0.129 −0.104 | 12.94 +0.35 −0.34 | 3.596 +0.083 −0.110 | 103 +5 −6 | ok, 192 windows |
+| TESS | 38 | not recovered (fold SNR 4.33) | — | — | — | — | — | — | — | not run |
+| Kepler | 192 | folded (SNR 21.5) | — | 0.01054 +0.00027 −0.00028 | 89.26 +0.52 −0.60 | 0.170 +0.130 −0.119 | 13.10 +0.31 −0.38 | 3.543 +0.084 −0.086 | 111 +6 −6 | ok, 192 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.42; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.33; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 206 transits folded at one period: T0 2455690.66193 ± 0.00278, P 6.1247428 ± 0.0000406 d, 106 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 206 transits folded at one period: T0 2455690.66193 ± 0.00277, P 6.1247523 ± 0.0000406 d, 111 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.140 +0.110 −0.104 g/cm³, every a/R★ from it): Rp/R★ 0.01109 +0.00052 −0.00054, i 89.03 +0.66 −0.75°, b 0.225 +0.166 −0.153, a/R★ 13.13 +0.41 −0.41.
+
+**Transits and velocities in one fit** (26 velocities: Gaia RVS, 26): the sets are too coarse for this planet: K < 4664 m/s, mass < 45.63 M Jup (95%), e held.
 
 ![Kepler-402 c folded, Kepler](figures/Kepler-402_c_kepler_fold.svg)
 
@@ -47,16 +57,18 @@ Kepler: too shallow to time transit by transit; all 206 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 24 | not recovered (fold SNR 3.46) | — | — | — | — | — | — | — | not run |
-| Kepler | 129 | folded (SNR 14.4) | — | 0.00910 +0.00034 −0.00034 | 88.89 +0.56 −0.43 | 0.333 +0.111 −0.164 | 17.12 +0.62 −0.59 | 3.773 +0.121 −0.108 | 83 +6 −6 | ok, 127 windows |
+| TESS | 24 | not recovered (fold SNR 3.6) | — | — | — | — | — | — | — | not run |
+| Kepler | 129 | folded (SNR 14.5) | — | 0.00921 +0.00035 −0.00033 | 88.91 +0.59 −0.48 | 0.330 +0.129 −0.176 | 17.11 +0.61 −0.61 | 3.782 +0.141 −0.140 | 85 +7 −6 | ok, 128 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.46; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.6; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 141 transits folded at one period: T0 2455693.10199 ± 0.00332, P 8.9211557 ± 0.0000708 d, 84.8 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 141 transits folded at one period: T0 2455693.10199 ± 0.00333, P 8.9211557 ± 0.000071 d, 84.8 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.140 +0.110 −0.104 g/cm³, every a/R★ from it): Rp/R★ 0.00809 +0.00083 −0.00076, i 88.74 +0.78 −0.68°, b 0.371 +0.199 −0.227, a/R★ 16.87 +0.53 −0.53.
+
+**Transits and velocities in one fit** (26 velocities: Gaia RVS, 26): the sets are too coarse for this planet: K < 6660 m/s, mass < 75.48 M Jup (95%), e held.
 
 ![Kepler-402 d folded, Kepler](figures/Kepler-402_d_kepler_fold.svg)
 
@@ -64,16 +76,18 @@ Kepler: too shallow to time transit by transit; all 141 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 19 | not recovered (fold SNR 3.79) | — | — | — | — | — | — | — | not run |
-| Kepler | 105 | folded (SNR 17.7) | — | 0.01060 +0.00031 −0.00035 | 89.23 +0.44 −0.35 | 0.270 +0.110 −0.151 | 19.97 +0.63 −0.66 | 4.173 +0.085 −0.077 | 112 +7 −7 | ok, 105 windows |
+| TESS | 19 | not recovered (fold SNR 2.24) | — | — | — | — | — | — | — | not run |
+| Kepler | 105 | folded (SNR 17.9) | — | 0.01062 +0.00033 −0.00034 | 89.26 +0.48 −0.40 | 0.259 +0.128 −0.167 | 20.00 +0.63 −0.69 | 4.173 +0.093 −0.100 | 113 +7 −7 | ok, 105 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.79; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.24; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 114 transits folded at one period: T0 2455688.86219 ± 0.00364, P 11.2429198 ± 0.0000978 d, 111 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 4 planets of the star in one fit** (Kepler; one stellar density, 1.140 +0.110 −0.104 g/cm³, every a/R★ from it): Rp/R★ 0.01094 +0.00066 −0.00060, i 88.84 +0.62 −0.43°, b 0.398 +0.140 −0.210, a/R★ 19.68 +0.61 −0.62.
+
+**Transits and velocities in one fit** (26 velocities: Gaia RVS, 26): the sets are too coarse for this planet: K < 5793 m/s, mass < 69.6 M Jup (95%), e held.
 
 ![Kepler-402 e folded, Kepler](figures/Kepler-402_e_kepler_fold.svg)
 
@@ -104,4 +118,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 8.267451 d | 39.68 | 2.68 | 6.047 | 141 | alias (odd/even depths differ by 5.0σ; odd/even depths differ by 4.9σ (9 and 73 ppm): an eclipsing binary at 16.5349 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-402 b, Kepler-402 c, Kepler-402 d, Kepler-402 e subtracted; 283,788 points over 5541.79 d, white noise 125 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 47.5. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 55.89363 d | 58.33 | 10.1 | 6.035 | 26 | alias (single event: one transit carries 77% of the SNR²; one transit deviates (epoch 11, 9.6σ; another planet's transit or a gap's edge?)) |
+| 58.475 d | 63.79 | 9.47 | 6.008 | 24 | alias (single event: one transit carries 79% of the SNR²; one transit deviates (epoch 11, 9.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.6σ; odd/even depths differ by 3.5σ (108 and 32 ppm): an eclipsing binary at 116.9500 d?) |
+| 34.49457 d | 84.72 | 1.41 | 5.194 | 38 | alias (single event: one transit carries 76% of the SNR²; one transit deviates (epoch 155, 14.1σ; another planet's transit or a gap's edge?)) |
+| 27.10335 d | 51.95 | 3.28 | 4.837 | 51 | candidate (one transit deviates (epoch 198, -15.9σ; another planet's transit or a gap's edge?)) |
+| 41.09175 d | 32.79 | 13.2 | 4.652 | 36 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

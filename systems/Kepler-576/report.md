@@ -46,15 +46,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-576 b subtracted; 51,652 points over 1459.45 d, white noise 301.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.16. Nothing is listed.
+**Kepler:** Kepler-576 b subtracted; 51,652 points over 1459.45 d, white noise 301.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.16. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.6092883 d | 87.59 | 0.893 | 13.24 | 0 | threshold (0 transits with data) |
-| 0.9139304 d | 93.34 | 0.808 | 10.95 | 0 | threshold (0 transits with data) |
-| 0.7616139 d | 88.63 | 0.749 | 10.94 | 0 | threshold (0 transits with data) |
-| 1.218586 d | 108 | 0.612 | 9.574 | 0 | alias (0 transits with data) |
-| 1.523234 d | 100.4 | 0.881 | 9.539 | 0 | alias (0 transits with data) |
+| 0.6092883 d | 87.59 | 0.893 | 13.22 | 0 | threshold (0 transits with data) |
+| 0.9139304 d | 93.36 | 0.808 | 10.94 | 0 | threshold (0 transits with data) |
+| 0.7616139 d | 88.62 | 0.749 | 10.92 | 0 | threshold (0 transits with data) |
+| 1.218586 d | 106.7 | 0.629 | 9.579 | 0 | alias (0 transits with data) |
+| 1.523234 d | 100.4 | 0.881 | 9.531 | 0 | alias (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -1,6 +1,6 @@
 # Kepler-404
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,18 +9,26 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 158268972 | 3 | 2 min | 46,061 | 2460480 to 2460559 |
 | Kepler | kplr009008737 | 19 | 29 min, 59 s | 201,195 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 3 sectors; 5-95 % range 20.46 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-404 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 6 | not recovered (fold SNR 3.03) | — | — | — | — | — | — | — | not run |
-| Kepler | 105 | folded (SNR 11.7) | — | 0.01229 +0.00055 −0.00064 | 89.73 +0.19 −0.29 | 0.118 +0.125 −0.081 | 24.47 +0.91 −0.81 | 3.686 +0.144 −0.142 | 151 +14 −15 | ok, 105 windows |
+| TESS | 6 | not recovered (fold SNR 3.04) | — | — | — | — | — | — | — | not run |
+| Kepler | 105 | folded (SNR 11.7) | — | 0.01237 +0.00054 −0.00058 | 89.72 +0.20 −0.29 | 0.120 +0.124 −0.085 | 24.42 +0.98 −0.85 | 3.694 +0.146 −0.165 | 153 +14 −14 | ok, 105 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.03; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.04; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 114 transits folded at one period: T0 2455692.37666 ± 0.00463, P 11.8323413 ± 0.00013 d, 147 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 114 transits folded at one period: T0 2455692.37666 ± 0.00465, P 11.8323116 ± 0.00013 d, 145 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.139 +0.303 −0.184 g/cm³, every a/R★ from it): Rp/R★ 0.01255 +0.00084 −0.00087, i 89.56 +0.32 −0.49°, b 0.192 +0.230 −0.139, a/R★ 25.11 +1.13 −0.74. Kepler-404 c: a grazing transit; its Rp/R★ is a lower limit.
 
 **Velocities:** no velocities.
 
@@ -31,15 +39,17 @@ Kepler: too shallow to time transit by transit; all 114 transits folded at one p
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 3 | not recovered (fold SNR 2.25) | — | — | — | — | — | — | — | not run |
-| Kepler | 86 | folded (SNR 8.88) | — | 0.42934 +0.23437 −0.21239 | 84.72 +1.69 −1.71 | 2.710 +0.929 −0.812 | 29.92 +1.43 −1.29 | 0.000 +0.000 −0.000 | 184332 +256175 −137267 | ok, 6 windows |
+| Kepler | 86 | folded (SNR 8.85) | — | 0.49238 +0.22950 −0.27925 | 87.17 +0.53 −0.47 | 1.471 +0.234 −0.283 | 29.59 +1.07 −1.13 | 0.930 +0.091 −0.078 | 242438 +278665 −197013 | ok, 86 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.25; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 93 transits folded at one period: T0 2455692.97072 ± 0.00148, P 14.7515499 ± 0.0000517 d, 258 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 93 transits folded at one period: T0 2455692.97072 ± 0.00151, P 14.7515499 ± 0.0000529 d, 255 ppm in the fold.
 
 Kepler fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the radius ratio is a lower limit.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.139 +0.303 −0.184 g/cm³, every a/R★ from it): Rp/R★ 0.43762 +0.24992 −0.22335, i 87.21 +0.46 −0.51°, b 1.418 +0.251 −0.227, a/R★ 29.09 +1.31 −0.86. Kepler-404 c: a grazing transit; its Rp/R★ is a lower limit.
 
 **Velocities:** no velocities.
 
@@ -72,4 +82,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 47.35053 d | 299.8 | 2.21 | 7.68 | 28 | residue (inconsistent depths: χ²/dof 3.6) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-404 b, Kepler-404 c subtracted; 246,391 points over 5594.69 d, white noise 375.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.49. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 11.83756 d | 206.9 | 2.36 | 10.83 | 109 | residue (inconsistent depths: χ²/dof 2.8) |
+| 35.51466 d | 228.3 | 3.55 | 8.413 | 35 | residue (inconsistent depths: χ²/dof 4.0) |
+| 82.85616 d | 362.7 | 2.89 | 8.109 | 16 | alias (one transit deviates (epoch 10, 5.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.0σ) |
+| 23.6765 d | 155.6 | 4.14 | 7.786 | 55 | residue (inconsistent depths: χ²/dof 3.9) |
+| 47.35145 d | 309.7 | 1.96 | 7.609 | 30 | residue (inconsistent depths: χ²/dof 2.9) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

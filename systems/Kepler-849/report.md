@@ -1,6 +1,6 @@
 # Kepler-849
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 417659078 | 11 | 30 min, 10 min, 2 min | 97,271 | 2458683 to 2460559 |
 | Kepler | kplr011027624 | 18 | 29 min, 59 s | 162,910 | 2454954 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 5 sectors; 5-95 % range 4.425 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 10.77 mmag (an upper bound).
 
 ## Kepler-849 b
 
@@ -22,7 +28,7 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 **Kepler and TESS in one fit** (Kepler 4 transits, TESS 1 transits; one Rp/R★, limb darkening per band): Rp/R★ 0.04131 +0.00040 −0.00027, i 89.91 +0.05 −0.05°, P 394.62559942 d (+7.6e-4 −7.1e-4), converged. Each mission alone: Kepler 0.0412734 ± 0.000324, TESS 0.04049 ± 0.00234 (0.33σ apart).
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 1320 m/s, mass < 55.47 M Jup (95%), e held. The catalogue: K 22.4 m/s, 0.94 M Jup, e 0.078.
 
 ![Kepler-849 b folded, TESS](figures/Kepler-849_b_tess_fold.svg)
 
@@ -55,3 +61,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 4.309661 d | 21.13 | 1.67 | 5.358 | 276 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-849 b subtracted; 259,056 points over 5605.67 d, white noise 103 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 9.09. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 98.65651 d | 216.1 | 3.01 | 14.81 | 14 | residue (single event: one transit carries 70% of the SNR²; inconsistent depths: χ²/dof 37.9; odd/even depths differ by 13.2σ; odd/even depths differ by 13.2σ (26 and 410 ppm): an eclipsing binary at 197.3130 d?) |
+| 49.32813 d | 98.33 | 3.32 | 10.28 | 30 | residue (single event: one transit carries 70% of the SNR²; inconsistent depths: χ²/dof 22.0; odd/even depths differ by 10.2σ; odd/even depths differ by 9.6σ (201 and 17 ppm): an eclipsing binary at 98.6563 d?) |
+| 56.37434 d | 99.12 | 3.33 | 10.06 | 28 | residue (single event: one transit carries 69% of the SNR²; inconsistent depths: χ²/dof 24.3) |
+| 67.13451 d | 91.16 | 4.94 | 9.978 | 21 | residue (single event: one transit carries 91% of the SNR²; one transit deviates (epoch 18, 21.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.4σ; odd/even depths differ by 4.2σ (46 and 126 ppm): an eclipsing binary at 134.2690 d?) |
+| 91.88092 d | 99.69 | 5.71 | 9.456 | 15 | residue (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 13, 21.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.9σ; odd/even depths differ by 4.9σ (148 and 45 ppm): an eclipsing binary at 183.7618 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
+

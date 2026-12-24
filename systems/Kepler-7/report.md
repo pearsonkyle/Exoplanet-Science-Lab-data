@@ -62,15 +62,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-7 b subtracted; 770,331 points over 1470.42 d, white noise 109.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.15. Listed: 0.9771039 d (14.29 ppm, SNR 11.69, 1301 transits).
+**Kepler:** Kepler-7 b subtracted; 770,692 points over 1470.42 d, white noise 109.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.14. Listed: 0.9771039 d (14.36 ppm, SNR 11.68, 1301 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 4.885519 d | 193.1 | 0.433 | 22.63 | 103 | residue |
-| 2.442814 d | 27.51 | 7.47 | 16.99 | 522 | residue (inconsistent depths: χ²/dof 2.9) |
-| 9.771003 d | 173.9 | 0.538 | 15.93 | 53 | residue |
-| 0.8143098 d | 11.87 | 9.35 | 14.2 | 1581 | alias (inconsistent depths: χ²/dof 1.9) |
-| 1.628511 d | 75.64 | 0.369 | 14 | 312 | residue |
+| 4.885519 d | 192.2 | 0.433 | 22.45 | 103 | residue |
+| 2.442819 d | 27.56 | 7.45 | 16.98 | 522 | residue (inconsistent depths: χ²/dof 2.9) |
+| 9.771015 d | 172.9 | 0.54 | 15.83 | 53 | residue |
+| 1.628511 d | 75.27 | 0.369 | 13.89 | 312 | residue |
+| 0.8142549 d | 13.83 | 5.34 | 12.54 | 1566 | variability (inconsistent depths: χ²/dof 1.8; odd/even transits offset by 118.6 min (7.1σ): an eccentric eclipsing binary at 1.6285 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 
@@ -85,4 +85,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 7.328188 d | 39.01 | 6.26 | 13.51 | 209 | residue (inconsistent depths: χ²/dof 2.7; secondary eclipse at phase 0.659, 73% of the transit's depth (SNR 9.8): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

@@ -38,15 +38,14 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** LP 890-9 b, LP 890-9 c subtracted; 103,090 points over 2907.33 d, white noise 17420 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.69. Listed: 95.70355 d (18290 ppm, SNR 8.561, 2 transits).
+**TESS:** LP 890-9 b, LP 890-9 c subtracted; 103,097 points over 2907.33 d, white noise 17440 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.75. Listed: 95.70355 d (18280 ppm, SNR 8.626, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 60.15652 d | 18290 | 1.26 | 8.561 | 2 | alias (single event: one transit carries 58% of the SNR²) |
-| 95.70355 d | 18290 | 1.26 | 8.561 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
-| 87.72826 d | 18290 | 1.26 | 8.561 | 2 | alias (single event: one transit carries 58% of the SNR²) |
-| 77.98067 d | 18290 | 1.26 | 8.561 | 2 | alias (single event: one transit carries 58% of the SNR²) |
-| 63.80237 d | 18290 | 1.26 | 8.561 | 2 | alias (single event: one transit carries 58% of the SNR²) |
+| 95.70355 d | 18280 | 1.26 | 8.626 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
+| 63.80237 d | 18280 | 1.26 | 8.626 | 2 | alias (single event: one transit carries 58% of the SNR²) |
+| 87.72826 d | 18280 | 1.26 | 8.626 | 2 | alias (single event: one transit carries 58% of the SNR²) |
+| 77.98067 d | 18280 | 1.26 | 8.626 | 2 | alias (single event: one transit carries 58% of the SNR²) |
+| 60.15652 d | 18280 | 1.26 | 8.626 | 2 | alias (single event: one transit carries 58% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

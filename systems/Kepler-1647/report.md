@@ -54,15 +54,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1647 b subtracted; 575,142 points over 1470.43 d, white noise 194 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 195. Listed: 11.25872 d (164500 ppm, SNR 12740, 110 transits).
+**Kepler:** Kepler-1647 b subtracted; 575,492 points over 1470.43 d, white noise 193.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 196. Listed: 11.25872 d (164400 ppm, SNR 12780, 110 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 11.25872 d | 164500 | 5.86 | 12740 | 110 | threshold (inconsistent depths: χ²/dof 28977.1; odd/even depths differ by 40.3σ; odd/even depths differ by 31.8σ (164906 and 164085 ppm): an eclipsing binary at 22.5174 d?; secondary eclipse at phase 0.553, 45% of the transit's depth (SNR 4913.4): a companion that bright is a star (eclipsing binary)) |
-| 22.51737 d | 162000 | 6.01 | 9035 | 56 | alias (inconsistent depths: χ²/dof 31379.2; odd/even depths differ by 76.0σ; odd/even depths differ by 79.4σ (163653 and 160806 ppm): an eclipsing binary at 45.0347 d?; secondary eclipse at phase 0.499, 96% of the transit's depth (SNR 8538.9): a companion that bright is a star (eclipsing binary)) |
-| 5.629416 d | 78870 | 5.97 | 8839 | 225 | alias (inconsistent depths: χ²/dof 387113.4; odd/even depths differ by 9132.1σ; odd/even depths differ by 9087.8σ (38 and 162991 ppm): an eclipsing binary at 11.2588 d?; secondary eclipse at phase 0.111, 37% of the transit's depth (SNR 3030.5): a companion that bright is a star (eclipsing binary)) |
-| 33.77686 d | 165200 | 5.8 | 7494 | 38 | alias (inconsistent depths: χ²/dof 38547.5; odd/even depths differ by 201.4σ; odd/even depths differ by 201.8σ (169542 and 160647 ppm): an eclipsing binary at 67.5537 d?; secondary eclipse at phase 0.667, 101% of the transit's depth (SNR 7446.1): a companion that bright is a star (eclipsing binary)) |
-| 3.752935 d | 51810 | 6.08 | 7170 | 338 | alias (inconsistent depths: χ²/dof 331331.5; odd/even depths differ by 3.7σ; odd/even depths differ by 3.0σ (51862 and 51819 ppm): an eclipsing binary at 7.5059 d?; secondary eclipse at phase 0.663, 35% of the transit's depth (SNR 2438.2): a companion that bright is a star (eclipsing binary)) |
+| 11.25872 d | 164400 | 5.86 | 12780 | 110 | threshold (inconsistent depths: χ²/dof 29144.3; odd/even depths differ by 40.6σ; odd/even depths differ by 32.1σ (164893 and 164067 ppm): an eclipsing binary at 22.5174 d?; secondary eclipse at phase 0.553, 45% of the transit's depth (SNR 4923.7): a companion that bright is a star (eclipsing binary)) |
+| 22.51737 d | 161900 | 6.01 | 9058 | 56 | alias (inconsistent depths: χ²/dof 31651.2; odd/even depths differ by 76.3σ; odd/even depths differ by 79.9σ (163640 and 160782 ppm): an eclipsing binary at 45.0347 d?; secondary eclipse at phase 0.499, 96% of the transit's depth (SNR 8566.8): a companion that bright is a star (eclipsing binary)) |
+| 5.629416 d | 78920 | 5.97 | 8868 | 226 | alias (inconsistent depths: χ²/dof 387391.5; odd/even depths differ by 9155.6σ; odd/even depths differ by 9110.7σ (38 and 162975 ppm): an eclipsing binary at 11.2588 d?; secondary eclipse at phase 0.111, 37% of the transit's depth (SNR 3036.3): a companion that bright is a star (eclipsing binary)) |
+| 33.77686 d | 165100 | 5.8 | 7514 | 38 | alias (inconsistent depths: χ²/dof 38849.3; odd/even depths differ by 202.0σ; odd/even depths differ by 202.5σ (169505 and 160604 ppm): an eclipsing binary at 67.5537 d?; secondary eclipse at phase 0.667, 101% of the transit's depth (SNR 7466.0): a companion that bright is a star (eclipsing binary)) |
+| 3.752935 d | 51830 | 6.08 | 7193 | 338 | alias (inconsistent depths: χ²/dof 333212.4; odd/even depths differ by 7.2σ; odd/even depths differ by 6.6σ (51914 and 51819 ppm): an eclipsing binary at 7.5059 d?; secondary eclipse at phase 0.663, 35% of the transit's depth (SNR 2443.4): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

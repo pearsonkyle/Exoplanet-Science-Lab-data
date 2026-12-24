@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "HD 23472",
  "tic": 425997655,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 4702,
+   "lo": 4681,
+   "hi": 4725
+  },
+  "rstar": {
+   "value": 0.7259,
+   "lo": 0.7178,
+   "hi": 0.7338
+  },
+  "lum": {
+   "value": 0.2308,
+   "lo": 0.2287,
+   "hi": 0.2328
+  },
+  "scatter_mag": 0.0046,
+  "notes": [
+   "Distance 39.1 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/425997655.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -136,53 +159,51 @@
      },
      "fit": {
       "status": "ok",
-      "converged": false,
+      "converged": true,
       "windows": 19,
       "rprs": {
-       "value": 0.02685733,
-       "lo": 0.02648113,
-       "hi": 0.02722817
+       "value": 0.02700385,
+       "lo": 0.02658362,
+       "hi": 0.02745065
       },
       "inc": {
-       "value": 88.8156,
-       "lo": 88.7327,
-       "hi": 88.8975
+       "value": 88.7559,
+       "lo": 88.6675,
+       "hi": 88.844
       },
       "b": {
-       "value": 0.67955,
-       "lo": 0.64951,
-       "hi": 0.70295
+       "value": 0.69633,
+       "lo": 0.66701,
+       "hi": 0.72276
       },
       "ars": {
-       "value": 35.1713,
-       "lo": 34.1475,
-       "hi": 36.2702
+       "value": 34.3575,
+       "lo": 33.2076,
+       "hi": 35.5537
       },
       "t14_h": {
-       "value": 2.76567,
-       "lo": 2.73646,
-       "hi": 2.8033
+       "value": 2.77211,
+       "lo": 2.73924,
+       "hi": 2.81135
       },
       "depth_ppm": {
-       "value": 721.316,
-       "lo": 701.25,
-       "hi": 741.373
+       "value": 729.208,
+       "lo": 706.689,
+       "hi": 753.538
       },
       "per": {
-       "value": 17.667133297,
-       "lo": 17.667122373,
-       "hi": 17.667143683
+       "value": 17.667133254,
+       "lo": 17.667122071,
+       "hi": 17.6671433
       },
       "t0": {
-       "value": 2459650.36287,
-       "lo": 2459650.36228,
-       "hi": 2459650.36342
+       "value": 2459650.36291,
+       "lo": 2459650.36227,
+       "hi": 2459650.36345
       },
-      "warnings": [
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
-      ]
+      "warnings": []
      },
-     "fold_rms_ppm": 57.9
+     "fold_rms_ppm": 57.8
     }
    ],
    "timing": {
@@ -210,6 +231,200 @@
      "d_bic": 1.44
     },
     "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 7,
+    "rprs": {
+     "value": 0.02703389,
+     "lo": 0.02643048,
+     "hi": 0.02762981
+    },
+    "inc": {
+     "value": 88.8165,
+     "lo": 88.7465,
+     "hi": 88.8888
+    },
+    "b": {
+     "value": 0.72092,
+     "lo": 0.69359,
+     "hi": 0.74299
+    },
+    "ars": {
+     "value": 34.8732,
+     "lo": 33.8882,
+     "hi": 35.9826
+    },
+    "t14_h": {
+     "value": 2.82843,
+     "lo": 2.77733,
+     "hi": 2.89358
+    },
+    "depth_ppm": {
+     "value": 730.831,
+     "lo": 698.57,
+     "hi": 763.407
+    },
+    "per": {
+     "value": 17.66716162,
+     "lo": 17.667144983,
+     "hi": 17.667178839
+    },
+    "t0": {
+     "value": 2459650.36324,
+     "lo": 2459650.36231,
+     "hi": 2459650.36411
+    },
+    "rho_star": {
+     "value": 2.57,
+     "lo": 2.359,
+     "hi": 2.823
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate."
+    ]
+   },
+   "baseline": {
+    "n": 19,
+    "span_years": 7.207,
+    "groups": {
+     "TESS": 19
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 17.667135883369163,
+    "per_err": 0.0000113,
+    "t0": 2459473.6915932284,
+    "t0_err": 0.000636,
+    "quadratic": {
+     "dPdt_ms_yr": 1176,
+     "err_ms_yr": 1050,
+     "d_bic": 1.682,
+     "sigma_min": 0
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 150,
+    "sets": [
+     {
+      "name": "HARPS pre-2015",
+      "n": 14,
+      "rms": 4.18,
+      "jitter": 4.29
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 30,
+      "rms": 1.5,
+      "jitter": 1.25
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 106,
+      "rms": 2.85,
+      "jitter": 2.77
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS",
+     "CORALIE14 CORALIE · DRS 3.3.12"
+    ],
+    "detected": true,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 1.818,
+     "lo": 1.406,
+     "hi": 2.205,
+     "upper95": 2.465
+    },
+    "mplanet": {
+     "value": 0.01733,
+     "lo": 0.01328,
+     "hi": 0.02119,
+     "upper95": 0.02358
+    },
+    "mplanet_earth": {
+     "value": 5.508,
+     "lo": 4.22,
+     "hi": 6.736,
+     "upper95": 7.494
+    },
+    "ecc": {
+     "value": 0.206,
+     "lo": 0.083,
+     "hi": 0.33,
+     "upper95": 0.386
+    },
+    "omega": {
+     "value": 133.1,
+     "lo": -51.21,
+     "hi": 160.5
+    },
+    "rprs": {
+     "value": 0.02674,
+     "lo": 0.025892,
+     "hi": 0.027622
+    },
+    "inc": {
+     "value": 88.77,
+     "lo": 88.67,
+     "hi": 88.88
+    },
+    "others": [
+     {
+      "name": "HD 23472 c",
+      "suffix": "c",
+      "k_ms": 0.6969569233816969,
+      "k_sigma": 2.29,
+      "per": 29.79749,
+      "ephemeris_held": true,
+      "ecc_held": 0.063
+     },
+     {
+      "name": "HD 23472 e",
+      "suffix": "e",
+      "k_ms": 0.11826069455416516,
+      "k_sigma": 1.06,
+      "per": 7.907609603413092,
+      "ephemeris_held": false,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 d",
+      "suffix": "d",
+      "k_ms": 0.5404728349477498,
+      "k_sigma": 1.78,
+      "per": 3.9766261486470085,
+      "ephemeris_held": false,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 f",
+      "suffix": "f",
+      "k_ms": 0.6042606393894985,
+      "k_sigma": 2.08,
+      "per": 12.1621839,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     }
+    ],
+    "catalogue": {
+     "k_ms": 2.68,
+     "mass_mjup": 0.02617765,
+     "ecc": 0.072,
+     "omega": 114
+    },
+    "warnings": [
+     "10 of 19 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The eccentricity is consistent with zero (under 0.386 at 95%); ω is then not defined."
+    ]
    }
   },
   {
@@ -241,48 +456,48 @@
       "converged": true,
       "windows": 11,
       "rprs": {
-       "value": 0.02583035,
-       "lo": 0.02526953,
-       "hi": 0.02641396
+       "value": 0.02600195,
+       "lo": 0.02541142,
+       "hi": 0.02659457
       },
       "inc": {
-       "value": 89.1187,
-       "lo": 89.0695,
-       "hi": 89.1656
+       "value": 89.0827,
+       "lo": 89.0283,
+       "hi": 89.1405
       },
       "b": {
-       "value": 0.76295,
-       "lo": 0.7412,
-       "hi": 0.78365
+       "value": 0.77603,
+       "lo": 0.75083,
+       "hi": 0.79634
       },
       "ars": {
-       "value": 49.902,
-       "lo": 48.3765,
-       "hi": 51.3441
+       "value": 48.768,
+       "lo": 47.0795,
+       "hi": 50.4987
       },
       "t14_h": {
-       "value": 3.11432,
-       "lo": 3.0509,
-       "hi": 3.18683
+       "value": 3.12377,
+       "lo": 3.0567,
+       "hi": 3.20033
       },
       "depth_ppm": {
-       "value": 667.207,
-       "lo": 638.549,
-       "hi": 697.697
+       "value": 676.101,
+       "lo": 645.74,
+       "hi": 707.271
       },
       "per": {
-       "value": 29.797521743,
-       "lo": 29.797494543,
-       "hi": 29.797553825
+       "value": 29.797522636,
+       "lo": 29.797493821,
+       "hi": 29.797553495
       },
       "t0": {
-       "value": 2459621.59726,
-       "lo": 2459621.59623,
-       "hi": 2459621.5983
+       "value": 2459621.59728,
+       "lo": 2459621.59625,
+       "hi": 2459621.59834
       },
       "warnings": []
      },
-     "fold_rms_ppm": 81
+     "fold_rms_ppm": 83.3
     }
    ],
    "timing": {
@@ -310,6 +525,200 @@
      "d_bic": 2.179
     },
     "ambiguous": 0
+   },
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 6,
+    "rprs": {
+     "value": 0.02567626,
+     "lo": 0.02505855,
+     "hi": 0.02635708
+    },
+    "inc": {
+     "value": 89.106,
+     "lo": 89.0594,
+     "hi": 89.1522
+    },
+    "b": {
+     "value": 0.77106,
+     "lo": 0.75079,
+     "hi": 0.79054
+    },
+    "ars": {
+     "value": 49.4122,
+     "lo": 48.0165,
+     "hi": 50.9841
+    },
+    "t14_h": {
+     "value": 3.11189,
+     "lo": 3.05137,
+     "hi": 3.17854
+    },
+    "depth_ppm": {
+     "value": 659.271,
+     "lo": 627.931,
+     "hi": 694.695
+    },
+    "per": {
+     "value": 29.797545172,
+     "lo": 29.797510996,
+     "hi": 29.7975818
+    },
+    "t0": {
+     "value": 2459621.59745,
+     "lo": 2459621.59623,
+     "hi": 2459621.59866
+    },
+    "rho_star": {
+     "value": 2.57,
+     "lo": 2.359,
+     "hi": 2.823
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate."
+    ]
+   },
+   "baseline": {
+    "n": 11,
+    "span_years": 7.098,
+    "groups": {
+     "TESS": 11
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 29.797513436960266,
+    "per_err": 0.0000321,
+    "t0": 2459591.8000579067,
+    "t0_err": 0.00114,
+    "quadratic": {
+     "dPdt_ms_yr": -1610,
+     "err_ms_yr": 3440,
+     "d_bic": 2.179,
+     "sigma_min": 0
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 150,
+    "sets": [
+     {
+      "name": "HARPS pre-2015",
+      "n": 14,
+      "rms": 4.08,
+      "jitter": 4.08
+     },
+     {
+      "name": "HARPS post-2015",
+      "n": 30,
+      "rms": 1.45,
+      "jitter": 1.21
+     },
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 106,
+      "rms": 2.82,
+      "jitter": 2.73
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS",
+     "CORALIE14 CORALIE · DRS 3.3.12"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 0.8977,
+     "lo": 0.5533,
+     "hi": 1.221,
+     "upper95": 1.406
+    },
+    "mplanet": {
+     "value": 0.009531,
+     "lo": 0.005935,
+     "hi": 0.01258,
+     "upper95": 0.01458
+    },
+    "mplanet_earth": {
+     "value": 3.029,
+     "lo": 1.886,
+     "hi": 3.998,
+     "upper95": 4.634
+    },
+    "ecc": {
+     "value": 0.414,
+     "lo": 0.24,
+     "hi": 0.539,
+     "upper95": 0.629
+    },
+    "omega": {
+     "value": 142.6,
+     "lo": 98.37,
+     "hi": 164.1
+    },
+    "rprs": {
+     "value": 0.023898,
+     "lo": 0.023021,
+     "hi": 0.025355
+    },
+    "inc": {
+     "value": 89.13,
+     "lo": 89,
+     "hi": 89.38
+    },
+    "others": [
+     {
+      "name": "HD 23472 b",
+      "suffix": "b",
+      "k_ms": 1.8399872965566044,
+      "k_sigma": 4.56,
+      "per": 17.667087,
+      "ephemeris_held": true,
+      "ecc_held": 0.072
+     },
+     {
+      "name": "HD 23472 e",
+      "suffix": "e",
+      "k_ms": 0.11567245089608619,
+      "k_sigma": 1.18,
+      "per": 7.9075310045258975,
+      "ephemeris_held": false,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 d",
+      "suffix": "d",
+      "k_ms": 0.501811330589932,
+      "k_sigma": 1.76,
+      "per": 3.976645227192698,
+      "ephemeris_held": false,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 f",
+      "suffix": "f",
+      "k_ms": 0.6740530712199907,
+      "k_sigma": 2.4,
+      "per": 12.1621839,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     }
+    ],
+    "catalogue": {
+     "k_ms": 0.92,
+     "mass_mjup": 0.01072906,
+     "ecc": 0.063,
+     "omega": 2
+    },
+    "warnings": [
+     "6 of 11 windows fitted (one in 2), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (2.7σ): the mass is an upper limit, 0.0146 M Jup at 95%."
+    ]
    }
   },
   {
@@ -334,44 +743,44 @@
       "converged": true,
       "windows": 91,
       "rprs": {
-       "value": 0.01091753,
-       "lo": 0.01041826,
-       "hi": 0.01139117
+       "value": 0.01097187,
+       "lo": 0.01050833,
+       "hi": 0.01145021
       },
       "inc": {
-       "value": 87.9846,
-       "lo": 87.547,
-       "hi": 88.5063
+       "value": 87.7904,
+       "lo": 87.3669,
+       "hi": 88.2604
       },
       "b": {
-       "value": 0.45856,
-       "lo": 0.3489,
-       "hi": 0.54867
+       "value": 0.49535,
+       "lo": 0.39922,
+       "hi": 0.5731
       },
       "ars": {
-       "value": 13.0827,
-       "lo": 12.6597,
-       "hi": 13.4829
+       "value": 12.7688,
+       "lo": 12.357,
+       "hi": 13.2834
       },
       "t14_h": {
-       "value": 2.09801,
-       "lo": 2.00526,
-       "hi": 2.17426
+       "value": 2.09972,
+       "lo": 2.00641,
+       "hi": 2.17272
       },
       "depth_ppm": {
-       "value": 119.192,
-       "lo": 108.54,
-       "hi": 129.759
+       "value": 120.382,
+       "lo": 110.425,
+       "hi": 131.107
       },
       "per": {
-       "value": 3.9766649659,
-       "lo": 3.9766594841,
-       "hi": 3.9766731794
+       "value": 3.976664618,
+       "lo": 3.9766597673,
+       "hi": 3.9766736954
       },
       "t0": {
-       "value": 2459658.21064,
-       "lo": 2459658.2092,
-       "hi": 2459658.21194
+       "value": 2459658.21058,
+       "lo": 2459658.20906,
+       "hi": 2459658.2119
       },
       "warnings": []
      },
@@ -387,9 +796,172 @@
        "per_err": 0.00000849
       }
      },
-     "fold_rms_ppm": 38
+     "fold_rms_ppm": 33.6
     }
-   ]
+   ],
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 13,
+    "rprs": {
+     "value": 0.0112003,
+     "lo": 0.009580901,
+     "hi": 0.01302158
+    },
+    "inc": {
+     "value": 86.9476,
+     "lo": 86.3058,
+     "hi": 87.8711
+    },
+    "b": {
+     "value": 0.68953,
+     "lo": 0.48089,
+     "hi": 0.82988
+    },
+    "ars": {
+     "value": 12.9041,
+     "lo": 12.5396,
+     "hi": 13.3146
+    },
+    "t14_h": {
+     "value": 1.74498,
+     "lo": 1.36595,
+     "hi": 2.08911
+    },
+    "depth_ppm": {
+     "value": 125.447,
+     "lo": 91.7937,
+     "hi": 169.562
+    },
+    "per": {
+     "value": 3.9766849772,
+     "lo": 3.9766642756,
+     "hi": 3.9767058516
+    },
+    "t0": {
+     "value": 2459642.30131,
+     "lo": 2459642.29546,
+     "hi": 2459642.30606
+    },
+    "rho_star": {
+     "value": 2.57,
+     "lo": 2.359,
+     "hi": 2.823
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate."
+    ]
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 98,
+    "sets": [
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 98,
+      "rms": 2.6,
+      "jitter": 2.62
+     }
+    ],
+    "sets_left": [
+     "HARPS pre-2015",
+     "Gaia RVS",
+     "CORALIE14 CORALIE · DRS 3.3.12",
+     "HARPS post-2015"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 0.6964,
+     "lo": 0.2926,
+     "hi": 1.261,
+     "upper95": 1.993
+    },
+    "mplanet": {
+     "value": 0.003617,
+     "lo": 0.001597,
+     "hi": 0.00603,
+     "upper95": 0.007869
+    },
+    "mplanet_earth": {
+     "value": 1.149,
+     "lo": 0.5075,
+     "hi": 1.916,
+     "upper95": 2.501
+    },
+    "ecc": {
+     "value": 0.343,
+     "lo": 0.102,
+     "hi": 0.751,
+     "upper95": 0.855
+    },
+    "omega": {
+     "value": 21.21,
+     "lo": -31.93,
+     "hi": 100.3
+    },
+    "rprs": {
+     "value": 0.010534,
+     "lo": 0.0092507,
+     "hi": 0.011739
+    },
+    "inc": {
+     "value": 87.66,
+     "lo": 86.19,
+     "hi": 89.21
+    },
+    "others": [
+     {
+      "name": "HD 23472 b",
+      "suffix": "b",
+      "k_ms": 2.679205471175233,
+      "k_sigma": 6.84,
+      "per": 17.667087,
+      "ephemeris_held": true,
+      "ecc_held": 0.072
+     },
+     {
+      "name": "HD 23472 c",
+      "suffix": "c",
+      "k_ms": 0.42282746957607364,
+      "k_sigma": 1.47,
+      "per": 29.79749,
+      "ephemeris_held": true,
+      "ecc_held": 0.063
+     },
+     {
+      "name": "HD 23472 e",
+      "suffix": "e",
+      "k_ms": 0.1609757250569729,
+      "k_sigma": 1.11,
+      "per": 7.90754,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 f",
+      "suffix": "f",
+      "k_ms": 0.22298594740919211,
+      "k_sigma": 1.09,
+      "per": 12.1621839,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     }
+    ],
+    "catalogue": {
+     "k_ms": 0.29,
+     "mass_mjup": 0.00173049,
+     "ecc": 0.07,
+     "omega": 19
+    },
+    "warnings": [
+     "16 of 91 windows fitted (one in 6), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.4σ): the mass is an upper limit, 0.00787 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.855 at 95%); ω is then not defined."
+    ]
+   }
   },
   {
    "planet": "HD 23472 e",
@@ -413,44 +985,44 @@
       "converged": true,
       "windows": 48,
       "rprs": {
-       "value": 0.01322905,
-       "lo": 0.01281346,
-       "hi": 0.01366416
+       "value": 0.01327567,
+       "lo": 0.01284557,
+       "hi": 0.01368253
       },
       "inc": {
-       "value": 89.2999,
-       "lo": 88.951,
-       "hi": 89.7298
+       "value": 89.1329,
+       "lo": 88.7936,
+       "hi": 89.582
       },
       "b": {
-       "value": 0.25413,
-       "lo": 0.099546,
-       "hi": 0.37021
+       "value": 0.30834,
+       "lo": 0.15546,
+       "hi": 0.41701
       },
       "ars": {
-       "value": 20.6978,
-       "lo": 20.1052,
-       "hi": 21.253
+       "value": 20.3521,
+       "lo": 19.6311,
+       "hi": 21.0398
       },
       "t14_h": {
-       "value": 2.84889,
-       "lo": 2.79544,
-       "hi": 2.90855
+       "value": 2.85674,
+       "lo": 2.8005,
+       "hi": 2.91637
       },
       "depth_ppm": {
-       "value": 175.008,
-       "lo": 164.185,
-       "hi": 186.709
+       "value": 176.243,
+       "lo": 165.009,
+       "hi": 187.212
       },
       "per": {
-       "value": 7.9076357106,
-       "lo": 7.9076254012,
-       "hi": 7.9076466654
+       "value": 7.9076359755,
+       "lo": 7.9076256331,
+       "hi": 7.9076459147
       },
       "t0": {
-       "value": 2459659.31904,
-       "lo": 2459659.31769,
-       "hi": 2459659.3201
+       "value": 2459659.31901,
+       "lo": 2459659.3177,
+       "hi": 2459659.32011
       },
       "warnings": []
      },
@@ -466,9 +1038,172 @@
        "per_err": 0.0000257
       }
      },
-     "fold_rms_ppm": 31.4
+     "fold_rms_ppm": 32.1
     }
-   ]
+   ],
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 10,
+    "rprs": {
+     "value": 0.01380631,
+     "lo": 0.01295556,
+     "hi": 0.01464403
+    },
+    "inc": {
+     "value": 88.9662,
+     "lo": 88.5941,
+     "hi": 89.4824
+    },
+    "b": {
+     "value": 0.36643,
+     "lo": 0.18863,
+     "hi": 0.49278
+    },
+    "ars": {
+     "value": 20.4054,
+     "lo": 19.829,
+     "hi": 21.0546
+    },
+    "t14_h": {
+     "value": 2.78923,
+     "lo": 2.64888,
+     "hi": 2.91457
+    },
+    "depth_ppm": {
+     "value": 190.614,
+     "lo": 167.846,
+     "hi": 214.448
+    },
+    "per": {
+     "value": 7.9076333033,
+     "lo": 7.9076116485,
+     "hi": 7.9076518302
+    },
+    "t0": {
+     "value": 2459651.41206,
+     "lo": 2459651.40927,
+     "hi": 2459651.41509
+    },
+    "rho_star": {
+     "value": 2.57,
+     "lo": 2.359,
+     "hi": 2.823
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate."
+    ]
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 102,
+    "sets": [
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 102,
+      "rms": 2.57,
+      "jitter": 2.62
+     }
+    ],
+    "sets_left": [
+     "HARPS pre-2015",
+     "Gaia RVS",
+     "CORALIE14 CORALIE · DRS 3.3.12",
+     "HARPS post-2015"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 0.2221,
+     "lo": 0.05672,
+     "hi": 0.6446,
+     "upper95": 1.34
+    },
+    "mplanet": {
+     "value": 0.001406,
+     "lo": 0.0003954,
+     "hi": 0.003448,
+     "upper95": 0.005635
+    },
+    "mplanet_earth": {
+     "value": 0.447,
+     "lo": 0.1257,
+     "hi": 1.096,
+     "upper95": 1.791
+    },
+    "ecc": {
+     "value": 0.324,
+     "lo": 0.0693,
+     "hi": 0.808,
+     "upper95": 0.9
+    },
+    "omega": {
+     "value": -95.71,
+     "lo": -155.2,
+     "hi": 36.38
+    },
+    "rprs": {
+     "value": 0.013865,
+     "lo": 0.013114,
+     "hi": 0.014669
+    },
+    "inc": {
+     "value": 88.84,
+     "lo": 88.17,
+     "hi": 89.53
+    },
+    "others": [
+     {
+      "name": "HD 23472 b",
+      "suffix": "b",
+      "k_ms": 3.0244977348059243,
+      "k_sigma": 8.34,
+      "per": 17.667087,
+      "ephemeris_held": true,
+      "ecc_held": 0.072
+     },
+     {
+      "name": "HD 23472 c",
+      "suffix": "c",
+      "k_ms": 0.6951050831990592,
+      "k_sigma": 2.27,
+      "per": 29.79749,
+      "ephemeris_held": true,
+      "ecc_held": 0.063
+     },
+     {
+      "name": "HD 23472 d",
+      "suffix": "d",
+      "k_ms": 0.5429750545726278,
+      "k_sigma": 1.87,
+      "per": 3.97664,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 f",
+      "suffix": "f",
+      "k_ms": 0.3901617400712477,
+      "k_sigma": 1.5,
+      "per": 12.1621839,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     }
+    ],
+    "catalogue": {
+     "k_ms": 0.3,
+     "mass_mjup": 0.00226537,
+     "ecc": 0.07,
+     "omega": 46
+    },
+    "warnings": [
+     "12 of 48 windows fitted (one in 4), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (0.8σ): the mass is an upper limit, 0.00563 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.900 at 95%); ω is then not defined."
+    ]
+   }
   },
   {
    "planet": "HD 23472 f",
@@ -492,44 +1227,44 @@
       "converged": true,
       "windows": 27,
       "rprs": {
-       "value": 0.01583761,
-       "lo": 0.01533307,
-       "hi": 0.01631331
+       "value": 0.01591921,
+       "lo": 0.01533999,
+       "hi": 0.01645744
       },
       "inc": {
-       "value": 88.9542,
-       "lo": 88.7948,
-       "hi": 89.1241
+       "value": 88.8579,
+       "lo": 88.6913,
+       "hi": 89.0485
       },
       "b": {
-       "value": 0.50245,
-       "lo": 0.43085,
-       "hi": 0.56588
+       "value": 0.53517,
+       "lo": 0.45852,
+       "hi": 0.59746
       },
       "ars": {
-       "value": 27.5773,
-       "lo": 26.7205,
-       "hi": 28.3899
+       "value": 26.9622,
+       "lo": 25.9991,
+       "hi": 27.969
       },
       "t14_h": {
-       "value": 2.9878,
-       "lo": 2.88286,
-       "hi": 3.06234
+       "value": 2.98396,
+       "lo": 2.87811,
+       "hi": 3.06499
       },
       "depth_ppm": {
-       "value": 250.83,
-       "lo": 235.103,
-       "hi": 266.124
+       "value": 253.421,
+       "lo": 235.315,
+       "hi": 270.847
       },
       "per": {
-       "value": 12.162238652,
-       "lo": 12.162219598,
-       "hi": 12.162268494
+       "value": 12.162239529,
+       "lo": 12.162219909,
+       "hi": 12.162269929
       },
       "t0": {
-       "value": 2459661.43224,
-       "lo": 2459661.43035,
-       "hi": 2459661.43383
+       "value": 2459661.43208,
+       "lo": 2459661.43029,
+       "hi": 2459661.43373
       },
       "warnings": []
      },
@@ -545,9 +1280,172 @@
        "per_err": 0.0000387
       }
      },
-     "fold_rms_ppm": 39.4
+     "fold_rms_ppm": 38.3
     }
-   ]
+   ],
+   "system_fit": {
+    "mission": "TESS",
+    "planets": 5,
+    "converged": false,
+    "windows": 9,
+    "rprs": {
+     "value": 0.01553633,
+     "lo": 0.01467508,
+     "hi": 0.01636746
+    },
+    "inc": {
+     "value": 88.9883,
+     "lo": 88.7811,
+     "hi": 89.2927
+    },
+    "b": {
+     "value": 0.48347,
+     "lo": 0.34024,
+     "hi": 0.56904
+    },
+    "ars": {
+     "value": 27.1887,
+     "lo": 26.4208,
+     "hi": 28.0537
+    },
+    "t14_h": {
+     "value": 3.04555,
+     "lo": 2.90475,
+     "hi": 3.23873
+    },
+    "depth_ppm": {
+     "value": 241.377,
+     "lo": 215.358,
+     "hi": 267.894
+    },
+    "per": {
+     "value": 12.162250059,
+     "lo": 12.162217997,
+     "hi": 12.162304409
+    },
+    "t0": {
+     "value": 2459637.10943,
+     "lo": 2459637.10682,
+     "hi": 2459637.1128
+    },
+    "rho_star": {
+     "value": 2.57,
+     "lo": 2.359,
+     "hi": 2.823
+    },
+    "warnings": [
+     "The sampler stopped before it converged (max calls reached): the uncertainties are approximate."
+    ]
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 106,
+    "sets": [
+     {
+      "name": "ESPRESSO19 SINGLEHR11 · DRS 3.3.10",
+      "n": 106,
+      "rms": 2.61,
+      "jitter": 2.64
+     }
+    ],
+    "sets_left": [
+     "HARPS pre-2015",
+     "Gaia RVS",
+     "CORALIE14 CORALIE · DRS 3.3.12",
+     "HARPS post-2015"
+    ],
+    "detected": false,
+    "ecc_free": true,
+    "k_ms": {
+     "value": 0.3152,
+     "lo": 0.09596,
+     "hi": 0.6686,
+     "upper95": 0.9593
+    },
+    "mplanet": {
+     "value": 0.002593,
+     "lo": 0.0008053,
+     "hi": 0.005201,
+     "upper95": 0.006671
+    },
+    "mplanet_earth": {
+     "value": 0.8243,
+     "lo": 0.256,
+     "hi": 1.653,
+     "upper95": 2.12
+    },
+    "ecc": {
+     "value": 0.184,
+     "lo": 0.0685,
+     "hi": 0.467,
+     "upper95": 0.797
+    },
+    "omega": {
+     "value": 7.363,
+     "lo": -118.5,
+     "hi": 131.5
+    },
+    "rprs": {
+     "value": 0.015643,
+     "lo": 0.014808,
+     "hi": 0.016516
+    },
+    "inc": {
+     "value": 89.03,
+     "lo": 88.68,
+     "hi": 89.59
+    },
+    "others": [
+     {
+      "name": "HD 23472 b",
+      "suffix": "b",
+      "k_ms": 2.7675139355871425,
+      "k_sigma": 7.24,
+      "per": 17.667087,
+      "ephemeris_held": true,
+      "ecc_held": 0.072
+     },
+     {
+      "name": "HD 23472 c",
+      "suffix": "c",
+      "k_ms": 0.4869571291195912,
+      "k_sigma": 1.56,
+      "per": 29.79749,
+      "ephemeris_held": true,
+      "ecc_held": 0.063
+     },
+     {
+      "name": "HD 23472 e",
+      "suffix": "e",
+      "k_ms": 0.1356995370927789,
+      "k_sigma": 1,
+      "per": 7.90754,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     },
+     {
+      "name": "HD 23472 d",
+      "suffix": "d",
+      "k_ms": 0.5971217415674435,
+      "k_sigma": 1.77,
+      "per": 3.97664,
+      "ephemeris_held": true,
+      "ecc_held": 0.07
+     }
+    ],
+    "catalogue": {
+     "k_ms": 0.29,
+     "mass_mjup": 0.00242269,
+     "ecc": 0.07,
+     "omega": 4
+    },
+    "warnings": [
+     "9 of 27 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.1σ): the mass is an upper limit, 0.00667 M Jup at 95%.",
+     "The eccentricity is consistent with zero (under 0.797 at 95%); ω is then not defined."
+    ]
+   }
   }
  ],
  "residual": [

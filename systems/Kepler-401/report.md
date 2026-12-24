@@ -54,15 +54,14 @@ Kepler: too shallow to time transit by transit; all 31 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**Kepler:** Kepler-401 b, Kepler-401 c, Kepler-401 d subtracted; 64,563 points over 1459.45 d, white noise 142.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.42. Nothing is listed.
+**Kepler:** Kepler-401 b, Kepler-401 c, Kepler-401 d subtracted; 64,563 points over 1459.45 d, white noise 142.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.42. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 95.65901 d | 115.9 | 6.19 | 9.276 | 13 | residue (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 11, 18.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.0σ; odd/even depths differ by 5.0σ (176 and 51 ppm): an eclipsing binary at 191.3180 d?) |
-| 76.06388 d | 96.91 | 6.48 | 8.717 | 16 | residue (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 14, 18.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.4σ; odd/even depths differ by 3.4σ (50 and 128 ppm): an eclipsing binary at 152.1278 d?) |
-| 93.98532 d | 91.89 | 8.21 | 8.622 | 13 | residue (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 11, 18.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.5σ; odd/even depths differ by 5.7σ (161 and 39 ppm): an eclipsing binary at 187.9706 d?) |
-| 84.11951 d | 91.45 | 6.7 | 8.406 | 17 | residue (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 13, 18.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.6σ; odd/even depths differ by 7.1σ (172 and 20 ppm): an eclipsing binary at 168.2390 d?) |
-| 75.29898 d | 89.07 | 7.64 | 8.339 | 15 | residue (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 14, 18.8σ; another planet's transit or a gap's edge?)) |
+| 95.65901 d | 116.5 | 6.19 | 9.325 | 13 | residue (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 11, 18.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.1σ; odd/even depths differ by 5.1σ (177 and 51 ppm): an eclipsing binary at 191.3180 d?) |
+| 76.06388 d | 97.58 | 6.48 | 8.776 | 16 | residue (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 14, 18.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.4σ; odd/even depths differ by 3.5σ (50 and 129 ppm): an eclipsing binary at 152.1278 d?) |
+| 93.98532 d | 92.41 | 8.21 | 8.672 | 13 | residue (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 11, 18.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.6σ; odd/even depths differ by 5.8σ (162 and 39 ppm): an eclipsing binary at 187.9706 d?) |
+| 84.11951 d | 91.83 | 6.7 | 8.44 | 17 | residue (single event: one transit carries 94% of the SNR²; one transit deviates (epoch 13, 19.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.6σ; odd/even depths differ by 7.1σ (173 and 20 ppm): an eclipsing binary at 168.2390 d?) |
+| 75.29898 d | 89.91 | 7.64 | 8.415 | 15 | residue (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 14, 18.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.0σ (53 and 119 ppm): an eclipsing binary at 150.5980 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

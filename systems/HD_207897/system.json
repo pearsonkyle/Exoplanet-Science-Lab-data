@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "HD 207897",
  "tic": 264678534,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5100,
+   "lo": 5071,
+   "hi": 5129
+  },
+  "rstar": {
+   "value": 0.7593,
+   "lo": 0.7486,
+   "hi": 0.7702
+  },
+  "lum": {
+   "value": 0.3485,
+   "lo": 0.3452,
+   "hi": 0.3518
+  },
+  "scatter_mag": 0.0036,
+  "notes": [
+   "Distance 28.3 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/264678534.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -148,48 +171,48 @@
       "converged": true,
       "windows": 22,
       "rprs": {
-       "value": 0.02907454,
-       "lo": 0.0288136,
-       "hi": 0.02932622
+       "value": 0.02891476,
+       "lo": 0.02867422,
+       "hi": 0.02915228
       },
       "inc": {
-       "value": 88.7518,
-       "lo": 88.656,
-       "hi": 88.8481
+       "value": 88.8415,
+       "lo": 88.7598,
+       "hi": 88.9251
       },
       "b": {
-       "value": 0.69349,
-       "lo": 0.66401,
-       "hi": 0.72103
+       "value": 0.66726,
+       "lo": 0.63994,
+       "hi": 0.69383
       },
       "ars": {
-       "value": 31.8476,
-       "lo": 30.7075,
-       "hi": 32.9955
+       "value": 33.0329,
+       "lo": 32.015,
+       "hi": 34.0982
       },
       "t14_h": {
-       "value": 2.9541,
-       "lo": 2.93561,
-       "hi": 2.97257
+       "value": 2.93329,
+       "lo": 2.91744,
+       "hi": 2.95024
       },
       "depth_ppm": {
-       "value": 845.329,
-       "lo": 830.223,
-       "hi": 860.027
+       "value": 836.063,
+       "lo": 822.211,
+       "hi": 849.856
       },
       "per": {
-       "value": 16.201660014,
-       "lo": 16.201653398,
-       "hi": 16.201666918
+       "value": 16.201658193,
+       "lo": 16.201652408,
+       "hi": 16.201664124
       },
       "t0": {
-       "value": 2459719.99093,
-       "lo": 2459719.99065,
-       "hi": 2459719.99119
+       "value": 2459736.19258,
+       "lo": 2459736.19235,
+       "hi": 2459736.19283
       },
       "warnings": []
      },
-     "fold_rms_ppm": 36.9
+     "fold_rms_ppm": 37.2
     }
    ],
    "timing": {
@@ -220,6 +243,93 @@
      "d_bic": -9.831
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 22,
+    "span_years": 5.101,
+    "groups": {
+     "TESS": 22
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 16.201662251456586,
+    "per_err": 0.0000163,
+    "t0": 2459703.788629166,
+    "t0_err": 0.000662,
+    "quadratic": {
+     "dPdt_ms_yr": -3225,
+     "err_ms_yr": 1800,
+     "d_bic": -0.1296,
+     "sigma_min": 0.309
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "ok",
+    "converged": true,
+    "velocities": 6,
+    "sets": [
+     {
+      "name": "HIRES pre-2004",
+      "n": 3,
+      "rms": 1.86,
+      "jitter": 3.09
+     },
+     {
+      "name": "HIRES post-2004",
+      "n": 3,
+      "rms": 0.198,
+      "jitter": 1.28
+     }
+    ],
+    "sets_left": [
+     "Gaia RVS"
+    ],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 3.46,
+     "lo": 2.037,
+     "hi": 4.871,
+     "upper95": 6.241
+    },
+    "mplanet": {
+     "value": 0.03777,
+     "lo": 0.02193,
+     "hi": 0.0531,
+     "upper95": 0.06784
+    },
+    "mplanet_earth": {
+     "value": 12.01,
+     "lo": 6.971,
+     "hi": 16.88,
+     "upper95": 21.56
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.029206,
+     "lo": 0.02889,
+     "hi": 0.029531
+    },
+    "inc": {
+     "value": 88.85,
+     "lo": 88.77,
+     "hi": 88.93
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 4.26,
+     "mass_mjup": 0.04656601,
+     "ecc": 0,
+     "omega": 90
+    },
+    "warnings": [
+     "8 of 22 windows fitted (one in 3), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (2.4σ): the mass is an upper limit, 0.0678 M Jup at 95%."
+    ]
    }
   }
  ],

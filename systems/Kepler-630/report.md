@@ -1,6 +1,6 @@
 # Kepler-630
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 138216186 | 8 | 2 min | 147,674 | 2459391 to 2460559 |
 | Kepler | kplr004841374 | 13 | 29 min, 59 s | 101,988 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 8 sectors; 5-95 % range 8.504 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-630 b
 
@@ -22,7 +28,7 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 ![O − C of Kepler-630 b](figures/Kepler-630_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (10 velocities: Gaia RVS, 10): the sets are too coarse for this planet: K < 14330 m/s, mass < 509 M Jup (95%), e held.
 
 ![Kepler-630 b folded, Kepler](figures/Kepler-630_b_kepler_fold.svg)
 
@@ -53,4 +59,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.38644 d | 39.1 | 0.519 | 5.609 | 27 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-630 b subtracted; 248,866 points over 5594.69 d, white noise 175.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.22. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 41.74354 d | 77.37 | 3.57 | 5.372 | 29 | alias |
+| 36.73481 d | 110.2 | 1.44 | 5.229 | 34 | alias |
+| 97.7981 d | 158.6 | 2.16 | 5.129 | 11 | alias |
+| 20.64301 d | 101.5 | 1.01 | 5.083 | 14 | alias |
+| 90.54308 d | 110.7 | 3.54 | 5.083 | 12 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

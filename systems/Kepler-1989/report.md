@@ -30,15 +30,14 @@ Period change (not significant): 423.9 ± 1670 ms/yr (ΔBIC 4.799).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**Kepler:** Kepler-1989 b subtracted; 64,568 points over 1459.45 d, white noise 344.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.27. Listed: 5.410343 d (109 ppm, SNR 9.517, 246 transits).
+**Kepler:** Kepler-1989 b subtracted; 64,568 points over 1459.45 d, white noise 344.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.28. Listed: 5.410343 d (109.1 ppm, SNR 9.52, 246 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 5.410343 d | 109 | 2.25 | 9.517 | 246 | threshold |
-| 10.82074 d | 102 | 2.84 | 7.011 | 122 | alias |
+| 5.410343 d | 109.1 | 2.25 | 9.52 | 246 | threshold |
+| 10.82074 d | 102.1 | 2.84 | 7.018 | 122 | alias |
 | 16.23074 d | 124.3 | 2.66 | 6.634 | 78 | alias |
-| 2.705273 d | 64.64 | 1.46 | 6.487 | 470 | alias (odd/even depths differ by 5.5σ; odd/even depths differ by 5.3σ (119 and 12 ppm): an eclipsing binary at 5.4105 d?) |
-| 5.796846 d | 75.67 | 1.93 | 5.883 | 229 | candidate |
+| 2.705273 d | 64.7 | 1.46 | 6.493 | 470 | alias (odd/even depths differ by 5.5σ; odd/even depths differ by 5.3σ (119 and 12 ppm): an eclipsing binary at 5.4105 d?) |
+| 5.796846 d | 75.7 | 1.93 | 5.887 | 229 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

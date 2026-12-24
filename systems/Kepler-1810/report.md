@@ -26,15 +26,14 @@ Kepler: too shallow to time transit by transit; all 14 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**Kepler:** Kepler-1810 b subtracted; 64,602 points over 1459.45 d, white noise 532.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.05. Listed: 12.83491 d (258.4 ppm, SNR 8.857, 100 transits).
+**Kepler:** Kepler-1810 b subtracted; 64,604 points over 1459.45 d, white noise 531.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.05. Listed: 12.83491 d (258.3 ppm, SNR 8.854, 100 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 12.83491 d | 258.4 | 2.02 | 8.857 | 100 | threshold |
-| 38.5048 d | 393.2 | 1.97 | 7.703 | 33 | alias |
+| 12.83491 d | 258.3 | 2.02 | 8.854 | 100 | threshold |
+| 38.5048 d | 393.3 | 1.97 | 7.705 | 33 | alias |
 | 25.66996 d | 266.7 | 2.21 | 6.82 | 51 | alias |
-| 19.25242 d | 278 | 1.38 | 6.454 | 53 | alias (odd/even depths differ by 3.5σ; odd/even depths differ by 4.4σ (90 and 468 ppm): an eclipsing binary at 38.5048 d?) |
-| 51.33748 d | 474.9 | 1.13 | 5.935 | 8 | alias |
+| 19.25242 d | 278 | 1.38 | 6.453 | 53 | alias (odd/even depths differ by 3.5σ; odd/even depths differ by 4.4σ (90 and 468 ppm): an eclipsing binary at 38.5048 d?) |
+| 51.33748 d | 474.8 | 1.13 | 5.933 | 8 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

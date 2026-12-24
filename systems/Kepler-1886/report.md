@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1886 b subtracted; 41,853 points over 1238.54 d, white noise 603.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.25. Listed: 13.84282 d (408.2 ppm, SNR 13.63, 59 transits).
+**Kepler:** Kepler-1886 b subtracted; 41,853 points over 1238.54 d, white noise 603.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.25. Listed: 13.84282 d (408.6 ppm, SNR 13.64, 59 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 13.84282 d | 408.2 | 4.06 | 13.63 | 59 | threshold |
-| 27.68561 d | 471.7 | 3.71 | 10.68 | 30 | alias (secondary eclipse at phase 0.499, 81% of the transit's depth (SNR 8.6): a companion that bright is a star (eclipsing binary)) |
-| 6.92147 d | 181.4 | 3.96 | 8.702 | 125 | alias (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 10.4σ; odd/even depths differ by 9.4σ (418 and 26 ppm): an eclipsing binary at 13.8429 d?) |
-| 41.52984 d | 443.2 | 3.91 | 8.579 | 21 | alias (secondary eclipse at phase 0.333, 89% of the transit's depth (SNR 7.4): a companion that bright is a star (eclipsing binary)) |
-| 55.37269 d | 489.9 | 3.83 | 8.217 | 16 | alias |
+| 13.84282 d | 408.6 | 4.06 | 13.64 | 59 | threshold |
+| 27.68561 d | 472 | 3.71 | 10.68 | 30 | alias (secondary eclipse at phase 0.499, 81% of the transit's depth (SNR 8.6): a companion that bright is a star (eclipsing binary)) |
+| 6.92147 d | 181.8 | 3.96 | 8.722 | 125 | alias (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 10.4σ; odd/even depths differ by 9.4σ (418 and 26 ppm): an eclipsing binary at 13.8429 d?) |
+| 41.52984 d | 443.4 | 3.91 | 8.584 | 21 | alias (secondary eclipse at phase 0.333, 89% of the transit's depth (SNR 7.4): a companion that bright is a star (eclipsing binary)) |
+| 55.37269 d | 490 | 3.83 | 8.217 | 16 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -83,15 +83,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-101 b, Kepler-101 c subtracted; 472,081 points over 1459.45 d, white noise 174.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.08. Listed: 0.7050674 d (16.68 ppm, SNR 8.932, 1696 transits); 30.14885 d (58.8 ppm, SNR 7.278, 39 transits).
+**Kepler:** Kepler-101 b, Kepler-101 c subtracted; 472,231 points over 1459.45 d, white noise 174 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.08. Listed: 0.7954116 d (15.2 ppm, SNR 9.498, 1506 transits); 0.7050674 d (16.58 ppm, SNR 8.856, 1697 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 3.487733 d | 41.74 | 6.42 | 15.25 | 344 | residue (inconsistent depths: χ²/dof 2.2) |
-| 1.743903 d | 24.85 | 6.42 | 12.79 | 689 | residue (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 8.8σ; odd/even depths differ by 8.7σ (8 and 42 ppm): an eclipsing binary at 3.4878 d?) |
-| 1.162615 d | 19.3 | 7.01 | 12.73 | 1035 | residue (inconsistent depths: χ²/dof 1.5) |
-| 6.975536 d | 43.5 | 6.85 | 11.58 | 171 | residue (inconsistent depths: χ²/dof 2.4; secondary eclipse at phase 0.498, 86% of the transit's depth (SNR 10.0): a companion that bright is a star (eclipsing binary)) |
-| 0.5812717 d | 9.176 | 11.2 | 10.84 | 2093 | alias (inconsistent depths: χ²/dof 1.2; odd/even depths differ by 6.1σ; odd/even depths differ by 5.8σ (14 and 5 ppm): an eclipsing binary at 1.1625 d?) |
+| 3.487813 d | 39.95 | 6.96 | 15.2 | 345 | residue (inconsistent depths: χ²/dof 2.1) |
+| 1.162677 d | 22.87 | 4.89 | 12.51 | 1028 | residue (inconsistent depths: χ²/dof 1.4) |
+| 1.743869 d | 26.05 | 5.56 | 12.43 | 688 | residue (inconsistent depths: χ²/dof 1.8; odd/even depths differ by 8.1σ; odd/even depths differ by 8.1σ (9 and 43 ppm): an eclipsing binary at 3.4877 d?) |
+| 6.975536 d | 43.36 | 6.85 | 11.54 | 171 | residue (inconsistent depths: χ²/dof 2.4; secondary eclipse at phase 0.498, 86% of the transit's depth (SNR 10.0): a companion that bright is a star (eclipsing binary)) |
+| 10.4632 d | 49.26 | 6.39 | 10.3 | 115 | residue (inconsistent depths: χ²/dof 2.4; secondary eclipse at phase 0.335, 92% of the transit's depth (SNR 9.5): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

@@ -26,15 +26,14 @@ TESS: too shallow to time transit by transit; all 177 transits folded at one per
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TIC 219893931 b subtracted; 204,447 points over 1979.4 d, white noise 1161 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6. Listed: 34.61923 d (908.3 ppm, SNR 18.03, 26 transits); 13.66997 d (407.3 ppm, SNR 13.68, 59 transits).
+**TESS:** TIC 219893931 b subtracted; 204,453 points over 1979.4 d, white noise 1156 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6. Listed: 34.61923 d (909.1 ppm, SNR 18.05, 26 transits); 13.66997 d (408.8 ppm, SNR 13.73, 58 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 34.61923 d | 908.3 | 3.94 | 18.03 | 26 | threshold |
-| 13.66997 d | 407.3 | 5.32 | 13.68 | 59 | threshold |
-| 17.30967 d | 476.3 | 4.17 | 13.62 | 51 | alias (inconsistent depths: χ²/dof 3.7; odd/even depths differ by 11.9σ; odd/even depths differ by 10.5σ (149 and 887 ppm): an eclipsing binary at 34.6193 d?) |
-| 69.23925 d | 878.9 | 4.25 | 12.87 | 13 | alias (secondary eclipse at phase 0.500, 98% of the transit's depth (SNR 12.5): a companion that bright is a star (eclipsing binary)) |
-| 11.53979 d | 346.6 | 4.3 | 12.15 | 76 | alias (inconsistent depths: χ²/dof 3.5) |
+| 34.61923 d | 909.1 | 3.94 | 18.05 | 26 | threshold |
+| 13.66997 d | 408.8 | 5.32 | 13.73 | 58 | threshold |
+| 17.30967 d | 477 | 4.17 | 13.64 | 51 | alias (inconsistent depths: χ²/dof 3.7; odd/even depths differ by 11.9σ; odd/even depths differ by 10.5σ (149 and 888 ppm): an eclipsing binary at 34.6193 d?) |
+| 69.23925 d | 878.3 | 4.25 | 12.86 | 13 | alias (secondary eclipse at phase 0.500, 98% of the transit's depth (SNR 12.6): a companion that bright is a star (eclipsing binary)) |
+| 11.53981 d | 347.8 | 4.3 | 12.2 | 76 | alias (inconsistent depths: χ²/dof 3.5) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

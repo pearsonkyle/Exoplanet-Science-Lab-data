@@ -1,6 +1,6 @@
 # Kepler-499
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,26 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 271430916 | 4 | 2 min | 74,626 | 2460313 to 2460559 |
 | Kepler | kplr008107225 | 18 | 29 min, 59 s | 227,618 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 13.33 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 10 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-499 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 18 | not recovered (fold SNR 3.24) | — | — | — | — | — | — | — | not run |
-| Kepler | 214 | folded (SNR 69) | — | 0.02447 +0.00056 −0.00055 | 87.22 +0.26 −0.24 | 0.695 +0.031 −0.039 | 14.31 +0.65 −0.56 | 2.267 +0.031 −0.032 | 599 +28 −27 | ok, 93 windows |
+| TESS | 18 | not recovered (fold SNR 3.14) | — | — | — | — | — | — | — | not run |
+| Kepler | 214 | folded (SNR 69) | — | 0.02483 +0.00038 −0.00036 | 87.13 +0.22 −0.24 | 0.720 +0.030 −0.031 | 14.38 +0.58 −0.57 | 2.182 +0.037 −0.033 | 617 +19 −18 | ok, 223 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.24; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.14; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 236 transits folded at one period: T0 2455693.41434 ± 0.00178, P 5.6325317 ± 0.0000237 d, 571 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 241 transits folded at one period: T0 2455693.41434 ± 0.00178, P 5.6325317 ± 0.0000237 d, 571 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (4 velocities: Gaia RVS, 4): the sets are too coarse for this planet: K < 43150 m/s, mass < 460 M Jup (95%), e held.
 
 ![Kepler-499 b folded, Kepler](figures/Kepler-499_b_kepler_fold.svg)
 
@@ -53,4 +59,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.5459194 d | 33.89 | 0.356 | 5.465 | 216 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-499 b subtracted; 301,487 points over 5594.69 d, white noise 227.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.42. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 37.57955 d | 226.3 | 0.764 | 6.044 | 6 | alias |
+| 27.78345 d | 88.24 | 2.82 | 5.901 | 53 | candidate |
+| 68.84421 d | 151.4 | 2.57 | 5.81 | 20 | alias |
+| 34.66867 d | 121.4 | 1.72 | 5.452 | 39 | alias |
+| 30.17331 d | 124.7 | 1.33 | 5.149 | 32 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

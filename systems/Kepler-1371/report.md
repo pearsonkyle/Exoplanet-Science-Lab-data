@@ -1,6 +1,6 @@
 # Kepler-1371
 
-Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-19 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158840095 | 12 | 30 min, 2 min | 166,581 | 2458683 to 2460559 |
 | Kepler | kplr010397751 | 16 | 29 min, 59 s | 92,575 | 2454965 to 2456415 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 10 sectors; 5-95 % range 8.117 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 6.612 mmag (an upper bound). ZTF r: 7.276 d in 1 of 11 seasons (not reliable), rms beyond its errors 5.218 mmag (an upper bound).
 
 ## Kepler-1371 b
 
@@ -76,3 +82,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 35.32352 d | 76.06 | 5.63 | 8.005 | 36 | threshold (inconsistent depths: χ²/dof 5.2) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-1371 b, Kepler-1371 c subtracted; 258,109 points over 5594.69 d, white noise 176 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.37. Listed: 2.905133 d (41.81 ppm, SNR 9.969, 524 transits); 5.430914 d (56.92 ppm, SNR 9.26, 282 transits).
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 2.905133 d | 41.81 | 2.45 | 9.969 | 524 | threshold (inconsistent depths: χ²/dof 1.3) |
+| 5.430914 d | 56.92 | 2.17 | 9.26 | 282 | threshold |
+| 35.3238 d | 75.23 | 5.63 | 7.931 | 43 | candidate (inconsistent depths: χ²/dof 4.8) |
+| 55.45385 d | 79.95 | 3.86 | 5.651 | 29 | candidate (single event: one transit carries 57% of the SNR²; inconsistent depths: χ²/dof 5.0) |
+| 51.58679 d | 75.35 | 3.92 | 5.475 | 29 | alias (one transit deviates (epoch 4, 3.6σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
+

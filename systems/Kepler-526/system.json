@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "Kepler-526",
  "tic": 273377282,
  "star": {
@@ -92,8 +92,8 @@
     "parts": 9,
     "points": 118183,
     "bytes": 1015753,
-    "from": 2458683.3634300237,
-    "to": 2460559.247841335
+    "from": 2458683.36343,
+    "to": 2460559.247841
    }
   },
   {
@@ -198,11 +198,11 @@
     }
    ],
    "lightcurve": {
-    "parts": 16,
+    "parts": 14,
     "points": 172324,
     "bytes": 1347949,
-    "from": 2454953.5384996943,
-    "to": 2456424.000919467
+    "from": 2454953.5385,
+    "to": 2456424.000919
    }
   }
  ],
@@ -227,7 +227,7 @@
      "fit": null,
      "shallow": {
       "mode": "none",
-      "fold_snr": 3.36,
+      "fold_snr": 3.31,
       "fold_depth_ppm": 275,
       "transits": 0,
       "ephemeris": null
@@ -261,66 +261,118 @@
       "converged": true,
       "windows": 178,
       "rprs": {
-       "value": 0.01390122,
-       "lo": 0.01372429,
-       "hi": 0.01407596
+       "value": 0.01431389,
+       "lo": 0.01411682,
+       "hi": 0.01448392
       },
       "inc": {
-       "value": 89.5077,
-       "lo": 89.0068,
-       "hi": 89.864
+       "value": 89.4828,
+       "lo": 88.956,
+       "hi": 89.848
       },
       "b": {
-       "value": 0.089367,
-       "lo": 0.024481,
-       "hi": 0.17893
+       "value": 0.096061,
+       "lo": 0.028321,
+       "hi": 0.19197
       },
       "ars": {
-       "value": 10.4028,
-       "lo": 10.2482,
-       "hi": 10.5277
+       "value": 10.6319,
+       "lo": 10.4671,
+       "hi": 10.757
       },
       "t14_h": {
-       "value": 4.04417,
-       "lo": 4.00656,
-       "hi": 4.08979
+       "value": 3.95482,
+       "lo": 3.9176,
+       "hi": 3.99671
       },
       "depth_ppm": {
-       "value": 193.244,
-       "lo": 188.356,
-       "hi": 198.133
+       "value": 204.888,
+       "lo": 199.285,
+       "hi": 209.784
       },
       "per": {
-       "value": 5.4585008642,
-       "lo": 5.4584899588,
-       "hi": 5.4585097627
+       "value": 5.4584924311,
+       "lo": 5.4584840235,
+       "hi": 5.4585002835
       },
       "t0": {
-       "value": 2455687.40112,
-       "lo": 2455687.40053,
-       "hi": 2455687.40172
+       "value": 2455687.40158,
+       "lo": 2455687.40096,
+       "hi": 2455687.4022
       },
       "warnings": []
      },
      "shallow": {
       "mode": "folded",
-      "fold_snr": 57.3,
+      "fold_snr": 57.2,
       "fold_depth_ppm": 206,
       "transits": 199,
       "ephemeris": {
        "t0": 2455687.400447,
-       "per": 5.458487,
+       "per": 5.4584968,
        "t0_err": 0.0035,
        "per_err": 0.000045
       }
      },
-     "fold_rms_ppm": 12.3
+     "fold_rms_ppm": 12.8
     }
    ],
    "joint": {
-    "status": "no useful velocities",
-    "sets_left": [
-     "Gaia RVS"
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 35,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 35,
+      "rms": 10200,
+      "jitter": 8320
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 3364,
+     "lo": 1580,
+     "hi": 5316,
+     "upper95": 6327
+    },
+    "mplanet": {
+     "value": 31.92,
+     "lo": 14.82,
+     "hi": 51.48,
+     "upper95": 62.59
+    },
+    "mplanet_earth": {
+     "value": 10150,
+     "lo": 4710,
+     "hi": 16360,
+     "upper95": 19890
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.014808,
+     "lo": 0.01445,
+     "hi": 0.015127
+    },
+    "inc": {
+     "value": 89.45,
+     "lo": 88.9,
+     "hi": 89.83
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": null,
+     "mass_mjup": 0.0145,
+     "ecc": 0,
+     "omega": null
+    },
+    "warnings": [
+     "30 of 178 windows fitted (one in 6), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.8σ): the mass is an upper limit, 62.6 M Jup at 95%."
     ]
    }
   }
@@ -451,9 +503,9 @@
   },
   {
    "mission": "Kepler",
-   "points": 171904,
+   "points": 171935,
    "span_days": 1470.42,
-   "white_ppm": 121.1,
+   "white_ppm": 121.3,
    "floor_snr": 5.23,
    "pmin": 0.5,
    "pmax": 100,
@@ -464,45 +516,45 @@
    "strongest": [
     {
      "per": 6.866905,
-     "depth_ppm": 37.91,
+     "depth_ppm": 37.95,
      "dur_h": 3.75,
-     "snr": 9.283,
+     "snr": 9.294,
      "transits": 144,
      "flag": "threshold",
      "note": null
     },
     {
      "per": 3.433427,
-     "depth_ppm": 21,
+     "depth_ppm": 21.04,
      "dur_h": 3.86,
-     "snr": 7.333,
+     "snr": 7.35,
      "transits": 284,
      "flag": "alias",
      "note": "odd/even depths differ by 5.7σ; odd/even depths differ by 5.7σ (5 and 38 ppm): an eclipsing binary at 6.8669 d?"
     },
     {
      "per": 13.73389,
-     "depth_ppm": 36.46,
+     "depth_ppm": 36.52,
      "dur_h": 4.36,
-     "snr": 6.842,
+     "snr": 6.856,
      "transits": 73,
      "flag": "alias",
      "note": null
     },
     {
      "per": 2.54116,
-     "depth_ppm": 14.44,
-     "dur_h": 3.91,
-     "snr": 5.913,
+     "depth_ppm": 14.43,
+     "dur_h": 3.92,
+     "snr": 5.918,
      "transits": 389,
      "flag": "alias",
      "note": null
     },
     {
      "per": 4.334355,
-     "depth_ppm": 36.69,
+     "depth_ppm": 36.72,
      "dur_h": 0.914,
-     "snr": 5.633,
+     "snr": 5.64,
      "transits": 21,
      "flag": "alias",
      "note": null
@@ -511,9 +563,9 @@
    "listed": [
     {
      "per": 6.866905,
-     "depth_ppm": 37.91,
+     "depth_ppm": 37.95,
      "dur_h": 3.75,
-     "snr": 9.283,
+     "snr": 9.294,
      "transits": 144,
      "flag": "threshold",
      "note": null
@@ -522,63 +574,197 @@
    "limits": [
     {
      "per": 0.7,
-     "depth_7_1": 0.000013438707946534119,
-     "depth_flag": 0.000007571103068469926
+     "depth_7_1": 0.000013433871139212058,
+     "depth_flag": 0.000007568378106598343
     },
     {
      "per": 1,
-     "depth_7_1": 0.000015196040480554064,
-     "depth_flag": 0.000008561149566509332
+     "depth_7_1": 0.000015190812439144324,
+     "depth_flag": 0.000008558204191067226
     },
     {
      "per": 1.5,
-     "depth_7_1": 0.000017383197877378494,
-     "depth_flag": 0.000009793350916832955
+     "depth_7_1": 0.000017377616617312772,
+     "depth_flag": 0.000009790206544964942
     },
     {
      "per": 2,
-     "depth_7_1": 0.000019304048048678697,
-     "depth_flag": 0.000010875520027424619
+     "depth_7_1": 0.000019298729387222025,
+     "depth_flag": 0.000010872523598434945
     },
     {
      "per": 3,
-     "depth_7_1": 0.00002222629779283722,
-     "depth_flag": 0.000012521857911457589
+     "depth_7_1": 0.000022220036017616174,
+     "depth_flag": 0.000012518330150769676
     },
     {
      "per": 4,
-     "depth_7_1": 0.00002459249195065076,
-     "depth_flag": 0.000013854925042620147
+     "depth_7_1": 0.000024584600186607103,
+     "depth_flag": 0.000013850478978370199
     },
     {
      "per": 5,
-     "depth_7_1": 0.000026256492213391536,
-     "depth_flag": 0.000014792389979375514
+     "depth_7_1": 0.00002623332741586029,
+     "depth_flag": 0.000014779339389217066
     },
     {
      "per": 6,
-     "depth_7_1": 0.000027712366225201323,
-     "depth_flag": 0.000015612600690254267
+     "depth_7_1": 0.000027703540479846854,
+     "depth_flag": 0.00001560762843935034
     },
     {
      "per": 7,
-     "depth_7_1": 0.000029109158011469403,
-     "depth_flag": 0.000016399525640264452
+     "depth_7_1": 0.00002910004414489478,
+     "depth_flag": 0.000016394391067546357
     },
     {
      "per": 10,
-     "depth_7_1": 0.0000329649880589123,
-     "depth_flag": 0.000018571824258542143
+     "depth_7_1": 0.000032927179764509544,
+     "depth_flag": 0.000018550523810991293
     },
     {
      "per": 15,
-     "depth_7_1": 0.000037124324057095535,
-     "depth_flag": 0.000020915112144842555
+     "depth_7_1": 0.000037109710442491925,
+     "depth_flag": 0.000020906879122530662
     },
     {
      "per": 20,
-     "depth_7_1": 0.000041021392856654955,
-     "depth_flag": 0.0000231106438629042
+     "depth_7_1": 0.000041014086669413546,
+     "depth_flag": 0.000023106527701078054
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 289590,
+   "span_days": 5605.67,
+   "white_ppm": 124.7,
+   "floor_snr": 8.4,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 384490,
+   "subtracted": [
+    "Kepler-526 b"
+   ],
+   "strongest": [
+    {
+     "per": 6.866885,
+     "depth_ppm": 36.87,
+     "dur_h": 4.08,
+     "snr": 9.409,
+     "transits": 174,
+     "flag": "threshold",
+     "note": null
+    },
+    {
+     "per": 77.29878,
+     "depth_ppm": 132.7,
+     "dur_h": 1.52,
+     "snr": 6.043,
+     "transits": 16,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 19.33382,
+     "depth_ppm": 47.48,
+     "dur_h": 1.63,
+     "snr": 4.472,
+     "transits": 62,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 46.089,
+     "depth_ppm": 68.78,
+     "dur_h": 1.64,
+     "snr": 4.431,
+     "transits": 27,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 35.0491,
+     "depth_ppm": 65.67,
+     "dur_h": 1.49,
+     "snr": 4.38,
+     "transits": 34,
+     "flag": "alias",
+     "note": null
+    }
+   ],
+   "listed": [
+    {
+     "per": 6.866885,
+     "depth_ppm": 36.87,
+     "dur_h": 4.08,
+     "snr": 9.409,
+     "transits": 174,
+     "flag": "threshold",
+     "note": null
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000013442619429083582,
+     "depth_flag": 0.000007573306720610469
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.000015190668630786057,
+     "depth_flag": 0.000008558123172273835
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.000017377943172027197,
+     "depth_flag": 0.000009790390519451942
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.000019299471895334203,
+     "depth_flag": 0.00001087294191286434
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.000022220433530711463,
+     "depth_flag": 0.000012518554101809276
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.000024581133093788107,
+     "depth_flag": 0.000013848525686641189
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.000026227180384274732,
+     "depth_flag": 0.000014775876272830835
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00002771050248980632,
+     "depth_flag": 0.000015611550698482435
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.000029093030759170026,
+     "depth_flag": 0.000016390439864321142
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00003292558198582839,
+     "depth_flag": 0.00001854962365398783
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.0000371158371946291,
+     "depth_flag": 0.00002091033081387555
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00004101951240510752,
+     "depth_flag": 0.000023109584453581704
     }
    ]
   }

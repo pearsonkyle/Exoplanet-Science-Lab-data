@@ -1,6 +1,6 @@
 # Kepler-211
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 352007758 | 11 | 30 min, 2 min | 159,128 | 2458683 to 2460533 |
 | Kepler | kplr007509886 | 17 | 29 min, 59 s | 133,614 | 2454954 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 7.164 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 8.528 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 4.232 mmag (an upper bound).
+
 ## Kepler-211 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 65 | not recovered (fold SNR 4.23) | — | — | — | — | — | — | — | not run |
-| Kepler | 276 | folded (SNR 28.9) | — | 0.01287 +0.00045 −0.00042 | 88.65 +0.73 −0.51 | 0.318 +0.108 −0.173 | 13.43 +0.44 −0.43 | 2.260 +0.066 −0.060 | 166 +12 −11 | ok, 141 windows |
+| TESS | 65 | not recovered (fold SNR 4.13) | — | — | — | — | — | — | — | not run |
+| Kepler | 276 | folded (SNR 29.3) | — | 0.01416 +0.00040 −0.00040 | 88.18 +0.54 −0.40 | 0.425 +0.079 −0.115 | 13.40 +0.46 −0.43 | 2.175 +0.063 −0.060 | 201 +12 −11 | ok, 275 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.23; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 4.13; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 304 transits folded at one period: T0 2455689.26173 ± 0.00166, P 4.1385355 ± 0.0000161 d, 200 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 305 transits folded at one period: T0 2455689.26173 ± 0.00166, P 4.1385355 ± 0.0000161 d, 202 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.682 +0.277 −0.248 g/cm³, every a/R★ from it): Rp/R★ 0.01433 +0.00046 −0.00048, i 88.17 +0.52 −0.38°, b 0.429 +0.079 −0.115, a/R★ 13.44 +0.45 −0.43.
+
+**Transits and velocities in one fit** (40 velocities: Gaia RVS, 40): the sets are too coarse for this planet: K < 4885 m/s, mass < 35.76 M Jup (95%), e held.
 
 ![Kepler-211 b folded, Kepler](figures/Kepler-211_b_kepler_fold.svg)
 
@@ -30,16 +38,18 @@ Kepler: too shallow to time transit by transit; all 304 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 47 | not recovered (fold SNR 3.2) | — | — | — | — | — | — | — | not run |
-| Kepler | 191 | folded (SNR 21.3) | — | 0.01409 +0.00096 −0.00106 | 87.89 +0.40 −0.29 | 0.630 +0.076 −0.111 | 17.16 +0.61 −0.52 | 2.136 +0.187 −0.167 | 199 +28 −29 | ok, 38 windows |
+| TESS | 47 | not recovered (fold SNR 3.15) | — | — | — | — | — | — | — | not run |
+| Kepler | 191 | folded (SNR 21.3) | — | 0.01473 +0.00046 −0.00045 | 87.77 +0.21 −0.20 | 0.671 +0.040 −0.050 | 17.19 +0.54 −0.56 | 2.048 +0.084 −0.077 | 217 +14 −13 | ok, 192 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.2; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.15; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 210 transits folded at one period: T0 2455688.16688 ± 0.00162, P 6.0404779 ± 0.000023 d, 188 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.682 +0.277 −0.248 g/cm³, every a/R★ from it): Rp/R★ 0.01469 +0.00040 −0.00047, i 87.80 +0.21 −0.19°, b 0.664 +0.046 −0.045, a/R★ 17.29 +0.58 −0.55.
+
+**Transits and velocities in one fit** (41 velocities: Gaia RVS, 41): the sets are too coarse for this planet: K < 3425 m/s, mass < 28.39 M Jup (95%), e held.
 
 ![Kepler-211 c folded, Kepler](figures/Kepler-211_c_kepler_fold.svg)
 
@@ -70,4 +80,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.781085 d | 37.42 | 7.16 | 17.03 | 1535 | threshold (inconsistent depths: χ²/dof 5.5) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-211 b, Kepler-211 c subtracted; 291,525 points over 5579.6 d, white noise 133.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.67. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 41.37731 d | 320 | 6.89 | 22.99 | 33 | threshold (inconsistent depths: χ²/dof 29.0; odd/even depths differ by 3.7σ; odd/even depths differ by 3.4σ (370 and 275 ppm): an eclipsing binary at 82.7546 d?; secondary eclipse at phase 0.494, 71% of the transit's depth (SNR 15.9): a companion that bright is a star (eclipsing binary)) |
+| 82.77405 d | 404.9 | 7.46 | 20.91 | 16 | threshold (inconsistent depths: χ²/dof 29.3; secondary eclipse at phase 0.253, 88% of the transit's depth (SNR 18.4): a companion that bright is a star (eclipsing binary)) |
+| 0.6571182 d | 51.82 | 2.33 | 20.08 | 2210 | variability (inconsistent depths: χ²/dof 4.5) |
+| 0.781059 d | 50.96 | 2.46 | 18.51 | 1865 | variability (inconsistent depths: χ²/dof 4.5) |
+| 95.13005 d | 362.4 | 7.81 | 18.08 | 17 | threshold (inconsistent depths: χ²/dof 24.9; secondary eclipse at phase 0.687, 99% of the transit's depth (SNR 16.3): a companion that bright is a star (eclipsing binary)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

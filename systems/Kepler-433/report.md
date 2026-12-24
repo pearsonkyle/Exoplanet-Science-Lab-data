@@ -60,15 +60,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-433 b subtracted; 479,552 points over 1459.45 d, white noise 267.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.67. Nothing is listed.
+**Kepler:** Kepler-433 b subtracted; 479,761 points over 1459.45 d, white noise 268.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 2.67. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 2.186779 d | 31.04 | 31.8 | 12.01 | 596 | alias (inconsistent depths: χ²/dof 1.4) |
-| 2.622911 d | 31.18 | 32.2 | 11.09 | 499 | alias (inconsistent depths: χ²/dof 1.5) |
-| 5.334092 d | 82.63 | 9.17 | 11.03 | 238 | residue (inconsistent depths: χ²/dof 2.9) |
-| 2.3877 d | 30.85 | 29.5 | 11.02 | 548 | alias (inconsistent depths: χ²/dof 1.6) |
-| 0.8888087 d | 27.78 | 13.5 | 10.97 | 1442 | threshold (inconsistent depths: χ²/dof 1.6) |
+| 5.334092 d | 82.74 | 9.17 | 11.08 | 238 | residue (inconsistent depths: χ²/dof 2.9) |
+| 2.666973 d | 55.14 | 8.62 | 10.12 | 476 | residue (inconsistent depths: χ²/dof 2.0; odd/even depths differ by 5.2σ; odd/even depths differ by 4.8σ (33 and 85 ppm): an eclipsing binary at 5.3339 d?) |
+| 0.8888753 d | 35.73 | 6.21 | 9.939 | 1419 | alias (inconsistent depths: χ²/dof 1.2) |
+| 1.777858 d | 41.89 | 7.59 | 8.892 | 715 | residue (inconsistent depths: χ²/dof 1.7) |
+| 0.7226652 d | 30.45 | 5.26 | 8.834 | 1744 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

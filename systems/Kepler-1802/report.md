@@ -50,15 +50,14 @@ Kepler: too shallow to time transit by transit; all 40 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**Kepler:** Kepler-1802 b, Kepler-1802 c subtracted; 676,989 points over 1421.2 d, white noise 745.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.34. Listed: 6.693342 d (562.6 ppm, SNR 17.91, 179 transits).
+**Kepler:** Kepler-1802 b, Kepler-1802 c subtracted; 677,317 points over 1421.2 d, white noise 751.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.34. Listed: 6.693342 d (561.5 ppm, SNR 17.85, 179 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 6.693342 d | 562.6 | 1.83 | 17.91 | 179 | threshold |
-| 13.38669 d | 616.6 | 1.73 | 13.39 | 88 | alias (secondary eclipse at phase 0.499, 84% of the transit's depth (SNR 11.5): a companion that bright is a star (eclipsing binary)) |
-| 3.346678 d | 282.5 | 1.57 | 11.77 | 352 | alias (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 13.4σ; odd/even depths differ by 12.4σ (9 and 605 ppm): an eclipsing binary at 6.6934 d?) |
-| 20.08015 d | 598.7 | 1.82 | 11.18 | 62 | alias (secondary eclipse at phase 0.333, 91% of the transit's depth (SNR 9.9): a companion that bright is a star (eclipsing binary)) |
-| 2.231099 d | 203.1 | 1.63 | 10.54 | 531 | alias (inconsistent depths: χ²/dof 1.5) |
+| 6.693342 d | 561.5 | 1.83 | 17.85 | 179 | threshold |
+| 13.38669 d | 620.1 | 1.72 | 13.43 | 88 | alias (secondary eclipse at phase 0.500, 87% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)) |
+| 3.346678 d | 282.5 | 1.57 | 11.76 | 353 | alias (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 13.3σ; odd/even depths differ by 12.4σ (8 and 604 ppm): an eclipsing binary at 6.6934 d?) |
+| 20.08015 d | 596.5 | 1.82 | 11.12 | 62 | alias (secondary eclipse at phase 0.333, 91% of the transit's depth (SNR 9.8): a companion that bright is a star (eclipsing binary)) |
+| 2.231099 d | 203.5 | 1.63 | 10.55 | 531 | alias (inconsistent depths: χ²/dof 1.5) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -1,6 +1,6 @@
 # Kepler-135
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 122450088 | 7 | 30 min, 10 min, 3 min, 2 min | 45,812 | 2458683 to 2460367 |
 | Kepler | kplr003642289 | 19 | 29 min, 59 s | 229,423 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 3.971 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 3.001 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 12.07 mmag (an upper bound).
 
 ## Kepler-135 b
 
@@ -74,4 +80,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 2.114672 d | 9.141 | 2.94 | 4.941 | 597 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-135 b, Kepler-135 c subtracted; 274,531 points over 5413.9 d, white noise 99.94 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 12.6. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 46.88758 d | 32.76 | 5.48 | 5.129 | 29 | alias |
+| 27.99894 d | 38.14 | 2.23 | 5.074 | 52 | candidate (one transit deviates (epoch 192, -13.6σ; another planet's transit or a gap's edge?)) |
+| 54.79076 d | 43.25 | 3.41 | 4.858 | 25 | alias |
+| 40.29896 d | 35.03 | 3.6 | 4.779 | 36 | alias |
+| 27.71617 d | 40.98 | 1.59 | 4.611 | 52 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

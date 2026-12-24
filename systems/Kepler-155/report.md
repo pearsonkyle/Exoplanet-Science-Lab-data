@@ -1,6 +1,6 @@
 # Kepler-155
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 298969755 | 9 | 2 min | 142,736 | 2459391 to 2460559 |
 | Kepler | kplr012302530 | 16 | 29 min, 59 s | 154,827 | 2454965 to 2456391 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 9 sectors; 5-95 % range 9.644 ppt. ZTF g: no period in 16 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 16 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-155 b
 
@@ -26,7 +32,9 @@ Period change (not significant): -694.6 ± 893 ms/yr (ΔBIC 4.474).
 
 ![O − C of Kepler-155 b](figures/Kepler-155_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.382 +0.268 −0.255 g/cm³, every a/R★ from it): Rp/R★ 0.03061 +0.00061 −0.00063, i 88.03 +0.23 −0.25°, b 0.567 +0.048 −0.051, a/R★ 16.42 +0.59 −0.61.
+
+**Transits and velocities in one fit** (12 velocities: Gaia RVS, 12): the sets are too coarse for this planet: K < 14740 m/s, mass < 106.6 M Jup (95%), e held.
 
 ![Kepler-155 b folded, Kepler](figures/Kepler-155_b_kepler_fold.svg)
 
@@ -47,7 +55,9 @@ Period change (not significant): -19170 ± 26900 ms/yr (ΔBIC 2.469).
 
 ![O − C of Kepler-155 c](figures/Kepler-155_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 2.382 +0.268 −0.255 g/cm³, every a/R★ from it): Rp/R★ 0.03582 +0.00081 −0.00082, i 89.30 +0.04 −0.04°, b 0.858 +0.015 −0.015, a/R★ 70.42 +2.54 −2.61.
+
+**Transits and velocities in one fit** (12 velocities: Gaia RVS, 12): the sets are too coarse for this planet: K < 13550 m/s, mass < 222.9 M Jup (95%), e held.
 
 ![Kepler-155 c folded, Kepler](figures/Kepler-155_c_kepler_fold.svg)
 
@@ -78,3 +88,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.7868342 d | 66.65 | 0.196 | 5.625 | 85 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-155 b, Kepler-155 c subtracted; 296,391 points over 5594.69 d, white noise 277 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.03. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 84.86943 d | 193.9 | 3.4 | 6.47 | 17 | alias |
+| 57.14311 d | 213.4 | 1.55 | 6.008 | 25 | alias |
+| 59.68583 d | 199 | 1.64 | 5.723 | 25 | alias (one transit deviates (epoch 2, 5.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.0σ (99 and 309 ppm): an eclipsing binary at 119.3717 d?) |
+| 43.68864 d | 228.1 | 0.807 | 5.62 | 6 | candidate |
+| 58.52631 d | 145.4 | 2.77 | 5.122 | 24 | alias (single event: one transit carries 76% of the SNR²; one transit deviates (epoch 16, 8.4σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
+

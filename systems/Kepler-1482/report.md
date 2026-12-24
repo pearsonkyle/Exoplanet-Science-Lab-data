@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1482 b subtracted; 51,330 points over 1459.45 d, white noise 164.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.23. Listed: 58.12649 d (180.7 ppm, SNR 10.97, 19 transits).
+**Kepler:** Kepler-1482 b subtracted; 51,330 points over 1459.45 d, white noise 164.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.23. Listed: 58.12649 d (180.5 ppm, SNR 10.96, 19 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 58.12649 d | 180.7 | 4.11 | 10.97 | 19 | threshold |
-| 29.06303 d | 115.9 | 3.85 | 9.483 | 38 | alias (inconsistent depths: χ²/dof 2.3; odd/even depths differ by 6.1σ; odd/even depths differ by 6.0σ (189 and 42 ppm): an eclipsing binary at 58.1261 d?) |
-| 87.19128 d | 172.8 | 3.48 | 7.684 | 12 | alias |
-| 43.59569 d | 112.6 | 3.74 | 7.336 | 24 | threshold (odd/even depths differ by 3.2σ; odd/even depths differ by 3.1σ (69 and 165 ppm): an eclipsing binary at 87.1914 d?) |
-| 14.53172 d | 55.89 | 4.22 | 6.779 | 74 | alias (inconsistent depths: χ²/dof 2.5; odd/even depths differ by 6.5σ; odd/even depths differ by 5.2σ (23 and 109 ppm): an eclipsing binary at 29.0634 d?) |
+| 58.12649 d | 180.5 | 4.11 | 10.96 | 19 | threshold |
+| 29.06303 d | 115.9 | 3.85 | 9.484 | 38 | alias (inconsistent depths: χ²/dof 2.3; odd/even depths differ by 6.1σ; odd/even depths differ by 6.0σ (189 and 42 ppm): an eclipsing binary at 58.1261 d?) |
+| 87.19128 d | 172.6 | 3.48 | 7.669 | 12 | alias |
+| 43.59569 d | 112.3 | 3.74 | 7.316 | 24 | threshold (odd/even depths differ by 3.2σ; odd/even depths differ by 3.1σ (69 and 164 ppm): an eclipsing binary at 87.1914 d?) |
+| 14.53172 d | 55.86 | 4.22 | 6.773 | 74 | alias (inconsistent depths: χ²/dof 2.5; odd/even depths differ by 6.5σ; odd/even depths differ by 5.2σ (23 and 109 ppm): an eclipsing binary at 29.0634 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

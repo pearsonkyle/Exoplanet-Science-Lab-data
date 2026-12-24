@@ -13,7 +13,7 @@ Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 
 From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
 
-TESS: no period in 9 sectors; 5-95 % range 23.16 ppt. ZTF: none (south of its sky, or too bright).
+TESS: no period in 9 sectors; 5-95 % range 23.16 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 4.136 mmag (an upper bound). ZTF r: 10.43 d in 2 of 11 seasons (not reliable), rms beyond its errors 2.01 mmag (an upper bound).
 
 ## Kepler-51 b
 

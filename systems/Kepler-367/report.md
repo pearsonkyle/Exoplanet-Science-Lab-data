@@ -13,7 +13,7 @@ Built 2026-12-21 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 
 From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
 
-TESS: 7.146 d in 1 of 9 sectors (not reliable); 5-95 % range 4.282 ppt. ZTF: none (south of its sky, or too bright).
+TESS: 7.146 d in 1 of 9 sectors (not reliable); 5-95 % range 4.282 ppt. ZTF g: no period in 16 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 18 seasons, rms beyond its errors 1.281 mmag (an upper bound).
 
 ## Kepler-367 b
 
@@ -73,15 +73,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-367 b, Kepler-367 c subtracted; 631,458 points over 1470.43 d, white noise 121.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.08. Listed: 94.54125 d (187.6 ppm, SNR 21.05, 13 transits).
+**Kepler:** Kepler-367 b, Kepler-367 c subtracted; 631,689 points over 1470.43 d, white noise 121.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.04. Listed: 94.54125 d (190 ppm, SNR 21.35, 13 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 94.54125 d | 187.6 | 8.37 | 21.05 | 13 | threshold (inconsistent depths: χ²/dof 33.2; odd/even depths differ by 13.3σ; odd/even depths differ by 13.3σ (288 and 47 ppm): an eclipsing binary at 189.0825 d?; secondary eclipse at phase 0.395, 57% of the transit's depth (SNR 11.5): a companion that bright is a star (eclipsing binary)) |
-| 83.2735 d | 142.5 | 8.72 | 17.25 | 14 | threshold (inconsistent depths: χ²/dof 47.9; odd/even depths differ by 7.9σ; odd/even depths differ by 7.9σ (223 and 89 ppm): an eclipsing binary at 166.5470 d?) |
-| 54.61948 d | 115.2 | 6.97 | 15.45 | 21 | residue (inconsistent depths: χ²/dof 48.3; odd/even depths differ by 3.8σ; odd/even depths differ by 3.8σ (141 and 83 ppm): an eclipsing binary at 109.2390 d?) |
-| 63.02735 d | 117 | 7.97 | 15.25 | 18 | alias (inconsistent depths: χ²/dof 33.7; odd/even depths differ by 3.4σ; odd/even depths differ by 3.4σ (146 and 93 ppm): an eclipsing binary at 126.0547 d?; secondary eclipse at phase 0.594, 68% of the transit's depth (SNR 11.1): a companion that bright is a star (eclipsing binary)) |
-| 47.27052 d | 92.51 | 7.84 | 14.8 | 27 | alias (inconsistent depths: χ²/dof 24.1; odd/even depths differ by 14.6σ; odd/even depths differ by 14.6σ (11 and 192 ppm): an eclipsing binary at 94.5410 d?) |
+| 94.54125 d | 190 | 8.37 | 21.35 | 13 | threshold (inconsistent depths: χ²/dof 32.7; odd/even depths differ by 13.6σ; odd/even depths differ by 13.5σ (292 and 48 ppm): an eclipsing binary at 189.0825 d?; secondary eclipse at phase 0.395, 57% of the transit's depth (SNR 11.7): a companion that bright is a star (eclipsing binary)) |
+| 83.2735 d | 142 | 8.72 | 17.18 | 14 | threshold (inconsistent depths: χ²/dof 47.8; odd/even depths differ by 8.2σ; odd/even depths differ by 8.2σ (225 and 87 ppm): an eclipsing binary at 166.5470 d?) |
+| 63.02735 d | 119.4 | 7.95 | 15.53 | 18 | alias (inconsistent depths: χ²/dof 33.4; odd/even depths differ by 3.2σ; odd/even depths differ by 3.2σ (146 and 97 ppm): an eclipsing binary at 126.0547 d?; secondary eclipse at phase 0.593, 66% of the transit's depth (SNR 11.0): a companion that bright is a star (eclipsing binary)) |
+| 54.61948 d | 114.4 | 6.97 | 15.3 | 21 | residue (inconsistent depths: χ²/dof 47.6; odd/even depths differ by 3.9σ; odd/even depths differ by 3.9σ (140 and 82 ppm): an eclipsing binary at 109.2390 d?) |
+| 47.27052 d | 93.52 | 7.84 | 14.96 | 27 | alias (inconsistent depths: χ²/dof 24.1; odd/even depths differ by 14.9σ; odd/even depths differ by 14.9σ (8 and 195 ppm): an eclipsing binary at 94.5410 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

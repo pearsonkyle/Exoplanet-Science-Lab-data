@@ -42,14 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1569 b subtracted; 64,567 points over 1459.45 d, white noise 223.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.1. Listed: 10.09908 d (84.05 ppm, SNR 9.119, 129 transits).
+**Kepler:** Kepler-1569 b subtracted; 64,569 points over 1459.45 d, white noise 223.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.1. Listed: 10.09908 d (83.98 ppm, SNR 9.112, 129 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 10.09908 d | 84.05 | 3.01 | 9.119 | 129 | threshold |
-| 20.19803 d | 99.35 | 3 | 7.535 | 64 | alias |
-| 5.049432 d | 40.66 | 3.19 | 6.46 | 263 | alias (odd/even depths differ by 6.3σ; odd/even depths differ by 5.8σ (8 and 81 ppm): an eclipsing binary at 10.0989 d?) |
-| 3.366339 d | 31.9 | 2.96 | 5.998 | 394 | alias |
-| 91.94875 d | 111.1 | 6.56 | 5.89 | 14 | alias |
+| 10.09908 d | 83.98 | 3.01 | 9.112 | 129 | threshold |
+| 20.19803 d | 99.31 | 3 | 7.532 | 64 | alias |
+| 5.049432 d | 40.59 | 3.19 | 6.449 | 263 | alias (odd/even depths differ by 6.3σ; odd/even depths differ by 5.8σ (8 and 81 ppm): an eclipsing binary at 10.0989 d?) |
+| 3.366339 d | 31.89 | 2.96 | 5.995 | 394 | alias |
+| 40.39506 d | 122 | 2.7 | 5.889 | 29 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)

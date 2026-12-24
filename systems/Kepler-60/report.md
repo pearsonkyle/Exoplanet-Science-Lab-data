@@ -92,15 +92,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-60 b, Kepler-60 c, Kepler-60 d subtracted; 678,165 points over 1459.46 d, white noise 183.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.16. Listed: 67.75732 d (343.8 ppm, SNR 9.037, 8 transits); 75.27691 d (343.7 ppm, SNR 8.897, 6 transits).
+**Kepler:** Kepler-60 b, Kepler-60 c, Kepler-60 d subtracted; 678,497 points over 1459.46 d, white noise 183.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.16. Listed: 75.27691 d (342.7 ppm, SNR 8.86, 6 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 67.75732 d | 343.8 | 0.855 | 9.037 | 8 | threshold (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 21, 22.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.0σ; odd/even depths differ by 7.2σ (616 and 87 ppm): an eclipsing binary at 135.5146 d?) |
-| 75.27691 d | 343.7 | 0.913 | 8.897 | 6 | threshold (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 19, 21.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.9σ; odd/even depths differ by 5.9σ (561 and 123 ppm): an eclipsing binary at 150.5538 d?) |
-| 65.47124 d | 295.4 | 0.868 | 8.383 | 7 | alias (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 22, 22.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.8σ; odd/even depths differ by 5.1σ (110 and 468 ppm): an eclipsing binary at 130.9425 d?) |
-| 41.8076 d | 239.5 | 0.884 | 8.27 | 12 | alias (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 34, 23.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.8σ; odd/even depths differ by 5.2σ (103 and 391 ppm): an eclipsing binary at 83.6152 d?) |
-| 22.52955 d | 85.35 | 2.51 | 6.89 | 52 | alias (single event: one transit carries 82% of the SNR²; one transit deviates (epoch 64, 17.0σ; another planet's transit or a gap's edge?)) |
+| 97.46658 d | 357.9 | 0.889 | 9.194 | 6 | alias (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 14, 20.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.5σ; odd/even depths differ by 4.7σ (205 and 576 ppm): an eclipsing binary at 194.9332 d?) |
+| 75.27691 d | 342.7 | 0.913 | 8.86 | 6 | threshold (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 19, 21.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 10.0σ; odd/even depths differ by 6.0σ (568 and 121 ppm): an eclipsing binary at 150.5538 d?) |
+| 65.47124 d | 297.4 | 0.868 | 8.428 | 7 | alias (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 22, 22.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.9σ; odd/even depths differ by 5.2σ (107 and 474 ppm): an eclipsing binary at 130.9425 d?) |
+| 41.8076 d | 241.2 | 0.884 | 8.315 | 12 | alias (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 34, 23.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.9σ; odd/even depths differ by 5.3σ (102 and 395 ppm): an eclipsing binary at 83.6152 d?) |
+| 67.58527 d | 196.4 | 1.63 | 7.866 | 20 | threshold (single event: one transit carries 94% of the SNR²; one transit deviates (epoch 21, 21.8σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 
@@ -115,4 +115,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 75.27913 d | 173.1 | 2.16 | 7.438 | 20 | alias (single event: one transit carries 94% of the SNR²; one transit deviates (epoch 19, 20.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.7σ (258 and 85 ppm): an eclipsing binary at 150.5583 d?) |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

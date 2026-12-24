@@ -1,6 +1,6 @@
 # K2-124
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 197221381 | 4 | 2 min | 62,708 | 2459500 to 2460286 |
 | K2 | ktwo212154564 | 3 | 29 min, 59 s | 189,488 | 2457140 to 2458302 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 17.56 ppt. ZTF g: no period in 7 seasons, rms beyond its errors 17.51 mmag (an upper bound). ZTF r: no period in 8 seasons, rms beyond its errors 10.95 mmag (an upper bound).
 
 ## K2-124 b
 
@@ -61,4 +67,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 99.61817 d | 5235 | 2.43 | 15.8 | 3 | alias (single event: one transit carries 81% of the SNR²; inconsistent depths: χ²/dof 47.6; odd/even depths differ by 8.6σ; odd/even depths differ by 8.6σ (6999 and 645 ppm): an eclipsing binary at 199.2363 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
+
+**TESS + K2:** K2-124 b subtracted; 251,235 points over 3145.89 d, white noise 18330 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.4. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 96.04914 d | 7571 | 2.4 | 32.01 | 3 | threshold (single event: one transit carries 65% of the SNR²; inconsistent depths: χ²/dof 16.9; odd/even depths differ by 4.4σ) |
+| 70.46245 d | 5359 | 2.89 | 25.83 | 4 | alias (single event: one transit carries 85% of the SNR²; one transit deviates (epoch 16, 7.9σ; another planet's transit or a gap's edge?)) |
+| 48.02323 d | 4599 | 2.34 | 25.02 | 6 | alias (single event: one transit carries 65% of the SNR²; inconsistent depths: χ²/dof 85.8; odd/even depths differ by 19.9σ; odd/even depths differ by 19.0σ (716 and 7669 ppm): an eclipsing binary at 96.0465 d?) |
+| 99.61763 d | 5239 | 2.43 | 24.76 | 3 | alias (single event: one transit carries 81% of the SNR²; inconsistent depths: χ²/dof 114.4; odd/even depths differ by 13.4σ; odd/even depths differ by 13.4σ (7005 and 645 ppm): an eclipsing binary at 199.2353 d?) |
+| 64.03321 d | 4168 | 2.49 | 24.75 | 6 | alias (single event: one transit carries 64% of the SNR²; inconsistent depths: χ²/dof 89.5) |
+
+![Periodogram, TESS + K2](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

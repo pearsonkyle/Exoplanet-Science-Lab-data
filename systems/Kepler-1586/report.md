@@ -42,14 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1586 b subtracted; 65,042 points over 1470.42 d, white noise 115 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.02. Listed: 6.319149 d (28.95 ppm, SNR 8.727, 217 transits).
+**Kepler:** Kepler-1586 b subtracted; 65,043 points over 1470.42 d, white noise 115 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.02. Listed: 6.319149 d (29.02 ppm, SNR 8.742, 217 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 6.319149 d | 28.95 | 3.47 | 8.727 | 217 | threshold |
-| 18.95732 d | 40.56 | 3.45 | 7.065 | 72 | alias |
-| 44.23212 d | 65.48 | 2.93 | 6.878 | 30 | candidate |
-| 10.27952 d | 27.8 | 3.32 | 6.452 | 134 | candidate |
-| 12.63838 d | 29.42 | 3.55 | 6.367 | 109 | alias |
+| 6.319149 d | 29.02 | 3.47 | 8.742 | 217 | threshold |
+| 18.95732 d | 40.66 | 3.45 | 7.081 | 72 | alias |
+| 44.23212 d | 65.47 | 2.93 | 6.876 | 30 | candidate |
+| 10.27952 d | 27.89 | 3.32 | 6.47 | 134 | candidate |
+| 12.63838 d | 29.51 | 3.55 | 6.386 | 109 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)

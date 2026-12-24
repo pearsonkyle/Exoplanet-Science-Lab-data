@@ -46,15 +46,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1744 b subtracted; 88,528 points over 1238.55 d, white noise 369.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.57. Listed: 52.40978 d (1813 ppm, SNR 52.87, 21 transits); 14.97495 d (544.3 ppm, SNR 29.17, 73 transits); 9.52923 d (330 ppm, SNR 22.62, 110 transits).
+**Kepler:** Kepler-1744 b subtracted; 88,558 points over 1238.55 d, white noise 369.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.57. Listed: 52.40978 d (1814 ppm, SNR 52.89, 21 transits); 14.97495 d (544.5 ppm, SNR 29.18, 73 transits); 9.52923 d (330.1 ppm, SNR 22.63, 110 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 52.40978 d | 1813 | 3.55 | 52.87 | 21 | threshold (inconsistent depths: χ²/dof 134.6; odd/even depths differ by 51.7σ; odd/even depths differ by 52.0σ (-10 and 3538 ppm): an eclipsing binary at 104.8196 d?) |
-| 34.94017 d | 1194 | 3.5 | 43.06 | 32 | unstable (inconsistent depths: χ²/dof 116.5; odd/even transits offset by 8.6 min (4.1σ): an eccentric eclipsing binary at 69.8803 d?) |
-| 26.20512 d | 964.2 | 3.18 | 37.53 | 41 | alias (inconsistent depths: χ²/dof 99.0; odd/even depths differ by 36.5σ; odd/even depths differ by 36.5σ (22 and 1898 ppm): an eclipsing binary at 52.4102 d?) |
-| 20.96397 d | 695.7 | 3.48 | 32.71 | 55 | alias (inconsistent depths: χ²/dof 81.8; odd/even transits offset by -10.6 min (3.5σ): an eccentric eclipsing binary at 41.9279 d?) |
-| 17.47019 d | 609.7 | 3.56 | 30.98 | 62 | alias (inconsistent depths: χ²/dof 74.9; odd/even depths differ by 29.9σ; odd/even depths differ by 29.5σ (1184 and 23 ppm): an eclipsing binary at 34.9404 d?) |
+| 52.40978 d | 1814 | 3.55 | 52.89 | 21 | threshold (inconsistent depths: χ²/dof 134.7; odd/even depths differ by 51.7σ; odd/even depths differ by 52.1σ (-10 and 3538 ppm): an eclipsing binary at 104.8196 d?) |
+| 34.94017 d | 1194 | 3.5 | 43.08 | 32 | unstable (inconsistent depths: χ²/dof 116.6; odd/even transits offset by 8.6 min (4.1σ): an eccentric eclipsing binary at 69.8803 d?) |
+| 26.20512 d | 964.2 | 3.18 | 37.54 | 41 | alias (inconsistent depths: χ²/dof 99.1; odd/even depths differ by 36.5σ; odd/even depths differ by 36.5σ (22 and 1899 ppm): an eclipsing binary at 52.4102 d?) |
+| 20.96397 d | 696.1 | 3.48 | 32.73 | 55 | alias (inconsistent depths: χ²/dof 81.9; odd/even transits offset by -10.6 min (3.5σ): an eccentric eclipsing binary at 41.9279 d?) |
+| 17.47019 d | 609.9 | 3.56 | 30.99 | 62 | alias (inconsistent depths: χ²/dof 74.9; odd/even depths differ by 29.9σ; odd/even depths differ by 29.5σ (1184 and 23 ppm): an eclipsing binary at 34.9404 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-
