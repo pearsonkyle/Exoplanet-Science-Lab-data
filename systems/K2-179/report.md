@@ -40,15 +40,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-179 b subtracted; 2,794 points over 70.4487 d, white noise 233.9 ppm; periods 0.5 to 35.224 d; the periodogram's noise floor is SNR 15.6. Listed: 11.62618 d (11600 ppm, SNR 65.44, 6 transits); 34.46096 d (12480 ppm, SNR 39.38, 2 transits).
+**K2:** K2-179 b subtracted; 2,794 points over 70.4487 d, white noise 233.3 ppm; periods 0.5 to 35.224 d; the periodogram's noise floor is SNR 15.6. Listed: 11.62618 d (11600 ppm, SNR 65.44, 6 transits); 34.46096 d (12480 ppm, SNR 39.42, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 11.62618 d | 11600 | 3.04 | 65.44 | 6 | threshold (inconsistent depths: χ²/dof 482.0) |
-| 15.45361 d | 28580 | 1.24 | 64.31 | 1 | threshold (1 transit with data) |
-| 25.26263 d | 25680 | 1.81 | 61.28 | 1 | threshold (1 transit with data; odd/even depths differ by 37.0σ (1698 and 26698 ppm): an eclipsing binary at 50.5253 d?) |
-| 5.812828 d | 6917 | 1.87 | 53.71 | 11 | alias (inconsistent depths: χ²/dof 537.6; odd/even depths differ by 50.4σ; odd/even depths differ by 50.9σ (12905 and -321 ppm): an eclipsing binary at 11.6257 d?) |
-| 3.875366 d | 6207 | 1.84 | 53.64 | 14 | residue (inconsistent depths: χ²/dof 451.3; odd/even transits offset by 29.8 min (25.5σ): an eccentric eclipsing binary at 7.7507 d?) |
+| 15.45361 d | 28580 | 1.24 | 64.28 | 1 | threshold (1 transit with data) |
+| 25.26263 d | 25680 | 1.81 | 61.25 | 1 | threshold (1 transit with data; odd/even depths differ by 37.0σ (1699 and 26698 ppm): an eclipsing binary at 50.5253 d?) |
+| 5.812828 d | 6917 | 1.87 | 53.68 | 11 | alias (inconsistent depths: χ²/dof 537.0; odd/even depths differ by 50.3σ; odd/even depths differ by 50.9σ (12905 and -321 ppm): an eclipsing binary at 11.6257 d?) |
+| 3.875366 d | 6207 | 1.84 | 53.62 | 14 | residue (inconsistent depths: χ²/dof 450.8; odd/even transits offset by 29.8 min (25.5σ): an eccentric eclipsing binary at 7.7507 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

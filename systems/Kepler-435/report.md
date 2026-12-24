@@ -60,15 +60,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-435 b subtracted; 393,577 points over 1459.45 d, white noise 159.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.03. Listed: 51.74256 d (97.17 ppm, SNR 10.23, 22 transits).
+**Kepler:** Kepler-435 b subtracted; 393,695 points over 1459.45 d, white noise 159.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.03. Listed: 51.74256 d (97.53 ppm, SNR 10.26, 22 transits); 59.06436 d (90.66 ppm, SNR 10.14, 19 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.799669 d | 11.44 | 35.1 | 20.08 | 1539 | alias (inconsistent depths: χ²/dof 1.5; secondary eclipse at phase 0.450, 90% of the transit's depth (SNR 18.1): a companion that bright is a star (eclipsing binary)) |
-| 1.125235 d | 11.95 | 25.4 | 15.03 | 1087 | alias (inconsistent depths: χ²/dof 1.5; secondary eclipse at phase 0.450, 85% of the transit's depth (SNR 12.7): a companion that bright is a star (eclipsing binary)) |
-| 8.598361 d | 41.14 | 12.2 | 12.9 | 137 | residue (inconsistent depths: χ²/dof 3.2) |
-| 2.865856 d | 13.2 | 37.3 | 12.61 | 432 | residue (inconsistent depths: χ²/dof 1.4; secondary eclipse at phase 0.450, 70% of the transit's depth (SNR 8.8): a companion that bright is a star (eclipsing binary)) |
-| 4.299371 d | 21.82 | 16.7 | 11.37 | 280 | residue (inconsistent depths: χ²/dof 2.6; odd/even depths differ by 6.6σ; odd/even depths differ by 6.2σ (11 and 35 ppm): an eclipsing binary at 8.5987 d?) |
+| 0.7996414 d | 15.39 | 9.08 | 13.73 | 1487 | alias (inconsistent depths: χ²/dof 1.6) |
+| 8.598361 d | 41.46 | 12.2 | 12.99 | 137 | residue (inconsistent depths: χ²/dof 3.2) |
+| 1.124766 d | 16.62 | 9.61 | 12.88 | 1061 | alias (inconsistent depths: χ²/dof 1.8) |
+| 1.229076 d | 17.02 | 9.8 | 12.73 | 970 | alias (inconsistent depths: χ²/dof 1.7) |
+| 4.299129 d | 23.84 | 14.1 | 11.4 | 278 | residue (inconsistent depths: χ²/dof 2.5; odd/even depths differ by 6.3σ; odd/even depths differ by 6.5σ (11 and 38 ppm): an eclipsing binary at 8.5983 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

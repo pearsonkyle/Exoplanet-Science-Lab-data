@@ -38,15 +38,15 @@ Period change (not significant): 2.259 ± 81.6 ms/yr (ΔBIC 6.546).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-536 b subtracted; 109,473 points over 1900.97 d, white noise 6410 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.3. Nothing is listed.
+**TESS:** Kepler-536 b subtracted; 109,494 points over 1900.97 d, white noise 6410 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.2. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 90.22383 d | 422100 | 0.289 | 75.35 | 0 | alias (0 transits with data) |
-| 60.14922 d | 422100 | 0.289 | 75.35 | 0 | alias (0 transits with data) |
-| 79.52815 d | 422300 | 0.289 | 75.32 | 0 | threshold (0 transits with data) |
-| 59.04932 d | 422500 | 0.289 | 75.31 | 0 | alias (0 transits with data) |
-| 98.42589 d | 184000 | 0.289 | 51.6 | 0 | alias (0 transits with data) |
+| 90.22383 d | 422100 | 0.289 | 75 | 0 | alias (0 transits with data) |
+| 60.14922 d | 422100 | 0.289 | 75 | 0 | alias (0 transits with data) |
+| 79.52815 d | 422300 | 0.289 | 74.98 | 0 | threshold (0 transits with data) |
+| 59.04932 d | 422400 | 0.289 | 74.96 | 0 | alias (0 transits with data) |
+| 98.42589 d | 183700 | 0.289 | 51.34 | 0 | alias (0 transits with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -61,4 +61,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.308713 d | 31.28 | 0.56 | 5.004 | 15 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -1,9 +1,34 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "Kepler-1032",
  "tic": 122139228,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 4674,
+   "lo": 4492,
+   "hi": 4782
+  },
+  "rstar": {
+   "value": 0.7936,
+   "lo": 0.7682,
+   "hi": 0.8222
+  },
+  "lum": {
+   "value": 0.2675,
+   "lo": 0.2369,
+   "hi": 0.2919
+  },
+  "scatter_mag": 0.039,
+  "notes": [
+   "Gaia's RUWE is 1.72: the astrometry fits a single star poorly (often an unresolved companion); the parallax and the magnitudes may be affected.",
+   "Distance 662 pc: some dust is likely; extinction up to 0.65 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "1 Gaia source within 6\" and 3 mag of the star: 2MASS and WISE may include it."
+  ],
+  "file": "stars/122139228.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -202,46 +227,46 @@
      "fit": {
       "status": "ok",
       "converged": true,
-      "windows": 53,
+      "windows": 384,
       "rprs": {
-       "value": 0.02693826,
-       "lo": 0.02570532,
-       "hi": 0.02820963
+       "value": 0.02497415,
+       "lo": 0.02426145,
+       "hi": 0.02567732
       },
       "inc": {
-       "value": 86.4999,
-       "lo": 86.2302,
-       "hi": 86.8187
+       "value": 86.6442,
+       "lo": 86.3893,
+       "hi": 86.9114
       },
       "b": {
-       "value": 0.73357,
-       "lo": 0.68182,
-       "hi": 0.77167
+       "value": 0.70591,
+       "lo": 0.66479,
+       "hi": 0.74476
       },
       "ars": {
-       "value": 12.0007,
-       "lo": 11.6295,
-       "hi": 12.4312
+       "value": 12.0522,
+       "lo": 11.6701,
+       "hi": 12.4187
       },
       "t14_h": {
-       "value": 1.51023,
-       "lo": 1.43061,
-       "hi": 1.59579
+       "value": 1.5578,
+       "lo": 1.49105,
+       "hi": 1.61611
       },
       "depth_ppm": {
-       "value": 725.67,
-       "lo": 660.763,
-       "hi": 795.783
+       "value": 623.708,
+       "lo": 588.618,
+       "hi": 659.325
       },
       "per": {
-       "value": 3.2899109356,
-       "lo": 3.2898986676,
-       "hi": 3.2899373515
+       "value": 3.2901139794,
+       "lo": 3.2901079018,
+       "hi": 3.2901196421
       },
       "t0": {
-       "value": 2456111.12829,
-       "lo": 2456111.12689,
-       "hi": 2456111.12966
+       "value": 2455693.27285,
+       "lo": 2455693.27213,
+       "hi": 2455693.27356
       },
       "warnings": []
      },
@@ -257,9 +282,13 @@
        "per_err": 0.0000105
       }
      },
-     "fold_rms_ppm": 144.6
+     "fold_rms_ppm": 63.8
     }
-   ]
+   ],
+   "joint": {
+    "status": "no velocities",
+    "sets_left": []
+   }
   }
  ],
  "residual": [
@@ -496,6 +525,130 @@
      "per": 20,
      "depth_7_1": 0.0001811902194912044,
      "depth_flag": 0.00010207899689645318
+    }
+   ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 326235,
+   "span_days": 5541.79,
+   "white_ppm": 506.6,
+   "floor_snr": 4.5,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 1243897,
+   "subtracted": [
+    "Kepler-1032 b"
+   ],
+   "strongest": [
+    {
+     "per": 13.08675,
+     "depth_ppm": 178.4,
+     "dur_h": 2.21,
+     "snr": 6.67,
+     "transits": 100,
+     "flag": "alias",
+     "note": "one transit deviates (epoch 68, 3.7σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 92.86923,
+     "depth_ppm": 513.2,
+     "dur_h": 1.88,
+     "snr": 6.494,
+     "transits": 14,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 10.66915,
+     "depth_ppm": 369.5,
+     "dur_h": 0.385,
+     "snr": 6.354,
+     "transits": 19,
+     "flag": "alias",
+     "note": null
+    },
+    {
+     "per": 9.473815,
+     "depth_ppm": 134.3,
+     "dur_h": 2.15,
+     "snr": 5.755,
+     "transits": 134,
+     "flag": "candidate",
+     "note": null
+    },
+    {
+     "per": 1.463038,
+     "depth_ppm": 88.86,
+     "dur_h": 0.739,
+     "snr": 5.683,
+     "transits": 136,
+     "flag": "alias",
+     "note": null
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00005872520415412024,
+     "depth_flag": 0.00003308462205865929
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00006612644936928993,
+     "depth_flag": 0.000037254337672839396
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00007606040190265763,
+     "depth_flag": 0.00004285093064938458
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.0000831314362221312,
+     "depth_flag": 0.00004683461195613025
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00009519770097994646,
+     "depth_flag": 0.000053632507594336034
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00010470266795313576,
+     "depth_flag": 0.00005898741856514691
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00011366967349307514,
+     "depth_flag": 0.00006403925267215501
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00012117013541559265,
+     "depth_flag": 0.0000682648650228691
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00012715835027147596,
+     "depth_flag": 0.00007163850719519773
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00014486459270374456,
+     "depth_flag": 0.00008161385504436315
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00016281456149160086,
+     "depth_flag": 0.00009172651351639486
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00018118929312935337,
+     "depth_flag": 0.00010207847500245261
     }
    ]
   }

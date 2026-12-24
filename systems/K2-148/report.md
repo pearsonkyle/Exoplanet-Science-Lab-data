@@ -68,11 +68,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 18.93679 d | 16600 | 1.18 | 44.65 | 1 | alias (1 transit with data) |
-| 20.31333 d | 17910 | 2.35 | 39.42 | 1 | alias (1 transit with data) |
-| 29.88492 d | 17920 | 2.19 | 39.28 | 1 | threshold (1 transit with data; odd/even depths differ by 24.5σ (110 and 17728 ppm): an eclipsing binary at 59.7698 d?) |
-| 33.02861 d | 17690 | 2.08 | 39.19 | 1 | alias (1 transit with data) |
-| 31.10585 d | 17070 | 1.87 | 39.17 | 1 | alias (1 transit with data; odd/even depths differ by 22.2σ (645 and 17974 ppm): an eclipsing binary at 62.2117 d?) |
+| 18.93679 d | 16580 | 1.18 | 44.58 | 1 | alias (1 transit with data) |
+| 20.31333 d | 17910 | 2.35 | 39.27 | 1 | alias (1 transit with data) |
+| 29.88492 d | 17920 | 2.19 | 39.14 | 1 | threshold (1 transit with data; odd/even depths differ by 24.5σ (110 and 17727 ppm): an eclipsing binary at 59.7698 d?) |
+| 33.02861 d | 17690 | 2.08 | 39.05 | 1 | alias (1 transit with data) |
+| 31.10585 d | 17070 | 1.87 | 39.04 | 1 | alias (1 transit with data; odd/even depths differ by 22.2σ (645 and 17974 ppm): an eclipsing binary at 62.2117 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

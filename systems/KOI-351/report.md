@@ -166,15 +166,15 @@ Kepler: too shallow to time transit by transit, and not recovered in the fold ei
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-90 i, KOI-351 b, KOI-351 c, KOI-351 d, KOI-351 e, KOI-351 f, KOI-351 g, KOI-351 h subtracted; 92,073 points over 1875.84 d, white noise 6282 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.88. Listed: 67.58554 d (21660 ppm, SNR 12.46, 2 transits).
+**TESS:** Kepler-90 i, KOI-351 b, KOI-351 c, KOI-351 d, KOI-351 e, KOI-351 f, KOI-351 g, KOI-351 h subtracted; 92,088 points over 1875.84 d, white noise 6279 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.88. Listed: 67.58554 d (21550 ppm, SNR 12.25, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 67.58554 d | 21660 | 0.386 | 12.46 | 2 | candidate |
-| 84.22341 d | 17230 | 0.608 | 11.23 | 2 | alias |
-| 62.19454 d | 9450 | 2.27 | 7.221 | 2 | alias (single event: one transit carries 61% of the SNR²) |
-| 20.61897 d | 3320 | 1 | 5.802 | 9 | alias |
-| 22.91327 d | 2823 | 1.6 | 4.956 | 10 | alias |
+| 67.58554 d | 21550 | 0.386 | 12.25 | 2 | candidate |
+| 20.61897 d | 3366 | 1 | 5.854 | 9 | alias |
+| 22.91328 d | 2826 | 1.6 | 5.075 | 10 | alias |
+| 15.12907 d | 1959 | 1.39 | 5.067 | 17 | unstable (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 74, 7.5σ; another planet's transit or a gap's edge?)) |
+| 7.028808 d | 1867 | 0.931 | 4.922 | 26 | residue |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -201,4 +201,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 23.96095 d | 97.58 | 10.2 | 14.73 | 55 | alias (single event: one transit carries 52% of the SNR²; inconsistent depths: χ²/dof 86.7; odd/even depths differ by 14.8σ; odd/even depths differ by 14.1σ (197 and 9 ppm): an eclipsing binary at 47.9219 d?) |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

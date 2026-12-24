@@ -57,15 +57,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** EPIC 212297394 b, EPIC 212297394 c subtracted; 3,162 points over 78.2949 d, white noise 314.2 ppm; periods 0.5 to 39.147 d; the periodogram's noise floor is SNR 4.78. Listed: 20.39435 d (3446 ppm, SNR 16.78, 2 transits).
+**K2:** EPIC 212297394 b, EPIC 212297394 c subtracted; 3,162 points over 78.2949 d, white noise 314.5 ppm; periods 0.5 to 39.147 d; the periodogram's noise floor is SNR 4.79. Listed: 20.39435 d (3446 ppm, SNR 16.81, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 20.39435 d | 3446 | 2.44 | 16.78 | 2 | threshold (single event: one transit carries 50% of the SNR²; odd/even depths differ by 10.3σ (116 and 3475 ppm): an eclipsing binary at 40.7887 d?) |
+| 20.39435 d | 3446 | 2.44 | 16.81 | 2 | threshold (single event: one transit carries 50% of the SNR²; odd/even depths differ by 10.3σ (116 and 3475 ppm): an eclipsing binary at 40.7887 d?) |
 | 14.68454 d | 3329 | 0.807 | 14.74 | 0 | threshold (0 transits with data) |
-| 20.05109 d | 2084 | 2.5 | 14.47 | 3 | residue (single event: one transit carries 57% of the SNR²; one transit deviates (epoch 1, -8.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.6σ; odd/even depths differ by 10.7σ (141 and 3397 ppm): an eclipsing binary at 40.1022 d?) |
-| 22.90824 d | 3374 | 3.07 | 13.66 | 1 |  (1 transit with data) |
-| 27.74751 d | 2778 | 2.58 | 13.54 | 2 | alias (single event: one transit carries 74% of the SNR²) |
+| 20.05109 d | 2084 | 2.5 | 14.5 | 3 | residue (single event: one transit carries 57% of the SNR²; one transit deviates (epoch 1, -8.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.6σ; odd/even depths differ by 10.8σ (141 and 3397 ppm): an eclipsing binary at 40.1022 d?) |
+| 22.90824 d | 3374 | 3.07 | 13.67 | 1 |  (1 transit with data) |
+| 27.74751 d | 2778 | 2.58 | 13.56 | 2 | alias (single event: one transit carries 74% of the SNR²) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

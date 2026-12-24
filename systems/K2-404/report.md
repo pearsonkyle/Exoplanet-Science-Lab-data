@@ -40,15 +40,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-404 b subtracted; 3,312 points over 79.582 d, white noise 217.2 ppm; periods 0.5 to 39.791 d; the periodogram's noise floor is SNR 5.25. Nothing is listed.
+**K2:** K2-404 b subtracted; 3,312 points over 79.582 d, white noise 217.1 ppm; periods 0.5 to 39.791 d; the periodogram's noise floor is SNR 5.25. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 39.60145 d | 2788 | 5.9 | 31.11 | 1 |  (1 transit with data) |
 | 37.91296 d | 2797 | 5.82 | 30.91 | 1 | alias (1 transit with data; odd/even depths differ by 11.0σ (2786 and 347 ppm): an eclipsing binary at 75.8259 d?) |
 | 36.89586 d | 3054 | 4.75 | 28.19 | 1 | alias (1 transit with data; odd/even depths differ by 13.7σ (3094 and 131 ppm): an eclipsing binary at 73.7917 d?) |
-| 27.6948 d | 3122 | 4.02 | 25.31 | 1 |  (1 transit with data) |
-| 34.09555 d | 1890 | 5.46 | 19.39 | 1 | threshold (1 transit with data; odd/even depths differ by 10.1σ (1886 and 297 ppm): an eclipsing binary at 68.1911 d?) |
+| 27.6948 d | 3122 | 4.02 | 25.3 | 1 |  (1 transit with data) |
+| 34.09555 d | 1890 | 5.46 | 19.41 | 1 | threshold (1 transit with data; odd/even depths differ by 10.1σ (1886 and 298 ppm): an eclipsing binary at 68.1911 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

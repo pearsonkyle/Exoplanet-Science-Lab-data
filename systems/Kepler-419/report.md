@@ -44,15 +44,15 @@ Period change (not significant): -354800 ± 262000 ms/yr (ΔBIC -590.2).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-419 b, TOI-7909.01 subtracted; 118,861 points over 1900.97 d, white noise 3680 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.43. Nothing is listed.
+**TESS:** Kepler-419 b, TOI-7909.01 subtracted; 118,881 points over 1900.97 d, white noise 3680 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.4. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 86.35645 d | 2355 | 8.69 | 8.125 | 4 | alias (single event: one transit carries 56% of the SNR²) |
-| 93.5504 d | 2479 | 8.69 | 7.851 | 2 | unstable (single event: one transit carries 62% of the SNR²) |
-| 69.25886 d | 2728 | 3.73 | 7.209 | 4 | residue |
-| 97.69636 d | 5260 | 3.69 | 7.033 | 3 | unstable (single event: one transit carries 76% of the SNR²) |
-| 78.93763 d | 1760 | 8.63 | 6.803 | 4 | unstable (single event: one transit carries 74% of the SNR²) |
+| 86.35645 d | 2355 | 8.69 | 8.376 | 4 | alias (single event: one transit carries 56% of the SNR²) |
+| 93.5504 d | 2479 | 8.69 | 8.092 | 2 | unstable (single event: one transit carries 62% of the SNR²) |
+| 69.25886 d | 2727 | 3.73 | 7.135 | 4 | residue |
+| 78.93763 d | 1760 | 8.63 | 7.013 | 4 | unstable (single event: one transit carries 74% of the SNR²) |
+| 97.69636 d | 5266 | 3.69 | 6.985 | 3 | unstable (single event: one transit carries 76% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -79,4 +79,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 40.68102 d | 228 | 2.87 | 11.03 | 38 | threshold (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 0, 37.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.9σ; odd/even depths differ by 7.8σ (56 and 378 ppm): an eclipsing binary at 81.3620 d?) |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

@@ -1,6 +1,6 @@
 # Kepler-123
 
-Built 2026-12-12 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,12 +9,18 @@ Built 2026-12-12 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 | TESS | TIC 272944990 | 4 | 2 min | 74,625 | 2460313 to 2460559 |
 | Kepler | kplr007219825 | 19 | 29 min, 59 s | 332,757 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 4 sectors; 5-95 % range 11.82 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 2.704 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 6.459 mmag (an upper bound).
+
 ## Kepler-123 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 6 | not recovered (fold SNR 3.46) | — | — | — | — | — | — | — | not run |
-| Kepler | 61 | 54 | 12.4 | 0.02146 +0.00088 −0.00063 | 88.95 +0.70 −0.71 | 0.475 +0.194 −0.299 | 25.84 +2.87 −4.12 | 4.627 +0.075 −0.071 | 461 +39 −27 | ok, 54 windows |
+| Kepler | 61 | 54 | 12.4 | 0.02210 +0.00032 −0.00035 | 88.37 +0.18 −0.16 | 0.641 +0.037 −0.044 | 22.49 +0.98 −0.84 | 4.659 +0.064 −0.057 | 489 +14 −15 | ok, 54 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 3.46; 7.1 and above the same search at other phases are needed).
 
@@ -26,6 +32,10 @@ Period change (not significant): -13830 ± 9220 ms/yr (ΔBIC 0.3676).
 
 ![O − C of Kepler-123 b](figures/Kepler-123_b_oc.svg)
 
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.719 +0.102 −0.077 g/cm³, every a/R★ from it): Rp/R★ 0.02208 +0.00036 −0.00036, i 88.38 +0.19 −0.15°, b 0.632 +0.036 −0.048, a/R★ 22.43 +1.01 −0.83.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 38840 m/s, mass < 727.4 M Jup (95%), e held.
+
 ![Kepler-123 b folded, Kepler](figures/Kepler-123_b_kepler_fold.svg)
 
 ## Kepler-123 c
@@ -33,13 +43,17 @@ Period change (not significant): -13830 ± 9220 ms/yr (ΔBIC 0.3676).
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | TESS | 4 | not recovered (fold SNR 2.83) | — | — | — | — | — | — | — | not run |
-| Kepler | 41 | folded (SNR 10.7) | — | 0.01096 +0.00073 −0.00065 | 88.87 +0.61 −0.55 | 0.651 +0.141 −0.289 | 33.03 +7.03 −6.14 | 4.773 +0.201 −0.211 | 120 +16 −14 | ok, 42 windows |
+| Kepler | 41 | folded (SNR 10.7) | — | 0.01129 +0.00058 −0.00058 | 88.60 +0.14 −0.12 | 0.734 +0.042 −0.049 | 29.97 +1.29 −1.21 | 4.739 +0.234 −0.243 | 128 +14 −13 | ok, 42 windows |
 
 TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.83; 7.1 and above the same search at other phases are needed).
 
 Kepler: too shallow to time transit by transit; all 49 transits folded at one period: T0 2455697.76637 ± 0.00471, P 26.6954377 ± 0.000298 d, 107 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.719 +0.102 −0.077 g/cm³, every a/R★ from it): Rp/R★ 0.01000 +0.00087 −0.00105, i 88.59 +0.20 −0.14°, b 0.739 +0.060 −0.091, a/R★ 30.04 +1.36 −1.11.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 61360 m/s, mass < 1763 M Jup (95%), e held.
 
 ![Kepler-123 c folded, Kepler](figures/Kepler-123_c_kepler_fold.svg)
 
@@ -70,4 +84,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 7.768618 d | 56.17 | 1.42 | 5.685 | 133 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-123 b, Kepler-123 c subtracted; 406,042 points over 5594.7 d, white noise 186.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.08. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 41.93632 d | 126.3 | 1.36 | 5.55 | 24 | candidate |
+| 73.99244 d | 119.3 | 2.56 | 5.235 | 16 | alias |
+| 81.57757 d | 106.3 | 2.86 | 4.884 | 17 | alias |
+| 25.96854 d | 85.79 | 1.5 | 4.728 | 43 | alias |
+| 65.5238 d | 171.9 | 0.939 | 4.676 | 4 | candidate |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

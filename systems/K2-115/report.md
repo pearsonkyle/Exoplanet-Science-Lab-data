@@ -44,7 +44,7 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-115 b subtracted; 72,938 points over 1162.24 d, white noise 511.1 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 17.7. Listed: 72.0274 d (16360 ppm, SNR 70.28, 2 transits).
+**K2:** K2-115 b subtracted; 72,938 points over 1162.24 d, white noise 511.2 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 17.7. Listed: 72.0274 d (16360 ppm, SNR 70.28, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
@@ -55,4 +55,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 56.86373 d | 16360 | 1.34 | 70.28 | 2 | alias (single event: one transit carries 52% of the SNR²; one transit deviates (epoch 0, 17.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 20.2σ; odd/even depths differ by 22.8σ (13578 and 26380 ppm): an eclipsing binary at 113.7275 d?; odd/even transits offset by -3.4 min (4.1σ): an eccentric eclipsing binary at 113.7275 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

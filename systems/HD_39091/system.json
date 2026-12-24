@@ -1,9 +1,33 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "HD 39091",
  "tic": 261136679,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5970,
+   "lo": 5911,
+   "hi": 6029
+  },
+  "rstar": {
+   "value": 1.159,
+   "lo": 1.137,
+   "hi": 1.184
+  },
+  "lum": {
+   "value": 1.517,
+   "lo": 1.494,
+   "hi": 1.542
+  },
+  "scatter_mag": 0.005,
+  "notes": [
+   "Brighter than G = 6: Gaia's magnitudes need a saturation correction that is not applied here.",
+   "Distance 18.3 pc: inside the local cavity, where there is almost no dust; the extinction is set to zero."
+  ],
+  "file": "stars/261136679.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -190,53 +214,51 @@
      },
      "fit": {
       "status": "ok",
-      "converged": false,
+      "converged": true,
       "windows": 91,
       "rprs": {
-       "value": 0.0172088,
-       "lo": 0.01707253,
-       "hi": 0.01729692
+       "value": 0.01718248,
+       "lo": 0.01710032,
+       "hi": 0.01726976
       },
       "inc": {
-       "value": 86.9512,
-       "lo": 86.8593,
-       "hi": 87.1757
+       "value": 87.0686,
+       "lo": 86.9277,
+       "hi": 87.2004
       },
       "b": {
-       "value": 0.65861,
-       "lo": 0.6281,
-       "hi": 0.66828
+       "value": 0.64273,
+       "lo": 0.6251,
+       "hi": 0.66049
       },
       "ars": {
-       "value": 12.3831,
-       "lo": 12.1975,
-       "hi": 12.7381
+       "value": 12.5695,
+       "lo": 12.3254,
+       "hi": 12.7956
       },
       "t14_h": {
-       "value": 3.01484,
-       "lo": 3.00608,
-       "hi": 3.01703
+       "value": 3.01034,
+       "lo": 3.00349,
+       "hi": 3.01767
       },
       "depth_ppm": {
-       "value": 296.143,
-       "lo": 291.471,
-       "hi": 299.184
+       "value": 295.238,
+       "lo": 292.421,
+       "hi": 298.245
       },
       "per": {
-       "value": 6.2678211406,
-       "lo": 6.2678204791,
-       "hi": 6.2678218465
+       "value": 6.2678215986,
+       "lo": 6.2678208496,
+       "hi": 6.2678223967
       },
       "t0": {
-       "value": 2459616.67578,
-       "lo": 2459616.67567,
-       "hi": 2459616.67598
+       "value": 2459616.67582,
+       "lo": 2459616.6757,
+       "hi": 2459616.67592
       },
-      "warnings": [
-       "The sampler stopped before it converged (time limit reached): the uncertainties are approximate."
-      ]
+      "warnings": []
      },
-     "fold_rms_ppm": 7.7
+     "fold_rms_ppm": 7.6
     }
    ],
    "timing": {
@@ -264,6 +286,37 @@
      "d_bic": 4.498
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 91,
+    "span_years": 7.053,
+    "groups": {
+     "TESS": 91
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 6.267822184651491,
+    "per_err": 9.73e-7,
+    "t0": 2459754.5679004183,
+    "t0_err": 0.000128,
+    "quadratic": {
+     "dPdt_ms_yr": 8.966,
+     "err_ms_yr": 85.9,
+     "d_bic": 4.5,
+     "sigma_min": 0
+    },
+    "q_star": null,
+    "q_star_lower95": null
+   },
+   "joint": {
+    "status": "no posterior",
+    "sets_left": [
+     "CORAVEL · Baranne 1979",
+     "CORALIE98 CORALIE · DRS 3.3.12",
+     "Gaia RVS",
+     "HARPS15 · DRS 3.3.6 · DACE"
+    ]
    }
   }
  ],

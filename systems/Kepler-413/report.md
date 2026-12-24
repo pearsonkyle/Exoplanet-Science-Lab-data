@@ -34,15 +34,15 @@ Kepler: the catalogue's period ran the transits more than a fifth of an orbit of
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-413 b subtracted; 239,025 points over 1900.98 d, white noise 35270 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.3. Listed: 10.11616 d (52340 ppm, SNR 60.95, 35 transits).
+**TESS:** Kepler-413 b subtracted; 239,057 points over 1900.98 d, white noise 35270 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.4. Listed: 10.11616 d (52350 ppm, SNR 61.74, 35 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 10.11616 d | 52340 | 1.77 | 60.95 | 35 | threshold (secondary eclipse at phase 0.495, 9992 ppm (SNR 10.8): the planet's dayside, or an eclipsing binary) |
-| 5.058057 d | 28000 | 2.03 | 47.26 | 66 | alias (inconsistent depths: χ²/dof 22.1; odd/even depths differ by 37.0σ; odd/even depths differ by 33.0σ (9514 and 48569 ppm): an eclipsing binary at 10.1161 d?; odd/even transits offset by -65.0 min (13.6σ): an eccentric eclipsing binary at 10.1161 d?) |
-| 20.23235 d | 51850 | 1.91 | 43.61 | 17 | alias (secondary eclipse at phase 0.500, 93% of the transit's depth (SNR 41.8): a companion that bright is a star (eclipsing binary)) |
-| 30.34835 d | 55770 | 1.7 | 39.79 | 14 | alias (secondary eclipse at phase 0.667, 93% of the transit's depth (SNR 32.7): a companion that bright is a star (eclipsing binary)) |
-| 3.372051 d | 18170 | 1.78 | 36.63 | 106 | alias (inconsistent depths: χ²/dof 23.8) |
+| 10.11616 d | 52350 | 1.77 | 61.74 | 35 | threshold (secondary eclipse at phase 0.495, 9988 ppm (SNR 10.9): the planet's dayside, or an eclipsing binary) |
+| 5.058057 d | 28000 | 2.03 | 47.89 | 66 | alias (inconsistent depths: χ²/dof 22.7; odd/even depths differ by 37.5σ; odd/even depths differ by 33.5σ (9508 and 48574 ppm): an eclipsing binary at 10.1161 d?; odd/even transits offset by -65.1 min (13.7σ): an eccentric eclipsing binary at 10.1161 d?) |
+| 20.23235 d | 51850 | 1.91 | 44.19 | 17 | alias (secondary eclipse at phase 0.500, 93% of the transit's depth (SNR 42.4): a companion that bright is a star (eclipsing binary)) |
+| 30.34835 d | 55780 | 1.7 | 40.3 | 14 | alias (secondary eclipse at phase 0.667, 93% of the transit's depth (SNR 33.1): a companion that bright is a star (eclipsing binary)) |
+| 3.372051 d | 18180 | 1.78 | 37.12 | 106 | alias (inconsistent depths: χ²/dof 24.4) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -57,4 +57,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 3.372047 d | 1705 | 1.78 | 85.54 | 394 | alias (inconsistent depths: χ²/dof 38.1; odd/even depths differ by 3.1σ (1770 and 1647 ppm): an eclipsing binary at 6.7441 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

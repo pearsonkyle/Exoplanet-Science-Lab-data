@@ -38,15 +38,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-116 b subtracted; 3,045 points over 69.0797 d, white noise 52.93 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 6.03. Listed: 27.07102 d (639.4 ppm, SNR 20.28, 2 transits).
+**K2:** K2-116 b subtracted; 3,045 points over 69.0797 d, white noise 53.04 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 6.03. Listed: 27.07102 d (639.3 ppm, SNR 20.29, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 27.07102 d | 639.4 | 4.76 | 20.28 | 2 | candidate (single event: one transit carries 59% of the SNR²) |
-| 27.9432 d | 549.5 | 6.04 | 19.31 | 2 | residue (single event: one transit carries 58% of the SNR²; secondary eclipse at phase 0.914, 59% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)) |
-| 31.70761 d | 600.9 | 4.66 | 19.04 | 2 | alias (single event: one transit carries 66% of the SNR²) |
-| 32.60152 d | 509.3 | 6.36 | 18.44 | 2 | residue (single event: one transit carries 64% of the SNR²; secondary eclipse at phase 0.072, 68% of the transit's depth (SNR 11.5): a companion that bright is a star (eclipsing binary)) |
-| 10.56576 d | 322.4 | 4.74 | 17.78 | 6 | threshold (inconsistent depths: χ²/dof 33.5) |
+| 27.07102 d | 639.3 | 4.76 | 20.29 | 2 | candidate (single event: one transit carries 59% of the SNR²) |
+| 27.9432 d | 549.4 | 6.04 | 19.31 | 2 | residue (single event: one transit carries 58% of the SNR²; secondary eclipse at phase 0.914, 59% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)) |
+| 31.70761 d | 600.9 | 4.66 | 19.05 | 2 | alias (single event: one transit carries 66% of the SNR²) |
+| 32.60152 d | 509.2 | 6.36 | 18.41 | 2 | residue (single event: one transit carries 64% of the SNR²; secondary eclipse at phase 0.072, 68% of the transit's depth (SNR 11.4): a companion that bright is a star (eclipsing binary)) |
+| 10.56576 d | 322.3 | 4.74 | 17.79 | 6 | threshold (inconsistent depths: χ²/dof 33.5) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

@@ -32,15 +32,15 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-849 b subtracted; 96,716 points over 1875.84 d, white noise 3331 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.66. Listed: 82.00873 d (24580 ppm, SNR 21.35, 2 transits).
+**TESS:** Kepler-849 b subtracted; 96,725 points over 1875.84 d, white noise 3332 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.7. Listed: 82.00873 d (24590 ppm, SNR 21.45, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 87.40206 d | 780100 | 0.578 | 50.5 | 0 |  (0 transits with data) |
-| 70.01366 d | 65460 | 0.525 | 33.84 | 1 | threshold (1 transit with data) |
-| 79.29189 d | 58900 | 0.525 | 31.83 | 1 | threshold (1 transit with data) |
-| 58.39318 d | 61470 | 0.525 | 31.52 | 1 | threshold (1 transit with data) |
-| 65.26293 d | 59200 | 0.525 | 31.36 | 1 | threshold (1 transit with data) |
+| 87.40206 d | 780700 | 0.578 | 50.74 | 0 |  (0 transits with data) |
+| 70.01366 d | 65490 | 0.525 | 34 | 1 | threshold (1 transit with data) |
+| 79.29189 d | 58920 | 0.525 | 31.98 | 1 | threshold (1 transit with data) |
+| 58.39318 d | 61510 | 0.525 | 31.67 | 1 | threshold (1 transit with data) |
+| 65.26293 d | 59220 | 0.525 | 31.51 | 1 | threshold (1 transit with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -55,4 +55,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 4.309661 d | 21.13 | 1.67 | 5.358 | 276 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

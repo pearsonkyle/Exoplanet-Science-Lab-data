@@ -28,15 +28,14 @@ Period change (not significant): -6.446 ± 40.1 ms/yr (ΔBIC 2.915).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HAT-P-22 b subtracted; 44,948 points over 1497.01 d, white noise 633 ppm; periods 0.5 to 48.042 d; the periodogram's noise floor is SNR 5.93. Listed: 16.07211 d (368.4 ppm, SNR 7.509, 4 transits).
+**TESS:** HAT-P-22 b subtracted; 44,957 points over 1497.01 d, white noise 632.7 ppm; periods 0.5 to 48.042 d; the periodogram's noise floor is SNR 5.81. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 16.07211 d | 368.4 | 3.19 | 7.509 | 4 | candidate |
-| 47.35986 d | 417.1 | 4.11 | 7.154 | 2 | untested (single event: one transit carries 52% of the SNR²) |
-| 44.48956 d | 417.1 | 4.11 | 7.153 | 2 | untested (single event: one transit carries 52% of the SNR²) |
-| 41.9473 d | 417 | 4.11 | 7.153 | 2 | untested (single event: one transit carries 52% of the SNR²) |
-| 39.67988 d | 417 | 4.11 | 7.152 | 2 | candidate (single event: one transit carries 52% of the SNR²) |
+| 16.07199 d | 374.6 | 3.08 | 7.311 | 4 | candidate |
+| 26.65052 d | 363.8 | 3.76 | 7.023 | 3 | candidate |
+| 47.35986 d | 417.2 | 4.11 | 6.879 | 2 | untested (single event: one transit carries 52% of the SNR²) |
+| 5.208017 d | 129.1 | 4 | 5.06 | 12 | candidate |
+| 1.739261 d | 78.26 | 3.6 | 5.003 | 36 | variability |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

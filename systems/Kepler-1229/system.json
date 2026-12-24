@@ -1,9 +1,34 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-12",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "Kepler-1229",
  "tic": 273373582,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 3771,
+   "lo": 3719,
+   "hi": 3822
+  },
+  "rstar": {
+   "value": 0.5903,
+   "lo": 0.5772,
+   "hi": 0.6049
+  },
+  "lum": {
+   "value": 0.06324,
+   "lo": 0.06111,
+   "hi": 0.06547
+  },
+  "scatter_mag": 0.0049,
+  "notes": [
+   "Gaia's RUWE is 1.675: the astrometry fits a single star poorly (often an unresolved companion); the parallax and the magnitudes may be affected.",
+   "Distance 268 pc: some dust is likely; extinction up to 0.25 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better).",
+   "1 Gaia source within 6\" and 3 mag of the star: 2MASS and WISE may include it."
+  ],
+  "file": "stars/273373582.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -219,44 +244,44 @@
       "converged": true,
       "windows": 12,
       "rprs": {
-       "value": 0.02114511,
-       "lo": 0.0199767,
-       "hi": 0.02230227
+       "value": 0.02111661,
+       "lo": 0.01986539,
+       "hi": 0.02227501
       },
       "inc": {
-       "value": 89.8643,
-       "lo": 89.7856,
-       "hi": 89.9488
+       "value": 89.8703,
+       "lo": 89.7838,
+       "hi": 89.9529
       },
       "b": {
-       "value": 0.31718,
-       "lo": 0.12245,
-       "hi": 0.47996
+       "value": 0.30226,
+       "lo": 0.11044,
+       "hi": 0.48096
       },
       "ars": {
-       "value": 132.92,
-       "lo": 125.7,
-       "hi": 139.499
+       "value": 131.857,
+       "lo": 125.192,
+       "hi": 138.683
       },
       "t14_h": {
-       "value": 4.79379,
-       "lo": 4.59711,
-       "hi": 5.00147
+       "value": 4.83686,
+       "lo": 4.59849,
+       "hi": 5.08592
       },
       "depth_ppm": {
-       "value": 447.116,
-       "lo": 399.069,
-       "hi": 497.391
+       "value": 445.911,
+       "lo": 394.634,
+       "hi": 496.176
       },
       "per": {
-       "value": 86.830618818,
-       "lo": 86.82947796,
-       "hi": 86.831530665
+       "value": 86.8306576,
+       "lo": 86.829183389,
+       "hi": 86.831686934
       },
       "t0": {
-       "value": 2455716.90172,
-       "lo": 2455716.8962,
-       "hi": 2455716.90595
+       "value": 2455716.9025,
+       "lo": 2455716.89477,
+       "hi": 2455716.90757
       },
       "warnings": []
      },
@@ -272,9 +297,13 @@
        "per_err": 0.00117
       }
      },
-     "fold_rms_ppm": 157.3
+     "fold_rms_ppm": 159.8
     }
-   ]
+   ],
+   "joint": {
+    "status": "no velocities",
+    "sets_left": []
+   }
   }
  ],
  "residual": [
@@ -292,31 +321,31 @@
    ],
    "strongest": [
     {
-     "per": 0.8100816,
-     "depth_ppm": 4597,
-     "dur_h": 1.93,
-     "snr": 12.48,
+     "per": 0.8100883,
+     "depth_ppm": 4714,
+     "dur_h": 1.81,
+     "snr": 12.45,
      "transits": 184,
      "flag": "threshold",
-     "note": "inconsistent depths: χ²/dof 2.1; secondary eclipse at phase 0.513, 79% of the transit's depth (SNR 9.9): a companion that bright is a star (eclipsing binary)"
+     "note": "inconsistent depths: χ²/dof 2.0; secondary eclipse at phase 0.512, 76% of the transit's depth (SNR 9.5): a companion that bright is a star (eclipsing binary)"
     },
     {
      "per": 0.6075612,
-     "depth_ppm": 3694,
-     "dur_h": 1.75,
-     "snr": 11.23,
-     "transits": 250,
+     "depth_ppm": 3760,
+     "dur_h": 1.65,
+     "snr": 11.13,
+     "transits": 248,
      "flag": "threshold",
-     "note": "inconsistent depths: χ²/dof 1.8; secondary eclipse at phase 0.661, 88% of the transit's depth (SNR 9.7): a companion that bright is a star (eclipsing binary)"
+     "note": "inconsistent depths: χ²/dof 1.8; secondary eclipse at phase 0.358, 91% of the transit's depth (SNR 10.0): a companion that bright is a star (eclipsing binary)"
     },
     {
-     "per": 1.215111,
-     "depth_ppm": 4223,
-     "dur_h": 2.21,
-     "snr": 10.06,
+     "per": 1.215122,
+     "depth_ppm": 4332,
+     "dur_h": 2.07,
+     "snr": 9.939,
      "transits": 123,
      "flag": "threshold",
-     "note": "inconsistent depths: χ²/dof 2.4; secondary eclipse at phase 0.340, 82% of the transit's depth (SNR 8.5): a companion that bright is a star (eclipsing binary)"
+     "note": "inconsistent depths: χ²/dof 2.3; secondary eclipse at phase 0.319, 83% of the transit's depth (SNR 8.4): a companion that bright is a star (eclipsing binary)"
     },
     {
      "per": 1.620161,
@@ -328,24 +357,24 @@
      "note": "inconsistent depths: χ²/dof 2.3; secondary eclipse at phase 0.755, 80% of the transit's depth (SNR 7.7): a companion that bright is a star (eclipsing binary)"
     },
     {
-     "per": 1.0126,
-     "depth_ppm": 3616,
-     "dur_h": 2.07,
-     "snr": 9.136,
+     "per": 1.012591,
+     "depth_ppm": 3724,
+     "dur_h": 1.95,
+     "snr": 9.107,
      "transits": 148,
      "flag": "threshold",
-     "note": "inconsistent depths: χ²/dof 1.8; secondary eclipse at phase 0.185, 78% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)"
+     "note": "inconsistent depths: χ²/dof 1.8; secondary eclipse at phase 0.200, 91% of the transit's depth (SNR 8.4): a companion that bright is a star (eclipsing binary)"
     }
    ],
    "listed": [
     {
-     "per": 0.8100816,
-     "depth_ppm": 4597,
-     "dur_h": 1.93,
-     "snr": 12.48,
+     "per": 0.8100883,
+     "depth_ppm": 4714,
+     "dur_h": 1.81,
+     "snr": 12.45,
      "transits": 184,
      "flag": "threshold",
-     "note": "inconsistent depths: χ²/dof 2.1; secondary eclipse at phase 0.513, 79% of the transit's depth (SNR 9.9): a companion that bright is a star (eclipsing binary)"
+     "note": "inconsistent depths: χ²/dof 2.0; secondary eclipse at phase 0.512, 76% of the transit's depth (SNR 9.5): a companion that bright is a star (eclipsing binary)"
     }
    ],
    "limits": [
@@ -425,49 +454,49 @@
    ],
    "strongest": [
     {
-     "per": 0.5887131,
-     "depth_ppm": 116,
-     "dur_h": 4.76,
-     "snr": 27.39,
-     "transits": 1629,
-     "flag": "threshold",
+     "per": 0.5887401,
+     "depth_ppm": 148.1,
+     "dur_h": 1.63,
+     "snr": 19.5,
+     "transits": 1586,
+     "flag": "variability",
      "note": null
     },
     {
      "per": 1.177447,
-     "depth_ppm": 122.2,
-     "dur_h": 4.65,
-     "snr": 20.15,
-     "transits": 815,
-     "flag": "alias",
-     "note": "secondary eclipse at phase 0.521, 85% of the transit's depth (SNR 17.2): a companion that bright is a star (eclipsing binary)"
+     "depth_ppm": 151.9,
+     "dur_h": 2.05,
+     "snr": 15.76,
+     "transits": 810,
+     "flag": "variability",
+     "note": "odd/even transits offset by 42.5 min (6.8σ): an eccentric eclipsing binary at 2.3549 d?; secondary eclipse at phase 0.495, 93% of the transit's depth (SNR 14.6): a companion that bright is a star (eclipsing binary)"
     },
     {
-     "per": 1.766127,
-     "depth_ppm": 125.2,
-     "dur_h": 4.48,
-     "snr": 16.53,
-     "transits": 544,
+     "per": 1.766192,
+     "depth_ppm": 150.5,
+     "dur_h": 2.34,
+     "snr": 13.78,
+     "transits": 540,
      "flag": "alias",
-     "note": "secondary eclipse at phase 0.652, 91% of the transit's depth (SNR 15.1): a companion that bright is a star (eclipsing binary)"
+     "note": "secondary eclipse at phase 0.322, 96% of the transit's depth (SNR 13.2): a companion that bright is a star (eclipsing binary)"
     },
     {
-     "per": 2.354916,
-     "depth_ppm": 115,
-     "dur_h": 4.95,
-     "snr": 13.91,
-     "transits": 413,
-     "flag": "alias",
-     "note": "secondary eclipse at phase 0.744, 97% of the transit's depth (SNR 13.4): a companion that bright is a star (eclipsing binary)"
-    },
-    {
-     "per": 2.943597,
-     "depth_ppm": 160.3,
-     "dur_h": 3.21,
-     "snr": 13.65,
+     "per": 2.943567,
+     "depth_ppm": 168.2,
+     "dur_h": 2.77,
+     "snr": 13.2,
      "transits": 326,
+     "flag": "threshold",
+     "note": "secondary eclipse at phase 0.203, 85% of the transit's depth (SNR 11.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.354915,
+     "depth_ppm": 147.6,
+     "dur_h": 2.58,
+     "snr": 12.41,
+     "transits": 409,
      "flag": "alias",
-     "note": "secondary eclipse at phase 0.204, 87% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)"
+     "note": "secondary eclipse at phase 0.494, 97% of the transit's depth (SNR 11.9): a companion that bright is a star (eclipsing binary)"
     }
    ],
    "listed": [],
@@ -533,6 +562,130 @@
      "depth_flag": 0.0001276105885374909
     }
    ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 364226,
+   "span_days": 5594.7,
+   "white_ppm": 487.7,
+   "floor_snr": 8.29,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 671186,
+   "subtracted": [
+    "Kepler-1229 b"
+   ],
+   "strongest": [
+    {
+     "per": 0.588719,
+     "depth_ppm": 148,
+     "dur_h": 1.63,
+     "snr": 19.59,
+     "transits": 1835,
+     "flag": "variability",
+     "note": "one transit deviates (epoch 9155, 4.7σ; another planet's transit or a gap's edge?)"
+    },
+    {
+     "per": 1.177447,
+     "depth_ppm": 151.7,
+     "dur_h": 2.05,
+     "snr": 15.81,
+     "transits": 941,
+     "flag": "variability",
+     "note": "odd/even transits offset by 43.5 min (6.5σ): an eccentric eclipsing binary at 2.3549 d?; secondary eclipse at phase 0.495, 93% of the transit's depth (SNR 14.7): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 1.76618,
+     "depth_ppm": 150.6,
+     "dur_h": 2.34,
+     "snr": 13.86,
+     "transits": 624,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.322, 96% of the transit's depth (SNR 13.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.94357,
+     "depth_ppm": 169.6,
+     "dur_h": 2.77,
+     "snr": 13.38,
+     "transits": 376,
+     "flag": "threshold",
+     "note": "secondary eclipse at phase 0.203, 83% of the transit's depth (SNR 11.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.354825,
+     "depth_ppm": 149.8,
+     "dur_h": 2.58,
+     "snr": 12.55,
+     "transits": 468,
+     "flag": "alias",
+     "note": "secondary eclipse at phase 0.494, 92% of the transit's depth (SNR 11.6): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.000073030911369617,
+     "depth_flag": 0.000041144175419502544
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00008256548061610614,
+     "depth_flag": 0.00004651576372738374
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00009548419613471578,
+     "depth_flag": 0.00005379391331533284
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00010489681744972032,
+     "depth_flag": 0.00005909679856322272
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0001202086965571289,
+     "depth_flag": 0.00006772320932795994
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00013244027102333528,
+     "depth_flag": 0.00007461423719624523
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.0001450848353837987,
+     "depth_flag": 0.00008173793542749223
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00015428113823653123,
+     "depth_flag": 0.00008691895111917253
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00016143961022053863,
+     "depth_flag": 0.0000909518930819936
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.000179968057754309,
+     "depth_flag": 0.00010139045507285015
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00020609581012010544,
+     "depth_flag": 0.00011611031556062278
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00022525647422420633,
+     "depth_flag": 0.00012690505590096132
+    }
+   ]
   }
  ],
  "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
@@ -566,6 +719,10 @@
     "null_rate": 0.03889
    }
   },
-  "best": null
+  "best": null,
+  "ztf_missed": [
+   "g",
+   "r"
+  ]
  }
 }

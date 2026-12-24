@@ -34,7 +34,7 @@ Period change (not significant): -122600 ± 103000 ms/yr (ΔBIC -3.289).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-888 b subtracted; 129,484 points over 1900.97 d, white noise 4520 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.82. Nothing is listed.
+**TESS:** Kepler-888 b subtracted; 129,508 points over 1900.97 d, white noise 4521 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.82. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
@@ -57,4 +57,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 6.353112 d | 52.05 | 0.535 | 5.923 | 5 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

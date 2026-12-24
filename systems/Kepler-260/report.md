@@ -47,15 +47,15 @@ Kepler: too shallow to time transit by transit; all 19 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-260 b, Kepler-260 c subtracted; 16,945 points over 26.6623 d, white noise 12430 ppm; periods 0.5 to 13.331 d; the periodogram's noise floor is SNR 2.58. Nothing is listed.
+**TESS:** Kepler-260 b, Kepler-260 c subtracted; 16,952 points over 26.665 d, white noise 12430 ppm; periods 0.5 to 13.333 d; the periodogram's noise floor is SNR 2.59. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.9423617 d | 4511 | 2.56 | 8.814 | 22 | alias (secondary eclipse at phase 0.508, 84% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
-| 1.412712 d | 5032 | 2.22 | 7.442 | 16 | threshold |
-| 1.882667 d | 4801 | 2.51 | 6.568 | 11 | alias |
-| 2.355634 d | 6151 | 1.94 | 6.523 | 9 | candidate |
-| 3.289811 d | 5561 | 2.35 | 5.812 | 7 | alias |
+| 0.9424345 d | 4457 | 2.62 | 9.079 | 22 | alias (secondary eclipse at phase 0.521, 82% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
+| 1.412554 d | 4971 | 2.29 | 7.809 | 16 | threshold |
+| 2.355714 d | 6126 | 1.94 | 6.846 | 9 | candidate |
+| 1.883227 d | 4768 | 2.51 | 6.726 | 11 | alias |
+| 1.177269 d | 4121 | 1.54 | 6.233 | 19 | alias (odd/even depths differ by 3.7σ; odd/even depths differ by 3.8σ (6807 and 1819 ppm): an eclipsing binary at 2.3545 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -70,4 +70,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 52.93946 d | 217.9 | 3.9 | 10.13 | 23 | threshold (inconsistent depths: χ²/dof 15.7; odd/even depths differ by 3.4σ; odd/even depths differ by 3.4σ (141 and 287 ppm): an eclipsing binary at 105.8789 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

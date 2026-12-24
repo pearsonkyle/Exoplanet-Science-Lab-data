@@ -1,6 +1,6 @@
 # Kepler-828
 
-Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,18 +9,24 @@ Built 2026-12-17 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 158386765 | 2 | 2 min | 30,048 | 2460480 to 2460533 |
 | Kepler | kplr006934291 | 22 | 29 min, 59 s | 456,844 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 2 sectors; 5-95 % range 24.73 ppt. ZTF r: no period in 1 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-828 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 73 | not recovered (fold SNR 2.66) | — | — | — | — | — | — | — | not run |
-| Kepler | 2222 | folded (SNR 49.5) | — | 0.01632 +0.00064 −0.00068 | 87.18 +1.93 −2.53 | 0.186 +0.160 −0.126 | 3.78 +0.11 −0.12 | 1.152 +0.041 −0.043 | 266 +21 −22 | ok, 165 windows |
+| TESS | 73 | not recovered (fold SNR 2.67) | — | — | — | — | — | — | — | not run |
+| Kepler | 2222 | folded (SNR 49.2) | — | 0.01655 +0.00048 −0.00053 | 84.03 +2.39 −1.62 | 0.403 +0.092 −0.153 | 3.85 +0.16 −0.14 | 1.060 +0.041 −0.019 | 274 +16 −17 | ok, 729 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.66; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.67; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 2386 transits folded at one period: T0 2455694.48748 ± 0.000918, P 0.5678564 ± 0.00000124 d, 280 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 2390 transits folded at one period: T0 2455694.48748 ± 0.000919, P 0.5678564 ± 0.00000124 d, 280 ppm in the fold.
 
-Kepler fit: 165 of 494 windows fitted (one in 3), to keep the fit under 60000 points.
+Kepler fit: 729 of 2187 windows fitted (one in 3), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
@@ -55,4 +61,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.775631 d | 40.38 | 0.754 | 5.258 | 361 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-828 b subtracted; 485,886 points over 5568.63 d, white noise 334.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.47. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 19.8431 d | 226.9 | 1.02 | 7.003 | 20 | candidate |
+| 81.48447 d | 238.7 | 3.68 | 6.979 | 17 | candidate (one transit deviates (epoch 6, 3.1σ; another planet's transit or a gap's edge?)) |
+| 7.09415 d | 134.8 | 0.85 | 6.475 | 44 | alias |
+| 9.921504 d | 135.3 | 1.16 | 6.247 | 68 | alias (one transit deviates (epoch 76, 3.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.1σ; odd/even depths differ by 3.2σ (66 and 203 ppm): an eclipsing binary at 19.8430 d?) |
+| 12.1747 d | 98.24 | 2.7 | 6.125 | 107 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

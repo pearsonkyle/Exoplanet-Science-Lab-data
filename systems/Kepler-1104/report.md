@@ -38,15 +38,15 @@ Kepler fit: 124 of 247 windows fitted (one in 2), to keep the fit under 60000 po
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1104 b subtracted; 172,181 points over 1900.97 d, white noise 3877 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.43. Listed: 95.37854 d (40120 ppm, SNR 26.08, 2 transits); 77.50132 d (25510 ppm, SNR 24.08, 2 transits); 58.47538 d (18110 ppm, SNR 23.27, 3 transits); 79.68177 d (14730 ppm, SNR 19.58, 3 transits); 94.54085 d (31620 ppm, SNR 18.12, 2 transits); 87.59813 d (31090 ppm, SNR 17.68, 2 transits).
+**TESS:** Kepler-1104 b subtracted; 172,209 points over 1900.97 d, white noise 3876 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.57. Listed: 77.50142 d (26260 ppm, SNR 25.8, 2 transits); 95.37854 d (40130 ppm, SNR 25.62, 2 transits); 79.30667 d (25830 ppm, SNR 25.35, 2 transits); 58.47541 d (18870 ppm, SNR 24.76, 3 transits); 94.54085 d (31620 ppm, SNR 17.73, 2 transits); 87.59813 d (31090 ppm, SNR 17.3, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 95.37854 d | 40120 | 2.62 | 26.08 | 2 | threshold (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 0, -4.1σ; another planet's transit or a gap's edge?)) |
-| 92.90653 d | 39380 | 2.58 | 25.34 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -6.4σ; another planet's transit or a gap's edge?)) |
-| 77.50132 d | 25510 | 0.53 | 24.08 | 2 | threshold (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 15, -4.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.2σ; odd/even depths differ by 3.4σ (14602 and 27107 ppm): an eclipsing binary at 155.0026 d?) |
-| 58.47538 d | 18110 | 0.538 | 23.27 | 3 | threshold (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 31, 7.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.0σ; odd/even depths differ by 9.1σ (24702 and 10508 ppm): an eclipsing binary at 116.9508 d?) |
-| 79.68177 d | 14730 | 0.488 | 19.58 | 3 | threshold (single event: one transit carries 88% of the SNR²; one transit deviates (epoch 9, -11.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.6σ; odd/even depths differ by 4.8σ (13996 and 31645 ppm): an eclipsing binary at 159.3635 d?) |
+| 77.50142 d | 26260 | 0.538 | 25.8 | 2 | threshold (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 15, -4.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.4σ; odd/even depths differ by 3.6σ (14695 and 27677 ppm): an eclipsing binary at 155.0028 d?) |
+| 95.37854 d | 40130 | 2.62 | 25.62 | 2 | threshold (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 0, -4.0σ; another planet's transit or a gap's edge?)) |
+| 79.30667 d | 25830 | 0.538 | 25.35 | 2 | threshold (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 14, -5.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.5σ; odd/even depths differ by 6.0σ (27872 and 7376 ppm): an eclipsing binary at 158.6133 d?) |
+| 58.47541 d | 18870 | 0.538 | 24.76 | 3 | threshold (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 31, 8.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.7σ; odd/even depths differ by 9.9σ (25599 and 10508 ppm): an eclipsing binary at 116.9508 d?) |
+| 92.90444 d | 38140 | 2.73 | 24.75 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -6.6σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -73,4 +73,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 35.86545 d | 35.81 | 2.1 | 4.531 | 47 | candidate |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

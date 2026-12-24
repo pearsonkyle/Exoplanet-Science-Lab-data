@@ -28,15 +28,14 @@ Period change (not significant): 3292 ± 4000 ms/yr (ΔBIC 2.266).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HAT-P-53 b subtracted; 13,617 points over 1871.3 d, white noise 6387 ppm; periods 0.5 to 29.143 d; the periodogram's noise floor is SNR 78.4. Nothing is listed.
+**TESS:** HAT-P-53 b subtracted; 13,624 points over 1871.3 d, white noise 6388 ppm; periods 0.5 to 29.143 d; the periodogram's noise floor is SNR 82. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 14.24012 d | 264100 | 0.49 | 116.6 | 0 | threshold (0 transits with data) |
-| 14.82323 d | 264100 | 0.49 | 116.4 | 0 | threshold (0 transits with data) |
-| 14.46923 d | 264200 | 0.49 | 116.3 | 0 | threshold (0 transits with data) |
-| 15.71928 d | 264200 | 0.49 | 116.3 | 0 | threshold (0 transits with data) |
-| 15.29222 d | 3127000 | 0.49 | 116.3 | 0 | threshold (0 transits with data) |
+| 14.24012 d | 264100 | 0.49 | 118.8 | 0 | variability (0 transits with data) |
+| 16.28085 d | 264200 | 0.49 | 118.6 | 0 | variability (0 transits with data) |
+| 14.82323 d | 264100 | 0.49 | 118.6 | 0 | variability (0 transits with data) |
+| 15.29222 d | 3099000 | 0.49 | 118.5 | 0 | variability (0 transits with data) |
+| 15.7089 d | 1988000 | 0.49 | 118.5 | 0 | variability (0 transits with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

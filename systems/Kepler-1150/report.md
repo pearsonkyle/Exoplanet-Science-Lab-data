@@ -28,15 +28,15 @@ Kepler: too shallow to time transit by transit; all 516 transits folded at one p
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1150 b subtracted; 100,673 points over 271.472 d, white noise 15930 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.5. Listed: 96.63549 d (9225 ppm, SNR 9.109, 2 transits).
+**TESS:** Kepler-1150 b subtracted; 100,691 points over 271.475 d, white noise 15980 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.37. Listed: 96.63549 d (9235 ppm, SNR 9.103, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 96.63549 d | 9225 | 5.6 | 9.109 | 2 | candidate (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 0, 4.3σ; another planet's transit or a gap's edge?)) |
-| 22.62372 d | 5648 | 3.19 | 6.732 | 5 | alias (single event: one transit carries 81% of the SNR²; one transit deviates (epoch 0, 5.6σ; another planet's transit or a gap's edge?)) |
-| 16.67893 d | 4644 | 2.55 | 6.277 | 8 | candidate |
-| 13.94715 d | 2943 | 3.75 | 6.015 | 12 | candidate (single event: one transit carries 67% of the SNR²; one transit deviates (epoch 0, 7.6σ; another planet's transit or a gap's edge?)) |
-| 17.02672 d | 3784 | 3.41 | 5.994 | 8 | alias (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 0, 6.6σ; another planet's transit or a gap's edge?)) |
+| 96.63549 d | 9235 | 5.6 | 9.103 | 2 | candidate (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 0, 4.3σ; another planet's transit or a gap's edge?)) |
+| 22.66072 d | 5934 | 2.94 | 6.743 | 5 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 0, 6.0σ; another planet's transit or a gap's edge?)) |
+| 16.67506 d | 5506 | 1.71 | 6.027 | 8 | alias |
+| 13.94699 d | 2798 | 4.07 | 5.96 | 12 | candidate (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 0, 8.0σ; another planet's transit or a gap's edge?)) |
+| 33.35128 d | 7629 | 1.36 | 5.906 | 5 | candidate (single event: one transit carries 56% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.056478 d | 27.64 | 1.24 | 4.821 | 645 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

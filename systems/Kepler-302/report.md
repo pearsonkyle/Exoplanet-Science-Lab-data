@@ -1,6 +1,6 @@
 # Kepler-302
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,15 +8,23 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | Kepler | kplr007898352 | 22 | 29 min, 59 s | 422,765 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no light curve. ZTF g: 18.07 d in 1 of 9 seasons (not reliable), rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 10 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-302 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 39 | folded (SNR 29.5) | — | 0.02767 +0.00066 −0.00066 | 89.45 +0.29 −0.21 | 0.371 +0.111 −0.186 | 38.25 +1.98 −2.04 | 5.790 +0.088 −0.097 | 766 +37 −36 | ok, 39 windows |
+| Kepler | 39 | folded (SNR 29.4) | — | 0.02798 +0.00057 −0.00057 | 89.44 +0.27 −0.21 | 0.379 +0.112 −0.173 | 38.38 +2.04 −2.11 | 5.741 +0.073 −0.070 | 783 +32 −32 | ok, 39 windows |
 
-Kepler: too shallow to time transit by transit; all 46 transits folded at one period: T0 2455704.05505 ± 0.00502, P 30.1836051 ± 0.00036 d, 753 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 46 transits folded at one period: T0 2455704.05505 ± 0.00503, P 30.1836051 ± 0.00036 d, 752 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.042 +0.073 −0.057 g/cm³, every a/R★ from it): Rp/R★ 0.02807 +0.00053 −0.00060, i 89.30 +0.10 −0.08°, b 0.453 +0.041 −0.056, a/R★ 36.89 +0.84 −0.69.
 
 **Velocities:** no velocities.
 
@@ -35,6 +43,8 @@ No period stands out in the O − C.
 Period change (not significant): 59230 ± 34500 ms/yr (ΔBIC -2.904).
 
 ![O − C of Kepler-302 c](figures/Kepler-302_c_oc.svg)
+
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.042 +0.073 −0.057 g/cm³, every a/R★ from it): Rp/R★ 0.09343 +0.00082 −0.00072, i 89.50 +0.02 −0.01°, b 0.837 +0.009 −0.012, a/R★ 96.29 +2.20 −1.80.
 
 **Velocities:** no velocities.
 
@@ -55,4 +65,12 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 51.45472 d | 272.6 | 2.73 | 5.896 | 25 | alias (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 20, 15.9σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

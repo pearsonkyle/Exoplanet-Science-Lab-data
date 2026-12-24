@@ -22,15 +22,14 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** K2-6 b subtracted; 3,225 points over 79.8681 d, white noise 149 ppm; periods 0.5 to 39.934 d; the periodogram's noise floor is SNR 3.65. Listed: 39.54466 d (934.4 ppm, SNR 11.76, 2 transits).
+**K2:** K2-6 b subtracted; 3,225 points over 79.8681 d, white noise 149.1 ppm; periods 0.5 to 39.934 d; the periodogram's noise floor is SNR 3.66. Listed: 39.54466 d (934.3 ppm, SNR 11.75, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 39.54466 d | 934.4 | 4.35 | 11.76 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
-| 19.77923 d | 541.8 | 4.39 | 9.285 | 4 | alias (single event: one transit carries 55% of the SNR²; one transit deviates (epoch 3, -5.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.3σ; odd/even depths differ by 6.8σ (165 and 934 ppm): an eclipsing binary at 39.5585 d?) |
-| 23.8082 d | 536.1 | 3.96 | 9.086 | 4 | candidate (single event: one transit carries 62% of the SNR²; inconsistent depths: χ²/dof 16.7) |
-| 19.15493 d | 948.7 | 1.51 | 8.528 | 1 |  (1 transit with data) |
-| 7.91172 d | 592.6 | 0.878 | 8.177 | 0 |  (0 transits with data) |
+| 39.54466 d | 934.3 | 4.35 | 11.75 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
+| 19.77923 d | 542.7 | 4.39 | 9.289 | 4 | alias (single event: one transit carries 55% of the SNR²; one transit deviates (epoch 3, -5.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.3σ; odd/even depths differ by 6.8σ (166 and 934 ppm): an eclipsing binary at 39.5585 d?) |
+| 23.8082 d | 536.4 | 3.96 | 9.085 | 4 | candidate (single event: one transit carries 61% of the SNR²; inconsistent depths: χ²/dof 16.6) |
+| 19.15494 d | 949.6 | 1.51 | 8.541 | 1 |  (1 transit with data) |
+| 7.911721 d | 593.5 | 0.878 | 8.189 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

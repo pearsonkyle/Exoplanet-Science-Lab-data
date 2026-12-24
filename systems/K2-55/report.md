@@ -48,11 +48,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 12.01874 d | 2762 | 1.22 | 19.36 | 1 | threshold (1 transit with data) |
+| 12.01874 d | 2762 | 1.22 | 19.37 | 1 | threshold (1 transit with data) |
 | 22.59172 d | 3095 | 2.91 | 18.09 | 1 | threshold (1 transit with data) |
-| 9.318788 d | 6497 | 0.647 | 16.46 | 0 | alias (0 transits with data) |
-| 14.22179 d | 308100 | 0.745 | 16.35 | 0 | alias (0 transits with data) |
-| 18.05096 d | 1465 | 2.98 | 14.65 | 3 | candidate (single event: one transit carries 65% of the SNR²; one transit deviates (epoch 2, 11.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 13.9σ; odd/even depths differ by 15.9σ (163 and 3508 ppm): an eclipsing binary at 36.1019 d?) |
+| 9.319008 d | 6164 | 0.49 | 16.47 | 0 | alias (0 transits with data) |
+| 14.22179 d | 8071000 | 0.89 | 16.37 | 0 | alias (0 transits with data) |
+| 23.25947 d | 2807 | 0.968 | 14.65 | 0 | threshold (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

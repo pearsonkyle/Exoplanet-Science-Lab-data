@@ -44,15 +44,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-272 b subtracted; 8,955 points over 1162.71 d, white noise 173.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.4. Listed: 96.34217 d (1067 ppm, SNR 17.53, 2 transits).
+**K2:** K2-272 b subtracted; 8,955 points over 1162.71 d, white noise 173.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.42. Listed: 96.34217 d (1067 ppm, SNR 17.57, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 88.52468 d | 3376 | 3.26 | 35.21 | 1 | threshold (1 transit with data) |
-| 99.42043 d | 2807 | 2.42 | 34.08 | 2 | alias (single event: one transit carries 90% of the SNR²; one transit deviates (epoch 9, -8.9σ; another planet's transit or a gap's edge?)) |
-| 79.92361 d | 2794 | 2.48 | 30.9 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -12.2σ; another planet's transit or a gap's edge?)) |
-| 59.00336 d | 2738 | 2.55 | 30.67 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -13.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 15.2σ) |
-| 90.6037 d | 2003 | 2.37 | 25.91 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -16.3σ; another planet's transit or a gap's edge?)) |
+| 88.52468 d | 3376 | 3.26 | 35.33 | 1 | threshold (1 transit with data) |
+| 99.42043 d | 2809 | 2.42 | 34.11 | 2 | alias (single event: one transit carries 90% of the SNR²; one transit deviates (epoch 9, -8.9σ; another planet's transit or a gap's edge?)) |
+| 79.92361 d | 2798 | 2.48 | 30.96 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -12.2σ; another planet's transit or a gap's edge?)) |
+| 59.00336 d | 2742 | 2.55 | 30.73 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -13.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 15.1σ) |
+| 90.6037 d | 2009 | 2.37 | 25.97 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, -16.4σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

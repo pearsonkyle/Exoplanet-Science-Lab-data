@@ -56,11 +56,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 84.34261 d | 32120 | 0.874 | 47.87 | 1 |  (1 transit with data) |
-| 72.29366 d | 32120 | 0.874 | 47.87 | 1 |  (1 transit with data) |
-| 92.01082 d | 30860 | 0.967 | 47.43 | 1 |  (1 transit with data) |
-| 77.85531 d | 31230 | 0.967 | 47.03 | 1 |  (1 transit with data) |
-| 67.40846 d | 31560 | 0.606 | 45.32 | 1 |  (1 transit with data) |
+| 84.34261 d | 32120 | 0.874 | 47.89 | 1 |  (1 transit with data) |
+| 72.29366 d | 32120 | 0.874 | 47.89 | 1 |  (1 transit with data) |
+| 92.01082 d | 30860 | 0.967 | 47.45 | 1 |  (1 transit with data) |
+| 77.85531 d | 31230 | 0.967 | 47.05 | 1 |  (1 transit with data) |
+| 67.40846 d | 31560 | 0.606 | 45.34 | 1 |  (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

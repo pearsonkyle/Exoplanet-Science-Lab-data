@@ -28,15 +28,15 @@ Kepler: too shallow to time transit by transit; all 79 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1252 b subtracted; 69,899 points over 246.344 d, white noise 15670 ppm; periods 0.5 to 67.041 d; the periodogram's noise floor is SNR 4.29. Listed: 63.61003 d (13510 ppm, SNR 8.412, 2 transits).
+**TESS:** Kepler-1252 b subtracted; 69,910 points over 246.347 d, white noise 15670 ppm; periods 0.5 to 67.041 d; the periodogram's noise floor is SNR 4.23. Listed: 63.61003 d (13530 ppm, SNR 8.424, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 47.70752 d | 13510 | 2.41 | 8.412 | 2 | alias (single event: one transit carries 58% of the SNR²) |
-| 63.61003 d | 13510 | 2.41 | 8.412 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
-| 4.463077 d | 8119 | 0.392 | 6.542 | 21 | candidate |
-| 20.00728 d | 9848 | 1.32 | 6.413 | 4 | candidate (single event: one transit carries 68% of the SNR²) |
-| 7.535373 d | 5286 | 1.12 | 5.958 | 14 | alias (single event: one transit carries 61% of the SNR²) |
+| 47.70752 d | 13530 | 2.41 | 8.424 | 2 | alias (single event: one transit carries 58% of the SNR²) |
+| 63.61003 d | 13530 | 2.41 | 8.424 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
+| 13.63131 d | 7143 | 1.62 | 6.673 | 7 | alias (single event: one transit carries 57% of the SNR²; one transit deviates (epoch 15, 3.6σ; another planet's transit or a gap's edge?)) |
+| 20.00745 d | 7644 | 2.25 | 6.538 | 5 | alias (single event: one transit carries 72% of the SNR²) |
+| 4.997517 d | 4380 | 1.16 | 5.829 | 20 | alias (one transit deviates (epoch 41, 4.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 12.64947 d | 131.2 | 0.781 | 4.638 | 0 |  (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

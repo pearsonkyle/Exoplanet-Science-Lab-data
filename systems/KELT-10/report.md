@@ -28,15 +28,14 @@ Period change (not significant): -156.6 ± 311 ms/yr (ΔBIC 2.141).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** KELT-10 b subtracted; 44,785 points over 1077.84 d, white noise 1178 ppm; periods 0.5 to 40.669 d; the periodogram's noise floor is SNR 6.76. Listed: 40.56941 d (3317 ppm, SNR 22.96, 2 transits).
+**TESS:** KELT-10 b subtracted; 44,795 points over 1077.84 d, white noise 1179 ppm; periods 0.5 to 40.669 d; the periodogram's noise floor is SNR 6.81. Listed: 37.23015 d (4020 ppm, SNR 22.53, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 36.51189 d | 3459 | 9.08 | 23.01 | 2 | alias (single event: one transit carries 98% of the SNR²) |
-| 27.04585 d | 3472 | 9.08 | 23.01 | 2 | alias (single event: one transit carries 98% of the SNR²; odd/even depths differ by 16.8σ (4328 and 659 ppm): an eclipsing binary at 54.0917 d?) |
-| 40.56941 d | 3317 | 9.08 | 22.96 | 2 | candidate (single event: one transit carries 97% of the SNR²) |
-| 29.78276 d | 3146 | 6.62 | 22.21 | 2 | alias (single event: one transit carries 96% of the SNR²; odd/even depths differ by 15.6σ (4162 and 631 ppm): an eclipsing binary at 59.5655 d?) |
-| 32.37404 d | 4007 | 6.62 | 22.16 | 2 | alias (single event: one transit carries 97% of the SNR²; odd/even depths differ by 15.6σ (4158 and 630 ppm): an eclipsing binary at 64.7481 d?) |
+| 36.51282 d | 3611 | 12 | 23.61 | 2 | alias (single event: one transit carries 97% of the SNR²) |
+| 40.5694 d | 3971 | 12.4 | 23.55 | 2 | alias (single event: one transit carries 98% of the SNR²) |
+| 27.04653 d | 4184 | 10.8 | 23.52 | 2 | alias (single event: one transit carries 99% of the SNR²; odd/even depths differ by 15.5σ (3537 and 665 ppm): an eclipsing binary at 54.0931 d?; odd/even transits offset by 249.5 min (5.5σ): an eccentric eclipsing binary at 54.0931 d?) |
+| 29.78276 d | 3146 | 6.62 | 22.57 | 2 | alias (single event: one transit carries 96% of the SNR²; odd/even depths differ by 15.8σ (4162 and 631 ppm): an eclipsing binary at 59.5655 d?) |
+| 32.37404 d | 4008 | 6.62 | 22.53 | 2 | alias (single event: one transit carries 97% of the SNR²; odd/even depths differ by 15.8σ (4159 and 631 ppm): an eclipsing binary at 64.7481 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

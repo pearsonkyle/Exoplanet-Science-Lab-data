@@ -56,15 +56,14 @@ K2: too shallow to time transit by transit; all 14 transits folded at one period
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** K2-32 b, K2-32 c, K2-32 d, K2-32 e, TOI-7470.01 subtracted; 2,090 points over 65.1366 d, white noise 282.1 ppm; periods 0.5 to 27.819 d; the periodogram's noise floor is SNR 7.06. Nothing is listed.
+**K2:** K2-32 b, K2-32 c, K2-32 d, K2-32 e, TOI-7470.01 subtracted; 2,083 points over 65.1366 d, white noise 282.8 ppm; periods 0.5 to 27.819 d; the periodogram's noise floor is SNR 7.12. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 22.59021 d | 1649 | 1.79 | 25.91 | 2 | unstable (single event: one transit carries 56% of the SNR²) |
-| 20.39803 d | 1319 | 3.29 | 22.99 | 1 |  (1 transit with data) |
-| 26.07879 d | 1389 | 2.88 | 22.97 | 1 |  (1 transit with data; odd/even depths differ by 11.5σ (250 and 1407 ppm): an eclipsing binary at 52.1576 d?) |
-| 24.05922 d | 1452 | 2.4 | 21.99 | 1 |  (1 transit with data; odd/even depths differ by 12.7σ (118 and 1457 ppm): an eclipsing binary at 48.1184 d?) |
-| 19.642 d | 1475 | 2.24 | 21.99 | 1 |  (1 transit with data; odd/even depths differ by 12.4σ (34 and 1478 ppm): an eclipsing binary at 39.2840 d?) |
+| 22.59208 d | 1698 | 1.67 | 24.28 | 2 | unstable (single event: one transit carries 58% of the SNR²) |
+| 26.07879 d | 1388 | 2.88 | 22.93 | 1 |  (1 transit with data; odd/even depths differ by 11.5σ (250 and 1407 ppm): an eclipsing binary at 52.1576 d?) |
+| 20.39803 d | 1316 | 3.29 | 22.92 | 1 |  (1 transit with data) |
+| 24.05922 d | 1452 | 2.4 | 21.96 | 1 |  (1 transit with data; odd/even depths differ by 12.7σ (118 and 1457 ppm): an eclipsing binary at 48.1184 d?) |
+| 19.642 d | 1474 | 2.24 | 21.95 | 1 |  (1 transit with data; odd/even depths differ by 12.4σ (34 and 1476 ppm): an eclipsing binary at 39.2840 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

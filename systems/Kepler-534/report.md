@@ -65,15 +65,15 @@ Kepler fit: 84 of 167 windows fitted (one in 2), to keep the fit under 60000 poi
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-534 b, Kepler-534 c subtracted; 125,750 points over 1900.97 d, white noise 4446 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.88. Nothing is listed.
+**TESS:** Kepler-534 b, Kepler-534 c subtracted; 125,770 points over 1900.97 d, white noise 4461 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.85. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 79.53241 d | 181100 | 0.364 | 16.96 | 0 |  (0 transits with data) |
-| 87.44354 d | 3938 | 3.51 | 8.003 | 3 | candidate |
-| 89.34968 d | 5686 | 2.51 | 7.921 | 2 | candidate (single event: one transit carries 71% of the SNR²; one transit deviates (epoch 12, 4.1σ; another planet's transit or a gap's edge?)) |
-| 59.07977 d | 3010 | 3.81 | 7.516 | 4 | candidate |
-| 94.02418 d | 7510 | 2.12 | 7.315 | 2 | candidate (single event: one transit carries 63% of the SNR²) |
+| 79.53241 d | 180800 | 0.364 | 16.83 | 0 |  (0 transits with data) |
+| 89.35383 d | 17130 | 0.427 | 10.06 | 1 |  (1 transit with data) |
+| 87.44354 d | 3956 | 3.51 | 8.042 | 3 | candidate |
+| 59.07977 d | 2998 | 3.81 | 7.485 | 4 | candidate (single event: one transit carries 51% of the SNR²) |
+| 94.02418 d | 7506 | 2.12 | 7.342 | 2 | candidate (single event: one transit carries 63% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -100,4 +100,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 38.21707 d | 56.97 | 4.27 | 6.017 | 40 | alias |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

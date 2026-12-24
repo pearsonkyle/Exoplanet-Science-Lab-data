@@ -44,15 +44,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** HAT-P-56 b subtracted; 1,495 points over 36.164 d, white noise 133.8 ppm; periods 0.5 to 18.082 d; the periodogram's noise floor is SNR 7.68. Nothing is listed.
+**K2:** HAT-P-56 b subtracted; 1,495 points over 36.164 d, white noise 133.8 ppm; periods 0.5 to 18.082 d; the periodogram's noise floor is SNR 7.69. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 16.31842 d | 5199 | 2.5 | 26.55 | 1 | residue (1 transit with data; odd/even depths differ by 14.4σ (124 and 5283 ppm): an eclipsing binary at 32.6368 d?) |
-| 16.5641 d | 4599 | 1.29 | 23.81 | 1 |  (1 transit with data) |
-| 10.98623 d | 3939 | 1.32 | 20.74 | 1 |  (1 transit with data) |
-| 9.538839 d | 3042 | 1.76 | 20.39 | 2 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 1, -13.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 18.6σ; odd/even depths differ by 20.1σ (226 and 5667 ppm): an eclipsing binary at 19.0777 d?) |
-| 12.92655 d | 2950 | 3.07 | 20.36 | 2 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 2, -11.9σ; another planet's transit or a gap's edge?)) |
+| 16.56409 d | 4599 | 1.29 | 23.85 | 1 |  (1 transit with data) |
+| 10.98623 d | 3938 | 1.32 | 20.78 | 1 |  (1 transit with data) |
+| 9.538839 d | 3041 | 1.76 | 20.41 | 2 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 1, -13.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 18.6σ; odd/even depths differ by 20.1σ (225 and 5667 ppm): an eclipsing binary at 19.0777 d?) |
+| 12.92655 d | 2949 | 3.07 | 20.35 | 2 | residue (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 2, -11.9σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

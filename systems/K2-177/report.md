@@ -38,15 +38,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-177 b subtracted; 2,819 points over 70.7755 d, white noise 116.1 ppm; periods 0.5 to 35.388 d; the periodogram's noise floor is SNR 12.3. Nothing is listed.
+**K2:** K2-177 b subtracted; 2,819 points over 70.7755 d, white noise 116.6 ppm; periods 0.5 to 35.388 d; the periodogram's noise floor is SNR 12.3. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 32.09008 d | 4726 | 4.24 | 58.67 | 1 | threshold (1 transit with data; odd/even depths differ by 22.8σ (493 and 4733 ppm): an eclipsing binary at 64.1802 d?) |
-| 25.74693 d | 4677 | 4.27 | 58.34 | 1 | alias (1 transit with data) |
-| 21.05633 d | 2351 | 4.88 | 50.67 | 3 | alias (single event: one transit carries 75% of the SNR²; inconsistent depths: χ²/dof 827.5; odd/even depths differ by 38.7σ; odd/even depths differ by 36.2σ (73 and 3662 ppm): an eclipsing binary at 42.1127 d?) |
-| 24.53106 d | 4980 | 2.36 | 48.92 | 1 | alias (1 transit with data) |
-| 14.04336 d | 2084 | 4.66 | 47.4 | 5 | residue (single event: one transit carries 78% of the SNR²; inconsistent depths: χ²/dof 475.3) |
+| 32.09008 d | 4727 | 4.24 | 59.11 | 1 | alias (1 transit with data; odd/even depths differ by 22.8σ (493 and 4733 ppm): an eclipsing binary at 64.1802 d?) |
+| 25.75079 d | 4580 | 4.42 | 58.29 | 1 | threshold (1 transit with data) |
+| 21.05633 d | 2350 | 4.88 | 50.95 | 3 | alias (single event: one transit carries 76% of the SNR²; inconsistent depths: χ²/dof 839.2; odd/even depths differ by 39.0σ; odd/even depths differ by 36.5σ (73 and 3665 ppm): an eclipsing binary at 42.1127 d?) |
+| 24.53106 d | 4981 | 2.36 | 48.93 | 1 | alias (1 transit with data) |
+| 14.04336 d | 2092 | 4.66 | 47.77 | 5 | residue (single event: one transit carries 78% of the SNR²; inconsistent depths: χ²/dof 479.7) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

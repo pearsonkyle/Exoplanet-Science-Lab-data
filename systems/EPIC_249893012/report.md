@@ -80,15 +80,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** EPIC 249893012 b, EPIC 249893012 c, EPIC 249893012 d subtracted; 3,682 points over 87.3255 d, white noise 84.22 ppm; periods 0.5 to 43.663 d; the periodogram's noise floor is SNR 4.12. Nothing is listed.
+**K2:** EPIC 249893012 b, EPIC 249893012 c, EPIC 249893012 d subtracted; 3,682 points over 87.3255 d, white noise 84.19 ppm; periods 0.5 to 43.663 d; the periodogram's noise floor is SNR 4.12. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 38.15913 d | 1236 | 1.07 | 16.53 | 1 |  (1 transit with data) |
-| 37.24612 d | 2107 | 1.52 | 16 | 0 |  (0 transits with data) |
+| 37.24612 d | 2107 | 1.52 | 16.01 | 0 |  (0 transits with data) |
 | 40.20106 d | 1915 | 2.22 | 14.67 | 0 |  (0 transits with data) |
 | 18.15231 d | 840.8 | 0.908 | 14.59 | 0 |  (0 transits with data) |
 | 34.07965 d | 2222 | 2.47 | 14.58 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

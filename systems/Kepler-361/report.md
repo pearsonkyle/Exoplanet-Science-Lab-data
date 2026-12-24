@@ -63,15 +63,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-361 b, Kepler-361 c subtracted; 52,015 points over 1470.42 d, white noise 145.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.29. Listed: 20.18924 d (78.12 ppm, SNR 12.1, 54 transits).
+**Kepler:** Kepler-361 b, Kepler-361 c subtracted; 52,017 points over 1470.42 d, white noise 145.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.29. Listed: 20.18924 d (78.14 ppm, SNR 12.08, 54 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 20.18924 d | 78.12 | 5.79 | 12.1 | 54 | threshold |
-| 10.09444 d | 44.55 | 6.11 | 10 | 107 | alias (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 7.1σ; odd/even depths differ by 7.1σ (14 and 77 ppm): an eclipsing binary at 20.1889 d?) |
-| 40.3793 d | 87.03 | 5.72 | 9.121 | 25 | alias (secondary eclipse at phase 0.500, 85% of the transit's depth (SNR 8.3): a companion that bright is a star (eclipsing binary)) |
-| 60.56575 d | 91.51 | 6.02 | 8.401 | 18 | alias |
-| 80.75624 d | 104.7 | 5.4 | 7.891 | 14 | alias |
+| 20.18924 d | 78.14 | 5.79 | 12.08 | 54 | threshold |
+| 10.09444 d | 44.56 | 6.11 | 9.988 | 107 | alias (inconsistent depths: χ²/dof 1.7; odd/even depths differ by 7.1σ; odd/even depths differ by 7.0σ (14 and 77 ppm): an eclipsing binary at 20.1889 d?) |
+| 40.3793 d | 86.96 | 5.72 | 9.099 | 25 | alias (secondary eclipse at phase 0.500, 85% of the transit's depth (SNR 8.3): a companion that bright is a star (eclipsing binary)) |
+| 60.56575 d | 91.58 | 6.02 | 8.399 | 18 | alias |
+| 80.75624 d | 104.9 | 5.4 | 7.883 | 14 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

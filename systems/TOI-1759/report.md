@@ -30,15 +30,14 @@ Period change (not significant): 4666 ± 3120 ms/yr (ΔBIC -5.955).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TOI-1759 b subtracted; 159,833 points over 1897.35 d, white noise 1054 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.94. Listed: 73.73004 d (748.9 ppm, SNR 10.71, 2 transits).
+**TESS:** TOI-1759 b subtracted; 159,862 points over 1897.35 d, white noise 1054 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.82. Listed: 73.73079 d (757.2 ppm, SNR 10.82, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 73.73004 d | 748.9 | 4.67 | 10.71 | 2 | candidate (single event: one transit carries 67% of the SNR²) |
-| 67.68355 d | 720.1 | 3.62 | 8.963 | 2 | alias (single event: one transit carries 80% of the SNR²) |
-| 95.89189 d | 659 | 3.96 | 8.642 | 2 | alias (single event: one transit carries 88% of the SNR²; one transit deviates (epoch 17, -2.7σ; another planet's transit or a gap's edge?)) |
-| 54.24133 d | 628.1 | 3.96 | 8.256 | 2 | alias (single event: one transit carries 91% of the SNR²; one transit deviates (epoch 20, -3.0σ; another planet's transit or a gap's edge?)) |
-| 92.16566 d | 421.2 | 4.29 | 8.175 | 4 | alias (single event: one transit carries 72% of the SNR²; one transit deviates (epoch 20, 4.7σ; another planet's transit or a gap's edge?)) |
+| 73.73079 d | 757.2 | 4.66 | 10.82 | 2 | candidate (single event: one transit carries 67% of the SNR²) |
+| 67.68355 d | 720.3 | 3.62 | 8.983 | 2 | alias (single event: one transit carries 80% of the SNR²) |
+| 95.89189 d | 659.2 | 3.96 | 8.65 | 2 | alias (single event: one transit carries 88% of the SNR²; one transit deviates (epoch 17, -2.7σ; another planet's transit or a gap's edge?)) |
+| 92.16566 d | 421.5 | 4.29 | 8.183 | 4 | alias (single event: one transit carries 72% of the SNR²; one transit deviates (epoch 20, 4.7σ; another planet's transit or a gap's edge?)) |
+| 56.7156 d | 373.3 | 4.66 | 7.755 | 5 | alias (single event: one transit carries 67% of the SNR²; inconsistent depths: χ²/dof 15.0) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

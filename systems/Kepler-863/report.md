@@ -30,15 +30,15 @@ Kepler: too shallow to time transit by transit; all 94 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-863 b subtracted; 18,336 points over 26.5849 d, white noise 37960 ppm; periods 0.5 to 13.292 d; the periodogram's noise floor is SNR 2.75. Listed: 0.6165203 d (33750 ppm, SNR 24.06, 41 transits).
+**TESS:** Kepler-863 b subtracted; 18,336 points over 26.5849 d, white noise 37960 ppm; periods 0.5 to 13.292 d; the periodogram's noise floor is SNR 2.83. Listed: 0.6165204 d (33750 ppm, SNR 24.91, 41 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.6165203 d | 33750 | 1.93 | 24.06 | 41 | threshold |
-| 1.233277 d | 32950 | 1.91 | 17.26 | 22 | alias (secondary eclipse at phase 0.505, 99% of the transit's depth (SNR 15.7): a companion that bright is a star (eclipsing binary)) |
-| 1.84948 d | 35310 | 1.85 | 14.58 | 14 | alias (secondary eclipse at phase 0.660, 92% of the transit's depth (SNR 13.0): a companion that bright is a star (eclipsing binary)) |
-| 2.466277 d | 33560 | 1.96 | 12.69 | 11 | alias (secondary eclipse at phase 0.501, 94% of the transit's depth (SNR 11.7): a companion that bright is a star (eclipsing binary)) |
-| 3.083343 d | 37170 | 1.85 | 11.7 | 8 | alias (secondary eclipse at phase 0.802, 88% of the transit's depth (SNR 11.0): a companion that bright is a star (eclipsing binary)) |
+| 0.6165204 d | 33750 | 1.93 | 24.91 | 41 | threshold |
+| 1.233277 d | 32950 | 1.91 | 17.87 | 22 | alias (secondary eclipse at phase 0.505, 99% of the transit's depth (SNR 16.3): a companion that bright is a star (eclipsing binary)) |
+| 1.84948 d | 35310 | 1.85 | 15.09 | 14 | alias (secondary eclipse at phase 0.660, 92% of the transit's depth (SNR 13.5): a companion that bright is a star (eclipsing binary)) |
+| 2.466277 d | 33560 | 1.96 | 13.14 | 11 | alias (secondary eclipse at phase 0.501, 94% of the transit's depth (SNR 12.1): a companion that bright is a star (eclipsing binary)) |
+| 3.083343 d | 37170 | 1.85 | 12.12 | 8 | alias (secondary eclipse at phase 0.802, 88% of the transit's depth (SNR 11.3): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -53,4 +53,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 2.577792 d | 74.03 | 1.11 | 5.059 | 126 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

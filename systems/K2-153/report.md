@@ -28,15 +28,15 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** K2-153 b subtracted; 26,349 points over 1245.5 d, white noise 8965 ppm; periods 0.5 to 24.671 d; the periodogram's noise floor is SNR 4.39. Listed: 13.5382 d (11790 ppm, SNR 8.741, 2 transits).
+**TESS:** K2-153 b subtracted; 26,355 points over 1245.5 d, white noise 8913 ppm; periods 0.5 to 24.671 d; the periodogram's noise floor is SNR 4.36. Listed: 13.5382 d (11790 ppm, SNR 8.615, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 13.5382 d | 11790 | 2.17 | 8.741 | 2 | candidate (single event: one transit carries 93% of the SNR²) |
-| 13.25015 d | 11790 | 2.17 | 8.741 | 2 | alias (single event: one transit carries 93% of the SNR²) |
-| 13.11049 d | 11870 | 1.81 | 8.72 | 2 | alias (single event: one transit carries 92% of the SNR²) |
-| 13.39244 d | 11870 | 1.81 | 8.72 | 2 | alias (single event: one transit carries 92% of the SNR²) |
-| 10.14371 d | 5319 | 1.84 | 7.525 | 4 | alias (single event: one transit carries 81% of the SNR²; one transit deviates (epoch 122, 4.6σ; another planet's transit or a gap's edge?)) |
+| 13.5382 d | 11790 | 2.17 | 8.615 | 2 | candidate (single event: one transit carries 93% of the SNR²) |
+| 13.25015 d | 11790 | 2.17 | 8.615 | 2 | alias (single event: one transit carries 93% of the SNR²) |
+| 13.11049 d | 11870 | 1.81 | 8.596 | 2 | alias (single event: one transit carries 92% of the SNR²) |
+| 13.39244 d | 11870 | 1.81 | 8.596 | 2 | alias (single event: one transit carries 92% of the SNR²) |
+| 10.14371 d | 5315 | 1.84 | 7.415 | 4 | alias (single event: one transit carries 81% of the SNR²; one transit deviates (epoch 122, 4.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.189019 d | 174.9 | 2.25 | 5.439 | 41 | candidate |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

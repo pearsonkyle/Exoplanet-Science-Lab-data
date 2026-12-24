@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-81 b subtracted; 2,837 points over 70.4486 d, white noise 273 ppm; periods 0.5 to 35.224 d; the periodogram's noise floor is SNR 10.7. Listed: 23.38575 d (8672 ppm, SNR 52.47, 2 transits).
+**K2:** K2-81 b subtracted; 2,837 points over 70.4486 d, white noise 274.3 ppm; periods 0.5 to 35.224 d; the periodogram's noise floor is SNR 10.1. Listed: 23.38575 d (8673 ppm, SNR 47.09, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 23.38575 d | 8672 | 3.95 | 52.47 | 2 | threshold (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 1, -11.9σ; another planet's transit or a gap's edge?); odd/even depths differ by 16.5σ; odd/even depths differ by 17.6σ (5820 and 11735 ppm): an eclipsing binary at 46.7715 d?) |
-| 21.48436 d | 12380 | 4.14 | 49.45 | 1 | alias (1 transit with data) |
-| 34.76741 d | 11780 | 4.2 | 49.37 | 1 | alias (1 transit with data; odd/even depths differ by 30.6σ (40 and 11718 ppm): an eclipsing binary at 69.5348 d?) |
-| 20.23287 d | 14030 | 1.88 | 46.85 | 1 | alias (1 transit with data) |
-| 25.24535 d | 9292 | 2.93 | 43.55 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 1, -20.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 24.2σ; odd/even depths differ by 32.3σ (635 and 12721 ppm): an eclipsing binary at 50.4907 d?) |
+| 23.38575 d | 8673 | 3.95 | 47.09 | 2 | threshold (single event: one transit carries 80% of the SNR²; one transit deviates (epoch 1, -10.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 14.8σ; odd/even depths differ by 15.8σ (5821 and 11735 ppm): an eclipsing binary at 46.7715 d?) |
+| 34.76872 d | 11560 | 4.4 | 44.6 | 1 | alias (1 transit with data; odd/even depths differ by 27.6σ (41 and 11711 ppm): an eclipsing binary at 69.5374 d?) |
+| 21.47312 d | 12440 | 4.21 | 44.57 | 1 | alias (1 transit with data) |
+| 20.23287 d | 14030 | 1.88 | 44.03 | 1 | alias (1 transit with data) |
+| 25.26086 d | 14080 | 1.74 | 42.42 | 1 | alias (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

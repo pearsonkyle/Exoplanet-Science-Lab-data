@@ -28,15 +28,15 @@ K2: too shallow to time transit by transit, and not recovered in the fold either
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** K2-178 b subtracted; 73,926 points over 811.681 d, white noise 2542 ppm; periods 0.5 to 69.312 d; the periodogram's noise floor is SNR 5.1. Listed: 67.27364 d (3205 ppm, SNR 12.08, 2 transits).
+**TESS:** K2-178 b subtracted; 73,926 points over 811.681 d, white noise 2534 ppm; periods 0.5 to 69.312 d; the periodogram's noise floor is SNR 5.15. Listed: 67.27377 d (3233 ppm, SNR 12.21, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 56.92396 d | 3222 | 3.5 | 12.09 | 2 | alias (single event: one transit carries 52% of the SNR²) |
-| 49.3341 d | 3220 | 3.5 | 12.08 | 2 | alias (single event: one transit carries 51% of the SNR²) |
-| 67.27364 d | 3205 | 3.5 | 12.08 | 2 | candidate (single event: one transit carries 52% of the SNR²) |
-| 61.6675 d | 3202 | 3.5 | 12.07 | 2 | alias (single event: one transit carries 52% of the SNR²) |
-| 52.85786 d | 3202 | 3.5 | 12.07 | 2 | alias (single event: one transit carries 52% of the SNR²) |
+| 67.27377 d | 3233 | 3.5 | 12.21 | 2 | candidate (single event: one transit carries 52% of the SNR²) |
+| 56.92396 d | 3230 | 3.5 | 12.21 | 2 | alias (single event: one transit carries 52% of the SNR²) |
+| 49.3341 d | 3228 | 3.5 | 12.21 | 2 | alias (single event: one transit carries 52% of the SNR²) |
+| 61.6675 d | 3210 | 3.5 | 12.2 | 2 | alias (single event: one transit carries 52% of the SNR²) |
+| 52.85786 d | 3210 | 3.5 | 12.2 | 2 | alias (single event: one transit carries 52% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 4.267067 d | 523.1 | 7.29 | 7.846 | 17 | candidate (one transit deviates (epoch 7, 3.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

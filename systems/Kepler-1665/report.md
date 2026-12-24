@@ -32,15 +32,15 @@ Strongest period in the O − C: 408.87 d, half-amplitude 3.606 ± 0.661 min (a 
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1665 b subtracted; 86,921 points over 1875.84 d, white noise 4545 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.44. Listed: 0.701439 d (990.2 ppm, SNR 12.55, 323 transits); 0.5611498 d (858.4 ppm, SNR 12.26, 409 transits); 0.8417277 d (1019 ppm, SNR 10.55, 266 transits); 0.982003 d (1018 ppm, SNR 10.38, 236 transits); 1.262591 d (939.9 ppm, SNR 9.351, 182 transits); 1.122313 d (882.5 ppm, SNR 8.78, 203 transits); 1.544356 d (1112 ppm, SNR 8.6, 152 transits); 1.683453 d (1161 ppm, SNR 8.597, 134 transits); 2.384898 d (1173 ppm, SNR 8.106, 93 transits); 1.823739 d (938.2 ppm, SNR 7.652, 129 transits).
+**TESS:** Kepler-1665 b subtracted; 86,931 points over 1875.84 d, white noise 4547 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.41. Listed: 0.7014416 d (991.5 ppm, SNR 12.45, 324 transits); 0.5611498 d (861.1 ppm, SNR 12.21, 410 transits); 0.982007 d (976.7 ppm, SNR 10.41, 236 transits); 0.8417277 d (1013 ppm, SNR 10.39, 266 transits); 1.262591 d (938.2 ppm, SNR 9.266, 182 transits); 1.544356 d (1113 ppm, SNR 8.526, 152 transits); 1.683453 d (1154 ppm, SNR 8.463, 134 transits); 2.384898 d (1175 ppm, SNR 8.064, 93 transits); 1.964035 d (1006 ppm, SNR 7.717, 115 transits); 1.823739 d (937.1 ppm, SNR 7.587, 129 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.701439 d | 990.2 | 1.78 | 12.55 | 323 | threshold (secondary eclipse at phase 0.406, 83% of the transit's depth (SNR 10.4): a companion that bright is a star (eclipsing binary)) |
-| 0.5611498 d | 858.4 | 1.8 | 12.26 | 409 | threshold (secondary eclipse at phase 0.513, 81% of the transit's depth (SNR 10.0): a companion that bright is a star (eclipsing binary)) |
-| 0.8417277 d | 1019 | 1.48 | 10.55 | 266 | threshold (secondary eclipse at phase 0.159, 87% of the transit's depth (SNR 9.2): a companion that bright is a star (eclipsing binary)) |
-| 0.982003 d | 1018 | 1.63 | 10.38 | 236 | threshold (secondary eclipse at phase 0.862, 86% of the transit's depth (SNR 8.8): a companion that bright is a star (eclipsing binary)) |
-| 1.402878 d | 1067 | 1.82 | 9.805 | 165 | alias (secondary eclipse at phase 0.802, 84% of the transit's depth (SNR 8.3): a companion that bright is a star (eclipsing binary)) |
+| 0.7014416 d | 991.5 | 1.78 | 12.45 | 324 | threshold (secondary eclipse at phase 0.406, 85% of the transit's depth (SNR 10.7): a companion that bright is a star (eclipsing binary)) |
+| 0.5611498 d | 861.1 | 1.8 | 12.21 | 410 | threshold (secondary eclipse at phase 0.513, 81% of the transit's depth (SNR 9.9): a companion that bright is a star (eclipsing binary)) |
+| 0.982007 d | 976.7 | 1.77 | 10.41 | 236 | threshold (secondary eclipse at phase 0.864, 92% of the transit's depth (SNR 9.6): a companion that bright is a star (eclipsing binary)) |
+| 0.8417277 d | 1013 | 1.48 | 10.39 | 266 | threshold (secondary eclipse at phase 0.159, 87% of the transit's depth (SNR 9.1): a companion that bright is a star (eclipsing binary)) |
+| 1.402875 d | 1074 | 1.82 | 9.785 | 166 | alias (secondary eclipse at phase 0.802, 83% of the transit's depth (SNR 8.1): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -55,4 +55,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 28.2692 d | 56.2 | 3.3 | 4.892 | 43 | candidate (inconsistent depths: χ²/dof 2.4) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

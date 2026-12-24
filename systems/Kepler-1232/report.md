@@ -28,15 +28,15 @@ Kepler: too shallow to time transit by transit; all 55 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1232 b subtracted; 67,717 points over 216.64 d, white noise 22440 ppm; periods 0.5 to 60.663 d; the periodogram's noise floor is SNR 4.62. Listed: 52.79641 d (15950 ppm, SNR 9.093, 2 transits).
+**TESS:** Kepler-1232 b subtracted; 67,728 points over 216.64 d, white noise 22440 ppm; periods 0.5 to 60.663 d; the periodogram's noise floor is SNR 4.64. Listed: 52.79641 d (15940 ppm, SNR 9.107, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 39.59702 d | 14260 | 3.56 | 9.212 | 3 | alias (single event: one transit carries 52% of the SNR²) |
-| 52.79641 d | 15950 | 3.56 | 9.093 | 2 | candidate (single event: one transit carries 56% of the SNR²) |
-| 42.93554 d | 14810 | 3.54 | 7.926 | 2 | alias (single event: one transit carries 74% of the SNR²) |
-| 57.25082 d | 14580 | 3.51 | 7.857 | 2 | alias (single event: one transit carries 71% of the SNR²) |
-| 13.20025 d | 8492 | 3.36 | 7.506 | 5 | alias (inconsistent depths: χ²/dof 8.8; odd/even depths differ by 3.7σ; odd/even depths differ by 3.5σ (3524 and 11988 ppm): an eclipsing binary at 26.4005 d?) |
+| 39.59702 d | 14210 | 3.56 | 9.217 | 3 | alias (single event: one transit carries 52% of the SNR²) |
+| 52.79641 d | 15940 | 3.56 | 9.107 | 2 | candidate (single event: one transit carries 56% of the SNR²) |
+| 57.25248 d | 14240 | 3.54 | 7.935 | 2 | alias (single event: one transit carries 73% of the SNR²) |
+| 42.93936 d | 14240 | 3.54 | 7.935 | 2 | alias (single event: one transit carries 73% of the SNR²) |
+| 13.20025 d | 8479 | 3.36 | 7.523 | 5 | alias (inconsistent depths: χ²/dof 8.9; odd/even depths differ by 3.7σ; odd/even depths differ by 3.5σ (3528 and 11987 ppm): an eclipsing binary at 26.4005 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 8.720844 d | 115 | 0.931 | 5.575 | 0 |  (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

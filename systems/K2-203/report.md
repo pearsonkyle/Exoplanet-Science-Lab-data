@@ -42,11 +42,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 19.52482 d | 6190 | 1.33 | 44.88 | 1 | alias (1 transit with data) |
-| 21.27595 d | 5952 | 1.87 | 42.67 | 1 | alias (1 transit with data) |
-| 20.29582 d | 5903 | 1.99 | 42.27 | 1 | threshold (1 transit with data) |
-| 37.85454 d | 5854 | 2.09 | 41.88 | 1 | alias (1 transit with data) |
-| 27.57878 d | 5908 | 2.21 | 41.13 | 1 | alias (1 transit with data) |
+| 19.52523 d | 6106 | 1.41 | 44.62 | 1 | alias (1 transit with data) |
+| 21.27595 d | 5952 | 1.87 | 42.71 | 1 | alias (1 transit with data) |
+| 20.29582 d | 5903 | 1.99 | 42.3 | 1 | threshold (1 transit with data) |
+| 37.85454 d | 5853 | 2.09 | 41.91 | 1 | alias (1 transit with data) |
+| 27.57878 d | 5908 | 2.21 | 41.17 | 1 | alias (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

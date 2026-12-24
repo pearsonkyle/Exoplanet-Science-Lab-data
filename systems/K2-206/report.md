@@ -40,15 +40,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-206 b subtracted; 3,026 points over 77.9469 d, white noise 165.2 ppm; periods 0.5 to 38.973 d; the periodogram's noise floor is SNR 6.81. Nothing is listed.
+**K2:** K2-206 b subtracted; 3,026 points over 77.9469 d, white noise 165.1 ppm; periods 0.5 to 38.973 d; the periodogram's noise floor is SNR 6.8. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 18.69851 d | 7790 | 0.588 | 28.89 | 0 |  (0 transits with data) |
-| 19.19776 d | 5894 | 0.83 | 28.89 | 0 |  (0 transits with data) |
-| 30.96451 d | 6266 | 1.27 | 27.29 | 0 | threshold (0 transits with data) |
-| 37.42442 d | 4895 | 1.74 | 25.66 | 1 |  (1 transit with data) |
-| 36.1961 d | 5959 | 2.41 | 23.63 | 0 | alias (0 transits with data) |
+| 18.69851 d | 7790 | 0.588 | 28.83 | 0 |  (0 transits with data) |
+| 19.19776 d | 5894 | 0.83 | 28.82 | 0 |  (0 transits with data) |
+| 30.96451 d | 6266 | 1.27 | 27.26 | 0 | threshold (0 transits with data) |
+| 37.42442 d | 4894 | 1.74 | 25.66 | 1 |  (1 transit with data) |
+| 36.1961 d | 5959 | 2.41 | 23.65 | 0 | alias (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

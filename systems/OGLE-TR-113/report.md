@@ -26,15 +26,14 @@ TESS: too shallow to time transit by transit; all 77 transits folded at one peri
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** OGLE-TR-113 b subtracted; 70,270 points over 1059.37 d, white noise 104900 ppm; periods 0.5 to 71.661 d; the periodogram's noise floor is SNR 5.31. Listed: 4.521174 d (44750 ppm, SNR 13.51, 21 transits).
+**TESS:** OGLE-TR-113 b subtracted; 70,277 points over 1059.37 d, white noise 104900 ppm; periods 0.5 to 71.661 d; the periodogram's noise floor is SNR 5.33. Listed: 4.521174 d (44750 ppm, SNR 13.38, 21 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 4.521174 d | 44750 | 2.12 | 13.51 | 21 | threshold |
-| 9.042384 d | 48170 | 2.1 | 10.47 | 11 | alias (secondary eclipse at phase 0.501, 80% of the transit's depth (SNR 8.0): a companion that bright is a star (eclipsing binary)) |
-| 2.260604 d | 20410 | 2.58 | 9.94 | 44 | alias (inconsistent depths: χ²/dof 3.0; odd/even depths differ by 9.3σ; odd/even depths differ by 9.1σ (40473 and 3110 ppm): an eclipsing binary at 4.5212 d?) |
-| 13.56365 d | 51130 | 2.43 | 9.55 | 7 | alias (secondary eclipse at phase 0.665, 76% of the transit's depth (SNR 7.4): a companion that bright is a star (eclipsing binary)) |
-| 18.08455 d | 52690 | 2 | 8.4 | 6 | alias (secondary eclipse at phase 0.751, 86% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)) |
+| 4.521174 d | 44750 | 2.12 | 13.38 | 21 | threshold |
+| 9.042384 d | 48170 | 2.1 | 10.37 | 11 | alias (secondary eclipse at phase 0.501, 80% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
+| 2.260604 d | 20400 | 2.58 | 9.869 | 44 | alias (inconsistent depths: χ²/dof 3.0; odd/even depths differ by 9.2σ; odd/even depths differ by 9.0σ (40475 and 3073 ppm): an eclipsing binary at 4.5212 d?) |
+| 13.56346 d | 70670 | 1.3 | 9.57 | 7 | alias |
+| 18.08455 d | 52660 | 2 | 8.309 | 6 | alias (secondary eclipse at phase 0.751, 86% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

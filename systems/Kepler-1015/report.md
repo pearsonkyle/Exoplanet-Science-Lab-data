@@ -32,15 +32,15 @@ Period change (not significant): 25020 ± 14000 ms/yr (ΔBIC -5.755).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1015 b subtracted; 90,846 points over 1875.84 d, white noise 2589 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.57. Nothing is listed.
+**TESS:** Kepler-1015 b subtracted; 90,854 points over 1875.84 d, white noise 2590 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.57. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 91.85263 d | 68200 | 0.439 | 25.57 | 0 |  (0 transits with data) |
-| 61.23509 d | 68200 | 0.439 | 25.57 | 0 |  (0 transits with data) |
-| 95.37313 d | 25070 | 0.439 | 16.08 | 1 |  (1 transit with data) |
-| 78.73105 d | 22610 | 0.439 | 14.61 | 1 |  (1 transit with data) |
-| 84.9792 d | 14420 | 0.439 | 12.72 | 1 |  (1 transit with data; odd/even depths differ by 9.9σ (21958 and 3823 ppm): an eclipsing binary at 169.9584 d?) |
+| 91.8526 d | 68370 | 0.483 | 25.49 | 0 |  (0 transits with data) |
+| 61.23507 d | 68370 | 0.483 | 25.49 | 0 |  (0 transits with data) |
+| 95.37313 d | 25060 | 0.439 | 16 | 1 |  (1 transit with data) |
+| 78.73105 d | 22610 | 0.439 | 14.54 | 1 |  (1 transit with data) |
+| 84.9792 d | 14420 | 0.439 | 12.66 | 1 |  (1 transit with data; odd/even depths differ by 9.8σ (21952 and 3823 ppm): an eclipsing binary at 169.9584 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -55,4 +55,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 9.693766 d | 42.76 | 11.1 | 4.836 | 139 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

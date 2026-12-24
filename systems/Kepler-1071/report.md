@@ -26,15 +26,14 @@ Kepler: too shallow to time transit by transit; all 234 transits folded at one p
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**Kepler:** Kepler-1071 b subtracted; 64,533 points over 1459.45 d, white noise 531.2 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.37. Nothing is listed.
+**Kepler:** Kepler-1071 b subtracted; 64,533 points over 1459.45 d, white noise 531.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.37. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 99.67335 d | 1608 | 0.878 | 12.08 | 0 | threshold (0 transits with data) |
-| 49.83664 d | 760.6 | 0.874 | 8.349 | 0 | alias (0 transits with data) |
-| 33.22522 d | 378.5 | 1.94 | 7.621 | 39 | alias (inconsistent depths: χ²/dof 3.0) |
-| 67.97628 d | 263.4 | 6.31 | 7.133 | 20 | residue (inconsistent depths: χ²/dof 3.2) |
-| 22.64526 d | 334.7 | 1.29 | 6.9 | 44 | candidate |
+| 99.67335 d | 1607 | 0.878 | 12.08 | 0 | threshold (0 transits with data) |
+| 49.83664 d | 760.9 | 0.874 | 8.351 | 0 | alias (0 transits with data) |
+| 33.22522 d | 378.2 | 1.94 | 7.616 | 39 | alias (inconsistent depths: χ²/dof 3.0) |
+| 67.97628 d | 263.2 | 6.31 | 7.126 | 20 | residue (inconsistent depths: χ²/dof 3.2) |
+| 22.64526 d | 334.7 | 1.29 | 6.899 | 44 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

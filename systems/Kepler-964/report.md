@@ -34,15 +34,15 @@ Period change (not significant): -16330 ± 18400 ms/yr (ΔBIC -4.353).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-964 b subtracted; 149,194 points over 1875.84 d, white noise 10480 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 49.7. Listed: 86.24273 d (64410 ppm, SNR 35.51, 2 transits); 88.10165 d (61850 ppm, SNR 34.81, 2 transits); 71.15889 d (58440 ppm, SNR 34.6, 2 transits); 96.38886 d (59860 ppm, SNR 33.98, 2 transits).
+**TESS:** Kepler-964 b subtracted; 149,213 points over 1875.84 d, white noise 10480 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 49.5. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 66.66328 d | 110300 | 0.65 | 46.04 | 1 | threshold (1 transit with data) |
-| 86.24273 d | 64410 | 0.65 | 35.51 | 2 | threshold |
-| 88.10165 d | 61850 | 0.706 | 34.81 | 2 | threshold (odd/even depths differ by 32.3σ (8347 and 123359 ppm): an eclipsing binary at 176.2033 d?) |
-| 71.15889 d | 58440 | 0.706 | 34.6 | 2 | threshold (odd/even depths differ by 26.9σ (4058 and 96342 ppm): an eclipsing binary at 142.3178 d?) |
-| 81.74015 d | 76550 | 0.751 | 34.42 | 1 | threshold (1 transit with data) |
+| 66.66328 d | 110300 | 0.65 | 46.03 | 1 | variability (1 transit with data) |
+| 86.24273 d | 64330 | 0.65 | 35.49 | 2 | variability |
+| 88.10165 d | 61700 | 0.706 | 34.76 | 2 | variability (odd/even depths differ by 32.2σ (8347 and 122772 ppm): an eclipsing binary at 176.2033 d?) |
+| 71.15889 d | 58380 | 0.706 | 34.59 | 2 | variability (odd/even depths differ by 26.9σ (4058 and 96311 ppm): an eclipsing binary at 142.3178 d?) |
+| 81.74015 d | 76540 | 0.751 | 34.42 | 1 | variability (1 transit with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -57,4 +57,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 71.21672 d | 237.7 | 6.05 | 12.18 | 14 | residue (single event: one transit carries 78% of the SNR²; inconsistent depths: χ²/dof 41.1) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

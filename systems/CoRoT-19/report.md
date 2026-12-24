@@ -30,15 +30,14 @@ Period change (not significant): 1004 ± 951 ms/yr (ΔBIC -0.2583).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** CoRoT-19 b subtracted; 46,114 points over 2220.61 d, white noise 7786 ppm; periods 0.5 to 43.471 d; the periodogram's noise floor is SNR 4.99. Listed: 0.8976569 d (1613 ppm, SNR 9.067, 73 transits).
+**TESS:** CoRoT-19 b subtracted; 46,122 points over 2220.61 d, white noise 7790 ppm; periods 0.5 to 43.471 d; the periodogram's noise floor is SNR 4.99. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.8976569 d | 1613 | 1.64 | 9.067 | 73 | threshold |
-| 0.6722152 d | 1300 | 1.49 | 8.154 | 98 | threshold (one transit deviates (epoch 3303, -8.1σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.324, 89% of the transit's depth (SNR 7.2): a companion that bright is a star (eclipsing binary)) |
-| 1.793121 d | 2048 | 1.34 | 7.575 | 36 | alias |
-| 1.121039 d | 1477 | 1.61 | 7.349 | 58 | candidate |
-| 2.016054 d | 1796 | 1.97 | 7.036 | 31 | candidate |
+| 0.8976571 d | 1598 | 1.64 | 9.096 | 73 | threshold |
+| 0.6722096 d | 1279 | 1.5 | 8.145 | 98 | threshold (secondary eclipse at phase 0.326, 90% of the transit's depth (SNR 7.3): a companion that bright is a star (eclipsing binary)) |
+| 1.79312 d | 2017 | 1.35 | 7.551 | 36 | alias |
+| 2.016045 d | 2128 | 1.41 | 7.409 | 31 | candidate |
+| 1.121039 d | 1458 | 1.61 | 7.342 | 58 | candidate |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

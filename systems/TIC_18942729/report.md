@@ -28,15 +28,14 @@ TESS fit: rprs sits at the edge of its prior.
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TIC 18942729 b subtracted; 27,980 points over 1562.45 d, white noise 1122 ppm; periods 0.5 to 71.661 d; the periodogram's noise floor is SNR 5.36. Listed: 23.11107 d (1457 ppm, SNR 11.94, 5 transits).
+**TESS:** TIC 18942729 b subtracted; 27,983 points over 1562.45 d, white noise 1121 ppm; periods 0.5 to 71.661 d; the periodogram's noise floor is SNR 5.32. Listed: 23.11107 d (1457 ppm, SNR 12.02, 5 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 23.11107 d | 1457 | 3.28 | 11.94 | 5 | threshold |
-| 11.5555 d | 891.7 | 3.36 | 9.969 | 9 | alias (inconsistent depths: χ²/dof 6.2; odd/even depths differ by 6.7σ; odd/even depths differ by 6.7σ (230 and 1439 ppm): an eclipsing binary at 23.1110 d?) |
-| 34.66571 d | 1514 | 3.32 | 9.753 | 3 | alias |
-| 5.777443 d | 569.7 | 2.36 | 7.617 | 19 | alias (inconsistent depths: χ²/dof 4.0; odd/even depths differ by 5.3σ; odd/even depths differ by 5.3σ (199 and 989 ppm): an eclipsing binary at 11.5549 d?) |
-| 17.33279 d | 806.8 | 3.52 | 7.613 | 6 | alias (inconsistent depths: χ²/dof 7.6; odd/even depths differ by 6.0σ; odd/even depths differ by 5.4σ (305 and 1456 ppm): an eclipsing binary at 34.6656 d?) |
+| 23.11107 d | 1457 | 3.28 | 12.02 | 5 | threshold |
+| 11.5555 d | 891.8 | 3.36 | 10.04 | 9 | alias (inconsistent depths: χ²/dof 6.3; odd/even depths differ by 6.7σ; odd/even depths differ by 6.8σ (231 and 1439 ppm): an eclipsing binary at 23.1110 d?) |
+| 34.66571 d | 1514 | 3.32 | 9.825 | 3 | alias |
+| 5.777408 d | 581.7 | 2.25 | 7.741 | 19 | alias (inconsistent depths: χ²/dof 4.0; odd/even depths differ by 5.5σ; odd/even depths differ by 5.4σ (203 and 1018 ppm): an eclipsing binary at 11.5548 d?) |
+| 17.33279 d | 807.1 | 3.52 | 7.655 | 6 | alias (inconsistent depths: χ²/dof 7.7; odd/even depths differ by 6.0σ; odd/even depths differ by 5.5σ (305 and 1456 ppm): an eclipsing binary at 34.6656 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

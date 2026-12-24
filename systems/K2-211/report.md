@@ -38,15 +38,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-211 b subtracted; 2,978 points over 78.0084 d, white noise 206.4 ppm; periods 0.5 to 39.004 d; the periodogram's noise floor is SNR 7.71. Listed: 22.12236 d (4355 ppm, SNR 29.04, 3 transits).
+**K2:** K2-211 b subtracted; 2,978 points over 78.0084 d, white noise 206.5 ppm; periods 0.5 to 39.004 d; the periodogram's noise floor is SNR 7.87. Listed: 22.12236 d (4341 ppm, SNR 29.78, 3 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 21.03178 d | 7626 | 1.28 | 29.69 | 1 | alias (1 transit with data) |
-| 22.12236 d | 4355 | 1.82 | 29.04 | 3 | threshold (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 2, -16.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 13.3σ; odd/even depths differ by 14.2σ (7169 and 2767 ppm): an eclipsing binary at 44.2447 d?; odd/even transits offset by -23.5 min (14.0σ): an eccentric eclipsing binary at 44.2447 d?) |
-| 27.59931 d | 6898 | 1.8 | 28.6 | 1 | alias (1 transit with data) |
-| 21.27783 d | 6931 | 1.79 | 28.5 | 1 | alias (1 transit with data) |
-| 14.7098 d | 7366 | 0.819 | 27.01 | 0 | alias (0 transits with data) |
+| 21.03178 d | 7627 | 1.28 | 30.48 | 1 | alias (1 transit with data) |
+| 22.12236 d | 4341 | 1.82 | 29.78 | 3 | threshold (single event: one transit carries 65% of the SNR²; one transit deviates (epoch 2, -17.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 13.8σ; odd/even depths differ by 14.7σ (7170 and 2728 ppm): an eclipsing binary at 44.2447 d?; odd/even transits offset by -23.5 min (14.5σ): an eccentric eclipsing binary at 44.2447 d?) |
+| 27.59931 d | 6881 | 1.8 | 29.45 | 1 | alias (1 transit with data) |
+| 21.27783 d | 6934 | 1.79 | 29.43 | 1 | alias (1 transit with data) |
+| 14.7098 d | 7368 | 0.819 | 27.33 | 0 | alias (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

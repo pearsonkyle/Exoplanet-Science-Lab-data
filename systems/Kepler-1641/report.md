@@ -47,27 +47,26 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1641 b, Kepler-1641 c subtracted; 110,320 points over 789.307 d, white noise 16750 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 4.73. Listed: 0.6602824 d (3548 ppm, SNR 13.59, 229 transits).
+**TESS:** Kepler-1641 b, Kepler-1641 c subtracted; 110,334 points over 789.307 d, white noise 16750 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 4.76. Listed: 0.6602825 d (3310 ppm, SNR 13.57, 229 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.6602824 d | 3548 | 0.997 | 13.59 | 229 | threshold (secondary eclipse at phase 0.493, 84% of the transit's depth (SNR 11.6): a companion that bright is a star (eclipsing binary)) |
-| 0.9904167 d | 3334 | 1.4 | 12.13 | 157 | threshold (secondary eclipse at phase 0.343, 84% of the transit's depth (SNR 10.3): a companion that bright is a star (eclipsing binary)) |
-| 0.8253556 d | 3126 | 1.17 | 11.58 | 187 | threshold (secondary eclipse at phase 0.798, 94% of the transit's depth (SNR 10.8): a companion that bright is a star (eclipsing binary)) |
-| 1.155496 d | 3028 | 1.3 | 10.01 | 136 | threshold (secondary eclipse at phase 0.711, 95% of the transit's depth (SNR 9.4): a companion that bright is a star (eclipsing binary)) |
-| 1.320561 d | 3330 | 1.24 | 9.924 | 116 | alias (secondary eclipse at phase 0.255, 94% of the transit's depth (SNR 9.4): a companion that bright is a star (eclipsing binary)) |
+| 0.6602825 d | 3310 | 1.13 | 13.57 | 229 | threshold (secondary eclipse at phase 0.513, 90% of the transit's depth (SNR 12.3): a companion that bright is a star (eclipsing binary)) |
+| 0.9904163 d | 3333 | 1.4 | 12.4 | 157 | threshold (secondary eclipse at phase 0.343, 84% of the transit's depth (SNR 10.5): a companion that bright is a star (eclipsing binary)) |
+| 0.8253564 d | 3135 | 1.17 | 11.77 | 187 | threshold (secondary eclipse at phase 0.796, 96% of the transit's depth (SNR 11.2): a companion that bright is a star (eclipsing binary)) |
+| 1.155505 d | 3041 | 1.3 | 10.25 | 136 | threshold (secondary eclipse at phase 0.711, 95% of the transit's depth (SNR 9.7): a companion that bright is a star (eclipsing binary)) |
+| 1.320561 d | 3334 | 1.25 | 10.19 | 116 | alias (secondary eclipse at phase 0.754, 90% of the transit's depth (SNR 9.1): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1641 b, Kepler-1641 c subtracted; 8,606 points over 196.936 d, white noise 212 ppm; periods 0.5 to 98.468 d; the periodogram's noise floor is SNR 3.16. Listed: 7.314251 d (230.7 ppm, SNR 9.187, 24 transits).
+**Kepler:** Kepler-1641 b, Kepler-1641 c subtracted; 8,606 points over 196.936 d, white noise 211.8 ppm; periods 0.5 to 98.468 d; the periodogram's noise floor is SNR 3.16. Listed: 7.314251 d (231.1 ppm, SNR 9.194, 24 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 7.314251 d | 230.7 | 1.87 | 9.187 | 24 | threshold |
-| 14.62314 d | 304.9 | 1.27 | 7.192 | 8 | alias |
-| 29.25619 d | 354.9 | 1.74 | 6.423 | 5 | alias |
-| 3.657113 d | 103.4 | 2.14 | 6.234 | 48 | alias (odd/even depths differ by 6.3σ; odd/even depths differ by 6.3σ (213 and 4 ppm): an eclipsing binary at 7.3142 d?) |
-| 1.828686 d | 78.61 | 1.85 | 6.227 | 96 | alias |
+| 7.314251 d | 231.1 | 1.87 | 9.194 | 24 | threshold |
+| 14.62314 d | 305 | 1.27 | 7.205 | 8 | alias |
+| 29.25619 d | 355.1 | 1.74 | 6.426 | 5 | alias |
+| 3.657113 d | 103.6 | 2.14 | 6.244 | 48 | alias (odd/even depths differ by 6.3σ; odd/even depths differ by 6.3σ (214 and 5 ppm): an eclipsing binary at 7.3142 d?) |
+| 1.828686 d | 78.85 | 1.85 | 6.241 | 96 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

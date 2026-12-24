@@ -1,6 +1,6 @@
 # Kepler-560
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 239275865 | 7 | 2 min | 126,874 | 2459420 to 2460559 |
 | Kepler | kplr008845205 | 20 | 29 min, 59 s | 312,438 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 7 sectors; 5-95 % range 58.79 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 16.13 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 6.689 mmag (an upper bound).
 
 ## Kepler-560 b
 
@@ -26,7 +32,7 @@ Period change (not significant): -1767 ± 3390 ms/yr (ΔBIC 3.563).
 
 ![O − C of Kepler-560 b](figures/Kepler-560_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (9 velocities: Gaia RVS, 9): the sets are too coarse for this planet: K < 21480 m/s, mass < 173.3 M Jup (95%), e held.
 
 ![Kepler-560 b folded, Kepler](figures/Kepler-560_b_kepler_fold.svg)
 
@@ -34,15 +40,15 @@ Period change (not significant): -1767 ± 3390 ms/yr (ΔBIC 3.563).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-560 b subtracted; 126,340 points over 1139.22 d, white noise 35960 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 6.68. Listed: 2.701742 d (17570 ppm, SNR 26.58, 68 transits); 74.87784 d (61790 ppm, SNR 15.13, 2 transits).
+**TESS:** Kepler-560 b subtracted; 126,357 points over 1139.22 d, white noise 35910 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 6.72. Listed: 5.403475 d (25590 ppm, SNR 20.99, 33 transits); 69.34531 d (47380 ppm, SNR 14.07, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 2.701742 d | 17570 | 4.24 | 26.58 | 68 | threshold (inconsistent depths: χ²/dof 13.7; odd/even depths differ by 6.5σ; odd/even depths differ by 6.6σ (22038 and 13293 ppm): an eclipsing binary at 5.4035 d?; odd/even transits offset by 20.1 min (3.3σ): an eccentric eclipsing binary at 5.4035 d?) |
-| 5.403475 d | 23230 | 3.82 | 23.22 | 33 | alias (inconsistent depths: χ²/dof 17.4; odd/even depths differ by 4.1σ; odd/even depths differ by 4.0σ (27219 and 19195 ppm): an eclipsing binary at 10.8070 d?; secondary eclipse at phase 0.496, 59% of the transit's depth (SNR 13.4): a companion that bright is a star (eclipsing binary)) |
-| 10.80714 d | 26370 | 4.05 | 19.7 | 17 | alias (inconsistent depths: χ²/dof 22.1; secondary eclipse at phase 0.503, 65% of the transit's depth (SNR 12.4): a companion that bright is a star (eclipsing binary)) |
-| 1.350849 d | 8979 | 4 | 18.44 | 136 | alias (inconsistent depths: χ²/dof 9.2; odd/even depths differ by 18.0σ; odd/even depths differ by 18.1σ (18075 and 416 ppm): an eclipsing binary at 2.7017 d?) |
-| 16.21029 d | 26740 | 3.94 | 16.34 | 12 | alias (inconsistent depths: χ²/dof 21.1; secondary eclipse at phase 0.332, 79% of the transit's depth (SNR 12.4): a companion that bright is a star (eclipsing binary)) |
+| 5.403475 d | 25590 | 2.56 | 20.99 | 33 | threshold (inconsistent depths: χ²/dof 14.2; odd/even depths differ by 3.8σ; odd/even depths differ by 3.8σ (30174 and 20999 ppm): an eclipsing binary at 10.8069 d?; secondary eclipse at phase 0.497, 58% of the transit's depth (SNR 12.0): a companion that bright is a star (eclipsing binary)) |
+| 2.701732 d | 20540 | 2.03 | 20.75 | 67 | alias (inconsistent depths: χ²/dof 7.9; odd/even depths differ by 5.2σ; odd/even depths differ by 5.3σ (25935 and 15440 ppm): an eclipsing binary at 5.4035 d?; odd/even transits offset by 34.9 min (3.2σ): an eccentric eclipsing binary at 5.4035 d?) |
+| 10.80708 d | 29350 | 3.23 | 19.82 | 17 | alias (inconsistent depths: χ²/dof 20.4; secondary eclipse at phase 0.500, 67% of the transit's depth (SNR 12.8): a companion that bright is a star (eclipsing binary)) |
+| 16.21028 d | 27470 | 3.69 | 16.74 | 12 | alias (inconsistent depths: χ²/dof 21.6; secondary eclipse at phase 0.334, 81% of the transit's depth (SNR 12.9): a companion that bright is a star (eclipsing binary)) |
+| 21.61458 d | 27920 | 4.07 | 16.4 | 10 | alias (inconsistent depths: χ²/dof 26.1; odd/even depths differ by 3.0σ; odd/even depths differ by 3.0σ (34491 and 23955 ppm): an eclipsing binary at 43.2292 d?; secondary eclipse at phase 0.751, 79% of the transit's depth (SNR 12.5): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -57,4 +63,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 13.87761 d | 341 | 0.404 | 6.934 | 14 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-560 b subtracted; 438,148 points over 5594.7 d, white noise 425 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.6. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 87.38813 d | 343.2 | 2.54 | 6.419 | 17 | alias |
+| 21.61295 d | 112.9 | 3.47 | 5.228 | 68 | alias (one transit deviates (epoch 206, 6.1σ; another planet's transit or a gap's edge?)) |
+| 16.21335 d | 152.1 | 1.34 | 4.913 | 71 | alias |
+| 33.45491 d | 202.1 | 1.53 | 4.794 | 41 | candidate |
+| 27.02501 d | 252.6 | 0.701 | 4.672 | 14 | alias (inconsistent depths: χ²/dof 4.7; odd/even depths differ by 3.3σ) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

@@ -30,15 +30,15 @@ Kepler: too shallow to time transit by transit; all 100 transits folded at one p
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-754 b subtracted; 73,101 points over 246.345 d, white noise 38040 ppm; periods 0.5 to 69.312 d; the periodogram's noise floor is SNR 4.14. Listed: 40.69106 d (24060 ppm, SNR 7.053, 3 transits).
+**TESS:** Kepler-754 b subtracted; 73,112 points over 246.348 d, white noise 38040 ppm; periods 0.5 to 69.312 d; the periodogram's noise floor is SNR 4.14. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 40.69106 d | 24060 | 1.86 | 7.053 | 3 | candidate |
-| 13.57567 d | 17790 | 1.06 | 5.726 | 6 | unstable |
-| 14.07595 d | 10150 | 2.63 | 5.586 | 7 | unstable |
-| 13.30209 d | 18190 | 0.678 | 5.48 | 8 | candidate |
-| 11.52796 d | 12470 | 1.28 | 5.417 | 9 | candidate |
+| 40.69106 d | 24060 | 1.86 | 7.055 | 3 | candidate |
+| 14.07659 d | 8992 | 3.24 | 5.505 | 8 | unstable |
+| 21.83858 d | 14110 | 1.79 | 5.31 | 5 | residue |
+| 0.6887728 d | 5550 | 0.328 | 5.025 | 149 | candidate |
+| 2.663112 d | 5296 | 1.34 | 4.984 | 40 | candidate |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -53,4 +53,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 11.29379 d | 176 | 1.17 | 5.419 | 46 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

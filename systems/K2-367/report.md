@@ -24,15 +24,14 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** K2-367 b subtracted; 2,967 points over 69.0797 d, white noise 172.8 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 7.78. Nothing is listed.
+**K2:** K2-367 b subtracted; 2,967 points over 69.0797 d, white noise 173.1 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 7.79. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.6539354 d | 14140 | 0.16 | 22.75 | 0 | threshold (0 transits with data) |
-| 0.9399069 d | 43750000000 | 0.306 | 20.89 | 0 | threshold (0 transits with data) |
-| 0.8786419 d | 222600000000 | 0.3 | 20.89 | 0 | threshold (0 transits with data) |
-| 0.9603612 d | 38030000000 | 0.309 | 20.89 | 0 | threshold (0 transits with data) |
-| 0.8582181 d | 114300000000 | 0.297 | 20.89 | 0 | threshold (0 transits with data) |
+| 1.041411 d | 132.7 | 1.13 | 6.369 | 16 | candidate (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 0, 30.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.9σ; odd/even depths differ by 4.7σ (44 and 239 ppm): an eclipsing binary at 2.0828 d?) |
+| 0.8378341 d | 115.9 | 0.961 | 5.908 | 0 |  (0 transits with data) |
+| 0.8171233 d | 125.9 | 0.812 | 5.621 | 0 |  (0 transits with data) |
+| 0.8993189 d | 108.2 | 1.13 | 5.502 | 20 | alias (single event: one transit carries 91% of the SNR²; one transit deviates (epoch 0, 30.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.2σ; odd/even depths differ by 3.7σ (71 and 213 ppm): an eclipsing binary at 1.7986 d?) |
+| 1.021464 d | 107.8 | 1.34 | 5.439 | 37 | alias (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 0, 30.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.6σ; odd/even depths differ by 4.0σ (30 and 191 ppm): an eclipsing binary at 2.0429 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

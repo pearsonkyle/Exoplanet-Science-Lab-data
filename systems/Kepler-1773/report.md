@@ -34,15 +34,15 @@ Period change (not significant): 21490 ± 18900 ms/yr (ΔBIC 1.623).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1773 b subtracted; 50,030 points over 1849.77 d, white noise 3781 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.41. Listed: 0.986275 d (9576 ppm, SNR 24.04, 177 transits); 0.740209 d (6832 ppm, SNR 19.84, 239 transits).
+**TESS:** Kepler-1773 b subtracted; 50,030 points over 1849.77 d, white noise 3781 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 8.4. Listed: 0.9862752 d (9570 ppm, SNR 24.04, 177 transits); 0.7402075 d (6817 ppm, SNR 19.81, 239 transits); 67.89799 d (71380 ppm, SNR 12.86, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.986275 d | 9576 | 2.3 | 24.04 | 177 | threshold (one transit deviates (epoch 24, 26.9σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.502, 94% of the transit's depth (SNR 22.7): a companion that bright is a star (eclipsing binary)) |
-| 0.740209 d | 6832 | 2.3 | 19.84 | 239 | threshold (single event: one transit carries 56% of the SNR²; one transit deviates (epoch 32, 27.4σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.669, 92% of the transit's depth (SNR 18.3): a companion that bright is a star (eclipsing binary)) |
-| 1.479416 d | 9520 | 2.32 | 19.57 | 118 | threshold (single event: one transit carries 60% of the SNR²; one transit deviates (epoch 16, 27.0σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.666, 96% of the transit's depth (SNR 18.9): a companion that bright is a star (eclipsing binary)) |
-| 97.50591 d | 83040 | 1.81 | 12.34 | 2 | alias (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 0, 21.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 23.3σ; odd/even depths differ by 23.3σ (23203 and 493453 ppm): an eclipsing binary at 195.0118 d?) |
-| 10.84899 d | 12450 | 2.27 | 9.582 | 17 | alias (single event: one transit carries 91% of the SNR²; one transit deviates (epoch 2, 26.6σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.955, 78% of the transit's depth (SNR 7.4): a companion that bright is a star (eclipsing binary)) |
+| 0.9862752 d | 9570 | 2.3 | 24.04 | 177 | threshold (one transit deviates (epoch 24, 26.9σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.502, 94% of the transit's depth (SNR 22.6): a companion that bright is a star (eclipsing binary)) |
+| 0.7402075 d | 6817 | 2.3 | 19.81 | 239 | threshold (single event: one transit carries 56% of the SNR²; one transit deviates (epoch 32, 27.4σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.669, 92% of the transit's depth (SNR 18.3): a companion that bright is a star (eclipsing binary)) |
+| 1.479413 d | 9512 | 2.33 | 19.58 | 118 | threshold (single event: one transit carries 60% of the SNR²; one transit deviates (epoch 16, 27.0σ; another planet's transit or a gap's edge?); secondary eclipse at phase 0.667, 96% of the transit's depth (SNR 18.9): a companion that bright is a star (eclipsing binary)) |
+| 67.89799 d | 71380 | 2.32 | 12.86 | 2 | candidate (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 0, 22.9σ; another planet's transit or a gap's edge?)) |
+| 97.50591 d | 83020 | 1.81 | 12.3 | 2 | alias (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 0, 21.7σ; another planet's transit or a gap's edge?); odd/even depths differ by 23.3σ; odd/even depths differ by 23.3σ (23161 and 493467 ppm): an eclipsing binary at 195.0118 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -57,4 +57,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 14.29897 d | 30.29 | 3.15 | 5.509 | 96 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -26,15 +26,14 @@ K2: too shallow to time transit by transit; all 31 transits folded at one period
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** EPIC 206215704 b subtracted; 3,037 points over 69.0592 d, white noise 924.4 ppm; periods 0.5 to 34.53 d; the periodogram's noise floor is SNR 3.71. Nothing is listed.
+**K2:** EPIC 206215704 b subtracted; 3,037 points over 69.0592 d, white noise 924.1 ppm; periods 0.5 to 34.53 d; the periodogram's noise floor is SNR 3.71. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.6231682 d | 1104 | 0.557 | 10.13 | 0 | threshold (0 transits with data) |
-| 1.246334 d | 1297 | 0.905 | 9.121 | 0 | alias (0 transits with data) |
+| 0.6231682 d | 1104 | 0.579 | 10.03 | 0 | undersampled (0 transits with data) |
+| 1.246334 d | 1298 | 0.905 | 9.12 | 0 | undersampled (0 transits with data) |
 | 2.908984 d | 1316 | 1.13 | 7.77 | 7 | threshold |
-| 8.098516 d | 2836 | 0.567 | 7.63 | 0 | threshold (0 transits with data) |
-| 2.491956 d | 1461 | 0.715 | 7.382 | 0 | alias (0 transits with data) |
+| 8.098516 d | 2836 | 0.567 | 7.628 | 0 | threshold (0 transits with data) |
+| 2.491956 d | 1462 | 0.715 | 7.381 | 0 | alias (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

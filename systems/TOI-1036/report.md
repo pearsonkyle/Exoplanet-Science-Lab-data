@@ -30,15 +30,14 @@ Period change (not significant): 38.4 ± 115 ms/yr (ΔBIC 3.322).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TOI-1036 b subtracted; 68,997 points over 2554.43 d, white noise 1276 ppm; periods 0.5 to 71.661 d; the periodogram's noise floor is SNR 6.5. Listed: 8.605717 d (345.1 ppm, SNR 8.902, 14 transits).
+**TESS:** TOI-1036 b subtracted; 69,006 points over 2554.43 d, white noise 1276 ppm; periods 0.5 to 71.661 d; the periodogram's noise floor is SNR 6.61. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 55.1766 d | 528.9 | 6.31 | 10.27 | 4 | alias |
-| 27.5883 d | 528.9 | 6.31 | 10.27 | 4 | alias |
-| 8.605717 d | 345.1 | 3.41 | 8.902 | 14 | candidate |
-| 68.97035 d | 627.8 | 6.27 | 8.867 | 2 | alias (single event: one transit carries 52% of the SNR²) |
-| 59.65003 d | 627.8 | 6.27 | 8.865 | 2 | alias (single event: one transit carries 52% of the SNR²) |
+| 55.1766 d | 528.7 | 6.31 | 10.28 | 4 | alias |
+| 27.5883 d | 528.7 | 6.31 | 10.28 | 4 | alias |
+| 8.605724 d | 342.7 | 3.41 | 8.989 | 14 | candidate |
+| 68.97035 d | 627.1 | 6.27 | 8.873 | 2 | alias (single event: one transit carries 52% of the SNR²) |
+| 59.65003 d | 627.1 | 6.27 | 8.871 | 2 | alias (single event: one transit carries 52% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

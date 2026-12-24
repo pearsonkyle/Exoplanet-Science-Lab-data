@@ -55,15 +55,15 @@ Period change (not significant): -19170 ± 26900 ms/yr (ΔBIC 2.469).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-155 b, Kepler-155 c subtracted; 142,007 points over 1168.55 d, white noise 10280 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.26. Listed: 77.12881 d (6870 ppm, SNR 8.637, 2 transits).
+**TESS:** Kepler-155 b, Kepler-155 c subtracted; 142,017 points over 1168.55 d, white noise 10280 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.26. Listed: 75.59063 d (13570 ppm, SNR 8.905, 3 transits); 77.12881 d (6874 ppm, SNR 8.634, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 75.59063 d | 13570 | 0.6 | 8.909 | 3 | alias (single event: one transit carries 65% of the SNR²) |
-| 53.99331 d | 13560 | 0.6 | 8.905 | 3 | residue (single event: one transit carries 65% of the SNR²) |
-| 77.12881 d | 6870 | 3.94 | 8.637 | 2 | candidate (single event: one transit carries 50% of the SNR²) |
-| 90.97784 d | 9274 | 1.55 | 7.322 | 2 | candidate (single event: one transit carries 61% of the SNR²) |
-| 78.58528 d | 8565 | 1.85 | 7.3 | 2 | alias (single event: one transit carries 63% of the SNR²) |
+| 75.59063 d | 13570 | 0.6 | 8.905 | 3 | candidate (single event: one transit carries 65% of the SNR²) |
+| 53.99331 d | 13570 | 0.6 | 8.901 | 3 | residue (single event: one transit carries 65% of the SNR²) |
+| 77.12881 d | 6874 | 3.94 | 8.634 | 2 | candidate (single event: one transit carries 50% of the SNR²) |
+| 90.97784 d | 9279 | 1.55 | 7.319 | 2 | candidate (single event: one transit carries 61% of the SNR²) |
+| 78.58528 d | 8570 | 1.85 | 7.294 | 2 | alias (single event: one transit carries 63% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -78,4 +78,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.7868342 d | 66.65 | 0.196 | 5.625 | 85 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

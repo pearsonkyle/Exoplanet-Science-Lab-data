@@ -40,15 +40,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-69 b subtracted; 3,137 points over 69.0797 d, white noise 413.8 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 5.55. Listed: 28.96674 d (2161 ppm, SNR 16.24, 3 transits).
+**K2:** K2-69 b subtracted; 3,137 points over 69.0797 d, white noise 413.7 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 5.54. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 28.96674 d | 2161 | 2.87 | 16.24 | 3 | candidate (single event: one transit carries 99% of the SNR²; one transit deviates (epoch 0, 11.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.1σ; odd/even depths differ by 7.0σ (510 and 2719 ppm): an eclipsing binary at 57.9335 d?) |
-| 0.694759 d | 98540 | 0.205 | 16.05 | 0 | alias (0 transits with data) |
-| 0.7968968 d | 203700 | 0.233 | 16.05 | 0 | alias (0 transits with data) |
-| 0.6334785 d | 70520000000 | 0.234 | 16.04 | 0 | alias (0 transits with data) |
-| 0.939942 d | 211800 | 0.246 | 16.04 | 0 | alias (0 transits with data) |
+| 0.7969567 d | 274.8 | 0.49 | 4.696 | 0 |  (0 transits with data) |
+| 0.510886 d | 125.9 | 0.88 | 3.886 | 0 |  (0 transits with data) |
+| 0.9397166 d | 189.4 | 0.746 | 3.737 | 0 |  (0 transits with data) |
+| 0.6130745 d | 191.6 | 0.49 | 3.714 | 0 |  (0 transits with data) |
+| 0.5926306 d | 143.3 | 0.687 | 3.71 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

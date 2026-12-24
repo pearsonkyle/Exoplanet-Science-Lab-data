@@ -54,15 +54,14 @@ Period change (not significant): -701.5 ± 1470 ms/yr (ΔBIC 2.242).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HR 858 b, HR 858 c, HR 858 d subtracted; 130,014 points over 2932.27 d, white noise 162.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.32. Nothing is listed.
+**TESS:** HR 858 b, HR 858 c, HR 858 d subtracted; 130,067 points over 2932.27 d, white noise 161.9 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.21. Listed: 96.39659 d (142.1 ppm, SNR 13.42, 3 transits); 79.06532 d (171.7 ppm, SNR 13.33, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 96.39485 d | 147.1 | 10.2 | 13.43 | 3 | alias (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 29, -4.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.3σ) |
-| 79.06465 d | 168.3 | 10.2 | 13.21 | 2 | alias (single event: one transit carries 70% of the SNR²) |
-| 56.959 d | 138.7 | 10.1 | 12.68 | 3 | alias (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 49, -5.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.5σ) |
-| 83.54341 d | 104.9 | 11 | 11.87 | 3 | alias (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 34, -5.9σ; another planet's transit or a gap's edge?)) |
-| 92.82467 d | 118.3 | 10.1 | 11.82 | 3 | alias (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 30, -6.5σ; another planet's transit or a gap's edge?)) |
+| 5.973883 d | 90.64 | 2.83 | 18.19 | 36 | residue (inconsistent depths: χ²/dof 14.1) |
+| 17.92135 d | 116.6 | 2.85 | 13.78 | 14 | residue (inconsistent depths: χ²/dof 13.9; secondary eclipse at phase 0.334, 67% of the transit's depth (SNR 8.3): a companion that bright is a star (eclipsing binary)) |
+| 11.94766 d | 94.61 | 2.9 | 13.45 | 18 | residue (inconsistent depths: χ²/dof 12.6; secondary eclipse at phase 0.500, 86% of the transit's depth (SNR 11.6): a companion that bright is a star (eclipsing binary)) |
+| 96.39659 d | 142.1 | 11 | 13.42 | 3 | candidate (single event: one transit carries 64% of the SNR²; one transit deviates (epoch 29, -3.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.0σ) |
+| 79.06532 d | 171.7 | 10.2 | 13.33 | 2 | candidate (single event: one transit carries 71% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

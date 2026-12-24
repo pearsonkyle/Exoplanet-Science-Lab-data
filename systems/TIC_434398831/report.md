@@ -48,15 +48,14 @@ Period change (not significant): 7171 ± 5530 ms/yr (ΔBIC -0.6041).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TIC 434398831 b, TIC 434398831 c subtracted; 34,434 points over 1817.26 d, white noise 1483 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 26.4. Nothing is listed.
+**TESS:** TIC 434398831 b, TIC 434398831 c subtracted; 34,433 points over 1817.26 d, white noise 1483 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 26.9. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 62.58827 d | 661300 | 0.28 | 326.1 | 0 | threshold (0 transits with data) |
-| 88.02128 d | 706100 | 0.309 | 253.5 | 0 | residue (0 transits with data) |
-| 98.47543 d | 696800 | 0.28 | 250.4 | 1 | residue (1 transit with data) |
-| 86.1658 d | 695700 | 0.28 | 250.2 | 1 | residue (1 transit with data) |
-| 78.24133 d | 625600 | 0.28 | 244.6 | 0 | residue (0 transits with data) |
+| 62.58827 d | 661300 | 0.28 | 332.4 | 0 | threshold (0 transits with data) |
+| 88.02128 d | 706100 | 0.309 | 258.3 | 0 | residue (0 transits with data) |
+| 98.47543 d | 696800 | 0.28 | 255.1 | 1 | residue (1 transit with data) |
+| 86.1658 d | 695700 | 0.28 | 255 | 1 | residue (1 transit with data) |
+| 78.24133 d | 625600 | 0.28 | 249.3 | 0 | residue (0 transits with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

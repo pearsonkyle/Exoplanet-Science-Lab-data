@@ -46,9 +46,8 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 |---|---|---|---|---|---|
 | 32.41855 d | 11550 | 1.88 | 11.31 | 2 | candidate (single event: one transit carries 72% of the SNR²) |
 | 33.60011 d | 7869 | 3.94 | 11.09 | 2 | candidate (single event: one transit carries 71% of the SNR²) |
-| 36.00988 d | 12130 | 4.29 | 10.72 | 1 |  (1 transit with data) |
+| 36.00988 d | 11810 | 4.36 | 10.76 | 1 |  (1 transit with data) |
 | 22.07704 d | 5708 | 3.43 | 9.789 | 3 | candidate (single event: one transit carries 77% of the SNR²; one transit deviates (epoch 2, 5.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 6.2σ; odd/even depths differ by 5.9σ (2897 and 9832 ppm): an eclipsing binary at 44.1541 d?) |
 | 7.565811 d | 5899 | 0.651 | 7.491 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

@@ -1,6 +1,6 @@
 # Kepler-1756
 
-Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,11 +8,17 @@ Built 2026-12-15 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | Kepler | kplr005542466 | 16 | 29 min, 59 s | 313,649 | 2455003 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no light curve. ZTF g: 6.508 d in 1 of 9 seasons (not reliable), rms beyond its errors 7.799 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 3.913 mmag (an upper bound).
+
 ## Kepler-1756 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Kepler | 410 | folded (SNR 14.5) | — | 0.01554 +0.00125 −0.00117 | 86.72 +1.65 −1.07 | 0.491 +0.136 −0.242 | 8.51 +0.47 −0.46 | 1.877 +0.160 −0.155 | 241 +40 −35 | ok, 80 windows |
+| Kepler | 410 | folded (SNR 14.5) | — | 0.01552 +0.00078 −0.00079 | 85.78 +0.90 −0.72 | 0.627 +0.074 −0.111 | 8.48 +0.54 −0.45 | 1.692 +0.112 −0.083 | 241 +25 −24 | ok, 410 windows |
 
 Kepler: too shallow to time transit by transit; all 447 transits folded at one period: T0 2455712.90125 ± 0.00145, P 2.3557483 ± 0.00000833 d, 218 ppm in the fold.
 
@@ -37,4 +43,12 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 4.746635 d | 211.6 | 2.12 | 11.2 | 203 | threshold |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

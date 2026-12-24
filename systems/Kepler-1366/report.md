@@ -30,15 +30,15 @@ Kepler: too shallow to time transit by transit; all 418 transits folded at one p
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1366 b subtracted; 104,371 points over 1142.48 d, white noise 60900 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 5.4. Listed: 56.15806 d (95950 ppm, SNR 9.125, 2 transits).
+**TESS:** Kepler-1366 b subtracted; 104,381 points over 1142.48 d, white noise 60950 ppm; periods 0.5 to 96.723 d; the periodogram's noise floor is SNR 5.32. Listed: 56.15806 d (95920 ppm, SNR 8.972, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 56.15806 d | 95950 | 0.76 | 9.125 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
-| 86.89334 d | 76890 | 0.97 | 7.871 | 2 | candidate (single event: one transit carries 76% of the SNR²) |
-| 79.64585 d | 78110 | 0.895 | 7.617 | 2 | alias (single event: one transit carries 79% of the SNR²) |
-| 73.07894 d | 67980 | 1.05 | 7.553 | 2 | candidate (single event: one transit carries 78% of the SNR²) |
-| 91.34827 d | 66990 | 1.15 | 7.511 | 2 | candidate (single event: one transit carries 78% of the SNR²) |
+| 56.15806 d | 95920 | 0.76 | 8.972 | 2 | candidate (single event: one transit carries 58% of the SNR²) |
+| 86.89334 d | 76940 | 0.97 | 7.74 | 2 | candidate (single event: one transit carries 76% of the SNR²) |
+| 79.64585 d | 78010 | 0.895 | 7.492 | 2 | alias (single event: one transit carries 79% of the SNR²) |
+| 91.34827 d | 66970 | 1.15 | 7.399 | 2 | candidate (single event: one transit carries 78% of the SNR²) |
+| 55.48088 d | 45680 | 1.36 | 6.568 | 3 | candidate (single event: one transit carries 60% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -53,4 +53,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 20.23538 d | 380.5 | 1.16 | 5.328 | 15 | candidate (one transit deviates (epoch 19, 4.3σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

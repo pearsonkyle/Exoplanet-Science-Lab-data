@@ -40,15 +40,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-393 b subtracted; 3,366 points over 645.067 d, white noise 157.9 ppm; periods 0.5 to 42.047 d; the periodogram's noise floor is SNR 6.95. Listed: 38.37351 d (1861 ppm, SNR 19.22, 2 transits).
+**K2:** K2-393 b subtracted; 3,365 points over 645.067 d, white noise 160.5 ppm; periods 0.5 to 42.047 d; the periodogram's noise floor is SNR 7.09. Listed: 38.37351 d (1861 ppm, SNR 19.45, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 19.55631 d | 1704 | 1.48 | 22.38 | 3 | residue (single event: one transit carries 68% of the SNR²; inconsistent depths: χ²/dof 68.6; odd/even depths differ by 10.6σ; odd/even depths differ by 10.6σ (114 and 2125 ppm): an eclipsing binary at 39.1126 d?) |
-| 35.35018 d | 2717 | 1.96 | 20.65 | 1 |  (1 transit with data) |
-| 36.45771 d | 2359 | 2.16 | 20.09 | 1 |  (1 transit with data) |
-| 21.55922 d | 4550 | 0.543 | 19.78 | 0 |  (0 transits with data) |
-| 33.40872 d | 3040 | 0.897 | 19.78 | 0 |  (0 transits with data) |
+| 19.55631 d | 1679 | 1.48 | 22.17 | 3 | residue (single event: one transit carries 67% of the SNR²; inconsistent depths: χ²/dof 64.5; odd/even depths differ by 10.4σ; odd/even depths differ by 10.4σ (114 and 2093 ppm): an eclipsing binary at 39.1126 d?) |
+| 37.7782 d | 2031 | 3.05 | 21.61 | 2 | residue (single event: one transit carries 72% of the SNR²; odd/even depths differ by 7.3σ (2314 and 1167 ppm): an eclipsing binary at 75.5564 d?) |
+| 39.08587 d | 2270 | 4.33 | 21.03 | 2 | residue (single event: one transit carries 67% of the SNR²; odd/even depths differ by 3.5σ (2390 and 1703 ppm): an eclipsing binary at 78.1717 d?) |
+| 35.35018 d | 2639 | 1.96 | 20.18 | 1 |  (1 transit with data) |
+| 36.45771 d | 2276 | 2.16 | 19.91 | 1 |  (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

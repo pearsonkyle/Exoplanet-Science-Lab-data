@@ -48,15 +48,15 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1994 b subtracted; 401,989 points over 1470.42 d, white noise 61.81 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.3. Listed: 7.57303 d (24.95 ppm, SNR 9.818, 139 transits).
+**Kepler:** Kepler-1994 b subtracted; 402,130 points over 1470.42 d, white noise 61.79 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.29. Listed: 7.57303 d (25.06 ppm, SNR 9.836, 139 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 7.57303 d | 24.95 | 2.76 | 9.818 | 139 | threshold |
-| 15.14579 d | 31.94 | 1.88 | 7.312 | 70 | alias |
-| 22.71874 d | 32.15 | 2.53 | 6.951 | 46 | alias |
-| 90.92016 d | 43.84 | 4.02 | 6.077 | 11 | candidate (one transit deviates (epoch 10, 3.9σ; another planet's transit or a gap's edge?)) |
-| 9.899128 d | 11.88 | 4.72 | 5.633 | 110 | candidate (one transit deviates (epoch 98, 4.9σ; another planet's transit or a gap's edge?)) |
+| 7.57303 d | 25.06 | 2.76 | 9.836 | 139 | threshold |
+| 15.14579 d | 31.98 | 1.88 | 7.333 | 70 | alias |
+| 22.71874 d | 32.24 | 2.53 | 6.962 | 46 | alias |
+| 36.25462 d | 40.6 | 2.3 | 6.644 | 28 | candidate (one transit deviates (epoch 27, 7.0σ; another planet's transit or a gap's edge?)) |
+| 72.51331 d | 43.65 | 2.7 | 5.923 | 17 | alias (single event: one transit carries 57% of the SNR²; one transit deviates (epoch 13, 6.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.9σ; odd/even depths differ by 3.9σ (74 and 17 ppm): an eclipsing binary at 145.0266 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
 

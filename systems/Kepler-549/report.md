@@ -74,15 +74,15 @@ Period change (not significant): 756.5 ± 6270 ms/yr (ΔBIC 3.848).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-549 b, Kepler-549 c, Kepler-549 d subtracted; 66,255 points over 219.425 d, white noise 15780 ppm; periods 0.5 to 62.718 d; the periodogram's noise floor is SNR 4.3. Nothing is listed.
+**TESS:** Kepler-549 b, Kepler-549 c, Kepler-549 d subtracted; 66,265 points over 219.425 d, white noise 15780 ppm; periods 0.5 to 62.718 d; the periodogram's noise floor is SNR 4.3. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 15.43491 d | 9981 | 1.08 | 6.947 | 5 | candidate (single event: one transit carries 60% of the SNR²) |
-| 39.65345 d | 23570 | 0.745 | 6.213 | 1 |  (1 transit with data) |
-| 38.57779 d | 9924 | 1.35 | 5.942 | 3 | unstable (single event: one transit carries 77% of the SNR²; odd/even depths differ by 3.1σ; odd/even depths differ by 3.5σ (20239 and 6537 ppm): an eclipsing binary at 77.1556 d?) |
-| 17.11727 d | 6340 | 1.32 | 5.876 | 7 | alias (single event: one transit carries 65% of the SNR²) |
-| 21.76605 d | 7577 | 1.61 | 5.756 | 4 | unstable (single event: one transit carries 71% of the SNR²) |
+| 39.65345 d | 23570 | 0.745 | 6.214 | 1 |  (1 transit with data) |
+| 38.57779 d | 9925 | 1.35 | 5.943 | 3 | unstable (single event: one transit carries 77% of the SNR²; odd/even depths differ by 3.1σ; odd/even depths differ by 3.5σ (20240 and 6537 ppm): an eclipsing binary at 77.1556 d?) |
+| 16.46195 d | 9309 | 0.712 | 5.882 | 6 | alias (single event: one transit carries 68% of the SNR²) |
+| 17.11727 d | 6341 | 1.32 | 5.877 | 7 | alias (single event: one transit carries 65% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -97,4 +97,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 5.723004 d | 53.86 | 4.37 | 5.767 | 218 | alias (one transit deviates (epoch 81, 4.1σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

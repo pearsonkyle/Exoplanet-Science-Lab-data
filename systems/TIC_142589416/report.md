@@ -26,15 +26,14 @@ TESS: too shallow to time transit by transit; all 136 transits folded at one per
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TIC 142589416 b subtracted; 41,450 points over 1684.06 d, white noise 2332 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.28. Listed: 79.07015 d (4136 ppm, SNR 8.281, 2 transits).
+**TESS:** TIC 142589416 b subtracted; 41,450 points over 1684.06 d, white noise 2333 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.36. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 4.804941 d | 1210 | 1.5 | 9.324 | 46 | candidate |
-| 79.07015 d | 4136 | 2.66 | 8.281 | 2 | candidate (single event: one transit carries 73% of the SNR²) |
-| 83.04679 d | 3152 | 3.41 | 8.24 | 2 | candidate (single event: one transit carries 77% of the SNR²) |
-| 67.94853 d | 2727 | 2.89 | 7.627 | 3 | candidate (single event: one transit carries 74% of the SNR²; one transit deviates (epoch 24, 2.9σ; another planet's transit or a gap's edge?)) |
-| 87.80123 d | 3014 | 3.4 | 7.618 | 2 | candidate (single event: one transit carries 85% of the SNR²) |
+| 4.804941 d | 1209 | 1.5 | 9.306 | 46 | candidate |
+| 79.07015 d | 4137 | 2.66 | 8.23 | 2 | candidate (single event: one transit carries 73% of the SNR²) |
+| 83.04679 d | 3152 | 3.41 | 8.228 | 2 | candidate (single event: one transit carries 77% of the SNR²) |
+| 87.80123 d | 3015 | 3.4 | 7.605 | 2 | candidate (single event: one transit carries 85% of the SNR²) |
+| 67.94853 d | 2721 | 2.89 | 7.589 | 3 | candidate (single event: one transit carries 74% of the SNR²; one transit deviates (epoch 24, 2.9σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

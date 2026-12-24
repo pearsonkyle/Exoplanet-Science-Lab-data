@@ -70,15 +70,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** EPIC 206024342 b, EPIC 206024342 c, EPIC 206024342 d subtracted; 2,771 points over 69.0795 d, white noise 245.2 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 16. Nothing is listed.
+**K2:** EPIC 206024342 b, EPIC 206024342 c, EPIC 206024342 d subtracted; 2,771 points over 69.0795 d, white noise 245.4 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 16. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 32.99758 d | 15420 | 4.06 | 74.61 | 1 | threshold (1 transit with data) |
-| 34.45736 d | 15210 | 4.24 | 74.6 | 1 | alias (1 transit with data) |
-| 32.23108 d | 15370 | 3.84 | 72.34 | 1 | alias (1 transit with data; odd/even depths differ by 40.0σ (15510 and -82 ppm): an eclipsing binary at 64.4622 d?) |
-| 28.21533 d | 15560 | 3.67 | 70.53 | 1 | alias (1 transit with data) |
-| 24.19348 d | 15380 | 3.47 | 67.44 | 2 | alias (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 2, -13.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 13.7σ; odd/even depths differ by 18.5σ (15750 and 5124 ppm): an eclipsing binary at 48.3870 d?; odd/even transits offset by -38.1 min (4.4σ): an eccentric eclipsing binary at 48.3870 d?) |
+| 32.99758 d | 15410 | 4.06 | 74.57 | 1 | threshold (1 transit with data) |
+| 34.45736 d | 15210 | 4.24 | 74.57 | 1 | alias (1 transit with data) |
+| 32.23108 d | 15370 | 3.84 | 72.31 | 1 | alias (1 transit with data; odd/even depths differ by 40.0σ (15510 and -82 ppm): an eclipsing binary at 64.4622 d?) |
+| 28.21533 d | 15560 | 3.67 | 70.5 | 1 | alias (1 transit with data) |
+| 24.19348 d | 15380 | 3.47 | 67.42 | 2 | alias (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 2, -13.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 13.7σ; odd/even depths differ by 18.5σ (15750 and 5122 ppm): an eclipsing binary at 48.3870 d?; odd/even transits offset by -38.1 min (4.4σ): an eccentric eclipsing binary at 48.3870 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

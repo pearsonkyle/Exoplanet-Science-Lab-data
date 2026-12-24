@@ -41,27 +41,26 @@ TESS: too shallow to time transit by transit, and not recovered in the fold eith
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HD 224018 b, HD 224018 c, HD 224018 d subtracted; 35,501 points over 1380.68 d, white noise 657.1 ppm; periods 0.5 to 40.669 d; the periodogram's noise floor is SNR 5.19. Nothing is listed.
+**TESS:** HD 224018 b, HD 224018 c, HD 224018 d subtracted; 35,506 points over 1380.68 d, white noise 657 ppm; periods 0.5 to 40.669 d; the periodogram's noise floor is SNR 5.13. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 38.46481 d | 820.1 | 1.42 | 8.851 | 2 | unstable (single event: one transit carries 56% of the SNR²) |
-| 29.91707 d | 820.1 | 1.42 | 8.847 | 2 | alias (single event: one transit carries 56% of the SNR²) |
-| 25.40129 d | 820 | 1.42 | 8.845 | 2 | alias (single event: one transit carries 56% of the SNR²) |
-| 37.39634 d | 819.8 | 1.42 | 8.834 | 2 | residue (single event: one transit carries 57% of the SNR²) |
-| 32.05401 d | 819.8 | 1.42 | 8.834 | 2 | alias (single event: one transit carries 57% of the SNR²) |
+| 38.46481 d | 820.3 | 1.42 | 8.772 | 2 | unstable (single event: one transit carries 56% of the SNR²) |
+| 29.91707 d | 820.2 | 1.42 | 8.768 | 2 | alias (single event: one transit carries 56% of the SNR²) |
+| 25.40129 d | 820.2 | 1.42 | 8.766 | 2 | alias (single event: one transit carries 56% of the SNR²) |
+| 37.39634 d | 819.9 | 1.42 | 8.754 | 2 | residue (single event: one transit carries 56% of the SNR²) |
+| 32.05401 d | 819.9 | 1.42 | 8.754 | 2 | alias (single event: one transit carries 56% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** HD 224018 b, HD 224018 c, HD 224018 d subtracted; 3,130 points over 78.8054 d, white noise 47.26 ppm; periods 0.5 to 39.403 d; the periodogram's noise floor is SNR 8.51. Listed: 19.9708 d (616.1 ppm, SNR 35.16, 3 transits); 7.997181 d (252.2 ppm, SNR 23.7, 8 transits); 5.710872 d (151 ppm, SNR 18.2, 13 transits).
+**K2:** HD 224018 b, HD 224018 c, HD 224018 d subtracted; 3,130 points over 78.8054 d, white noise 47.13 ppm; periods 0.5 to 39.403 d; the periodogram's noise floor is SNR 8.54. Listed: 19.9708 d (616.4 ppm, SNR 35.32, 3 transits); 7.997181 d (252.2 ppm, SNR 23.8, 8 transits); 5.710872 d (150.7 ppm, SNR 18.24, 13 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 36.5606 d | 955.2 | 4.82 | 41.27 | 1 | residue (1 transit with data) |
-| 35.91678 d | 1001 | 4.96 | 40.36 | 1 | residue (1 transit with data) |
-| 19.9708 d | 616.1 | 3.34 | 35.16 | 3 | threshold (single event: one transit carries 81% of the SNR²; inconsistent depths: χ²/dof 302.7; odd/even depths differ by 22.1σ; odd/even depths differ by 22.2σ (25 and 874 ppm): an eclipsing binary at 39.9416 d?) |
-| 25.59659 d | 811.7 | 3.32 | 34.09 | 1 | threshold (1 transit with data) |
-| 20.70812 d | 605.1 | 4.87 | 33.67 | 3 | alias (single event: one transit carries 99% of the SNR²; inconsistent depths: χ²/dof 279.2; odd/even depths differ by 23.4σ; odd/even depths differ by 23.5σ (88 and 950 ppm): an eclipsing binary at 41.4162 d?) |
+| 36.5606 d | 954.8 | 4.82 | 41.39 | 1 | residue (1 transit with data) |
+| 35.91678 d | 1001 | 4.96 | 40.57 | 1 | residue (1 transit with data) |
+| 19.9708 d | 616.4 | 3.34 | 35.32 | 3 | threshold (single event: one transit carries 81% of the SNR²; inconsistent depths: χ²/dof 304.8; odd/even depths differ by 22.2σ; odd/even depths differ by 22.3σ (24 and 874 ppm): an eclipsing binary at 39.9416 d?) |
+| 25.59659 d | 811.8 | 3.32 | 34.23 | 1 | threshold (1 transit with data) |
+| 20.70812 d | 608.2 | 4.82 | 33.76 | 3 | alias (single event: one transit carries 99% of the SNR²; inconsistent depths: χ²/dof 280.2; odd/even depths differ by 23.4σ; odd/even depths differ by 23.6σ (88 and 960 ppm): an eclipsing binary at 41.4162 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

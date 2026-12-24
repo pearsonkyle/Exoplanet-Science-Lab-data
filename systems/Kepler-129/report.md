@@ -1,6 +1,6 @@
 # Kepler-129
 
-Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-18 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 164999822 | 12 | 30 min, 2 min | 169,280 | 2458683 to 2460559 |
 | Kepler | kplr010586004 | 19 | 29 min, 59 s | 332,842 | 2454954 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 12 sectors; 5-95 % range 1.911 ppt. ZTF: none (south of its sky, or too bright).
 
 ## Kepler-129 b
 
@@ -71,15 +77,35 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-129 b, Kepler-129 c subtracted; 331,658 points over 1470.43 d, white noise 68.86 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.27. Listed: 52.79828 d (84.63 ppm, SNR 8.609, 17 transits).
+**Kepler:** Kepler-129 b, Kepler-129 c subtracted; 331,755 points over 1470.43 d, white noise 68.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.25. Listed: 52.79839 d (82.82 ppm, SNR 8.383, 17 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 52.79828 d | 84.63 | 2.28 | 8.609 | 17 | threshold (single event: one transit carries 87% of the SNR²; inconsistent depths: χ²/dof 25.7; odd/even depths differ by 4.4σ; odd/even depths differ by 4.3σ (128 and 43 ppm): an eclipsing binary at 105.5966 d?) |
-| 78.99819 d | 89.05 | 2.59 | 8.288 | 12 | residue (single event: one transit carries 92% of the SNR²; one transit deviates (epoch 18, 14.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.3σ; odd/even depths differ by 4.7σ (41 and 143 ppm): an eclipsing binary at 157.9964 d?) |
-| 24.74662 d | 53.96 | 1.91 | 7.838 | 39 | alias (single event: one transit carries 81% of the SNR²; one transit deviates (epoch 59, 14.7σ; another planet's transit or a gap's edge?)) |
-| 17.75614 d | 50.57 | 1.55 | 7.758 | 51 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 82, 19.8σ; another planet's transit or a gap's edge?)) |
-| 27.95989 d | 51.14 | 2.29 | 7.723 | 36 | threshold (single event: one transit carries 85% of the SNR²; one transit deviates (epoch 52, 16.5σ; another planet's transit or a gap's edge?)) |
+| 86.95373 d | 230 | 0.833 | 10.87 | 3 | alias (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 16, 19.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 9.2σ; odd/even depths differ by 4.9σ (112 and 319 ppm): an eclipsing binary at 173.9075 d?) |
+| 94.0449 d | 175.9 | 0.855 | 9.643 | 3 | alias (single event: one transit carries 98% of the SNR²; one transit deviates (epoch 15, 19.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.4σ; odd/even depths differ by 4.7σ (266 and 87 ppm): an eclipsing binary at 188.0898 d?) |
+| 52.79839 d | 82.82 | 2.28 | 8.383 | 17 | threshold (single event: one transit carries 89% of the SNR²; inconsistent depths: χ²/dof 31.8; odd/even depths differ by 4.2σ; odd/even depths differ by 4.2σ (125 and 43 ppm): an eclipsing binary at 105.5968 d?) |
+| 78.99813 d | 87.08 | 2.59 | 8.068 | 12 | residue (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 18, 14.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.1σ; odd/even depths differ by 4.6σ (41 and 140 ppm): an eclipsing binary at 157.9963 d?) |
+| 27.95993 d | 54.54 | 1.93 | 7.592 | 36 | threshold (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 52, 17.9σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-129 b, Kepler-129 c subtracted; 500,300 points over 5605.67 d, white noise 274.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.89. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 86.95245 d | 195.2 | 0.846 | 9.904 | 6 | alias (single event: one transit carries 96% of the SNR²; one transit deviates (epoch 16, 17.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 8.9σ; odd/even depths differ by 4.5σ (99 and 275 ppm): an eclipsing binary at 173.9049 d?) |
+| 61.9887 d | 137.5 | 1.19 | 9.065 | 12 | alias (single event: one transit carries 97% of the SNR²; one transit deviates (epoch 23, 22.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.5σ; odd/even depths differ by 3.9σ (187 and 67 ppm): an eclipsing binary at 123.9774 d?) |
+| 52.79861 d | 87.41 | 2.09 | 8.703 | 23 | alias (single event: one transit carries 89% of the SNR²; one transit deviates (epoch 27, 22.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.1σ; odd/even depths differ by 4.1σ (128 and 46 ppm): an eclipsing binary at 105.5972 d?) |
+| 87.95709 d | 112 | 2.69 | 8.373 | 11 | unstable (single event: one transit carries 94% of the SNR²; one transit deviates (epoch 16, 15.5σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.2σ; odd/even depths differ by 4.7σ (55 and 182 ppm): an eclipsing binary at 175.9142 d?) |
+| 50.34209 d | 45.44 | 3.8 | 6.767 | 25 | candidate (single event: one transit carries 69% of the SNR²; one transit deviates (epoch 29, 9.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.7σ (68 and 17 ppm): an eclipsing binary at 100.6842 d?) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

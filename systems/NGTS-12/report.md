@@ -30,15 +30,14 @@ Period change (not significant): 439.3 ± 424 ms/yr (ΔBIC 2.019).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** NGTS-12 b subtracted; 74,584 points over 2553.44 d, white noise 2458 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.39. Listed: 96.91288 d (2657 ppm, SNR 9.775, 2 transits).
+**TESS:** NGTS-12 b subtracted; 74,584 points over 2553.44 d, white noise 2458 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.39. Listed: 96.91288 d (2657 ppm, SNR 9.774, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 96.91288 d | 2657 | 2.89 | 9.775 | 2 | candidate (single event: one transit carries 71% of the SNR²) |
-| 74.10985 d | 2657 | 2.89 | 9.775 | 2 | alias (single event: one transit carries 71% of the SNR²) |
-| 48.45644 d | 2657 | 2.89 | 9.775 | 2 | alias (single event: one transit carries 71% of the SNR²) |
-| 46.66175 d | 2657 | 2.89 | 9.775 | 2 | alias (single event: one transit carries 71% of the SNR²) |
-| 93.32397 d | 2592 | 2.63 | 9.775 | 2 | alias (single event: one transit carries 71% of the SNR²) |
+| 96.91288 d | 2657 | 2.89 | 9.774 | 2 | candidate (single event: one transit carries 71% of the SNR²) |
+| 74.10985 d | 2657 | 2.89 | 9.774 | 2 | alias (single event: one transit carries 71% of the SNR²) |
+| 48.45644 d | 2657 | 2.89 | 9.774 | 2 | alias (single event: one transit carries 71% of the SNR²) |
+| 46.66175 d | 2657 | 2.89 | 9.774 | 2 | alias (single event: one transit carries 71% of the SNR²) |
+| 93.32397 d | 2592 | 2.63 | 9.774 | 2 | alias (single event: one transit carries 71% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

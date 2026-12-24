@@ -1,6 +1,6 @@
 # HAT-P-59
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,11 +8,17 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 229400092 | 39 | 30 min, 2 min, 10 min | 482,557 | 2458683 to 2460663 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 38 sectors; 5-95 % range 1.85 ppt. ZTF: none (south of its sky, or too bright).
+
 ## HAT-P-59 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 208 | 205 | 1.26 | 0.10369 +0.00048 −0.00048 | 85.30 +0.07 −0.06 | 0.815 +0.005 −0.006 | 9.95 +0.08 −0.07 | 2.379 +0.010 −0.011 | 10751 +99 −99 | ok, 103 windows |
+| TESS | 208 | 205 | 1.26 | 0.10344 +0.00047 −0.00047 | 85.44 +0.11 −0.11 | 0.805 +0.008 −0.009 | 10.12 +0.13 −0.13 | 2.373 +0.011 −0.012 | 10699 +97 −97 | ok, 103 windows |
 
 TESS fit: 103 of 205 windows fitted (one in 2), to keep the fit under 60000 points.
 
@@ -23,6 +29,8 @@ No period stands out in the O − C.
 Period change (not significant): 77.27 ± 50.2 ms/yr (ΔBIC 2.951).
 
 ![O − C of HAT-P-59 b](figures/HAT-P-59_b_oc.svg)
+
+**Transits and velocities in one fit** (40 velocities: Gaia RVS, 40): the sets are too coarse for this planet: K < 1030 m/s, mass < 8.239 M Jup (95%), e held. The catalogue: K 192.6 m/s, 1.54 M Jup, e 0.03.
 
 ![HAT-P-59 b folded, TESS](figures/HAT-P-59_b_tess_fold.svg)
 
@@ -41,4 +49,12 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 66.04095 d | 495.3 | 4.77 | 9.548 | 13 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 11, 57.3σ; another planet's transit or a gap's edge?); odd/even depths differ by 7.4σ; odd/even depths differ by 7.1σ (876 and 123 ppm): an eclipsing binary at 132.0819 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

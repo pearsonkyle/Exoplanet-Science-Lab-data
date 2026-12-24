@@ -47,15 +47,15 @@ Kepler: too shallow to time transit by transit; all 44 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-274 b, Kepler-274 c subtracted; 18,311 points over 26.6622 d, white noise 31740 ppm; periods 0.5 to 13.331 d; the periodogram's noise floor is SNR 3.34. Listed: 3.978875 d (19200 ppm, SNR 9.954, 6 transits).
+**TESS:** Kepler-274 b, Kepler-274 c subtracted; 18,318 points over 26.665 d, white noise 31750 ppm; periods 0.5 to 13.333 d; the periodogram's noise floor is SNR 3.43. Listed: 3.978819 d (19240 ppm, SNR 10.43, 6 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 3.978875 d | 19200 | 3.29 | 9.954 | 6 | candidate |
-| 7.963938 d | 22520 | 3 | 8.436 | 3 | alias |
-| 1.988589 d | 9515 | 3.49 | 7.728 | 13 | alias (inconsistent depths: χ²/dof 3.5; odd/even depths differ by 5.8σ; odd/even depths differ by 5.5σ (18509 and 4753 ppm): an eclipsing binary at 3.9772 d?) |
-| 6.549842 d | 20430 | 2.59 | 7.222 | 4 | candidate (single event: one transit carries 67% of the SNR²) |
-| 1.321628 d | 6466 | 3.81 | 6.602 | 20 | alias (inconsistent depths: χ²/dof 3.2) |
+| 3.978819 d | 19240 | 3.29 | 10.43 | 6 | candidate (odd/even transits offset by -47.4 min (3.1σ): an eccentric eclipsing binary at 7.9576 d?) |
+| 7.964042 d | 23930 | 2.74 | 8.824 | 3 | alias |
+| 1.988992 d | 9514 | 3.49 | 8.144 | 13 | alias (inconsistent depths: χ²/dof 3.9; odd/even depths differ by 6.0σ; odd/even depths differ by 5.8σ (18561 and 4832 ppm): an eclipsing binary at 3.9780 d?) |
+| 6.550812 d | 20710 | 2.59 | 7.473 | 4 | candidate (single event: one transit carries 67% of the SNR²) |
+| 1.321372 d | 6609 | 3.58 | 6.911 | 20 | alias (inconsistent depths: χ²/dof 3.6) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -70,4 +70,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 11.94649 d | 347.4 | 2.01 | 15.59 | 115 | alias (inconsistent depths: χ²/dof 4.7; odd/even transits offset by 50.5 min (9.4σ): an eccentric eclipsing binary at 23.8930 d?; secondary eclipse at phase 0.333, 95% of the transit's depth (SNR 14.5): a companion that bright is a star (eclipsing binary)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

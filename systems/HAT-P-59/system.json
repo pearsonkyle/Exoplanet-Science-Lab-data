@@ -1,9 +1,32 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.1",
- "built": "2026-12-11",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "HAT-P-59",
  "tic": 229400092,
+ "star": {
+  "status": "ok",
+  "teff": {
+   "value": 5793,
+   "lo": 5675,
+   "hi": 5889
+  },
+  "rstar": {
+   "value": 1.098,
+   "lo": 1.085,
+   "hi": 1.111
+  },
+  "lum": {
+   "value": 1.207,
+   "lo": 1.134,
+   "hi": 1.273
+  },
+  "scatter_mag": 0.0038,
+  "notes": [
+   "Distance 264 pc: some dust is likely; extinction up to 0.25 mag is allowed (about 1 mag per kpc beyond 70 pc; a dust map would do better)."
+  ],
+  "file": "stars/229400092.json"
+ },
  "data": [
   {
    "mission": "TESS",
@@ -283,50 +306,50 @@
       "converged": true,
       "windows": 103,
       "rprs": {
-       "value": 0.1036867,
-       "lo": 0.1032059,
-       "hi": 0.1041624
+       "value": 0.1034376,
+       "lo": 0.1029679,
+       "hi": 0.1039048
       },
       "inc": {
-       "value": 85.3031,
-       "lo": 85.2412,
-       "hi": 85.3704
+       "value": 85.4396,
+       "lo": 85.3304,
+       "hi": 85.5484
       },
       "b": {
-       "value": 0.81464,
-       "lo": 0.80877,
-       "hi": 0.81974
+       "value": 0.80452,
+       "lo": 0.79558,
+       "hi": 0.81295
       },
       "ars": {
-       "value": 9.95078,
-       "lo": 9.87589,
-       "hi": 10.0286
+       "value": 10.1176,
+       "lo": 9.98308,
+       "hi": 10.2488
       },
       "t14_h": {
-       "value": 2.37883,
-       "lo": 2.36775,
-       "hi": 2.38896
+       "value": 2.37259,
+       "lo": 2.36039,
+       "hi": 2.38315
       },
       "depth_ppm": {
-       "value": 10750.9,
-       "lo": 10651.5,
-       "hi": 10849.8
+       "value": 10699.3,
+       "lo": 10602.4,
+       "hi": 10796.2
       },
       "per": {
-       "value": 4.1419792346,
-       "lo": 4.1419786194,
-       "hi": 4.141979865
+       "value": 4.1419792273,
+       "lo": 4.141978595,
+       "hi": 4.1419797932
       },
       "t0": {
-       "value": 2459674.74545,
-       "lo": 2459674.74535,
+       "value": 2459674.74544,
+       "lo": 2459674.74534,
        "hi": 2459674.74554
       },
       "warnings": [
        "103 of 205 windows fitted (one in 2), to keep the fit under 60000 points."
       ]
      },
-     "fold_rms_ppm": 101.4
+     "fold_rms_ppm": 102.8
     }
    ],
    "timing": {
@@ -354,6 +377,86 @@
      "d_bic": 2.951
     },
     "ambiguous": 0
+   },
+   "baseline": {
+    "n": 205,
+    "span_years": 5.409,
+    "groups": {
+     "TESS": 205
+    },
+    "n_clipped": 0,
+    "flags": [],
+    "notes": [],
+    "per": 4.141979385970006,
+    "per_err": 4.35e-7,
+    "t0": 2459836.2825840656,
+    "t0_err": 0.0000638,
+    "quadratic": {
+     "dPdt_ms_yr": 77.27,
+     "err_ms_yr": 50.2,
+     "d_bic": 2.951,
+     "sigma_min": 0
+    },
+    "q_star": null,
+    "q_star_lower95": 3490
+   },
+   "joint": {
+    "status": "ok",
+    "limit_only": true,
+    "converged": true,
+    "velocities": 40,
+    "sets": [
+     {
+      "name": "Gaia RVS",
+      "n": 40,
+      "rms": 1350,
+      "jitter": 292
+     }
+    ],
+    "sets_left": [],
+    "detected": false,
+    "ecc_free": false,
+    "k_ms": {
+     "value": 484.5,
+     "lo": 177,
+     "hi": 792.1,
+     "upper95": 1030
+    },
+    "mplanet": {
+     "value": 3.879,
+     "lo": 1.396,
+     "hi": 6.362,
+     "upper95": 8.239
+    },
+    "mplanet_earth": {
+     "value": 1233,
+     "lo": 443.7,
+     "hi": 2022,
+     "upper95": 2618
+    },
+    "ecc": null,
+    "omega": null,
+    "rprs": {
+     "value": 0.10318,
+     "lo": 0.1023,
+     "hi": 0.10416
+    },
+    "inc": {
+     "value": 85.14,
+     "lo": 84.95,
+     "hi": 85.33
+    },
+    "others": [],
+    "catalogue": {
+     "k_ms": 192.6,
+     "mass_mjup": 1.54,
+     "ecc": 0.03,
+     "omega": null
+    },
+    "warnings": [
+     "15 of 205 windows fitted (one in 14), to keep the fit under 5000 points.",
+     "The velocity amplitude is not measured (1.6σ): the mass is an upper limit, 8.24 M Jup at 95%."
+    ]
    }
   }
  ],

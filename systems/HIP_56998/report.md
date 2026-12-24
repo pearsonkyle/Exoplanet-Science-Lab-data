@@ -36,15 +36,14 @@ TESS: too shallow to time transit by transit; all 23 transits folded at one peri
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HD 101581 b, HD 101581 c, TOI-6276.03 subtracted; 86,533 points over 1084.97 d, white noise 243.2 ppm; periods 0.5 to 87.521 d; the periodogram's noise floor is SNR 5.65. Listed: 3.061938 d (68.79 ppm, SNR 9.508, 39 transits).
+**TESS:** HD 101581 b, HD 101581 c, TOI-6276.03 subtracted; 86,540 points over 1084.97 d, white noise 243.1 ppm; periods 0.5 to 87.521 d; the periodogram's noise floor is SNR 5.84. Listed: 3.061938 d (71.81 ppm, SNR 9.427, 39 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 53.09409 d | 313 | 2.5 | 10.38 | 2 | alias (single event: one transit carries 83% of the SNR²) |
-| 67.25252 d | 312.8 | 2.5 | 10.38 | 2 | alias (single event: one transit carries 83% of the SNR²) |
-| 77.59906 d | 312.7 | 2.5 | 10.38 | 2 | untested (single event: one transit carries 83% of the SNR²) |
-| 84.06565 d | 312.3 | 2.5 | 10.36 | 2 | untested (single event: one transit carries 83% of the SNR²) |
-| 63.04924 d | 312.3 | 2.5 | 10.36 | 2 | alias (single event: one transit carries 83% of the SNR²) |
+| 34.02628 d | 217.6 | 2.94 | 10.76 | 3 | alias (single event: one transit carries 67% of the SNR²; one transit deviates (epoch 0, 3.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.5σ; odd/even depths differ by 4.5σ (160 and 361 ppm): an eclipsing binary at 68.0526 d?) |
+| 71.45615 d | 277.1 | 2.71 | 10.4 | 2 | candidate (single event: one transit carries 76% of the SNR²) |
+| 51.04011 d | 277.1 | 2.71 | 10.4 | 2 | alias (single event: one transit carries 76% of the SNR²) |
+| 77.59906 d | 311 | 2.5 | 9.891 | 2 | alias (single event: one transit carries 83% of the SNR²) |
+| 84.06565 d | 310.5 | 2.5 | 9.876 | 2 | alias (single event: one transit carries 84% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

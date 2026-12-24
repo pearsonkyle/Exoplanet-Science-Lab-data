@@ -63,15 +63,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-275 b, K2-275 c subtracted; 75,055 points over 1162.44 d, white noise 234.4 ppm; periods 0.5 to 84.653 d; the periodogram's noise floor is SNR 9.75. Listed: 79.06599 d (7954 ppm, SNR 41.68, 2 transits).
+**K2:** K2-275 b, K2-275 c subtracted; 75,054 points over 1162.44 d, white noise 234.6 ppm; periods 0.5 to 84.653 d; the periodogram's noise floor is SNR 9.79. Listed: 79.06599 d (7956 ppm, SNR 41.54, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 61.60438 d | 10490 | 0.97 | 46.27 | 1 | alias (1 transit with data) |
-| 77.26148 d | 9423 | 1.35 | 43.03 | 1 | alias (1 transit with data) |
-| 83.20467 d | 9515 | 1.35 | 42.93 | 1 | untested (1 transit with data) |
-| 52.80451 d | 8752 | 1.24 | 42.91 | 1 | alias (1 transit with data; odd/even depths differ by 16.8σ (10033 and 3276 ppm): an eclipsing binary at 105.6090 d?; odd/even transits offset by 36.3 min (18.9σ): an eccentric eclipsing binary at 105.6090 d?) |
-| 79.06599 d | 7954 | 1.35 | 41.68 | 2 | threshold (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 0, -12.1σ; another planet's transit or a gap's edge?)) |
+| 61.60438 d | 10500 | 0.97 | 46.36 | 1 | alias (1 transit with data) |
+| 77.26148 d | 9424 | 1.35 | 42.9 | 1 | alias (1 transit with data) |
+| 52.80451 d | 8756 | 1.24 | 42.84 | 1 | alias (1 transit with data; odd/even depths differ by 16.8σ (10034 and 3278 ppm): an eclipsing binary at 105.6090 d?; odd/even transits offset by 36.4 min (18.9σ): an eccentric eclipsing binary at 105.6090 d?) |
+| 83.20467 d | 9515 | 1.35 | 42.8 | 1 | untested (1 transit with data) |
+| 79.06599 d | 7956 | 1.35 | 41.54 | 2 | threshold (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 0, -12.1σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

@@ -65,15 +65,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1371 b, Kepler-1371 c subtracted; 92,280 points over 1450.04 d, white noise 168.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.33. Listed: 2.905132 d (42.88 ppm, SNR 10.12, 431 transits); 5.431078 d (57.48 ppm, SNR 9.711, 230 transits).
+**Kepler:** Kepler-1371 b, Kepler-1371 c subtracted; 92,281 points over 1450.04 d, white noise 168.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 3.31. Listed: 2.905132 d (42.51 ppm, SNR 10.02, 431 transits); 5.431078 d (56.72 ppm, SNR 9.573, 230 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 2.905132 d | 42.88 | 2.45 | 10.12 | 431 | threshold (inconsistent depths: χ²/dof 1.4) |
-| 5.431078 d | 57.48 | 2.36 | 9.711 | 230 | threshold |
-| 4.288864 d | 46.22 | 2.37 | 8.77 | 291 | threshold |
-| 10.86178 d | 76.51 | 1.9 | 8.138 | 116 | alias |
-| 5.810237 d | 51.15 | 2.23 | 8.028 | 213 | alias (inconsistent depths: χ²/dof 1.5) |
+| 2.905132 d | 42.51 | 2.45 | 10.02 | 431 | threshold (inconsistent depths: χ²/dof 1.4) |
+| 5.431078 d | 56.72 | 2.36 | 9.573 | 230 | threshold |
+| 4.288861 d | 45.11 | 2.37 | 8.549 | 291 | threshold |
+| 10.86179 d | 75.77 | 1.9 | 8.048 | 116 | alias |
+| 35.32352 d | 76.06 | 5.63 | 8.005 | 36 | threshold (inconsistent depths: χ²/dof 5.2) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

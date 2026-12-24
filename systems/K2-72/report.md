@@ -79,15 +79,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-72 b, K2-72 c, K2-72 d, K2-72 e subtracted; 2,906 points over 69.0796 d, white noise 291.6 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 4.53. Nothing is listed.
+**K2:** K2-72 b, K2-72 c, K2-72 d, K2-72 e subtracted; 2,906 points over 69.0796 d, white noise 292.8 ppm; periods 0.5 to 34.54 d; the periodogram's noise floor is SNR 4.5. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 23.17999 d | 2346 | 3.39 | 14.55 | 3 | unstable (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 1, -4.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.5σ; odd/even depths differ by 5.5σ (1055 and 2964 ppm): an eclipsing binary at 46.3600 d?) |
-| 11.58998 d | 1863 | 1.74 | 12.96 | 5 | alias (single event: one transit carries 67% of the SNR²; inconsistent depths: χ²/dof 23.3; odd/even depths differ by 7.6σ; odd/even depths differ by 8.0σ (337 and 2654 ppm): an eclipsing binary at 23.1800 d?) |
-| 16.1571 d | 2505 | 0.821 | 9.737 | 0 | unstable (0 transits with data) |
-| 1.783769 d | 616.7 | 0.723 | 8.799 | 0 | threshold (0 transits with data) |
-| 0.7765835 d | 8779 | 0.117 | 8.605 | 0 | alias (0 transits with data) |
+| 23.17999 d | 2374 | 3.39 | 14.81 | 3 | unstable (single event: one transit carries 68% of the SNR²; one transit deviates (epoch 0, 4.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.2σ; odd/even depths differ by 5.1σ (1183 and 2956 ppm): an eclipsing binary at 46.3600 d?) |
+| 11.58998 d | 1862 | 1.74 | 13.07 | 5 | alias (single event: one transit carries 66% of the SNR²; inconsistent depths: χ²/dof 23.2; odd/even depths differ by 7.7σ; odd/even depths differ by 8.1σ (338 and 2658 ppm): an eclipsing binary at 23.1800 d?) |
+| 1.783769 d | 619.7 | 0.722 | 8.888 | 0 | threshold (0 transits with data) |
+| 17.7872 d | 1585 | 2.37 | 8.642 | 3 | threshold |
+| 0.6943208 d | 188.2 | 0.747 | 4.275 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

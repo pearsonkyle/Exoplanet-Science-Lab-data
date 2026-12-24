@@ -1,6 +1,6 @@
 # Kepler-427
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-23 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 158668572 | 1 | 2 min | 13,317 | 2460480 to 2460506 |
 | Kepler | kplr007950644 | 22 | 29 min, 59 s | 479,399 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 1 sector; 5-95 % range 27.04 ppt. ZTF g: no period in 8 seasons, rms beyond its errors 0 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
 
 ## Kepler-427 b
 
@@ -30,7 +36,7 @@ Period change (not significant): -268.5 ± 169 ms/yr (ΔBIC 2.076).
 
 ![O − C of Kepler-427 b](figures/Kepler-427_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**Transits and velocities in one fit** (7 velocities: Gaia RVS, 7): the sets are too coarse for this planet: K < 18.29 m/s, mass < 0.1219 M Jup (95%), e held. The catalogue: K 29.8 m/s, 0.29 M Jup, e 0.57.
 
 ![Kepler-427 b folded, Kepler](figures/Kepler-427_b_kepler_fold.svg)
 
@@ -61,4 +67,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.6860622 d | 27.58 | 0.69 | 6.269 | 429 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-427 b subtracted; 491,626 points over 5541.79 d, white noise 202.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 5.45. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 35.71309 d | 96.33 | 2.96 | 6.082 | 33 | alias (one transit deviates (epoch 28, 3.4σ; another planet's transit or a gap's edge?)) |
+| 14.91471 d | 41.02 | 5.71 | 5.844 | 84 | alias |
+| 10.9306 d | 33.51 | 5.99 | 5.698 | 119 | residue |
+| 12.13458 d | 38.74 | 4.85 | 5.635 | 105 | alias (inconsistent depths: χ²/dof 1.7) |
+| 57.48217 d | 77.1 | 5.66 | 5.607 | 22 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

@@ -47,15 +47,15 @@ Kepler: too shallow to time transit by transit; all 39 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-313 b, Kepler-313 c subtracted; 66,604 points over 271.471 d, white noise 18870 ppm; periods 0.5 to 58.675 d; the periodogram's noise floor is SNR 4.3. Nothing is listed.
+**TESS:** Kepler-313 b, Kepler-313 c subtracted; 66,618 points over 271.474 d, white noise 18870 ppm; periods 0.5 to 58.675 d; the periodogram's noise floor is SNR 4.29. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 48.3139 d | 11050 | 7.45 | 9.183 | 2 | alias (single event: one transit carries 72% of the SNR²; one transit deviates (epoch 4, 2.8σ; another planet's transit or a gap's edge?)) |
-| 35.59269 d | 17810 | 5.22 | 8.685 | 3 | alias (single event: one transit carries 88% of the SNR²) |
-| 34.04732 d | 7931 | 5.14 | 6.949 | 3 | unstable (single event: one transit carries 52% of the SNR²) |
-| 32.56176 d | 9987 | 5.07 | 6.632 | 3 | residue (single event: one transit carries 93% of the SNR²; one transit deviates (epoch 5, 4.1σ; another planet's transit or a gap's edge?)) |
-| 5.437312 d | 4230 | 2.68 | 6.534 | 19 | candidate |
+| 35.594 d | 18610 | 5.44 | 8.696 | 3 | alias (single event: one transit carries 89% of the SNR²) |
+| 34.04435 d | 7920 | 5.14 | 6.949 | 3 | unstable (single event: one transit carries 51% of the SNR²) |
+| 38.84421 d | 8827 | 6.61 | 6.653 | 3 | alias (single event: one transit carries 95% of the SNR²; one transit deviates (epoch 4, 4.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.2σ; odd/even depths differ by 5.2σ (2843 and 16839 ppm): an eclipsing binary at 77.6884 d?) |
+| 22.69249 d | 5694 | 6.29 | 6.301 | 4 | alias (single event: one transit carries 50% of the SNR²) |
+| 14.0631 d | 5206 | 4.33 | 6.238 | 7 | unstable |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -70,4 +70,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 10.27862 d | 41.12 | 4.85 | 4.886 | 105 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-118 b subtracted; 5,419 points over 1162.71 d, white noise 184.2 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 7.99. Listed: 70.25351 d (2276 ppm, SNR 32.15, 2 transits); 36.60367 d (2038 ppm, SNR 23.39, 2 transits).
+**K2:** K2-118 b subtracted; 5,419 points over 1162.71 d, white noise 184.2 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 7.99. Listed: 70.25351 d (2275 ppm, SNR 32.15, 2 transits); 36.60367 d (2036 ppm, SNR 23.36, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 70.25351 d | 2276 | 3.65 | 32.15 | 2 | threshold (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 16, -3.6σ; another planet's transit or a gap's edge?)) |
-| 62.44757 d | 2276 | 3.65 | 32.15 | 2 | alias (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 18, -3.6σ; another planet's transit or a gap's edge?)) |
-| 56.20281 d | 2276 | 3.65 | 32.15 | 2 | unstable (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 20, -3.6σ; another planet's transit or a gap's edge?)) |
-| 51.09346 d | 2276 | 3.65 | 32.15 | 2 | residue (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 22, -3.6σ; another planet's transit or a gap's edge?)) |
-| 46.83568 d | 2276 | 3.65 | 32.15 | 2 | unstable (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 24, -3.6σ; another planet's transit or a gap's edge?)) |
+| 70.25351 d | 2275 | 3.65 | 32.15 | 2 | threshold (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 16, -3.6σ; another planet's transit or a gap's edge?)) |
+| 62.44757 d | 2275 | 3.65 | 32.15 | 2 | alias (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 18, -3.6σ; another planet's transit or a gap's edge?)) |
+| 56.20281 d | 2275 | 3.65 | 32.15 | 2 | unstable (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 20, -3.6σ; another planet's transit or a gap's edge?)) |
+| 51.09346 d | 2275 | 3.65 | 32.15 | 2 | residue (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 22, -3.6σ; another planet's transit or a gap's edge?)) |
+| 46.83568 d | 2275 | 3.65 | 32.15 | 2 | unstable (single event: one transit carries 75% of the SNR²; one transit deviates (epoch 24, -3.6σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

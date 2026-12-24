@@ -28,15 +28,15 @@ Kepler: too shallow to time transit by transit; all 97 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1114 b subtracted; 80,568 points over 1875.84 d, white noise 5413 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.29. Nothing is listed.
+**TESS:** Kepler-1114 b subtracted; 80,574 points over 1875.84 d, white noise 5411 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.29. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 69.8178 d | 129900 | 0.447 | 21.59 | 0 | threshold (0 transits with data) |
-| 95.86662 d | 62920 | 0.334 | 16.82 | 0 |  (0 transits with data) |
-| 80.40868 d | 43960 | 0.239 | 14.92 | 1 |  (1 transit with data) |
-| 85.92776 d | 50740 | 0.58 | 13.76 | 0 | threshold (0 transits with data) |
-| 82.9799 d | 27840 | 0.545 | 12.48 | 1 |  (1 transit with data) |
+| 69.8178 d | 129900 | 0.447 | 21.57 | 0 | threshold (0 transits with data) |
+| 92.7436 d | 112300 | 0.468 | 21.49 | 0 |  (0 transits with data) |
+| 95.86662 d | 62850 | 0.334 | 16.79 | 0 |  (0 transits with data) |
+| 80.40868 d | 43920 | 0.239 | 14.9 | 1 |  (1 transit with data) |
+| 85.9276 d | 53450 | 0.58 | 13.37 | 0 | threshold (0 transits with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 2.4886 d | 56.83 | 0.38 | 5.428 | 0 |  (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

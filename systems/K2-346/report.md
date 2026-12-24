@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-346 b subtracted; 5,254 points over 1162.71 d, white noise 83.5 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 9.03. Listed: 72.57385 d (957.6 ppm, SNR 24.35, 2 transits).
+**K2:** K2-346 b subtracted; 5,254 points over 1162.71 d, white noise 83.33 ppm; periods 0.5 to 74.089 d; the periodogram's noise floor is SNR 9.02. Listed: 72.57385 d (957.4 ppm, SNR 24.33, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 22.70055 d | 975.2 | 2.19 | 26.95 | 4 | alias (single event: one transit carries 52% of the SNR²; inconsistent depths: χ²/dof 185.5; odd/even depths differ by 23.5σ; odd/even depths differ by 25.8σ (1749 and 92 ppm): an eclipsing binary at 45.4011 d?) |
-| 36.66134 d | 1784 | 1.84 | 26.3 | 1 | alias (1 transit with data) |
-| 34.28483 d | 1701 | 2.16 | 26.18 | 1 |  (1 transit with data) |
-| 23.68793 d | 768.5 | 2.86 | 24.76 | 4 | alias (single event: one transit carries 50% of the SNR²; inconsistent depths: χ²/dof 204.4; odd/even depths differ by 24.7σ; odd/even depths differ by 26.2σ (1596 and 2 ppm): an eclipsing binary at 47.3759 d?) |
-| 72.57385 d | 957.6 | 3.86 | 24.35 | 2 | candidate (single event: one transit carries 64% of the SNR²) |
+| 22.70055 d | 975.2 | 2.19 | 26.89 | 4 | alias (single event: one transit carries 52% of the SNR²; inconsistent depths: χ²/dof 184.8; odd/even depths differ by 23.5σ; odd/even depths differ by 25.7σ (1749 and 91 ppm): an eclipsing binary at 45.4011 d?) |
+| 34.28483 d | 1701 | 2.16 | 26.05 | 1 |  (1 transit with data) |
+| 36.6617 d | 1640 | 2.2 | 25.84 | 1 | alias (1 transit with data) |
+| 23.68793 d | 770.3 | 2.86 | 24.76 | 4 | alias (single event: one transit carries 50% of the SNR²; inconsistent depths: χ²/dof 203.6; odd/even depths differ by 24.6σ; odd/even depths differ by 26.1σ (1596 and 2 ppm): an eclipsing binary at 47.3759 d?) |
+| 72.57385 d | 957.4 | 3.86 | 24.33 | 2 | candidate (single event: one transit carries 64% of the SNR²) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

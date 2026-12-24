@@ -38,15 +38,14 @@ Period change (not significant): 2003 ± 2160 ms/yr (ΔBIC 1.205).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HIP 8152 b, HIP 8152 c subtracted; 82,746 points over 2932.3 d, white noise 758.2 ppm; periods 0.5 to 76.599 d; the periodogram's noise floor is SNR 5.82. Listed: 5.839271 d (169.3 ppm, SNR 8.425, 23 transits); 40.75341 d (354.3 ppm, SNR 8.423, 3 transits).
+**TESS:** HIP 8152 b, HIP 8152 c subtracted; 82,755 points over 2932.3 d, white noise 758.1 ppm; periods 0.5 to 76.599 d; the periodogram's noise floor is SNR 5.84. Listed: 5.839271 d (169.2 ppm, SNR 8.501, 23 transits); 40.75341 d (354.2 ppm, SNR 8.477, 3 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 5.839271 d | 169.3 | 3.07 | 8.425 | 23 | candidate |
-| 40.75341 d | 354.3 | 6.24 | 8.423 | 3 | candidate |
-| 1.946491 d | 69.68 | 4.18 | 6.725 | 63 | alias |
-| 34.32023 d | 389 | 2.27 | 6.668 | 4 | candidate |
-| 12.85445 d | 215.9 | 2.88 | 5.925 | 8 | candidate |
+| 5.839271 d | 169.2 | 3.07 | 8.501 | 23 | candidate |
+| 40.75341 d | 354.2 | 6.24 | 8.477 | 3 | candidate |
+| 74.48037 d | 387.4 | 5.22 | 7.114 | 2 | candidate (single event: one transit carries 62% of the SNR²) |
+| 1.946492 d | 69.57 | 3.93 | 6.597 | 63 | alias |
+| 7.785994 d | 107.8 | 4.69 | 5.962 | 17 | alias |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

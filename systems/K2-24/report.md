@@ -32,15 +32,14 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** K2-24 b, K2-24 c subtracted; 1,948 points over 64.8504 d, white noise 722.3 ppm; periods 0.5 to 24.942 d; the periodogram's noise floor is SNR 5.63. Nothing is listed.
+**K2:** K2-24 b, K2-24 c subtracted; 1,948 points over 64.8504 d, white noise 722.3 ppm; periods 0.5 to 24.942 d; the periodogram's noise floor is SNR 5.64. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 19.2148 d | 371.1 | 3.92 | 14.87 | 2 | alias (single event: one transit carries 57% of the SNR²) |
-| 20.55094 d | 370.2 | 3.7 | 14.76 | 3 | residue (single event: one transit carries 58% of the SNR²) |
-| 17.52448 d | 404.9 | 3.5 | 12.89 | 3 | alias (single event: one transit carries 77% of the SNR²) |
-| 19.80405 d | 334 | 3.08 | 12.61 | 2 | unstable (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 0, -2.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.6σ; odd/even depths differ by 4.0σ (436 and 222 ppm): an eclipsing binary at 39.6081 d?) |
-| 18.76953 d | 388.7 | 2.01 | 12.16 | 2 | unstable (single event: one transit carries 75% of the SNR²; secondary eclipse at phase 0.670, 62% of the transit's depth (SNR 7.1): a companion that bright is a star (eclipsing binary)) |
+| 19.2148 d | 370.6 | 3.92 | 14.87 | 2 | alias (single event: one transit carries 57% of the SNR²) |
+| 20.55094 d | 369.9 | 3.7 | 14.76 | 3 | residue (single event: one transit carries 58% of the SNR²) |
+| 17.52448 d | 404.4 | 3.5 | 12.89 | 3 | alias (single event: one transit carries 77% of the SNR²) |
+| 9.892399 d | 255.3 | 4.06 | 12.61 | 4 | candidate (single event: one transit carries 55% of the SNR²; one transit deviates (epoch 2, 3.5σ; another planet's transit or a gap's edge?); odd/even transits offset by 107.4 min (12.4σ): an eccentric eclipsing binary at 19.7848 d?) |
+| 19.80405 d | 333.7 | 3.08 | 12.61 | 2 | unstable (single event: one transit carries 70% of the SNR²; one transit deviates (epoch 0, -2.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.6σ; odd/even depths differ by 4.0σ (435 and 223 ppm): an eclipsing binary at 39.6081 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

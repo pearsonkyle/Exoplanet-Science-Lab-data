@@ -28,15 +28,15 @@ Kepler: too shallow to time transit by transit; all 266 transits folded at one p
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1012 b subtracted; 98,597 points over 1875.84 d, white noise 5119 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.91. Nothing is listed.
+**TESS:** Kepler-1012 b subtracted; 98,612 points over 1875.84 d, white noise 5119 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.89. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 99.46819 d | 72650 | 0.414 | 20.2 | 0 |  (0 transits with data) |
-| 71.0749 d | 25140 | 0.405 | 12.45 | 2 | alias (odd/even depths differ by 7.8σ (36324 and 783 ppm): an eclipsing binary at 142.1498 d?) |
-| 82.1744 d | 8784 | 1.13 | 10.23 | 2 | candidate |
-| 24.91063 d | 7729 | 0.299 | 8.495 | 4 | alias (odd/even depths differ by 7.3σ (17499 and 3552 ppm): an eclipsing binary at 49.8213 d?) |
-| 23.93077 d | 7454 | 0.268 | 8.303 | 4 | alias (odd/even depths differ by 3.8σ (10531 and 3757 ppm): an eclipsing binary at 47.8615 d?) |
+| 99.46819 d | 72650 | 0.414 | 20.16 | 0 |  (0 transits with data) |
+| 71.0749 d | 25130 | 0.405 | 12.43 | 2 | alias |
+| 82.1744 d | 8783 | 1.13 | 10.21 | 2 | candidate |
+| 24.91063 d | 7728 | 0.299 | 8.477 | 4 | alias (odd/even depths differ by 7.3σ (17505 and 3550 ppm): an eclipsing binary at 49.8213 d?) |
+| 23.93077 d | 7456 | 0.268 | 8.286 | 4 | alias (odd/even depths differ by 3.8σ (10536 and 3757 ppm): an eclipsing binary at 47.8615 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 3.46023 d | 18.31 | 3.69 | 6.904 | 391 | candidate (inconsistent depths: χ²/dof 2.1) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

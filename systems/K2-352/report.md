@@ -68,15 +68,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-352 b, K2-352 c, K2-352 d subtracted; 3,281 points over 79.4532 d, white noise 81.24 ppm; periods 0.5 to 39.727 d; the periodogram's noise floor is SNR 10.2. Nothing is listed.
+**K2:** K2-352 b, K2-352 c, K2-352 d subtracted; 3,280 points over 79.4532 d, white noise 81.28 ppm; periods 0.5 to 39.727 d; the periodogram's noise floor is SNR 10.3. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 18.18921 d | 5175 | 1.74 | 42.55 | 1 | threshold (1 transit with data) |
-| 31.07362 d | 5174 | 1.75 | 42.44 | 1 | alias (1 transit with data; secondary eclipse at phase 0.697, 25% of the transit's depth (SNR 15.9): a companion that bright is a star (eclipsing binary)) |
-| 34.94881 d | 5124 | 1.82 | 42.19 | 1 | alias (1 transit with data; secondary eclipse at phase 0.848, 29% of the transit's depth (SNR 16.4): a companion that bright is a star (eclipsing binary)) |
-| 20.22559 d | 3131 | 1.18 | 38.16 | 1 | alias (1 transit with data) |
-| 33.03692 d | 3899 | 1.39 | 37.72 | 1 | alias (1 transit with data) |
+| 18.18921 d | 5175 | 1.74 | 42.59 | 1 | threshold (1 transit with data) |
+| 31.07362 d | 5174 | 1.75 | 42.48 | 1 | alias (1 transit with data; secondary eclipse at phase 0.697, 25% of the transit's depth (SNR 15.9): a companion that bright is a star (eclipsing binary)) |
+| 34.94881 d | 5124 | 1.82 | 42.21 | 1 | alias (1 transit with data; secondary eclipse at phase 0.848, 29% of the transit's depth (SNR 16.4): a companion that bright is a star (eclipsing binary)) |
+| 20.22559 d | 3131 | 1.18 | 38.35 | 1 | alias (1 transit with data) |
+| 33.03692 d | 3900 | 1.39 | 37.84 | 1 | alias (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

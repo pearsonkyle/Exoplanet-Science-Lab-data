@@ -38,15 +38,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-241 b subtracted; 2,332 points over 69.0389 d, white noise 84.49 ppm; periods 0.5 to 29.421 d; the periodogram's noise floor is SNR 4.43. Nothing is listed.
+**K2:** K2-241 b subtracted; 2,332 points over 69.0389 d, white noise 84.54 ppm; periods 0.5 to 29.421 d; the periodogram's noise floor is SNR 4.42. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 24.83498 d | 1074 | 2.87 | 16.14 | 1 |  (1 transit with data) |
-| 26.75182 d | 961.9 | 3.31 | 15.76 | 1 |  (1 transit with data; odd/even depths differ by 10.0σ (54 and 1078 ppm): an eclipsing binary at 53.5036 d?) |
-| 23.91507 d | 821.4 | 3.35 | 14.44 | 1 |  (1 transit with data) |
-| 25.30628 d | 715.5 | 4.09 | 14.42 | 2 | unstable (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 1, -7.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 8.8σ; odd/even depths differ by 8.9σ (99 and 1025 ppm): an eclipsing binary at 50.6126 d?) |
-| 13.0288 d | 562.2 | 3.91 | 12.68 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 3, -8.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.8σ (587 and 129 ppm): an eclipsing binary at 26.0576 d?) |
+| 24.83498 d | 1074 | 2.87 | 16.11 | 1 |  (1 transit with data) |
+| 26.75182 d | 961.9 | 3.31 | 15.71 | 1 |  (1 transit with data; odd/even depths differ by 10.0σ (54 and 1079 ppm): an eclipsing binary at 53.5036 d?) |
+| 23.91507 d | 821.4 | 3.35 | 14.4 | 1 |  (1 transit with data) |
+| 25.30628 d | 715.6 | 4.09 | 14.37 | 2 | unstable (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 1, -7.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 8.8σ; odd/even depths differ by 8.8σ (100 and 1025 ppm): an eclipsing binary at 50.6126 d?) |
+| 13.0288 d | 562.2 | 3.91 | 12.64 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 3, -8.2σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.8σ (587 and 129 ppm): an eclipsing binary at 26.0576 d?) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

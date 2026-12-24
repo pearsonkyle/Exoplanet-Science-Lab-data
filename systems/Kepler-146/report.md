@@ -1,6 +1,6 @@
 # Kepler-146
 
-Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,6 +8,12 @@ Built 2026-12-14 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 138569990 | 8 | 2 min | 147,436 | 2459391 to 2460559 |
 | Kepler | kplr003656121 | 18 | 29 min, 59 s | 299,847 | 2454965 to 2456424 |
+
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 8 sectors; 5-95 % range 9.684 ppt. ZTF g: no period in 1 seasons, rms beyond its errors 4.327 mmag (an upper bound). ZTF r: 22.17 d in 1 of 1 seasons (not reliable), rms beyond its errors 8.406 mmag (an upper bound).
 
 ## Kepler-146 b
 
@@ -26,7 +32,9 @@ Period change (not significant): -465 ± 11500 ms/yr (ΔBIC 3.494).
 
 ![O − C of Kepler-146 b](figures/Kepler-146_b_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.372 +0.169 −0.142 g/cm³, every a/R★ from it): Rp/R★ 0.02885 +0.00039 −0.00040, i 89.33 +0.12 −0.10°, b 0.483 +0.057 −0.070, a/R★ 41.29 +1.63 −1.47.
+
+**Transits and velocities in one fit** (22 velocities: Gaia RVS, 22): the sets are too coarse for this planet: K < 12070 m/s, mass < 221.1 M Jup (95%), e held.
 
 ![Kepler-146 b folded, Kepler](figures/Kepler-146_b_kepler_fold.svg)
 
@@ -47,7 +55,9 @@ Period change (not significant): -123300 ± 238000 ms/yr (ΔBIC 1.266).
 
 ![O − C of Kepler-146 c](figures/Kepler-146_c_oc.svg)
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 1.372 +0.169 −0.142 g/cm³, every a/R★ from it): Rp/R★ 0.02543 +0.00056 −0.00055, i 89.52 +0.05 −0.04°, b 0.633 +0.036 −0.047, a/R★ 75.30 +2.98 −2.68.
+
+**Transits and velocities in one fit** (22 velocities: Gaia RVS, 22): the sets are too coarse for this planet: K < 15430 m/s, mass < 419.2 M Jup (95%), e held.
 
 ![Kepler-146 c folded, Kepler](figures/Kepler-146_c_kepler_fold.svg)
 
@@ -78,4 +88,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 7.588689 d | 70.81 | 1.14 | 5.591 | 60 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-146 b, Kepler-146 c subtracted; 445,905 points over 5594.69 d, white noise 202.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.25. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 85.65518 d | 261.1 | 2.78 | 8.353 | 12 | alias (single event: one transit carries 52% of the SNR²; one transit deviates (epoch 0, 5.2σ; another planet's transit or a gap's edge?)) |
+| 47.56369 d | 104.3 | 3.87 | 6.186 | 27 | candidate (single event: one transit carries 53% of the SNR²) |
+| 24.55777 d | 91.04 | 2.47 | 5.813 | 50 | alias |
+| 45.57679 d | 95.86 | 3.52 | 5.651 | 27 | candidate |
+| 49.28074 d | 124.4 | 2.61 | 5.636 | 24 | candidate (single event: one transit carries 69% of the SNR²; one transit deviates (epoch 1, 6.8σ; another planet's transit or a gap's edge?)) |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

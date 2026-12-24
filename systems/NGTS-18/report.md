@@ -26,15 +26,14 @@ TESS: too shallow to time transit by transit; all 36 transits folded at one peri
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** NGTS-18 b subtracted; 67,813 points over 1110.67 d, white noise 12780 ppm; periods 0.5 to 62.718 d; the periodogram's noise floor is SNR 5.27. Listed: 54.95597 d (7898 ppm, SNR 10.42, 2 transits); 29.5605 d (9288 ppm, SNR 8.096, 3 transits).
+**TESS:** NGTS-18 b subtracted; 67,813 points over 1110.67 d, white noise 12780 ppm; periods 0.5 to 62.718 d; the periodogram's noise floor is SNR 5.22. Listed: 54.95597 d (7898 ppm, SNR 10.42, 2 transits); 29.5605 d (9285 ppm, SNR 8.138, 3 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 54.19143 d | 7895 | 8.44 | 10.44 | 3 | alias |
 | 54.95597 d | 7898 | 6.58 | 10.42 | 2 | candidate (single event: one transit carries 55% of the SNR²) |
 | 42.27382 d | 7898 | 6.58 | 10.42 | 2 | alias (single event: one transit carries 55% of the SNR²) |
 | 47.7878 d | 7871 | 6.58 | 10.41 | 2 | alias (single event: one transit carries 55% of the SNR²) |
-| 20.03124 d | 6545 | 4.51 | 9.459 | 6 | candidate |
+| 20.03124 d | 6547 | 4.51 | 9.463 | 6 | candidate |
+| 29.5605 d | 9285 | 2.18 | 8.138 | 3 | candidate |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

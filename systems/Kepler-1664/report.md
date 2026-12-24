@@ -34,15 +34,15 @@ Period change (not significant): 3064 ± 3350 ms/yr (ΔBIC 3.385).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1664 b subtracted; 95,536 points over 1875.84 d, white noise 5680 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.87. Nothing is listed.
+**TESS:** Kepler-1664 b subtracted; 95,551 points over 1875.84 d, white noise 5680 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.86. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 58.28445 d | 28550 | 0.455 | 12.08 | 0 |  (0 transits with data) |
-| 89.21342 d | 7556 | 2.77 | 7.396 | 2 | candidate (single event: one transit carries 72% of the SNR²) |
-| 64.65033 d | 5310 | 2.81 | 7.226 | 3 | candidate (single event: one transit carries 66% of the SNR²) |
-| 96.97914 d | 6503 | 2.8 | 7.21 | 2 | candidate (single event: one transit carries 73% of the SNR²) |
-| 84.2777 d | 4336 | 3.61 | 6.802 | 2 | candidate (single event: one transit carries 67% of the SNR²) |
+| 58.28445 d | 28550 | 0.455 | 12.06 | 0 |  (0 transits with data) |
+| 89.21342 d | 7555 | 2.77 | 7.396 | 2 | candidate (single event: one transit carries 72% of the SNR²) |
+| 64.65033 d | 5309 | 2.81 | 7.223 | 3 | candidate (single event: one transit carries 66% of the SNR²) |
+| 96.97914 d | 6503 | 2.8 | 7.207 | 2 | candidate (single event: one transit carries 73% of the SNR²) |
+| 84.27631 d | 4158 | 3.91 | 6.744 | 2 | candidate (single event: one transit carries 65% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -57,4 +57,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.858002 d | 24.38 | 0.969 | 5.041 | 0 |  (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

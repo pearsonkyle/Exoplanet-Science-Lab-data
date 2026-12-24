@@ -59,15 +59,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1642 b, Kepler-1642 c subtracted; 3,521 points over 85.8003 d, white noise 191.3 ppm; periods 0.5 to 42.9 d; the periodogram's noise floor is SNR 3.36. Listed: 29.60325 d (666.5 ppm, SNR 8.26, 2 transits).
+**Kepler:** Kepler-1642 b, Kepler-1642 c subtracted; 3,521 points over 85.8003 d, white noise 190.8 ppm; periods 0.5 to 42.9 d; the periodogram's noise floor is SNR 3.36. Listed: 29.60325 d (666.4 ppm, SNR 8.276, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 29.60325 d | 666.5 | 3.57 | 8.26 | 2 | candidate (single event: one transit carries 64% of the SNR²) |
-| 30.06609 d | 569.9 | 3.59 | 7.901 | 3 | candidate (single event: one transit carries 63% of the SNR²) |
-| 24.14463 d | 457.6 | 4.08 | 7.336 | 3 | candidate (single event: one transit carries 69% of the SNR²) |
-| 26.79011 d | 396.4 | 6.05 | 6.91 | 2 | residue (single event: one transit carries 67% of the SNR²) |
-| 12.03728 d | 257.7 | 4.48 | 6.207 | 6 | residue (single event: one transit carries 59% of the SNR²; one transit deviates (epoch 5, 4.0σ; another planet's transit or a gap's edge?)) |
+| 29.60325 d | 666.4 | 3.57 | 8.276 | 2 | candidate (single event: one transit carries 64% of the SNR²) |
+| 30.06609 d | 569.6 | 3.59 | 7.902 | 3 | candidate (single event: one transit carries 63% of the SNR²) |
+| 24.14463 d | 457.6 | 4.08 | 7.347 | 3 | candidate (single event: one transit carries 69% of the SNR²) |
+| 26.79011 d | 396.6 | 6.05 | 6.917 | 2 | residue (single event: one transit carries 67% of the SNR²) |
+| 5.23875 d | 342.7 | 0.815 | 6.202 | 0 |  (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

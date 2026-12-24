@@ -44,15 +44,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-295 b subtracted; 3,136 points over 77.7836 d, white noise 182.4 ppm; periods 0.5 to 38.892 d; the periodogram's noise floor is SNR 7.83. Nothing is listed.
+**K2:** K2-295 b subtracted; 3,136 points over 77.7836 d, white noise 182.5 ppm; periods 0.5 to 38.892 d; the periodogram's noise floor is SNR 7.83. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 20.74358 d | 4678 | 2.28 | 32.05 | 1 | alias (1 transit with data) |
-| 27.30481 d | 4578 | 2.45 | 31.96 | 1 | alias (1 transit with data) |
-| 35.1753 d | 4952 | 1.81 | 31.94 | 1 | threshold (1 transit with data) |
-| 25.36679 d | 4452 | 2.39 | 31.57 | 1 | alias (1 transit with data) |
-| 19.74589 d | 3498 | 2.28 | 31.56 | 2 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 0, -6.2σ; another planet's transit or a gap's edge?)) |
+| 20.74358 d | 4678 | 2.28 | 32.09 | 1 | alias (1 transit with data) |
+| 27.30481 d | 4578 | 2.45 | 31.99 | 1 | alias (1 transit with data) |
+| 35.1753 d | 4952 | 1.81 | 31.98 | 1 | threshold (1 transit with data) |
+| 25.36679 d | 4452 | 2.39 | 31.61 | 1 | alias (1 transit with data) |
+| 19.74589 d | 3498 | 2.28 | 31.6 | 2 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 0, -6.2σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

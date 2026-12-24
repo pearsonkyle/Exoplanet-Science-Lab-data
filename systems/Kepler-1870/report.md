@@ -28,15 +28,15 @@ Kepler: too shallow to time transit by transit; all 326 transits folded at one p
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1870 b subtracted; 118,591 points over 1875.84 d, white noise 6228 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 71.8. Nothing is listed.
+**TESS:** Kepler-1870 b subtracted; 118,602 points over 1875.84 d, white noise 6219 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 72.1. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 96.09725 d | 530700 | 1.02 | 198.9 | 0 | threshold (0 transits with data) |
-| 75.49153 d | 269400 | 3.81 | 189.9 | 1 | threshold (1 transit with data) |
-| 69.68991 d | 94320 | 3.49 | 109.1 | 2 | threshold (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 120.5σ; another planet's transit or a gap's edge?)) |
-| 85.38724 d | 174300 | 0.686 | 109 | 1 | threshold (1 transit with data) |
-| 92.50287 d | 152600 | 0.685 | 102.7 | 1 | threshold (1 transit with data) |
+| 95.36048 d | 265100 | 4.05 | 191.7 | 1 | threshold (1 transit with data; odd/even depths differ by 142.5σ (2959 and 265505 ppm): an eclipsing binary at 190.7210 d?) |
+| 75.49153 d | 269400 | 3.81 | 191.2 | 1 | threshold (1 transit with data) |
+| 83.26234 d | 256400 | 0.632 | 129.6 | 1 | threshold (1 transit with data) |
+| 69.68991 d | 94270 | 3.49 | 109.7 | 2 | threshold (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 121.2σ; another planet's transit or a gap's edge?)) |
+| 85.38724 d | 174400 | 0.686 | 109.2 | 1 | threshold (1 transit with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -51,4 +51,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 0.9728212 d | 25.54 | 8.33 | 11.51 | 1121 | threshold (inconsistent depths: χ²/dof 3.8) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

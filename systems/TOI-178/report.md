@@ -100,15 +100,14 @@ TESS: too shallow to time transit by transit; all 13 transits folded at one peri
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TOI-178 b, TOI-178 c, TOI-178 d, TOI-178 e, TOI-178 f, TOI-178 g subtracted; 74,457 points over 2936.62 d, white noise 1232 ppm; periods 0.5 to 76.599 d; the periodogram's noise floor is SNR 6.22. Nothing is listed.
+**TESS:** TOI-178 b, TOI-178 c, TOI-178 d, TOI-178 e, TOI-178 f, TOI-178 g subtracted; 74,457 points over 2936.62 d, white noise 1232 ppm; periods 0.5 to 76.599 d; the periodogram's noise floor is SNR 6.24. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 70.5123 d | 1044 | 2.89 | 9.627 | 2 | alias (single event: one transit carries 73% of the SNR²) |
-| 31.07322 d | 1044 | 2.89 | 9.625 | 2 | residue (single event: one transit carries 73% of the SNR²) |
-| 37.41469 d | 1044 | 2.89 | 9.625 | 2 | alias (single event: one transit carries 73% of the SNR²) |
-| 35.25615 d | 1045 | 2.89 | 9.623 | 2 | alias (single event: one transit carries 73% of the SNR²) |
-| 43.65047 d | 1045 | 2.89 | 9.622 | 2 | alias (single event: one transit carries 73% of the SNR²) |
+| 70.5123 d | 1044 | 2.89 | 9.619 | 2 | alias (single event: one transit carries 73% of the SNR²) |
+| 31.07322 d | 1044 | 2.89 | 9.616 | 2 | residue (single event: one transit carries 73% of the SNR²) |
+| 37.41469 d | 1044 | 2.89 | 9.616 | 2 | alias (single event: one transit carries 73% of the SNR²) |
+| 35.25615 d | 1045 | 2.89 | 9.614 | 2 | alias (single event: one transit carries 73% of the SNR²) |
+| 43.65047 d | 1045 | 2.89 | 9.614 | 2 | alias (single event: one transit carries 73% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

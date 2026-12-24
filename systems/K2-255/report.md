@@ -26,15 +26,14 @@ No period stands out in the O − C.
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** K2-255 b subtracted; 2,350 points over 69.0389 d, white noise 202.2 ppm; periods 0.5 to 30.216 d; the periodogram's noise floor is SNR 5.82. Nothing is listed.
+**K2:** K2-255 b subtracted; 2,350 points over 69.0389 d, white noise 201.4 ppm; periods 0.5 to 30.216 d; the periodogram's noise floor is SNR 5.79. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 15.71899 d | 5655 | 0.879 | 22.17 | 0 | alias (0 transits with data) |
-| 28.51038 d | 5701 | 0.842 | 22.17 | 0 |  (0 transits with data) |
-| 23.59605 d | 5602 | 0.93 | 22.17 | 0 |  (0 transits with data) |
-| 25.54019 d | 5522 | 1.04 | 22.09 | 0 |  (0 transits with data) |
-| 23.32569 d | 5399 | 1.4 | 21.51 | 0 |  (0 transits with data) |
+| 15.71899 d | 5655 | 0.879 | 22.08 | 0 | alias (0 transits with data) |
+| 28.51038 d | 5700 | 0.842 | 22.08 | 0 |  (0 transits with data) |
+| 23.59605 d | 5602 | 0.93 | 22.08 | 0 |  (0 transits with data) |
+| 25.54019 d | 5522 | 1.04 | 22 | 0 |  (0 transits with data) |
+| 23.32569 d | 5399 | 1.4 | 21.41 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

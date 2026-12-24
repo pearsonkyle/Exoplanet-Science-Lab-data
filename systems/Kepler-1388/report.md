@@ -93,15 +93,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1388 b, Kepler-1388 c, Kepler-1388 d, Kepler-1388 e subtracted; 24,272 points over 855.577 d, white noise 829.6 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.57. Listed: 75.73169 d (1957 ppm, SNR 12.59, 6 transits).
+**Kepler:** Kepler-1388 b, Kepler-1388 c, Kepler-1388 d, Kepler-1388 e subtracted; 24,272 points over 855.577 d, white noise 830.4 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 4.51. Listed: 75.73184 d (1967 ppm, SNR 12.95, 6 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 75.73169 d | 1957 | 3.32 | 12.59 | 6 | threshold |
-| 37.86491 d | 764.3 | 4 | 8.294 | 13 | residue (inconsistent depths: χ²/dof 9.5; odd/even depths differ by 9.7σ; odd/even depths differ by 8.7σ (1793 and 160 ppm): an eclipsing binary at 75.7298 d?) |
-| 50.48963 d | 910.6 | 3.06 | 6.927 | 9 | alias (single event: one transit carries 56% of the SNR²; inconsistent depths: χ²/dof 9.1) |
-| 91.78648 d | 1020 | 3.74 | 6.566 | 5 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 4, 5.3σ; another planet's transit or a gap's edge?)) |
-| 84.21741 d | 1165 | 2.96 | 6.512 | 5 | candidate |
+| 75.73184 d | 1967 | 3.37 | 12.95 | 6 | threshold |
+| 37.86491 d | 781.4 | 4 | 8.49 | 13 | residue (inconsistent depths: χ²/dof 10.0; odd/even depths differ by 9.9σ; odd/even depths differ by 8.9σ (1835 and 161 ppm): an eclipsing binary at 75.7298 d?) |
+| 50.48963 d | 924 | 3.06 | 7.091 | 9 | alias (single event: one transit carries 55% of the SNR²; inconsistent depths: χ²/dof 9.9) |
+| 84.21741 d | 1255 | 2.96 | 7.054 | 5 | candidate (single event: one transit carries 57% of the SNR²) |
+| 91.78612 d | 1038 | 3.74 | 6.731 | 5 | alias (single event: one transit carries 85% of the SNR²; one transit deviates (epoch 4, 5.3σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

@@ -24,15 +24,14 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HD 95338 b subtracted; 107,132 points over 2503.41 d, white noise 356.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.56. Listed: 0.5291611 d (35.94 ppm, SNR 10.36, 318 transits).
+**TESS:** HD 95338 b subtracted; 107,140 points over 2503.41 d, white noise 356.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.53. Listed: 0.5291614 d (37.78 ppm, SNR 10.28, 317 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.5291611 d | 35.94 | 1.83 | 10.36 | 318 | threshold |
-| 3.442081 d | 47.77 | 4.19 | 8.245 | 48 | candidate |
-| 1.058336 d | 50.86 | 1.14 | 8.227 | 157 | alias |
-| 6.884172 d | 70.07 | 3.4 | 7.366 | 23 | alias |
-| 95.59145 d | 144.2 | 7.28 | 7.096 | 2 | candidate (single event: one transit carries 62% of the SNR²) |
+| 0.5291614 d | 37.78 | 1.69 | 10.28 | 317 | threshold |
+| 3.442082 d | 49.2 | 3.95 | 8.235 | 48 | candidate |
+| 1.058337 d | 48.78 | 1.23 | 8.141 | 157 | alias |
+| 6.884172 d | 70.1 | 3.4 | 7.361 | 23 | alias |
+| 95.59145 d | 144.1 | 7.28 | 7.097 | 2 | candidate (single event: one transit carries 62% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

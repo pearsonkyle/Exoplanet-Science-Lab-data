@@ -32,15 +32,14 @@ Period change (not significant): 91.03 ± 435 ms/yr (ΔBIC 2.664).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TIC 237913194 b subtracted; 109,069 points over 2879.14 d, white noise 2152 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.7. Nothing is listed.
+**TESS:** TIC 237913194 b subtracted; 109,081 points over 2879.14 d, white noise 2151 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.73. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 96.2266 d | 2926 | 1.37 | 10.37 | 1 |  (1 transit with data) |
-| 85.8516 d | 3424 | 0.886 | 9.786 | 1 |  (1 transit with data) |
-| 76.17898 d | 2072 | 1.49 | 9.438 | 3 | alias (single event: one transit carries 68% of the SNR²; one transit deviates (epoch 0, 3.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.6σ (1053 and 2763 ppm): an eclipsing binary at 152.3580 d?) |
-| 42.51883 d | 2243 | 1.27 | 9.431 | 2 | alias |
-| 50.23365 d | 1723 | 1.62 | 9.287 | 4 | candidate |
+| 96.2266 d | 2935 | 1.37 | 10.49 | 1 |  (1 transit with data) |
+| 85.8516 d | 3431 | 0.886 | 9.937 | 1 |  (1 transit with data) |
+| 42.51883 d | 2255 | 1.27 | 9.556 | 2 | alias |
+| 76.17898 d | 2082 | 1.49 | 9.547 | 3 | alias (single event: one transit carries 68% of the SNR²; one transit deviates (epoch 0, 3.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 3.7σ (1053 and 2773 ppm): an eclipsing binary at 152.3580 d?) |
+| 50.23365 d | 1725 | 1.62 | 9.316 | 4 | candidate |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

@@ -50,15 +50,14 @@ K2 fit: A grazing transit: Rp/R★ and the inclination are degenerate, and the r
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**K2:** K2-381 b, K2-381 c, K2-381 d subtracted; 3,100 points over 81.1958 d, white noise 107.2 ppm; periods 0.5 to 40.598 d; the periodogram's noise floor is SNR 9.62. Nothing is listed.
+**K2:** K2-381 b, K2-381 c, K2-381 d subtracted; 3,100 points over 81.1958 d, white noise 107.1 ppm; periods 0.5 to 40.598 d; the periodogram's noise floor is SNR 9.59. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 38.91418 d | 2506 | 3.62 | 44.26 | 1 | threshold (1 transit with data) |
-| 26.36216 d | 2851 | 2.67 | 43.07 | 1 | residue (1 transit with data; odd/even depths differ by 22.9σ (154 and 2852 ppm): an eclipsing binary at 52.7243 d?) |
-| 22.32144 d | 2855 | 1.77 | 37.51 | 1 | alias (1 transit with data) |
-| 21.30115 d | 3264 | 2.44 | 35.64 | 1 | threshold (1 transit with data) |
-| 20.37953 d | 3199 | 2.21 | 35.63 | 1 | threshold (1 transit with data) |
+| 38.91418 d | 2506 | 3.62 | 44.24 | 1 | threshold (1 transit with data) |
+| 26.36216 d | 2850 | 2.67 | 42.92 | 1 | residue (1 transit with data; odd/even depths differ by 22.8σ (153 and 2852 ppm): an eclipsing binary at 52.7243 d?) |
+| 22.32144 d | 2855 | 1.77 | 37.3 | 1 | alias (1 transit with data) |
+| 21.30115 d | 3264 | 2.44 | 35.54 | 1 | threshold (1 transit with data) |
+| 20.37953 d | 3199 | 2.21 | 35.49 | 1 | threshold (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

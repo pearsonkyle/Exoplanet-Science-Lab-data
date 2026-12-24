@@ -30,15 +30,15 @@ Kepler: too shallow to time transit by transit; all 50 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1424 b subtracted; 87,947 points over 1875.84 d, white noise 4867 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.67. Nothing is listed.
+**TESS:** Kepler-1424 b subtracted; 87,961 points over 1875.84 d, white noise 4868 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.62. Listed: 82.55988 d (13870 ppm, SNR 11.99, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 82.56056 d | 13610 | 1.47 | 11.46 | 1 |  (1 transit with data) |
-| 84.34286 d | 8386 | 2.23 | 8.932 | 2 | alias (single event: one transit carries 70% of the SNR²) |
-| 86.51759 d | 8377 | 1.46 | 8.117 | 2 | alias (single event: one transit carries 82% of the SNR²) |
-| 94.51437 d | 7836 | 1.73 | 8.07 | 2 | alias (single event: one transit carries 83% of the SNR²) |
-| 89.77875 d | 6607 | 1.73 | 7.73 | 3 | alias (single event: one transit carries 83% of the SNR²) |
+| 82.55988 d | 13870 | 1.6 | 11.99 | 2 | threshold (single event: one transit carries 79% of the SNR²; one transit deviates (epoch 13, 12.4σ; another planet's transit or a gap's edge?)) |
+| 84.3427 d | 8727 | 2.23 | 9.469 | 2 | alias (single event: one transit carries 75% of the SNR²) |
+| 61.92026 d | 7570 | 1.59 | 9.131 | 4 | alias (single event: one transit carries 78% of the SNR²; inconsistent depths: χ²/dof 71.9) |
+| 94.51433 d | 8197 | 1.88 | 8.665 | 2 | alias (single event: one transit carries 85% of the SNR²) |
+| 86.51607 d | 8541 | 1.59 | 8.57 | 2 | alias (single event: one transit carries 86% of the SNR²) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -53,4 +53,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 11.27185 d | 19.16 | 8.51 | 5.604 | 123 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

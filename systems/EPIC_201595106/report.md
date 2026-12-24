@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** EPIC 201595106 b subtracted; 2,273 points over 69.0389 d, white noise 93.58 ppm; periods 0.5 to 30.216 d; the periodogram's noise floor is SNR 6.91. Nothing is listed.
+**K2:** EPIC 201595106 b subtracted; 2,273 points over 69.0389 d, white noise 93.24 ppm; periods 0.5 to 30.216 d; the periodogram's noise floor is SNR 6.88. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 25.54587 d | 6798 | 2.29 | 45.23 | 1 | alias (1 transit with data; odd/even depths differ by 36.6σ (-46 and 6803 ppm): an eclipsing binary at 51.0917 d?) |
-| 28.53394 d | 6737 | 2.36 | 44.77 | 1 | alias (1 transit with data; odd/even depths differ by 36.3σ (-95 and 6756 ppm): an eclipsing binary at 57.0679 d?) |
-| 23.15921 d | 6370 | 2.83 | 43.07 | 1 | alias (1 transit with data) |
-| 25.05189 d | 6534 | 2.91 | 42.75 | 1 | alias (1 transit with data; odd/even depths differ by 34.9σ (7 and 6492 ppm): an eclipsing binary at 50.1038 d?) |
-| 27.50664 d | 6335 | 2.98 | 42.53 | 1 | alias (1 transit with data) |
+| 25.54587 d | 6799 | 2.29 | 45.11 | 1 | alias (1 transit with data; odd/even depths differ by 36.6σ (-45 and 6803 ppm): an eclipsing binary at 51.0917 d?) |
+| 28.53394 d | 6737 | 2.36 | 44.66 | 1 | alias (1 transit with data; odd/even depths differ by 36.3σ (-95 and 6757 ppm): an eclipsing binary at 57.0679 d?) |
+| 23.15921 d | 6370 | 2.83 | 42.99 | 1 | alias (1 transit with data) |
+| 25.05189 d | 6534 | 2.91 | 42.66 | 1 | alias (1 transit with data; odd/even depths differ by 34.8σ (8 and 6492 ppm): an eclipsing binary at 50.1038 d?) |
+| 27.50664 d | 6334 | 2.98 | 42.45 | 1 | alias (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

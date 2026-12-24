@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-173 b subtracted; 2,958 points over 70.7143 d, white noise 92.5 ppm; periods 0.5 to 35.357 d; the periodogram's noise floor is SNR 7.48. Listed: 11.65147 d (699.4 ppm, SNR 31.49, 7 transits); 34.4386 d (879.5 ppm, SNR 20.78, 2 transits).
+**K2:** K2-173 b subtracted; 2,958 points over 70.7143 d, white noise 92.5 ppm; periods 0.5 to 35.357 d; the periodogram's noise floor is SNR 7.47. Listed: 11.65147 d (699.5 ppm, SNR 31.49, 7 transits); 34.4386 d (879.6 ppm, SNR 20.79, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 11.65147 d | 699.4 | 5.58 | 31.49 | 7 | threshold (inconsistent depths: χ²/dof 128.1; odd/even transits offset by 83.9 min (7.4σ): an eccentric eclipsing binary at 23.3029 d?) |
-| 34.4386 d | 879.5 | 5.6 | 20.78 | 2 | candidate (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 0, 4.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.1σ; odd/even depths differ by 5.7σ (709 and 1226 ppm): an eclipsing binary at 68.8772 d?) |
-| 3.875019 d | 629.2 | 0.682 | 18.43 | 0 |  (0 transits with data) |
-| 0.5926011 d | 21700 | 0.241 | 17.32 | 0 | threshold (0 transits with data) |
-| 0.6947756 d | 26610 | 0.254 | 16.89 | 0 | threshold (0 transits with data) |
+| 11.65147 d | 699.5 | 5.58 | 31.49 | 7 | threshold (inconsistent depths: χ²/dof 128.1; odd/even transits offset by 84.0 min (7.4σ): an eccentric eclipsing binary at 23.3029 d?) |
+| 34.4386 d | 879.6 | 5.6 | 20.79 | 2 | candidate (single event: one transit carries 62% of the SNR²; one transit deviates (epoch 0, 4.0σ; another planet's transit or a gap's edge?); odd/even depths differ by 5.1σ; odd/even depths differ by 5.7σ (709 and 1226 ppm): an eclipsing binary at 68.8772 d?) |
+| 3.875019 d | 629.4 | 0.682 | 18.42 | 0 |  (0 transits with data) |
+| 0.7760831 d | 88.36 | 0.881 | 7.086 | 0 |  (0 transits with data) |
+| 0.5922942 d | 57.6 | 2.05 | 7.079 | 102 | variability (single event: one transit carries 59% of the SNR²; inconsistent depths: χ²/dof 10.3) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

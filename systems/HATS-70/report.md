@@ -28,15 +28,14 @@ Period change (not significant): -77.33 ± 146 ms/yr (ΔBIC 3.977).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HATS-70 b subtracted; 109,559 points over 2853.58 d, white noise 4805 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.12. Nothing is listed.
+**TESS:** HATS-70 b subtracted; 109,572 points over 2853.58 d, white noise 4804 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.12. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 0.8142621 d | 778.2 | 1.47 | 12.29 | 221 | unstable |
-| 1.628521 d | 709.4 | 1.98 | 9.265 | 111 | residue (secondary eclipse at phase 0.499, 85% of the transit's depth (SNR 7.9): a companion that bright is a star (eclipsing binary)) |
-| 0.5841436 d | 464.7 | 1.46 | 8.563 | 299 | threshold (secondary eclipse at phase 0.746, 93% of the transit's depth (SNR 8.0): a companion that bright is a star (eclipsing binary)) |
-| 0.730327 d | 516 | 1.43 | 8.491 | 242 | threshold |
-| 1.221397 d | 871.1 | 0.831 | 8.33 | 128 | unstable |
+| 0.8142621 d | 778.2 | 1.47 | 12.31 | 221 | unstable |
+| 1.628521 d | 707.4 | 1.98 | 9.267 | 111 | residue (secondary eclipse at phase 0.499, 85% of the transit's depth (SNR 8.0): a companion that bright is a star (eclipsing binary)) |
+| 0.5841435 d | 463.8 | 1.46 | 8.561 | 299 | threshold (secondary eclipse at phase 0.746, 93% of the transit's depth (SNR 8.0): a companion that bright is a star (eclipsing binary)) |
+| 0.730327 d | 515.2 | 1.43 | 8.492 | 242 | threshold |
+| 1.221397 d | 872.9 | 0.831 | 8.349 | 128 | unstable |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

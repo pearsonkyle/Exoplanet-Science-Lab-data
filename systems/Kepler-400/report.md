@@ -47,15 +47,15 @@ Kepler: too shallow to time transit by transit; all 84 transits folded at one pe
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-400 b, Kepler-400 c subtracted; 88,035 points over 1875.84 d, white noise 6204 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.57. Nothing is listed.
+**TESS:** Kepler-400 b, Kepler-400 c subtracted; 88,049 points over 1875.84 d, white noise 6190 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.44. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 84.28757 d | 199600 | 0.309 | 32.42 | 0 |  (0 transits with data) |
-| 81.18771 d | 70420 | 0.309 | 27.69 | 1 |  (1 transit with data) |
-| 98.72216 d | 93950 | 0.309 | 22.87 | 0 |  (0 transits with data) |
-| 71.42047 d | 49700 | 0.309 | 17.92 | 1 |  (1 transit with data) |
-| 66.45485 d | 49940 | 0.309 | 17.9 | 1 |  (1 transit with data) |
+| 84.29213 d | 196700 | 0.309 | 31.3 | 0 |  (0 transits with data) |
+| 98.73246 d | 87880 | 0.309 | 21.17 | 0 |  (0 transits with data) |
+| 81.18967 d | 37970 | 0.456 | 19.31 | 3 | residue (single event: one transit carries 55% of the SNR²; one transit deviates (epoch 22, -13.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 14.1σ; odd/even depths differ by 15.4σ (107759 and 28721 ppm): an eclipsing binary at 162.3793 d?; odd/even transits offset by -15.6 min (26.2σ): an eccentric eclipsing binary at 162.3793 d?) |
+| 66.45461 d | 51470 | 0.309 | 18.11 | 1 |  (1 transit with data) |
+| 71.42047 d | 50650 | 0.309 | 17.99 | 1 |  (1 transit with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -70,4 +70,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 52.09062 d | 78.89 | 7.57 | 7.905 | 26 | residue (single event: one transit carries 76% of the SNR²; inconsistent depths: χ²/dof 10.2; odd/even depths differ by 3.7σ; odd/even depths differ by 3.7σ (41 and 115 ppm): an eclipsing binary at 104.1812 d?) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

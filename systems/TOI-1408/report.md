@@ -46,15 +46,14 @@ TESS fit: The sampler stopped before it converged (time limit reached): the unce
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** TOI-1408 b, TOI-1408 c subtracted; 279,970 points over 1924.13 d, white noise 569.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.02. Nothing is listed.
+**TESS:** TOI-1408 b, TOI-1408 c subtracted; 280,025 points over 1924.13 d, white noise 569.7 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.94. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 2.381316 d | 73.39 | 2.09 | 9.982 | 169 | unstable |
-| 73.91324 d | 845.9 | 4.4 | 9.438 | 2 | candidate (single event: one transit carries 100% of the SNR²) |
-| 99.79377 d | 383 | 2.69 | 7.663 | 3 | alias (single event: one transit carries 88% of the SNR²; one transit deviates (epoch 11, 5.0σ; another planet's transit or a gap's edge?)) |
-| 98.03754 d | 381.2 | 3.37 | 6.693 | 4 | candidate (single event: one transit carries 84% of the SNR²) |
-| 33.64337 d | 170 | 2.23 | 5.778 | 10 | alias (single event: one transit carries 86% of the SNR²; one transit deviates (epoch 34, 7.6σ; another planet's transit or a gap's edge?)) |
+| 2.381313 d | 71.98 | 2.18 | 9.759 | 169 | unstable |
+| 99.79377 d | 386.8 | 2.69 | 7.705 | 3 | alias (single event: one transit carries 88% of the SNR²; one transit deviates (epoch 11, 5.0σ; another planet's transit or a gap's edge?)) |
+| 76.74677 d | 213.6 | 3.18 | 7.586 | 8 | alias (single event: one transit carries 60% of the SNR²; inconsistent depths: χ²/dof 11.8) |
+| 98.03754 d | 378.9 | 3.37 | 6.699 | 4 | candidate (single event: one transit carries 85% of the SNR²) |
+| 33.64339 d | 163.6 | 2.42 | 5.659 | 10 | alias (single event: one transit carries 87% of the SNR²; one transit deviates (epoch 34, 7.5σ; another planet's transit or a gap's edge?)) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

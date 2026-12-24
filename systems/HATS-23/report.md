@@ -30,15 +30,14 @@ Period change (not significant): 59.83 ± 125 ms/yr (ΔBIC 3.269).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** HATS-23 b subtracted; 61,807 points over 2547.24 d, white noise 9045 ppm; periods 0.5 to 53.093 d; the periodogram's noise floor is SNR 5.99. Listed: 23.89888 d (6765 ppm, SNR 10.71, 4 transits).
+**TESS:** HATS-23 b subtracted; 61,822 points over 2547.25 d, white noise 9040 ppm; periods 0.5 to 53.093 d; the periodogram's noise floor is SNR 5.93. Listed: 23.89888 d (6781 ppm, SNR 10.76, 4 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 23.89888 d | 6765 | 2.82 | 10.71 | 4 | candidate (one transit deviates (epoch 0, -4.1σ; another planet's transit or a gap's edge?)) |
-| 43.49711 d | 6009 | 4.68 | 9.089 | 2 | alias (single event: one transit carries 61% of the SNR²) |
-| 53.04525 d | 6006 | 4.68 | 9.087 | 2 | alias (single event: one transit carries 61% of the SNR²) |
-| 11.9494 d | 3421 | 2.61 | 7.68 | 8 | alias (inconsistent depths: χ²/dof 9.7; odd/even depths differ by 6.7σ; odd/even depths differ by 7.1σ (639 and 7064 ppm): an eclipsing binary at 23.8988 d?) |
-| 7.961655 d | 2390 | 2.79 | 7 | 12 | alias (inconsistent depths: χ²/dof 8.1) |
+| 23.89888 d | 6781 | 2.82 | 10.76 | 4 | candidate (one transit deviates (epoch 0, -4.1σ; another planet's transit or a gap's edge?)) |
+| 38.83714 d | 6559 | 3.87 | 9.231 | 2 | alias (single event: one transit carries 70% of the SNR²) |
+| 53.04424 d | 7099 | 3.56 | 9.07 | 2 | alias (single event: one transit carries 76% of the SNR²) |
+| 43.49657 d | 7246 | 3.28 | 9.041 | 2 | alias (single event: one transit carries 76% of the SNR²) |
+| 11.94935 d | 3324 | 2.83 | 7.72 | 8 | alias (inconsistent depths: χ²/dof 11.3; odd/even depths differ by 7.4σ; odd/even depths differ by 7.4σ (481 and 6903 ppm): an eclipsing binary at 23.8987 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
-

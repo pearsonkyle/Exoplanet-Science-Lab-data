@@ -1,6 +1,6 @@
 # HD 158259
 
-Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -8,19 +8,25 @@ Built 2026-12-11 by `tools/survey/system.mjs` (esl-survey 0.1). Times are BJD_TD
 |---|---|---|---|---|---|
 | TESS | TIC 188768068 | 21 | 2 min | 311,501 | 2458765 to 2460636 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 21 sectors; 5-95 % range 0.3011 ppt. ZTF: none (south of its sky, or too bright).
+
 ## HD 158259 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 201 | folded (SNR 34.3) | — | 0.00961 +0.00022 −0.00021 | 84.20 +1.03 −0.88 | 0.607 +0.055 −0.076 | 6.01 +0.37 −0.32 | 2.249 +0.028 −0.025 | 92 +4 −4 | ok, not converged, 101 windows |
+| TESS | 201 | folded (SNR 34.3) | — | 0.00967 +0.00021 −0.00022 | 83.72 +0.67 −0.78 | 0.638 +0.044 −0.045 | 5.83 +0.26 −0.27 | 2.253 +0.028 −0.028 | 94 +4 −4 | ok, 101 windows |
 
 TESS: too shallow to time transit by transit; all 261 transits folded at one period: T0 2459700.38645 ± 0.002, P 2.1779343 ± 0.00000808 d, 87.6 ppm in the fold.
 
 TESS fit: 101 of 201 windows fitted (one in 2), to keep the fit under 60000 points.
 
-TESS fit: The sampler stopped before it converged (time limit reached): the uncertainties are approximate.
-
 **Timing:** no transit could be timed one by one.
+
+**Transits and velocities in one fit** (38 velocities: Gaia RVS, 38): the sets are too coarse for this planet: K < 60.71 m/s, mass < 0.4191 M Jup (95%), e held. The catalogue: K 1.05103 m/s, 0.00698487 M Jup.
 
 ![HD 158259 b folded, TESS](figures/HD_158259_b_tess_fold.svg)
 
@@ -39,4 +45,12 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 35.29095 d | 68.84 | 3.82 | 8.358 | 10 | threshold (single event: one transit carries 51% of the SNR²; inconsistent depths: χ²/dof 17.8) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

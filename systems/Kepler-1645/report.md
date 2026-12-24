@@ -42,15 +42,14 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-1645 b subtracted; 51,290 points over 1459.45 d, white noise 278.3 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 20. Nothing is listed.
+**Kepler:** Kepler-1645 b subtracted; 51,291 points over 1459.45 d, white noise 278 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 20. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 8.475087 d | 2531 | 0.605 | 97.4 | 0 | threshold (0 transits with data) |
-| 25.42621 d | 2689 | 1.04 | 80.18 | 4 | alias (odd/even depths differ by 13.9σ (3182 and 2250 ppm): an eclipsing binary at 50.8524 d?; odd/even transits offset by 1.4 min (3.4σ): an eccentric eclipsing binary at 50.8524 d?) |
-| 69.21647 d | 7601 | 0.418 | 77.42 | 0 | threshold (0 transits with data) |
-| 16.95026 d | 2462 | 0.692 | 72.67 | 0 | alias (0 transits with data) |
-| 4.237544 d | 1292 | 0.574 | 69.42 | 0 | alias (0 transits with data) |
+| 8.475087 d | 2529 | 0.605 | 97.29 | 0 | threshold (0 transits with data) |
+| 25.42621 d | 2688 | 1.04 | 80.13 | 4 | alias (odd/even depths differ by 13.9σ (3181 and 2250 ppm): an eclipsing binary at 50.8524 d?; odd/even transits offset by 1.4 min (3.4σ): an eccentric eclipsing binary at 50.8524 d?) |
+| 69.2166 d | 7049 | 0.49 | 75.04 | 0 | threshold (0 transits with data) |
+| 16.95026 d | 2460 | 0.692 | 72.57 | 0 | alias (0 transits with data) |
+| 4.237544 d | 1292 | 0.574 | 69.34 | 0 | alias (0 transits with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

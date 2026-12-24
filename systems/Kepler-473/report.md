@@ -42,15 +42,15 @@ Period change (not significant): -1862 ± 2460 ms/yr (ΔBIC 3.789).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-473 b subtracted; 66,137 points over 1849.77 d, white noise 4316 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.8. Listed: 95.76973 d (6285 ppm, SNR 11.21, 2 transits).
+**TESS:** Kepler-473 b subtracted; 66,149 points over 1849.77 d, white noise 4315 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 6.69. Listed: 95.76973 d (6286 ppm, SNR 11.11, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 95.76973 d | 6285 | 3.55 | 11.21 | 2 | candidate (single event: one transit carries 69% of the SNR²) |
-| 62.44028 d | 5130 | 5.41 | 10.85 | 2 | candidate (single event: one transit carries 80% of the SNR²) |
-| 91.45562 d | 4981 | 5.41 | 10.12 | 2 | alias (single event: one transit carries 88% of the SNR²) |
-| 73.1645 d | 4981 | 5.41 | 10.12 | 2 | alias (single event: one transit carries 88% of the SNR²; odd/even depths differ by 3.0σ) |
-| 60.97041 d | 4981 | 5.41 | 10.12 | 2 | alias (single event: one transit carries 88% of the SNR²) |
+| 95.76973 d | 6286 | 3.55 | 11.11 | 2 | candidate (single event: one transit carries 69% of the SNR²) |
+| 62.44028 d | 5131 | 5.41 | 10.78 | 2 | candidate (single event: one transit carries 80% of the SNR²) |
+| 91.45562 d | 4982 | 5.41 | 10.06 | 2 | alias (single event: one transit carries 88% of the SNR²) |
+| 60.97041 d | 4982 | 5.41 | 10.06 | 2 | alias (single event: one transit carries 88% of the SNR²) |
+| 73.1645 d | 4982 | 5.41 | 10.06 | 2 | alias (single event: one transit carries 88% of the SNR²; odd/even depths differ by 3.0σ) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -77,4 +77,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 81.20408 d | 93.59 | 3.44 | 5.548 | 15 | alias |
 
 ![Periodogram, TESS + Kepler](figures/residual_combined.svg)
-

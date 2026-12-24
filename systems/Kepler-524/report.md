@@ -1,6 +1,6 @@
 # Kepler-524
 
-Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TDB.
+Built 2026-12-24 by `tools/survey/system.mjs` (esl-survey 0.3). Times are BJD_TDB.
 
 ## Data
 
@@ -9,20 +9,28 @@ Built 2026-12-16 by `tools/survey/system.mjs` (esl-survey 0.2). Times are BJD_TD
 | TESS | TIC 27914389 | 12 | 30 min, 10 min, 3 min, 2 min | 126,117 | 2458683 to 2460584 |
 | Kepler | kplr011361646 | 18 | 29 min, 59 s | 221,464 | 2454965 to 2456424 |
 
+## Rotation of the star
+
+From the light curve as delivered (TESS PDCSAP of SPOC and TESS-SPOC; ZTF one point a night), transits masked; a sector or season counts at Lomb-Scargle power 0.4 with the autocorrelation agreeing, a period is reliable with two agreeing (docs/guide/validation.md, "Rotation from TESS and ground surveys").
+
+TESS: no period in 6 sectors; 5-95 % range 8.575 ppt. ZTF g: no period in 9 seasons, rms beyond its errors 3.275 mmag (an upper bound). ZTF r: no period in 9 seasons, rms beyond its errors 0 mmag (an upper bound).
+
 ## Kepler-524 b
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 36 | not recovered (fold SNR 2.58) | — | — | — | — | — | — | — | not run |
-| Kepler | 153 | folded (SNR 39.3) | — | 0.01493 +0.00026 −0.00029 | 88.47 +0.84 −0.68 | 0.298 +0.113 −0.160 | 11.16 +0.38 −0.50 | 5.295 +0.092 −0.065 | 223 +8 −9 | ok, 152 windows |
+| TESS | 36 | not recovered (fold SNR 2.4) | — | — | — | — | — | — | — | not run |
+| Kepler | 153 | folded (SNR 39.5) | — | 0.01514 +0.00027 −0.00028 | 88.34 +0.86 −0.68 | 0.323 +0.110 −0.163 | 11.15 +0.46 −0.49 | 5.255 +0.070 −0.061 | 229 +8 −8 | ok, 152 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.58; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.4; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 164 transits folded at one period: T0 2455693.30755 ± 0.00465, P 7.9741750 ± 0.0000881 d, 211 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 164 transits folded at one period: T0 2455693.30755 ± 0.00465, P 7.9741559 ± 0.0000881 d, 210 ppm in the fold.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.400 +0.053 −0.047 g/cm³, every a/R★ from it): Rp/R★ 0.01470 +0.00041 −0.00046, i 88.03 +0.83 −0.59°, b 0.379 +0.094 −0.153, a/R★ 11.03 +0.47 −0.45.
+
+**Transits and velocities in one fit** (9 velocities: Gaia RVS, 9): the sets are too coarse for this planet: K < 14850 m/s, mass < 167.2 M Jup (95%), e held.
 
 ![Kepler-524 b folded, Kepler](figures/Kepler-524_b_kepler_fold.svg)
 
@@ -30,18 +38,20 @@ Kepler: too shallow to time transit by transit; all 164 transits folded at one p
 
 | Mission | Transits | Timed | Median error (min) | Rp/R★ | i (°) | b | a/R★ | T14 (h) | Depth (ppm) | Fit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| TESS | 159 | not recovered (fold SNR 2.51) | — | — | — | — | — | — | — | not run |
-| Kepler | 635 | folded (SNR 14.1) | — | 0.00663 +0.00036 −0.00039 | 86.36 +2.31 −2.30 | 0.270 +0.158 −0.172 | 4.22 +0.15 −0.16 | 3.319 +0.130 −0.135 | 44 +5 −5 | ok, 311 windows |
+| TESS | 159 | not recovered (fold SNR 2.41) | — | — | — | — | — | — | — | not run |
+| Kepler | 635 | folded (SNR 14.1) | — | 0.00711 +0.00034 −0.00037 | 86.80 +2.24 −2.21 | 0.237 +0.154 −0.164 | 4.18 +0.15 −0.16 | 3.382 +0.143 −0.149 | 51 +5 −5 | ok, 313 windows |
 
-TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.51; 7.1 and above the same search at other phases are needed).
+TESS: too shallow to time transit by transit, and not recovered in the fold either (SNR 2.41; 7.1 and above the same search at other phases are needed).
 
-Kepler: too shallow to time transit by transit; all 678 transits folded at one period: T0 2455694.24334 ± 0.00294, P 1.8889822 ± 0.0000132 d, 46.1 ppm in the fold.
+Kepler: too shallow to time transit by transit; all 678 transits folded at one period: T0 2455694.24334 ± 0.00294, P 1.8889822 ± 0.0000132 d, 46.2 ppm in the fold.
 
-Kepler fit: 311 of 622 windows fitted (one in 2), to keep the fit under 60000 points.
+Kepler fit: 313 of 625 windows fitted (one in 2), to keep the fit under 60000 points.
 
 **Timing:** no transit could be timed one by one.
 
-**Velocities:** no useful velocities.
+**All 2 planets of the star in one fit** (Kepler; one stellar density, 0.400 +0.053 −0.047 g/cm³, every a/R★ from it): Rp/R★ 0.00787 +0.00062 −0.00069, i 86.47 +2.31 −2.98°, b 0.264 +0.205 −0.174, a/R★ 4.22 +0.18 −0.17.
+
+**Transits and velocities in one fit** (8 velocities: Gaia RVS, 8): the sets are too coarse for this planet: K < 17020 m/s, mass < 119.4 M Jup (95%), e held.
 
 ![Kepler-524 c folded, Kepler](figures/Kepler-524_c_kepler_fold.svg)
 
@@ -49,15 +59,15 @@ Kepler fit: 311 of 622 windows fitted (one in 2), to keep the fit under 60000 po
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-524 b, Kepler-524 c subtracted; 125,473 points over 1900.97 d, white noise 8092 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 11. Listed: 81.7808 d (131300 ppm, SNR 34.03, 2 transits).
+**TESS:** Kepler-524 b, Kepler-524 c subtracted; 125,495 points over 1900.97 d, white noise 8136 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 10.9. Listed: 81.7808 d (130600 ppm, SNR 33.67, 2 transits).
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 80.96843 d | 382700 | 0.338 | 48.72 | 1 | threshold (1 transit with data) |
-| 97.0177 d | 332600 | 0.338 | 45.52 | 0 | threshold (0 transits with data) |
-| 95.82659 d | 163500 | 0.338 | 38.48 | 1 | threshold (1 transit with data) |
-| 89.09573 d | 202200 | 0.473 | 35.2 | 0 | threshold (0 transits with data) |
-| 83.98619 d | 87100 | 0.338 | 34.42 | 1 | threshold (1 transit with data) |
+| 80.96843 d | 380900 | 0.338 | 48.74 | 1 | threshold (1 transit with data) |
+| 97.0177 d | 330900 | 0.338 | 45.5 | 0 | threshold (0 transits with data) |
+| 95.82659 d | 155100 | 0.338 | 37.22 | 1 | threshold (1 transit with data) |
+| 89.09585 d | 201700 | 0.473 | 35.34 | 1 | threshold (1 transit with data) |
+| 83.98619 d | 87520 | 0.338 | 34.41 | 1 | threshold (1 transit with data) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -72,4 +82,24 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 3.257254 d | 39.96 | 1.13 | 5.38 | 133 | alias |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
+
+**TESS + Kepler:** Kepler-524 b, Kepler-524 c subtracted; 346,406 points over 5619.82 d, white noise 197.5 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 11.7. Nothing is listed.
+
+| Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
+|---|---|---|---|---|---|
+| 45.96821 d | 100.8 | 2.43 | 5.239 | 33 | alias |
+| 62.46143 d | 102.9 | 3.03 | 5.227 | 26 | alias |
+| 69.90348 d | 71.52 | 6.6 | 5.004 | 21 | alias |
+| 48.89903 d | 69.44 | 4.58 | 4.832 | 30 | alias (one transit deviates (epoch 19, 3.8σ; another planet's transit or a gap's edge?)) |
+| 34.54332 d | 78.98 | 1.88 | 4.151 | 44 | alias |
+
+![Periodogram, TESS + Kepler](figures/residual_combined.svg)
+
+## Required attribution
+
+Work that uses these results must cite these three papers (a condition of the [licence](https://github.com/pearsonkyle/Exoplanet-Science-Lab/blob/main/LICENSE)):
+
+- Pearson, Palafox & Griffith 2018, MNRAS, 474, 478, https://doi.org/10.1093/mnras/stx2761 ([BibTeX](https://exoplanet.science/attribution/pearson2018.bib))
+- Pearson 2019, AJ, 158, 243, https://doi.org/10.3847/1538-3881/ab4e1c ([BibTeX](https://exoplanet.science/attribution/pearson2019.bib))
+- Pearson et al. 2022, AJ, 164, 178, https://doi.org/10.3847/1538-3881/ac8dee ([BibTeX](https://exoplanet.science/attribution/pearson2022.bib))
 

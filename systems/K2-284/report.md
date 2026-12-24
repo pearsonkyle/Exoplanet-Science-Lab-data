@@ -46,11 +46,10 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 23.95249 d | 8340 | 0.649 | 15.93 | 0 |  (0 transits with data) |
-| 26.09115 d | 5027 | 1.78 | 15.86 | 2 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 1, -3.1σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.9σ; odd/even depths differ by 3.9σ (3401 and 5930 ppm): an eclipsing binary at 52.1823 d?) |
-| 22.51968 d | 6133 | 0.908 | 15.55 | 0 |  (0 transits with data) |
-| 31.98131 d | 5930 | 2.79 | 15.3 | 1 | threshold (1 transit with data; odd/even depths differ by 7.6σ (817 and 5864 ppm): an eclipsing binary at 63.9626 d?) |
-| 15.41038 d | 5636 | 0.869 | 14.26 | 0 |  (0 transits with data) |
+| 23.95249 d | 8340 | 0.649 | 15.92 | 0 |  (0 transits with data) |
+| 26.07854 d | 4445 | 2.71 | 15.85 | 2 | alias (single event: one transit carries 84% of the SNR²; one transit deviates (epoch 1, -3.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 4.4σ; odd/even depths differ by 6.3σ (2485 and 5777 ppm): an eclipsing binary at 52.1571 d?) |
+| 22.51968 d | 6133 | 0.908 | 15.54 | 0 |  (0 transits with data) |
+| 31.98131 d | 5930 | 2.79 | 15.32 | 1 |  (1 transit with data; odd/even depths differ by 7.6σ (817 and 5865 ppm): an eclipsing binary at 63.9626 d?) |
+| 15.41038 d | 5637 | 0.869 | 14.26 | 0 |  (0 transits with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

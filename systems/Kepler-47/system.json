@@ -1,7 +1,7 @@
 {
  "format": "esl-system",
- "version": "esl-survey 0.2",
- "built": "2026-12-16",
+ "version": "esl-survey 0.3",
+ "built": "2026-12-24",
  "host": "Kepler-47",
  "tic": 271548206,
  "star": {
@@ -28,6 +28,79 @@
   "file": "stars/271548206.json"
  },
  "data": [
+  {
+   "mission": "TESS",
+   "target": "TIC 271548206",
+   "files": [
+    {
+     "part": 14,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019198215352-s0014-0000000271548206-0150-s_lc.fits"
+    },
+    {
+     "part": 15,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2019226182529-s0015-0000000271548206-0151-s_lc.fits"
+    },
+    {
+     "part": 40,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021175071901-s0040-0000000271548206-0211-s_lc.fits"
+    },
+    {
+     "part": 41,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2021204101404-s0041-0000000271548206-0212-s_lc.fits"
+    },
+    {
+     "part": 54,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2022190063128-s0054-0000000271548206-0227-s_lc.fits"
+    },
+    {
+     "part": 55,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2022217014003-s0055-0000000271548206-0242-s_lc.fits"
+    },
+    {
+     "part": 74,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024003055635-s0074-0000000271548206-0269-s_lc.fits"
+    },
+    {
+     "part": 75,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024030031500-s0075-0000000271548206-0270-s_lc.fits"
+    },
+    {
+     "part": 81,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024196212429-s0081-0000000271548206-0276-s_lc.fits"
+    },
+    {
+     "part": 82,
+     "author": "SPOC",
+     "cadence_s": 120,
+     "name": "tess2024223182411-s0082-0000000271548206-0278-s_lc.fits"
+    }
+   ],
+   "lightcurve": {
+    "parts": 10,
+    "points": 176776,
+    "bytes": 1609578,
+    "from": 2458683.3561085775,
+    "to": 2460559.2477497067
+   }
+  },
   {
    "mission": "Kepler",
    "target": "kplr010020423",
@@ -185,6 +258,29 @@
    "planet": "Kepler-47 b",
    "missions": [
     {
+     "mission": "TESS",
+     "transits": 6,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 6,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.0278,
+      "ars": 60.04,
+      "inc": 88.46
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 2.99,
+      "fold_depth_ppm": 4430,
+      "transits": 0,
+      "ephemeris": null
+     }
+    },
+    {
      "mission": "Kepler",
      "transits": 26,
      "timed": 0,
@@ -216,6 +312,29 @@
   {
    "planet": "Kepler-47 c",
    "missions": [
+    {
+     "mission": "TESS",
+     "transits": 1,
+     "timed": 0,
+     "median_err_min": null,
+     "parts": 1,
+     "placed_passes": 0,
+     "refit_ephemeris": false,
+     "shape": {
+      "rprs": 0.04686,
+      "ars": 199.9,
+      "inc": 89.3
+     },
+     "ephemeris": null,
+     "fit": null,
+     "shallow": {
+      "mode": "none",
+      "fold_snr": 1.01,
+      "fold_depth_ppm": 2510,
+      "transits": 0,
+      "ephemeris": null
+     }
+    },
     {
      "mission": "Kepler",
      "transits": 4,
@@ -333,6 +452,141 @@
   }
  ],
  "residual": [
+  {
+   "mission": "TESS",
+   "points": 176114,
+   "span_days": 1875.85,
+   "white_ppm": 30490,
+   "floor_snr": 25.2,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 34521,
+   "subtracted": [
+    "Kepler-47 b",
+    "Kepler-47 c",
+    "Kepler-47 d"
+   ],
+   "strongest": [
+    {
+     "per": 7.448404,
+     "depth_ppm": 162400,
+     "dur_h": 3.37,
+     "snr": 229.5,
+     "transits": 33,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 8.2; secondary eclipse at phase 0.487, 11030 ppm (SNR 16.3): the planet's dayside, or an eclipsing binary"
+    },
+    {
+     "per": 14.89667,
+     "depth_ppm": 164800,
+     "dur_h": 3.34,
+     "snr": 168.1,
+     "transits": 17,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 8.9; secondary eclipse at phase 0.500, 97% of the transit's depth (SNR 154.6): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 3.7242,
+     "depth_ppm": 79270,
+     "dur_h": 3.16,
+     "snr": 157.6,
+     "transits": 70,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 397.7; odd/even depths differ by 164.7σ; odd/even depths differ by 155.8σ (167970 and 10556 ppm): an eclipsing binary at 7.4484 d?; odd/even transits offset by 118.3 min (43.5σ): an eccentric eclipsing binary at 7.4484 d?"
+    },
+    {
+     "per": 22.34504,
+     "depth_ppm": 165100,
+     "dur_h": 3.24,
+     "snr": 144.1,
+     "transits": 12,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 16.9; odd/even depths differ by 3.3σ; odd/even depths differ by 3.3σ (169112 and 161439 ppm): an eclipsing binary at 44.6901 d?; secondary eclipse at phase 0.333, 99% of the transit's depth (SNR 127.1): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 2.482791,
+     "depth_ppm": 52730,
+     "dur_h": 3.38,
+     "snr": 130.6,
+     "transits": 102,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 358.0; odd/even depths differ by 6.0σ; odd/even depths differ by 6.0σ (50303 and 55111 ppm): an eclipsing binary at 4.9656 d?; secondary eclipse at phase 0.464, 3688 ppm (SNR 9.0): the planet's dayside, or an eclipsing binary"
+    }
+   ],
+   "listed": [
+    {
+     "per": 7.448404,
+     "depth_ppm": 162400,
+     "dur_h": 3.37,
+     "snr": 229.5,
+     "transits": 33,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 8.2; secondary eclipse at phase 0.487, 11030 ppm (SNR 16.3): the planet's dayside, or an eclipsing binary"
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.0022897760758961165,
+     "depth_flag": 0.0012900146906456994
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.0025913685400634568,
+     "depth_flag": 0.0014599259380639194
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.002975923809359463,
+     "depth_flag": 0.0016765767940053313
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.003235120761705809,
+     "depth_flag": 0.0018226032460314416
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.0037099439753022017,
+     "depth_flag": 0.0020901092818603954
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.0042054031215136515,
+     "depth_flag": 0.002369241195218959
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00444660960336844,
+     "depth_flag": 0.0025051321709117975
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00463738400080531,
+     "depth_flag": 0.002612610704679048
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.004718120577416634,
+     "depth_flag": 0.0026580960999530332
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.005668475833830657,
+     "depth_flag": 0.003193507512017272
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.006128849577184036,
+     "depth_flag": 0.0034528730012304432
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.007308502037234261,
+     "depth_flag": 0.004117465936470006
+    }
+   ]
+  },
   {
    "mission": "Kepler",
    "points": 450922,
@@ -467,11 +721,155 @@
      "depth_flag": 0.0001312040049462796
     }
    ]
+  },
+  {
+   "mission": "TESS + Kepler",
+   "combined": true,
+   "points": 627036,
+   "span_days": 5594.69,
+   "white_ppm": 605.8,
+   "floor_snr": 60.8,
+   "pmin": 0.5,
+   "pmax": 100,
+   "trial_periods": 1012657,
+   "subtracted": [
+    "Kepler-47 b",
+    "Kepler-47 c",
+    "Kepler-47 d"
+   ],
+   "strongest": [
+    {
+     "per": 7.448408,
+     "depth_ppm": 155100,
+     "dur_h": 2.25,
+     "snr": 3997,
+     "transits": 73,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 230.1; odd/even depths differ by 16.6σ; odd/even depths differ by 9.7σ (155473 and 154716 ppm): an eclipsing binary at 14.8968 d?; secondary eclipse at phase 0.488, 5601 ppm (SNR 239.3): the planet's dayside, or an eclipsing binary"
+    },
+    {
+     "per": 14.89679,
+     "depth_ppm": 152200,
+     "dur_h": 2.31,
+     "snr": 2829,
+     "transits": 37,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 348.5; odd/even depths differ by 20.1σ; odd/even depths differ by 33.7σ (150755 and 154395 ppm): an eclipsing binary at 29.7936 d?; secondary eclipse at phase 0.500, 93% of the transit's depth (SNR 2718.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 22.3451,
+     "depth_ppm": 145000,
+     "dur_h": 2.43,
+     "snr": 2372,
+     "transits": 26,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 572.8; odd/even depths differ by 22.8σ; odd/even depths differ by 7.8σ (145127 and 146080 ppm): an eclipsing binary at 44.6902 d?; secondary eclipse at phase 0.666, 95% of the transit's depth (SNR 2307.2): a companion that bright is a star (eclipsing binary)"
+    },
+    {
+     "per": 3.724349,
+     "depth_ppm": 34230,
+     "dur_h": 3.43,
+     "snr": 2155,
+     "transits": 280,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 45909.1; odd/even depths differ by 3559.3σ; odd/even depths differ by 2862.4σ (101845 and 4526 ppm): an eclipsing binary at 7.4487 d?"
+    },
+    {
+     "per": 29.7935,
+     "depth_ppm": 151300,
+     "dur_h": 2.3,
+     "snr": 2039,
+     "transits": 19,
+     "flag": "alias",
+     "note": "inconsistent depths: χ²/dof 62.5; odd/even depths differ by 8.8σ; odd/even depths differ by 11.2σ (152683 and 151011 ppm): an eclipsing binary at 59.5870 d?; secondary eclipse at phase 0.750, 99% of the transit's depth (SNR 2051.6): a companion that bright is a star (eclipsing binary)"
+    }
+   ],
+   "listed": [
+    {
+     "per": 7.448408,
+     "depth_ppm": 155100,
+     "dur_h": 2.25,
+     "snr": 3997,
+     "transits": 73,
+     "flag": "threshold",
+     "note": "inconsistent depths: χ²/dof 230.1; odd/even depths differ by 16.6σ; odd/even depths differ by 9.7σ (155473 and 154716 ppm): an eclipsing binary at 14.8968 d?; secondary eclipse at phase 0.488, 5601 ppm (SNR 239.3): the planet's dayside, or an eclipsing binary"
+    }
+   ],
+   "limits": [
+    {
+     "per": 0.7,
+     "depth_7_1": 0.00006040560919094563,
+     "depth_flag": 0.00003403132912165951
+    },
+    {
+     "per": 1,
+     "depth_7_1": 0.00006898006193887354,
+     "depth_flag": 0.00003886200672612594
+    },
+    {
+     "per": 1.5,
+     "depth_7_1": 0.00008027910150236734,
+     "depth_flag": 0.000045227662818235125
+    },
+    {
+     "per": 2,
+     "depth_7_1": 0.00008877495029817971,
+     "depth_flag": 0.000050014056506016736
+    },
+    {
+     "per": 3,
+     "depth_7_1": 0.00010235927423145899,
+     "depth_flag": 0.000057667196750117746
+    },
+    {
+     "per": 4,
+     "depth_7_1": 0.00011342908206631251,
+     "depth_flag": 0.00006390370820637325
+    },
+    {
+     "per": 5,
+     "depth_7_1": 0.00012321159197821807,
+     "depth_flag": 0.00006941498139617919
+    },
+    {
+     "per": 6,
+     "depth_7_1": 0.00013180465267088323,
+     "depth_flag": 0.00007425614234979337
+    },
+    {
+     "per": 7,
+     "depth_7_1": 0.00013889211931606023,
+     "depth_flag": 0.00007824908130482267
+    },
+    {
+     "per": 10,
+     "depth_7_1": 0.00015831629892043523,
+     "depth_flag": 0.00008919228108193535
+    },
+    {
+     "per": 15,
+     "depth_7_1": 0.00018251676003663343,
+     "depth_flag": 0.00010282634368261039
+    },
+    {
+     "per": 20,
+     "depth_7_1": 0.00020432656636537995,
+     "depth_flag": 0.00011511355851570702
+    }
+   ]
   }
  ],
  "note": "A dip listed by the residual search is a candidate to look at, never a detection.",
  "rotation": {
-  "tess": null,
+  "tess": {
+   "period": null,
+   "detected": 0,
+   "sectors": 10,
+   "agree": 0,
+   "reliable": false,
+   "range_ppt": 37.44,
+   "caution": null
+  },
   "ztf": {
    "g": {
     "period": null,

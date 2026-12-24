@@ -26,15 +26,15 @@ Kepler: too shallow to time transit by transit; all 1531 transits folded at one 
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-1039 b subtracted; 84,560 points over 1875.84 d, white noise 6891 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 12.5. Nothing is listed.
+**TESS:** Kepler-1039 b subtracted; 84,571 points over 1875.84 d, white noise 6891 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 12.2. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 99.6367 d | 433600 | 0.263 | 68.17 | 0 | threshold (0 transits with data) |
-| 84.30778 d | 427200 | 0.314 | 68.16 | 0 | alias (0 transits with data) |
-| 68.83992 d | 417000 | 0.263 | 67.01 | 0 | threshold (0 transits with data) |
-| 97.19638 d | 209800 | 0.314 | 49.06 | 0 | threshold (0 transits with data) |
-| 14.04373 d | 26160 | 0.365 | 22.46 | 8 | threshold (one transit deviates (epoch 79, 38.4σ; another planet's transit or a gap's edge?); odd/even depths differ by 12.7σ; odd/even transits offset by -13.5 min (13.2σ): an eccentric eclipsing binary at 28.0875 d?) |
+| 99.63699 d | 428000 | 0.314 | 68.59 | 0 | threshold (0 transits with data) |
+| 84.30799 d | 429600 | 0.29 | 68.59 | 0 | alias (0 transits with data) |
+| 68.83988 d | 410700 | 0.267 | 65.45 | 0 | threshold (0 transits with data) |
+| 97.19057 d | 218700 | 0.22 | 48.21 | 0 | threshold (0 transits with data) |
+| 7.027467 d | 38910 | 0.14 | 28.61 | 15 | alias (odd/even depths differ by 28.6σ (73260 and 2054 ppm): an eclipsing binary at 14.0549 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
@@ -49,4 +49,3 @@ A dip listed here is a candidate to look at, never a detection: the search's thr
 | 1.918126 d | 23.12 | 2.22 | 4.797 | 692 | candidate |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-

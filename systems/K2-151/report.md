@@ -30,27 +30,26 @@ No period stands out in the O − C.
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** K2-151 b subtracted; 41,011 points over 784.959 d, white noise 9428 ppm; periods 0.5 to 39.336 d; the periodogram's noise floor is SNR 13.1. Listed: 26.69071 d (81940 ppm, SNR 42.21, 2 transits).
+**TESS:** K2-151 b subtracted; 41,011 points over 784.959 d, white noise 9428 ppm; periods 0.5 to 39.336 d; the periodogram's noise floor is SNR 13.1. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 26.23117 d | 119900 | 3.51 | 48.75 | 1 | alias (1 transit with data) |
-| 38.65646 d | 118900 | 3.51 | 48.74 | 1 | alias (1 transit with data; odd/even depths differ by 34.6σ (122290 and 10635 ppm): an eclipsing binary at 77.3129 d?; odd/even transits offset by 110.0 min (8.4σ): an eccentric eclipsing binary at 77.3129 d?) |
-| 25.58428 d | 118800 | 3.51 | 48.74 | 1 | alias (1 transit with data) |
-| 25.32665 d | 118000 | 3.51 | 48.73 | 1 | alias (1 transit with data; odd/even depths differ by 34.7σ (122468 and 10626 ppm): an eclipsing binary at 50.6533 d?; odd/even transits offset by 109.7 min (8.6σ): an eccentric eclipsing binary at 50.6533 d?) |
-| 37.70243 d | 117000 | 2.95 | 48.54 | 1 | alias (1 transit with data; odd/even depths differ by 30.2σ (118230 and 7664 ppm): an eclipsing binary at 75.4049 d?) |
+| 26.23117 d | 119900 | 3.51 | 48.71 | 1 | alias (1 transit with data) |
+| 38.65646 d | 118900 | 3.51 | 48.7 | 1 | alias (1 transit with data; odd/even depths differ by 34.6σ (122284 and 10636 ppm): an eclipsing binary at 77.3129 d?; odd/even transits offset by 110.0 min (8.4σ): an eccentric eclipsing binary at 77.3129 d?) |
+| 25.58428 d | 118800 | 3.51 | 48.7 | 1 | alias (1 transit with data) |
+| 25.32665 d | 118000 | 3.51 | 48.69 | 1 | alias (1 transit with data; odd/even depths differ by 34.7σ (122462 and 10627 ppm): an eclipsing binary at 50.6533 d?; odd/even transits offset by 109.7 min (8.5σ): an eccentric eclipsing binary at 50.6533 d?) |
+| 37.70243 d | 117000 | 2.95 | 48.46 | 1 | alias (1 transit with data; odd/even depths differ by 30.1σ (118224 and 7665 ppm): an eclipsing binary at 75.4049 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**K2:** K2-151 b subtracted; 3,117 points over 78.2741 d, white noise 156.6 ppm; periods 0.5 to 39.137 d; the periodogram's noise floor is SNR 4.07. Nothing is listed.
+**K2:** K2-151 b subtracted; 3,117 points over 78.2741 d, white noise 156.7 ppm; periods 0.5 to 39.137 d; the periodogram's noise floor is SNR 4.07. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 27.26508 d | 1654 | 1.24 | 12.64 | 1 |  (1 transit with data) |
-| 25.86173 d | 1538 | 1.71 | 12.57 | 1 |  (1 transit with data) |
+| 25.86173 d | 1538 | 1.71 | 12.56 | 1 |  (1 transit with data) |
 | 32.48212 d | 1649 | 1.44 | 12.39 | 1 |  (1 transit with data) |
 | 25.36748 d | 1570 | 1.44 | 12.33 | 1 |  (1 transit with data) |
-| 27.60249 d | 1328 | 1.91 | 12.05 | 1 |  (1 transit with data) |
+| 27.60249 d | 1328 | 1.91 | 12.04 | 1 |  (1 transit with data) |
 
 ![Periodogram, K2](figures/residual_k2.svg)
-

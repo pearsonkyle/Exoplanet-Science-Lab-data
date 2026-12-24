@@ -53,27 +53,26 @@ Period change (not significant): -2780 ± 48800 ms/yr (ΔBIC 2.555).
 
 A dip listed here is a candidate to look at, never a detection: the search's threshold is SNR 7.1, and a dip is listed only when it is isolated and above the same search on the light curve upside down.
 
-**TESS:** Kepler-199 b, Kepler-199 c subtracted; 126,146 points over 1875.84 d, white noise 13930 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 12.5. Nothing is listed.
+**TESS:** Kepler-199 b, Kepler-199 c subtracted; 126,166 points over 1875.84 d, white noise 13930 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 12.7. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
 | 76.0764 d | 113400 | 4.61 | 42.96 | 1 |  (1 transit with data) |
-| 99.29209 d | 22600 | 7.2 | 23.8 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 41.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 45.7σ; odd/even depths differ by 45.7σ (3156 and 119313 ppm): an eclipsing binary at 198.5842 d?) |
+| 99.29209 d | 22600 | 7.2 | 23.8 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 41.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 45.7σ; odd/even depths differ by 45.7σ (3157 and 119313 ppm): an eclipsing binary at 198.5842 d?) |
 | 78.01522 d | 22600 | 7.2 | 23.8 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 41.6σ; another planet's transit or a gap's edge?)) |
-| 64.24783 d | 22600 | 7.2 | 23.8 | 2 | alias (single event: one transit carries 100% of the SNR²; one transit deviates (epoch 0, 41.6σ; another planet's transit or a gap's edge?); odd/even depths differ by 45.7σ; odd/even depths differ by 45.7σ (3156 and 119313 ppm): an eclipsing binary at 128.4957 d?) |
-| 14.16576 d | 6011 | 7.36 | 16.38 | 12 | candidate (single event: one transit carries 71% of the SNR²; inconsistent depths: χ²/dof 313.4) |
+| 14.16576 d | 6015 | 7.32 | 16.36 | 12 | candidate (single event: one transit carries 71% of the SNR²; inconsistent depths: χ²/dof 313.1) |
+| 16.92857 d | 14980 | 1.24 | 15.79 | 8 | threshold (one transit deviates (epoch 0, 28.8σ; another planet's transit or a gap's edge?); odd/even depths differ by 3.8σ; odd/even depths differ by 7.0σ (25156 and 10656 ppm): an eclipsing binary at 33.8571 d?) |
 
 ![Periodogram, TESS](figures/residual_tess.svg)
 
-**Kepler:** Kepler-199 b, Kepler-199 c subtracted; 106,967 points over 1459.46 d, white noise 161.8 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.26. Nothing is listed.
+**Kepler:** Kepler-199 b, Kepler-199 c subtracted; 106,995 points over 1459.46 d, white noise 161.1 ppm; periods 0.5 to 100 d; the periodogram's noise floor is SNR 7.23. Nothing is listed.
 
 | Strongest dips left | Depth (ppm) | Duration (h) | SNR | Transits | Read as |
 |---|---|---|---|---|---|
-| 39.72291 d | 10360 | 0.305 | 43.89 | 1 |  (1 transit with data) |
-| 73.33615 d | 6992 | 0.374 | 36.25 | 1 | residue (1 transit with data) |
-| 86.47227 d | 3131 | 0.395 | 24.66 | 1 | residue (1 transit with data) |
-| 93.01615 d | 1994 | 0.446 | 21.82 | 1 | residue (1 transit with data) |
-| 59.27993 d | 1313 | 0.459 | 18.07 | 1 | residue (1 transit with data) |
+| 39.72291 d | 10350 | 0.305 | 43.71 | 1 |  (1 transit with data) |
+| 73.33615 d | 6992 | 0.374 | 36.12 | 1 | residue (1 transit with data) |
+| 86.47227 d | 3132 | 0.395 | 24.57 | 1 | residue (1 transit with data) |
+| 93.01615 d | 1989 | 0.446 | 21.71 | 1 | residue (1 transit with data) |
+| 82.91257 d | 1399 | 0.39 | 17.44 | 1 |  (1 transit with data) |
 
 ![Periodogram, Kepler](figures/residual_kepler.svg)
-
